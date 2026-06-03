@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="title" type="string" />
+      <attribute id="1" title="year" type="long" />
+      <attribute id="2" title="citations" type="long" />
+      <attribute id="3" title="num_refs" type="long" />
+      <attribute id="4" title="community" type="long" />
+      <attribute id="5" title="degree_centrality" type="double" />
+      <attribute id="6" title="betweenness_centrality" type="double" />
+      <attribute id="7" title="pagerank" type="double" />
+      <attribute id="8" title="burt_constraint" type="double" />
+      <attribute id="9" title="effective_size" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Ahmed2025" label="Ahmed (2025)">
+        <attvalues>
+          <attvalue for="0" value="Advancing Digital Twin Development in Systems Engineering Education through Mode" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="30" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.003224586101298431" />
+          <attvalue for="7" value="0.01016490643453133" />
+          <attvalue for="8" value="0.2341" />
+          <attvalue for="9" value="4.143" />
+        </attvalues>
+      </node>
+      <node id="Ang2026" label="Ang (2026)">
+        <attvalues>
+          <attvalue for="0" value="Advancing building performance simulation education through a crowdsourced campu" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="47" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.04054054054054054" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.007352066744258451" />
+          <attvalue for="8" value="0.4645" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Ballinas2024" label="Ballinas (2024)">
+        <attvalues>
+          <attvalue for="0" value="Photogrammetry as a Method of Educational Innovation. Civil Engineering Student " />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.00366369963610204" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Baranov2022" label="Baranov (2022)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin Application in Teaching Students Majoring in Metallurgical Engineer" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="3" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Barletta2025" label="Barletta (2025)">
+        <attvalues>
+          <attvalue for="0" value="Cyber Digital Twin to improve Security Education: the RedTeam Knife approach" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="4" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Behr2023" label="Behr (2023)">
+        <attvalues>
+          <attvalue for="0" value="Uniting Knowledge and Application in a Hybrid Laboratory Experiment in Virtual R" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="23" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.005034526349097606" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Boettcher2023" label="Boettcher (2023)">
+        <attvalues>
+          <attvalue for="0" value="Developing a real-world scenario to foster learning and working 4.0 – on using a" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="25" />
+          <attvalue for="3" value="33" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.16216216216216217" />
+          <attvalue for="6" value="0.13148829818853996" />
+          <attvalue for="7" value="0.016660165286130423" />
+          <attvalue for="8" value="0.1556" />
+          <attvalue for="9" value="8.667" />
+        </attvalues>
+      </node>
+      <node id="Boltsi2025" label="Boltsi (2025)">
+        <attvalues>
+          <attvalue for="0" value="Towards a Novel Digital Twin Framework Proposal Within the Engineering Design Pr" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="295" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.33783783783783783" />
+          <attvalue for="6" value="0.12341715462235842" />
+          <attvalue for="7" value="0.048874122594535795" />
+          <attvalue for="8" value="0.092" />
+          <attvalue for="9" value="19.72" />
+        </attvalues>
+      </node>
+      <node id="Brazina2022" label="Brazina (2022)">
+        <attvalues>
+          <attvalue for="0" value="Application of Industry 4.0 trends in the teaching process" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="8" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="6" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Chacón2018" label="Chacón (2018)">
+        <attvalues>
+          <attvalue for="0" value="Digital twins in civil and environmental engineering classrooms" />
+          <attvalue for="1" value="2018" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="7" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Chen2025" label="Chen (2025)">
+        <attvalues>
+          <attvalue for="0" value="Research on the virtual simulation system of intelligent manufacturing productio" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="8" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Chobanov2026" label="Chobanov (2026)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin Lab for PLC–Robot Integration" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="9" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Colace2025" label="Colace (2025)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin and Predictive Maintenance in Cultural Heritage: A Multidisciplinar" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="26" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.02702702702702703" />
+          <attvalue for="7" value="0.007690134186974349" />
+          <attvalue for="8" value="0.5" />
+          <attvalue for="9" value="2.0" />
+        </attvalues>
+      </node>
+      <node id="Cortes2020" label="Cortes (2020)">
+        <attvalues>
+          <attvalue for="0" value="Digital Pyramid: An approach to relate industrial automation and digital twin co" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="19" />
+          <attvalue for="3" value="31" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.05879034834514287" />
+          <attvalue for="7" value="0.013387858915205877" />
+          <attvalue for="8" value="0.2139" />
+          <attvalue for="9" value="4.0" />
+        </attvalues>
+      </node>
+      <node id="CruzSalazar2025" label="Cruz Salazar (2025)">
+        <attvalues>
+          <attvalue for="0" value="Adaptive Learning and Interoperability in I4.0: A Case Study of Agent-based Digi" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="21" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0026593683822496786" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Cuiffi2021" label="Cuiffi (2021)">
+        <attvalues>
+          <attvalue for="0" value="Factory 4.0 Toolkit for Smart Manufacturing Training" />
+          <attvalue for="1" value="2021" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.02702702702702703" />
+          <attvalue for="7" value="0.007412943175242662" />
+          <attvalue for="8" value="0.5" />
+          <attvalue for="9" value="2.0" />
+        </attvalues>
+      </node>
+      <node id="DeMarchi2025" label="De Marchi (2025)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin-Native Learning Factory Life-Cycle Management: An Applied Case Stud" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.007517424469479263" />
+          <attvalue for="7" value="0.012688717715191715" />
+          <attvalue for="8" value="0.2492" />
+          <attvalue for="9" value="3.0" />
+        </attvalues>
+      </node>
+      <node id="Elefante2024" label="Elefante (2024)">
+        <attvalues>
+          <attvalue for="0" value="Integration of BIM Methodology and AR Technologies for Piping Learning in Buildi" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="38" />
+          <attvalue for="4" value="13" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Eriksson2022" label="Eriksson (2022)">
+        <attvalues>
+          <attvalue for="0" value="Applying Digital Twin Technology in Higher Education: An Automation Line Case St" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="29" />
+          <attvalue for="3" value="34" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.2567567567567568" />
+          <attvalue for="6" value="0.11621150414303219" />
+          <attvalue for="7" value="0.02208427912866106" />
+          <attvalue for="8" value="0.1409" />
+          <attvalue for="9" value="11.421" />
+        </attvalues>
+      </node>
+      <node id="Fatima2025" label="Fatima (2025)">
+        <attvalues>
+          <attvalue for="0" value="Integrating feminist pedagogy into manufacturing education: a digital twin-based" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.12162162162162163" />
+          <attvalue for="6" value="0.04389107128037956" />
+          <attvalue for="7" value="0.010654690672668348" />
+          <attvalue for="8" value="0.2402" />
+          <attvalue for="9" value="2.778" />
+        </attvalues>
+      </node>
+      <node id="Foskett2025" label="Foskett (2025)">
+        <attvalues>
+          <attvalue for="0" value="Information Systems Curriculum Evolution in Construction Management Education" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="14" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Fu2025" label="Fu (2025)">
+        <attvalues>
+          <attvalue for="0" value="Computer technology-enhanced digital twin-driven innovation and practice of tale" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.010554442928059281" />
+          <attvalue for="7" value="0.008061244671006844" />
+          <attvalue for="8" value="0.2838" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Fuertes2021" label="Fuertes (2021)">
+        <attvalues>
+          <attvalue for="0" value="Environment for Education on Industry 4.0" />
+          <attvalue for="1" value="2021" />
+          <attvalue for="2" value="45" />
+          <attvalue for="3" value="101" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.3648648648648649" />
+          <attvalue for="6" value="0.12859444509217616" />
+          <attvalue for="7" value="0.04346076548705037" />
+          <attvalue for="8" value="0.0985" />
+          <attvalue for="9" value="20.852" />
+        </attvalues>
+      </node>
+      <node id="Galeazzi2024" label="Galeazzi (2024)">
+        <attvalues>
+          <attvalue for="0" value="Virtual Reality and Digital Twins for Enhanced Learning in Chemical Engineering" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="9" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.012428252744984967" />
+          <attvalue for="8" value="0.2838" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Gallego2025" label="Gallego (2025)">
+        <attvalues>
+          <attvalue for="0" value="Low-Cost Digital-Twin VR Teleoperation of a 3D-Printed Robotic Arm for STEM Educ" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="7" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.06756756756756757" />
+          <attvalue for="6" value="0.013004765311372892" />
+          <attvalue for="7" value="0.005822500436575738" />
+          <attvalue for="8" value="0.3635" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="González-Medina2026" label="González-Medina (2026)">
+        <attvalues>
+          <attvalue for="0" value="Virtual Remotes Teaching Laboratories in the Progress of a Sustainable Education" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="15" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.05405405405405406" />
+          <attvalue for="6" value="0.03638706890117043" />
+          <attvalue for="7" value="0.007829385910858352" />
+          <attvalue for="8" value="0.3365" />
+          <attvalue for="9" value="3.0" />
+        </attvalues>
+      </node>
+      <node id="Guc2021" label="Guc (2021)">
+        <attvalues>
+          <attvalue for="0" value="Digital twins enabled remote laboratory learning experience for mechatronics edu" />
+          <attvalue for="1" value="2021" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="34" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.17567567567567569" />
+          <attvalue for="6" value="0.021547005310099582" />
+          <attvalue for="7" value="0.020343240279587508" />
+          <attvalue for="8" value="0.1658" />
+          <attvalue for="9" value="8.538" />
+        </attvalues>
+      </node>
+      <node id="Guimaraes2026" label="Guimaraes (2026)">
+        <attvalues>
+          <attvalue for="0" value="The Development of the Purdue Aeronautics Common Teaching Model" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.010554442928059281" />
+          <attvalue for="7" value="0.008061244671006844" />
+          <attvalue for="8" value="0.2838" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Hagedorn2023" label="Hagedorn (2023)">
+        <attvalues>
+          <attvalue for="0" value="PROJECT-BASED LEARNING IN ENGINEERING EDUCATION – DEVELOPING DIGITAL TWINS IN A " />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="17" />
+          <attvalue for="4" value="16" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Heidarinejad2023" label="Heidarinejad (2023)">
+        <attvalues>
+          <attvalue for="0" value="Implication of Developing Digital Twins to Improve Students' Learning Experience" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="17" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.010304106113767223" />
+          <attvalue for="8" value="1.0069" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Herrmann2022" label="Herrmann (2022)">
+        <attvalues>
+          <attvalue for="0" value="Hands-on kinetic measurements and simulation for chemical process engineering st" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="37" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.05405405405405406" />
+          <attvalue for="6" value="0.002241727584193337" />
+          <attvalue for="7" value="0.005990931410827346" />
+          <attvalue for="8" value="0.314" />
+          <attvalue for="9" value="2.5" />
+        </attvalues>
+      </node>
+      <node id="Hu2025" label="Hu (2025)">
+        <attvalues>
+          <attvalue for="0" value="A desktop learning factory for smart and resilient manufacturing based on digita" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0006214629502300736" />
+          <attvalue for="7" value="0.003637624622960986" />
+          <attvalue for="8" value="0.5853" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Husár2026" label="Husár (2026)">
+        <attvalues>
+          <attvalue for="0" value="Improving Students Digital Skills as a Tool to Prepare for the Worker 5.0 Positi" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="26" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0012118830007629361" />
+          <attvalue for="7" value="0.003522276502896349" />
+          <attvalue for="8" value="0.5775" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Hussein2023" label="Hussein (2023)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twinning and Remote Engineering for Immersive Embedded Systems Education" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="16" />
+          <attvalue for="3" value="30" />
+          <attvalue for="4" value="17" />
+          <attvalue for="5" value="0.04054054054054054" />
+          <attvalue for="6" value="0.05349870418363569" />
+          <attvalue for="7" value="0.00868591557739992" />
+          <attvalue for="8" value="0.6111" />
+          <attvalue for="9" value="2.333" />
+        </attvalues>
+      </node>
+      <node id="Jeon2024" label="Jeon (2024)">
+        <attvalues>
+          <attvalue for="0" value="A Study on Semiconductor Device Training Using Digital-Twins and Solid-edge" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0035859107826526288" />
+          <attvalue for="8" value="0.5556" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Jiang2026" label="Jiang (2026)">
+        <attvalues>
+          <attvalue for="0" value="A six-dimensional digital twin model for flexible manufacturing systems in engin" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="21" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.08108108108108109" />
+          <attvalue for="6" value="0.009029796298128289" />
+          <attvalue for="7" value="0.007597492477351588" />
+          <attvalue for="8" value="0.2599" />
+          <attvalue for="9" value="3.333" />
+        </attvalues>
+      </node>
+      <node id="Keaveney2021" label="Keaveney (2021)">
+        <attvalues>
+          <attvalue for="0" value="Development and Implementation of a Digital Manufacturing Demonstrator for Engin" />
+          <attvalue for="1" value="2021" />
+          <attvalue for="2" value="18" />
+          <attvalue for="3" value="45" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.008440735451976343" />
+          <attvalue for="8" value="0.6247" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Kuleshov2024" label="Kuleshov (2024)">
+        <attvalues>
+          <attvalue for="0" value="Cyber Attacks on Avionics Networks in Digital Twin Environment: Detection and De" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.0007488808858671874" />
+          <attvalue for="7" value="0.011497849677705776" />
+          <attvalue for="8" value="0.3107" />
+          <attvalue for="9" value="1.571" />
+        </attvalues>
+      </node>
+      <node id="Kumarasinghe2025" label="Kumarasinghe (2025)">
+        <attvalues>
+          <attvalue for="0" value="Transforming Computer Integrated Manufacturing Facility to Use as a Digital Twin" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="14" />
+          <attvalue for="4" value="19" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Kwateng2026" label="Kwateng (2026)">
+        <attvalues>
+          <attvalue for="0" value="Enhancing engineering learning through digital twin and IoT applications: Studen" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="15" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.1891891891891892" />
+          <attvalue for="6" value="0.10714784162608494" />
+          <attvalue for="7" value="0.015134793454790128" />
+          <attvalue for="8" value="0.1461" />
+          <attvalue for="9" value="9.143" />
+        </attvalues>
+      </node>
+      <node id="Lei2025" label="Lei (2025)">
+        <attvalues>
+          <attvalue for="0" value="Design and Implementation of Intelligent Production Line Equipment for Mechanica" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="20" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Leong2025" label="Leong (2025)">
+        <attvalues>
+          <attvalue for="0" value="Fostering Industry 5.0 through Engineering Innovation: A Framework for Enhancing" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="9" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.005268182788151098" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Li2024" label="Li (2024)">
+        <attvalues>
+          <attvalue for="0" value="Educational Scene Reconstruction and Student Interaction Analysis of Architectur" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.04054054054054054" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.008899820515617664" />
+          <attvalue for="8" value="0.3497" />
+          <attvalue for="9" value="2.333" />
+        </attvalues>
+      </node>
+      <node id="Li2025a" label="Li (2025)">
+        <attvalues>
+          <attvalue for="0" value="Enhancing Linear Algebra Education with AI-Generated Content in the CityU Metave" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="24" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.003507111865624209" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Liljaniemi2020" label="Liljaniemi (2020)">
+        <attvalues>
+          <attvalue for="0" value="Using Digital Twin Technology in Engineering Education – Course Concept to Explo" />
+          <attvalue for="1" value="2020" />
+          <attvalue for="2" value="102" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.20270270270270271" />
+          <attvalue for="6" value="0.08853365262723165" />
+          <attvalue for="7" value="0.017354213299264367" />
+          <attvalue for="8" value="0.1432" />
+          <attvalue for="9" value="10.067" />
+        </attvalues>
+      </node>
+      <node id="Liljaniemi2025" label="Liljaniemi (2025)">
+        <attvalues>
+          <attvalue for="0" value="Enhancing engineering education through immersive environments-a study of the Ho" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="102" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.41891891891891897" />
+          <attvalue for="6" value="0.04856895682259354" />
+          <attvalue for="7" value="0.05474614979680926" />
+          <attvalue for="8" value="0.0947" />
+          <attvalue for="9" value="24.032" />
+        </attvalues>
+      </node>
+      <node id="Lin2025a" label="Lin (2025)">
+        <attvalues>
+          <attvalue for="0" value="Personalized Education with Generative AI and Digital Twins: VR, RAG and Zero-Sh" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="16" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.002921943563435388" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Lin2025b" label="Lin (2025)">
+        <attvalues>
+          <attvalue for="0" value="VisFactory: Adaptive Multimodal Digital Twin with Integrated Visual-Haptic-Audit" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="76" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.12162162162162163" />
+          <attvalue for="6" value="0.008976072674702813" />
+          <attvalue for="7" value="0.015668694058251834" />
+          <attvalue for="8" value="0.2541" />
+          <attvalue for="9" value="3.889" />
+        </attvalues>
+      </node>
+      <node id="Liu2026" label="Liu (2026)">
+        <attvalues>
+          <attvalue for="0" value="A Supplementary Chemical Engineering Internship on Campus: Digital Twin of a 50 " />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="21" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Lu2025" label="Lu (2025)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin-Enhanced Programming Education: An Empirical Study on Learning Enga" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="95" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.001269508803755379" />
+          <attvalue for="7" value="0.013342515771590497" />
+          <attvalue for="8" value="0.2011" />
+          <attvalue for="9" value="4.75" />
+        </attvalues>
+      </node>
+      <node id="MacHado2024" label="MacHado (2024)">
+        <attvalues>
+          <attvalue for="0" value="An Innovative Approach to Automatically Help Activities Corrections in Remote La" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="64" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.05405405405405406" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.03452457644123541" />
+          <attvalue for="8" value="0.3705" />
+          <attvalue for="9" value="2.0" />
+        </attvalues>
+      </node>
+      <node id="Machado2025" label="Machado (2025)">
+        <attvalues>
+          <attvalue for="0" value="Automatic Correction System for Learning Activities in Remote-Access Laboratorie" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="127" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.02823028507960015" />
+          <attvalue for="7" value="0.03936963113879669" />
+          <attvalue for="8" value="0.227" />
+          <attvalue for="9" value="5.286" />
+        </attvalues>
+      </node>
+      <node id="Madni2019" label="Madni (2019)">
+        <attvalues>
+          <attvalue for="0" value="Exploiting digital twin technology to teach engineering fundamentals and afford " />
+          <attvalue for="1" value="2019" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.0036643286441836" />
+          <attvalue for="7" value="0.007921023428803664" />
+          <attvalue for="8" value="0.2947" />
+          <attvalue for="9" value="2.143" />
+        </attvalues>
+      </node>
+      <node id="Manbachi2022" label="Manbachi (2022)">
+        <attvalues>
+          <attvalue for="0" value="Virtualized Experiential Learning Platform (VELP) for Smart Grids and Operationa" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="24" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.003153793652045156" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Mao2024" label="Mao (2024)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin for Additive Manufacturing and Smart Manufacturing Education" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="17" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.010304106113767223" />
+          <attvalue for="8" value="1.0069" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Maricic2024" label="Maricic (2024)">
+        <attvalues>
+          <attvalue for="0" value="Developing Education: Incorporating Computer Aided Engineering Simulations in Ex" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="16" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0035921180060202486" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Morris2023" label="Morris (2023)">
+        <attvalues>
+          <attvalue for="0" value="Application of Extracurricular Course Teaching Product Lifecycle Management Conc" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="8" />
+          <attvalue for="4" value="22" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Mourtzis2022" label="Mourtzis (2022)">
+        <attvalues>
+          <attvalue for="0" value="A hybrid teaching factory model towards personalized education 4.0" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="51" />
+          <attvalue for="3" value="71" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.08108108108108109" />
+          <attvalue for="6" value="0.08036398357711814" />
+          <attvalue for="7" value="0.021658765884113" />
+          <attvalue for="8" value="0.2747" />
+          <attvalue for="9" value="5.333" />
+        </attvalues>
+      </node>
+      <node id="Nikolaev2018" label="Nikolaev (2018)">
+        <attvalues>
+          <attvalue for="0" value="Implementation of “digital twin” concept for modern project-based engineering ed" />
+          <attvalue for="1" value="2018" />
+          <attvalue for="2" value="30" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.005150453793855529" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Ning2024" label="Ning (2024)">
+        <attvalues>
+          <attvalue for="0" value="Exploration of the Application and Practice of Digital Twin Technology in Teachi" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="108" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.1891891891891892" />
+          <attvalue for="6" value="0.03808448866869497" />
+          <attvalue for="7" value="0.028369920765463737" />
+          <attvalue for="8" value="0.1513" />
+          <attvalue for="9" value="9.571" />
+        </attvalues>
+      </node>
+      <node id="Norambuena2025a" label="Norambuena (2025)">
+        <attvalues>
+          <attvalue for="0" value="Integrating Digital Twins of Engineering Labs into Multi-User Virtual Reality En" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="86" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.00037812792647603285" />
+          <attvalue for="7" value="0.03004731154507633" />
+          <attvalue for="8" value="0.2378" />
+          <attvalue for="9" value="3.857" />
+        </attvalues>
+      </node>
+      <node id="Norambuena2025b" label="Norambuena (2025)">
+        <attvalues>
+          <attvalue for="0" value="Integration of Digital Twins in Multi-User Virtual Reality Environments for Tech" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="43" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="0.08108108108108109" />
+          <attvalue for="6" value="0.015254242228456574" />
+          <attvalue for="7" value="0.026114725191624454" />
+          <attvalue for="8" value="0.2872" />
+          <attvalue for="9" value="2.333" />
+        </attvalues>
+      </node>
+      <node id="Orsolits2024" label="Orsolits (2024)">
+        <attvalues>
+          <attvalue for="0" value="XR Integration into higher education using digital shadows and digital twins" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="28" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.14864864864864866" />
+          <attvalue for="6" value="0.04612721654846002" />
+          <attvalue for="7" value="0.019633690815182146" />
+          <attvalue for="8" value="0.1948" />
+          <attvalue for="9" value="5.909" />
+        </attvalues>
+      </node>
+      <node id="Orsolits2025" label="Orsolits (2025)">
+        <attvalues>
+          <attvalue for="0" value="AR Digital Twin Demonstrator for Industrial Robotics Education" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="15" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.003318736764499357" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Ortiz2025" label="Ortiz (2025)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin-Based Active Learning for Industrial Process Control and Supervisio" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="56" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.12162162162162163" />
+          <attvalue for="6" value="0.02720587803182485" />
+          <attvalue for="7" value="0.02060427760893251" />
+          <attvalue for="8" value="0.2043" />
+          <attvalue for="9" value="4.778" />
+        </attvalues>
+      </node>
+      <node id="Ortiz2026" label="Ortiz (2026)">
+        <attvalues>
+          <attvalue for="0" value="Real-Time Digital Twin Architecture for Immersive Industrial Automation Training" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="39" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.24324324324324326" />
+          <attvalue for="6" value="0.1949885521601879" />
+          <attvalue for="7" value="0.021194787640764975" />
+          <attvalue for="8" value="0.1378" />
+          <attvalue for="9" value="12.111" />
+        </attvalues>
+      </node>
+      <node id="Pang2022" label="Pang (2022)">
+        <attvalues>
+          <attvalue for="0" value="Remote Laboratory as an Educational Tool in Robotics Experimental Course" />
+          <attvalue for="1" value="2022" />
+          <attvalue for="2" value="16" />
+          <attvalue for="3" value="31" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.06756756756756757" />
+          <attvalue for="6" value="0.05816379297442957" />
+          <attvalue for="7" value="0.006629040034823" />
+          <attvalue for="8" value="0.3049" />
+          <attvalue for="9" value="3.8" />
+        </attvalues>
+      </node>
+      <node id="Park2026" label="Park (2026)">
+        <attvalues>
+          <attvalue for="0" value="AR Tunnel: An augmented-reality digital twin for immersive learning of wind tunn" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.08108108108108109" />
+          <attvalue for="6" value="0.009120774145266276" />
+          <attvalue for="7" value="0.00864436501511358" />
+          <attvalue for="8" value="0.3003" />
+          <attvalue for="9" value="2.0" />
+        </attvalues>
+      </node>
+      <node id="Promyoo2019" label="Promyoo (2019)">
+        <attvalues>
+          <attvalue for="0" value="Innovative digital manufacturing curriculum for industry 4.0" />
+          <attvalue for="1" value="2019" />
+          <attvalue for="2" value="46" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="24" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Ramírez-Cedillo2024" label="Ramírez-Cedillo (2024)">
+        <attvalues>
+          <attvalue for="0" value="Integrating Human Factors in Automation: Educational Study on Cyber-Physical Sys" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="25" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Rigó2026" label="Rigó (2026)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin of a Material Handling System Based on a Physical Construction-Kit " />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="29" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.2567567567567568" />
+          <attvalue for="6" value="0.1323041625116565" />
+          <attvalue for="7" value="0.01982971094893391" />
+          <attvalue for="8" value="0.1333" />
+          <attvalue for="9" value="12.789" />
+        </attvalues>
+      </node>
+      <node id="Risso2025" label="Risso (2025)">
+        <attvalues>
+          <attvalue for="0" value="Mine2Twin: A Synergistic Industry-Academia Collaboration to Improve Engineering " />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="35" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.004710510189962246" />
+          <attvalue for="7" value="0.014631428548957548" />
+          <attvalue for="8" value="0.2449" />
+          <attvalue for="9" value="4.714" />
+        </attvalues>
+      </node>
+      <node id="Rodriguez-Calderon2024" label="Rodriguez-Calderon (2024)">
+        <attvalues>
+          <attvalue for="0" value="Flexible Laboratory for Teaching Automation in the Era of Industry 4.0" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.003318736764499357" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Sakkas2025" label="Sakkas (2025)">
+        <attvalues>
+          <attvalue for="0" value="Multiplayer Virtual Labs for Electronic Circuit Design: A Digital Twin-Based Lea" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="3" />
+          <attvalue for="3" value="46" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.004490862710040792" />
+          <attvalue for="7" value="0.011493380026093193" />
+          <attvalue for="8" value="0.2441" />
+          <attvalue for="9" value="4.143" />
+        </attvalues>
+      </node>
+      <node id="Shehadeh2026" label="Shehadeh (2026)">
+        <attvalues>
+          <attvalue for="0" value="Emerging WEFE technologies in engineering education: Integration of optimization" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="34" />
+          <attvalue for="4" value="26" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Speicher2026" label="Speicher (2026)">
+        <attvalues>
+          <attvalue for="0" value="Digital twin technology for engineering education: An experiential learning case" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="23" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.16216216216216217" />
+          <attvalue for="6" value="0.05972626261707647" />
+          <attvalue for="7" value="0.011888765821725964" />
+          <attvalue for="8" value="0.1726" />
+          <attvalue for="9" value="6.167" />
+        </attvalues>
+      </node>
+      <node id="Tang2023" label="Tang (2023)">
+        <attvalues>
+          <attvalue for="0" value="Research and Practice of PLC Experiment Teaching Based on OBE and Digital Twin" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.04054054054054054" />
+          <attvalue for="6" value="0.0004404867418566048" />
+          <attvalue for="7" value="0.004621998049115037" />
+          <attvalue for="8" value="0.4084" />
+          <attvalue for="9" value="1.667" />
+        </attvalues>
+      </node>
+      <node id="Tarng2024" label="Tarng (2024)">
+        <attvalues>
+          <attvalue for="0" value="Application of Virtual Reality in Developing the Digital Twin for an Integrated " />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="75" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.20270270270270271" />
+          <attvalue for="6" value="0.03510017651838764" />
+          <attvalue for="7" value="0.025208371548566446" />
+          <attvalue for="8" value="0.1492" />
+          <attvalue for="9" value="10.733" />
+        </attvalues>
+      </node>
+      <node id="Terkaj2024a" label="Terkaj (2024)">
+        <attvalues>
+          <attvalue for="0" value="Virtual labs for higher education in industrial engineering." />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="21" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.12162162162162163" />
+          <attvalue for="6" value="0.028856817753717536" />
+          <attvalue for="7" value="0.019368187457563503" />
+          <attvalue for="8" value="0.2264" />
+          <attvalue for="9" value="3.889" />
+        </attvalues>
+      </node>
+      <node id="Terkaj2024b" label="Terkaj (2024)">
+        <attvalues>
+          <attvalue for="0" value="A framework for the design and use of virtual labs in digital engineering educat" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="4" />
+          <attvalue for="3" value="38" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.12162162162162163" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.022526307003109883" />
+          <attvalue for="8" value="0.2264" />
+          <attvalue for="9" value="3.889" />
+        </attvalues>
+      </node>
+      <node id="Tjahyadi2023" label="Tjahyadi (2023)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin Based Laboratory for Control Engineering Education" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="13" />
+          <attvalue for="3" value="35" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.17567567567567569" />
+          <attvalue for="6" value="0.11635621561084893" />
+          <attvalue for="7" value="0.018862904843841382" />
+          <attvalue for="8" value="0.141" />
+          <attvalue for="9" value="9.0" />
+        </attvalues>
+      </node>
+      <node id="Toivonen2018" label="Toivonen (2018)">
+        <attvalues>
+          <attvalue for="0" value="The FMS Training Center - A versatile learning environment for engineering educa" />
+          <attvalue for="1" value="2018" />
+          <attvalue for="2" value="45" />
+          <attvalue for="3" value="26" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.010009854167397875" />
+          <attvalue for="8" value="0.9028" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Triltsch2024" label="Triltsch (2024)">
+        <attvalues>
+          <attvalue for="0" value="Learning Environment for Digital Twin Technologies and M2M Communication" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="8" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.004455077978967619" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Turzhanov2026" label="Turzhanov (2026)">
+        <attvalues>
+          <attvalue for="0" value="Development of VR Physics Labs at Metauniversity" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.06756756756756757" />
+          <attvalue for="6" value="0.0001415165597276798" />
+          <attvalue for="7" value="0.00804177382780103" />
+          <attvalue for="8" value="0.3157" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Usman2023" label="Usman (2023)">
+        <attvalues>
+          <attvalue for="0" value="Re-envisioning Field Surveying as an Immersive Gamification Experience" />
+          <attvalue for="1" value="2023" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="27" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Vargas2024" label="Vargas (2024)">
+        <attvalues>
+          <attvalue for="0" value="Unit Operations Engineering Design: Extraction and Distillation Columns" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="26" />
+          <attvalue for="4" value="10" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Vázquez-Hurtado2024" label="Vázquez-Hurtado (2024)">
+        <attvalues>
+          <attvalue for="0" value="Virtual Twin for the Smart Factory as a Tool to Enable Robotics Skills Acquisiti" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="24" />
+          <attvalue for="4" value="18" />
+          <attvalue for="5" value="0.02702702702702703" />
+          <attvalue for="6" value="0.013513513513513514" />
+          <attvalue for="7" value="0.007291900671875264" />
+          <attvalue for="8" value="0.9028" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Vitkovi2026" label="Vitković (2026)">
+        <attvalues>
+          <attvalue for="0" value="VR Simulation and Education for Additive Manufacturing in Medicine: A Process-Or" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.013513513513513514" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.002878353100193885" />
+          <attvalue for="8" value="1.0" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Wang2025b" label="Wang (2025)">
+        <attvalues>
+          <attvalue for="0" value="Development of AI-Assisted, Immersive Virtual Reality Learning Module to Enhance" />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="14" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.05405405405405406" />
+          <attvalue for="6" value="8.302200083022001e-05" />
+          <attvalue for="7" value="0.007351913370234319" />
+          <attvalue for="8" value="0.3817" />
+          <attvalue for="9" value="1.0" />
+        </attvalues>
+      </node>
+      <node id="Xu2026" label="Xu (2026)">
+        <attvalues>
+          <attvalue for="0" value="Instruction and development of a digital twin-based robotic arm platform in cour" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="33" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.0945945945945946" />
+          <attvalue for="6" value="0.02144473424690991" />
+          <attvalue for="7" value="0.00816047469103313" />
+          <attvalue for="8" value="0.2209" />
+          <attvalue for="9" value="4.143" />
+        </attvalues>
+      </node>
+      <node id="Zeneli2026" label="Zeneli (2026)">
+        <attvalues>
+          <attvalue for="0" value="The Impact and Diversity of Digital Twin Technology and Immersive Learning in Ed" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.08108108108108109" />
+          <attvalue for="6" value="0.057201377959255756" />
+          <attvalue for="7" value="0.009975906268061935" />
+          <attvalue for="8" value="0.2856" />
+          <attvalue for="9" value="2.667" />
+        </attvalues>
+      </node>
+      <node id="Zhang2021" label="Zhang (2021)">
+        <attvalues>
+          <attvalue for="0" value="Digital Twin Real-time Hybrid Simulation Platform for Engineering Education in R" />
+          <attvalue for="1" value="2021" />
+          <attvalue for="2" value="7" />
+          <attvalue for="3" value="24" />
+          <attvalue for="4" value="11" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Zhang2025" label="Zhang (2025)">
+        <attvalues>
+          <attvalue for="0" value="AI-Driven Reconstruction and Optimization of Teaching Model for Fault Detection " />
+          <attvalue for="1" value="2025" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="8" value="0" />
+          <attvalue for="9" value="0" />
+        </attvalues>
+      </node>
+      <node id="Zhou2024" label="Zhou (2024)">
+        <attvalues>
+          <attvalue for="0" value="Applications of augmented reality (AR) in chemical engineering education: Virtua" />
+          <attvalue for="1" value="2024" />
+          <attvalue for="2" value="26" />
+          <attvalue for="3" value="51" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.10810810810810811" />
+          <attvalue for="6" value="0.007754156827484791" />
+          <attvalue for="7" value="0.01381788048703608" />
+          <attvalue for="8" value="0.2285" />
+          <attvalue for="9" value="4.5" />
+        </attvalues>
+      </node>
+      <node id="Ii2026" label="Žižić (2026)">
+        <attvalues>
+          <attvalue for="0" value="Hands-On Training for Human-Centric Digital Twin in a Learning Factory Environme" />
+          <attvalue for="1" value="2026" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="9" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.14864864864864866" />
+          <attvalue for="6" value="0.0372745329131308" />
+          <attvalue for="7" value="0.01159536943188314" />
+          <attvalue for="8" value="0.1999" />
+          <attvalue for="9" value="6.455" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Ahmed2025" target="Fuertes2021" id="0" weight="2" />
+      <edge source="Ahmed2025" target="Ii2026" id="1" weight="1" />
+      <edge source="Ahmed2025" target="Lu2025" id="2" weight="2" />
+      <edge source="Ahmed2025" target="Jiang2026" id="3" weight="1" />
+      <edge source="Ahmed2025" target="Rigó2026" id="4" weight="1" />
+      <edge source="Ahmed2025" target="Madni2019" id="5" weight="1" />
+      <edge source="Ahmed2025" target="Ortiz2025" id="6" weight="2" />
+      <edge source="Ang2026" target="Ning2024" id="7" weight="4" />
+      <edge source="Ang2026" target="Risso2025" id="8" weight="2" />
+      <edge source="Ang2026" target="Ortiz2026" id="9" weight="1" />
+      <edge source="Ballinas2024" target="González-Medina2026" id="10" weight="1" />
+      <edge source="Behr2023" target="Boettcher2023" id="11" weight="3" />
+      <edge source="Boettcher2023" target="Guc2021" id="12" weight="1" />
+      <edge source="Boettcher2023" target="Herrmann2022" id="13" weight="1" />
+      <edge source="Boettcher2023" target="Tjahyadi2023" id="14" weight="1" />
+      <edge source="Boettcher2023" target="Ii2026" id="15" weight="1" />
+      <edge source="Boettcher2023" target="Liljaniemi2020" id="16" weight="1" />
+      <edge source="Boettcher2023" target="Madni2019" id="17" weight="1" />
+      <edge source="Boettcher2023" target="Rigó2026" id="18" weight="1" />
+      <edge source="Boettcher2023" target="Terkaj2024a" id="19" weight="1" />
+      <edge source="Boettcher2023" target="Terkaj2024b" id="20" weight="1" />
+      <edge source="Boettcher2023" target="González-Medina2026" id="21" weight="1" />
+      <edge source="Boettcher2023" target="Pang2022" id="22" weight="1" />
+      <edge source="Boltsi2025" target="MacHado2024" id="23" weight="10" />
+      <edge source="Boltsi2025" target="Machado2025" id="24" weight="12" />
+      <edge source="Boltsi2025" target="Li2024" id="25" weight="6" />
+      <edge source="Boltsi2025" target="Rodriguez-Calderon2024" id="26" weight="2" />
+      <edge source="Boltsi2025" target="Rigó2026" id="27" weight="1" />
+      <edge source="Boltsi2025" target="Guc2021" id="28" weight="2" />
+      <edge source="Boltsi2025" target="Norambuena2025a" id="29" weight="2" />
+      <edge source="Boltsi2025" target="Norambuena2025b" id="30" weight="1" />
+      <edge source="Boltsi2025" target="Speicher2026" id="31" weight="1" />
+      <edge source="Boltsi2025" target="Ning2024" id="32" weight="2" />
+      <edge source="Boltsi2025" target="Lin2025b" id="33" weight="3" />
+      <edge source="Boltsi2025" target="Terkaj2024b" id="34" weight="2" />
+      <edge source="Boltsi2025" target="Liljaniemi2025" id="35" weight="3" />
+      <edge source="Boltsi2025" target="Terkaj2024a" id="36" weight="1" />
+      <edge source="Boltsi2025" target="Tjahyadi2023" id="37" weight="1" />
+      <edge source="Boltsi2025" target="Xu2026" id="38" weight="2" />
+      <edge source="Boltsi2025" target="CruzSalazar2025" id="39" weight="1" />
+      <edge source="Boltsi2025" target="Orsolits2025" id="40" weight="2" />
+      <edge source="Boltsi2025" target="Eriksson2022" id="41" weight="1" />
+      <edge source="Boltsi2025" target="Fatima2025" id="42" weight="1" />
+      <edge source="Boltsi2025" target="Fu2025" id="43" weight="1" />
+      <edge source="Boltsi2025" target="Fuertes2021" id="44" weight="2" />
+      <edge source="Boltsi2025" target="Galeazzi2024" id="45" weight="2" />
+      <edge source="Boltsi2025" target="Guimaraes2026" id="46" weight="1" />
+      <edge source="Boltsi2025" target="Ortiz2026" id="47" weight="1" />
+      <edge source="Colace2025" target="Leong2025" id="48" weight="1" />
+      <edge source="Colace2025" target="Zeneli2026" id="49" weight="1" />
+      <edge source="Cortes2020" target="DeMarchi2025" id="50" weight="2" />
+      <edge source="Cortes2020" target="Liljaniemi2025" id="51" weight="2" />
+      <edge source="Cortes2020" target="Orsolits2024" id="52" weight="2" />
+      <edge source="Cortes2020" target="Tjahyadi2023" id="53" weight="1" />
+      <edge source="Cortes2020" target="Eriksson2022" id="54" weight="1" />
+      <edge source="Cortes2020" target="Liljaniemi2020" id="55" weight="1" />
+      <edge source="Cortes2020" target="Speicher2026" id="56" weight="1" />
+      <edge source="Cortes2020" target="Cuiffi2021" id="57" weight="1" />
+      <edge source="Cuiffi2021" target="Nikolaev2018" id="58" weight="1" />
+      <edge source="DeMarchi2025" target="Liljaniemi2025" id="59" weight="2" />
+      <edge source="DeMarchi2025" target="Orsolits2024" id="60" weight="2" />
+      <edge source="DeMarchi2025" target="Eriksson2022" id="61" weight="1" />
+      <edge source="DeMarchi2025" target="Liljaniemi2020" id="62" weight="1" />
+      <edge source="DeMarchi2025" target="Speicher2026" id="63" weight="1" />
+      <edge source="DeMarchi2025" target="Fuertes2021" id="64" weight="2" />
+      <edge source="DeMarchi2025" target="Hu2025" id="65" weight="1" />
+      <edge source="Eriksson2022" target="Fatima2025" id="66" weight="1" />
+      <edge source="Eriksson2022" target="Fu2025" id="67" weight="1" />
+      <edge source="Eriksson2022" target="Fuertes2021" id="68" weight="2" />
+      <edge source="Eriksson2022" target="Galeazzi2024" id="69" weight="1" />
+      <edge source="Eriksson2022" target="Guimaraes2026" id="70" weight="1" />
+      <edge source="Eriksson2022" target="Liljaniemi2025" id="71" weight="3" />
+      <edge source="Eriksson2022" target="Ortiz2026" id="72" weight="1" />
+      <edge source="Eriksson2022" target="Liljaniemi2020" id="73" weight="1" />
+      <edge source="Eriksson2022" target="Orsolits2024" id="74" weight="1" />
+      <edge source="Eriksson2022" target="Speicher2026" id="75" weight="2" />
+      <edge source="Eriksson2022" target="Ning2024" id="76" weight="1" />
+      <edge source="Eriksson2022" target="Ortiz2025" id="77" weight="1" />
+      <edge source="Eriksson2022" target="Rigó2026" id="78" weight="2" />
+      <edge source="Eriksson2022" target="Turzhanov2026" id="79" weight="1" />
+      <edge source="Eriksson2022" target="Kwateng2026" id="80" weight="1" />
+      <edge source="Eriksson2022" target="Tjahyadi2023" id="81" weight="2" />
+      <edge source="Fatima2025" target="Fu2025" id="82" weight="1" />
+      <edge source="Fatima2025" target="Fuertes2021" id="83" weight="2" />
+      <edge source="Fatima2025" target="Galeazzi2024" id="84" weight="1" />
+      <edge source="Fatima2025" target="Guimaraes2026" id="85" weight="1" />
+      <edge source="Fatima2025" target="Liljaniemi2025" id="86" weight="2" />
+      <edge source="Fatima2025" target="Ortiz2026" id="87" weight="1" />
+      <edge source="Fatima2025" target="Pang2022" id="88" weight="1" />
+      <edge source="Fu2025" target="Fuertes2021" id="89" weight="1" />
+      <edge source="Fu2025" target="Galeazzi2024" id="90" weight="1" />
+      <edge source="Fu2025" target="Guimaraes2026" id="91" weight="1" />
+      <edge source="Fu2025" target="Liljaniemi2025" id="92" weight="1" />
+      <edge source="Fu2025" target="Ortiz2026" id="93" weight="1" />
+      <edge source="Fuertes2021" target="Ii2026" id="94" weight="1" />
+      <edge source="Fuertes2021" target="Lu2025" id="95" weight="2" />
+      <edge source="Fuertes2021" target="Galeazzi2024" id="96" weight="2" />
+      <edge source="Fuertes2021" target="Guimaraes2026" id="97" weight="1" />
+      <edge source="Fuertes2021" target="Liljaniemi2025" id="98" weight="6" />
+      <edge source="Fuertes2021" target="Ortiz2026" id="99" weight="1" />
+      <edge source="Fuertes2021" target="Hu2025" id="100" weight="1" />
+      <edge source="Fuertes2021" target="Gallego2025" id="101" weight="1" />
+      <edge source="Fuertes2021" target="Guc2021" id="102" weight="2" />
+      <edge source="Fuertes2021" target="Kuleshov2024" id="103" weight="2" />
+      <edge source="Fuertes2021" target="Lin2025b" id="104" weight="4" />
+      <edge source="Fuertes2021" target="Tarng2024" id="105" weight="2" />
+      <edge source="Fuertes2021" target="Risso2025" id="106" weight="2" />
+      <edge source="Fuertes2021" target="Orsolits2024" id="107" weight="2" />
+      <edge source="Fuertes2021" target="Zhou2024" id="108" weight="2" />
+      <edge source="Fuertes2021" target="Kwateng2026" id="109" weight="1" />
+      <edge source="Fuertes2021" target="Tjahyadi2023" id="110" weight="3" />
+      <edge source="Fuertes2021" target="Husár2026" id="111" weight="1" />
+      <edge source="Fuertes2021" target="Park2026" id="112" weight="1" />
+      <edge source="Fuertes2021" target="Zeneli2026" id="113" weight="1" />
+      <edge source="Fuertes2021" target="Speicher2026" id="114" weight="1" />
+      <edge source="Galeazzi2024" target="Guimaraes2026" id="115" weight="1" />
+      <edge source="Galeazzi2024" target="Liljaniemi2025" id="116" weight="4" />
+      <edge source="Galeazzi2024" target="Ortiz2026" id="117" weight="2" />
+      <edge source="Gallego2025" target="Guc2021" id="118" weight="1" />
+      <edge source="Gallego2025" target="Kuleshov2024" id="119" weight="1" />
+      <edge source="Gallego2025" target="Lin2025b" id="120" weight="1" />
+      <edge source="Gallego2025" target="Tarng2024" id="121" weight="1" />
+      <edge source="González-Medina2026" target="Pang2022" id="122" weight="1" />
+      <edge source="González-Medina2026" target="Machado2025" id="123" weight="1" />
+      <edge source="Guc2021" target="Herrmann2022" id="124" weight="2" />
+      <edge source="Guc2021" target="Tjahyadi2023" id="125" weight="2" />
+      <edge source="Guc2021" target="MacHado2024" id="126" weight="4" />
+      <edge source="Guc2021" target="Kuleshov2024" id="127" weight="2" />
+      <edge source="Guc2021" target="Lin2025b" id="128" weight="2" />
+      <edge source="Guc2021" target="Tarng2024" id="129" weight="2" />
+      <edge source="Guc2021" target="Kwateng2026" id="130" weight="1" />
+      <edge source="Guc2021" target="Machado2025" id="131" weight="2" />
+      <edge source="Guc2021" target="Liljaniemi2020" id="132" weight="1" />
+      <edge source="Guimaraes2026" target="Liljaniemi2025" id="133" weight="1" />
+      <edge source="Guimaraes2026" target="Ortiz2026" id="134" weight="1" />
+      <edge source="Heidarinejad2023" target="Hussein2023" id="135" weight="1" />
+      <edge source="Heidarinejad2023" target="Mao2024" id="136" weight="2" />
+      <edge source="Herrmann2022" target="Tjahyadi2023" id="137" weight="1" />
+      <edge source="Herrmann2022" target="Liljaniemi2025" id="138" weight="1" />
+      <edge source="Husár2026" target="Lin2025b" id="139" weight="1" />
+      <edge source="Hussein2023" target="Mao2024" id="140" weight="1" />
+      <edge source="Hussein2023" target="Tjahyadi2023" id="141" weight="1" />
+      <edge source="Jeon2024" target="Ortiz2026" id="142" weight="1" />
+      <edge source="Jeon2024" target="Rigó2026" id="143" weight="1" />
+      <edge source="Jiang2026" target="Rigó2026" id="144" weight="2" />
+      <edge source="Jiang2026" target="Ortiz2026" id="145" weight="1" />
+      <edge source="Jiang2026" target="Ning2024" id="146" weight="1" />
+      <edge source="Jiang2026" target="Risso2025" id="147" weight="1" />
+      <edge source="Jiang2026" target="Sakkas2025" id="148" weight="1" />
+      <edge source="Keaveney2021" target="Mourtzis2022" id="149" weight="4" />
+      <edge source="Keaveney2021" target="Tarng2024" id="150" weight="2" />
+      <edge source="Kuleshov2024" target="Lin2025b" id="151" weight="2" />
+      <edge source="Kuleshov2024" target="Tarng2024" id="152" weight="2" />
+      <edge source="Kuleshov2024" target="Kwateng2026" id="153" weight="1" />
+      <edge source="Kuleshov2024" target="Tjahyadi2023" id="154" weight="2" />
+      <edge source="Kwateng2026" target="Rigó2026" id="155" weight="1" />
+      <edge source="Kwateng2026" target="Speicher2026" id="156" weight="1" />
+      <edge source="Kwateng2026" target="Lin2025b" id="157" weight="1" />
+      <edge source="Kwateng2026" target="Tarng2024" id="158" weight="3" />
+      <edge source="Kwateng2026" target="Tjahyadi2023" id="159" weight="1" />
+      <edge source="Kwateng2026" target="Liljaniemi2025" id="160" weight="1" />
+      <edge source="Kwateng2026" target="Sakkas2025" id="161" weight="1" />
+      <edge source="Kwateng2026" target="Wang2025b" id="162" weight="1" />
+      <edge source="Kwateng2026" target="Ii2026" id="163" weight="1" />
+      <edge source="Kwateng2026" target="Tang2023" id="164" weight="1" />
+      <edge source="Li2024" target="Risso2025" id="165" weight="2" />
+      <edge source="Li2024" target="Liljaniemi2025" id="166" weight="2" />
+      <edge source="Li2025a" target="Ning2024" id="167" weight="2" />
+      <edge source="Liljaniemi2020" target="Ii2026" id="168" weight="1" />
+      <edge source="Liljaniemi2020" target="Madni2019" id="169" weight="1" />
+      <edge source="Liljaniemi2020" target="Rigó2026" id="170" weight="1" />
+      <edge source="Liljaniemi2020" target="Terkaj2024a" id="171" weight="1" />
+      <edge source="Liljaniemi2020" target="Terkaj2024b" id="172" weight="2" />
+      <edge source="Liljaniemi2020" target="Liljaniemi2025" id="173" weight="1" />
+      <edge source="Liljaniemi2020" target="Orsolits2024" id="174" weight="1" />
+      <edge source="Liljaniemi2020" target="Speicher2026" id="175" weight="1" />
+      <edge source="Liljaniemi2020" target="Tang2023" id="176" weight="1" />
+      <edge source="Liljaniemi2020" target="Lin2025a" id="177" weight="1" />
+      <edge source="Liljaniemi2025" target="Ortiz2026" id="178" weight="2" />
+      <edge source="Liljaniemi2025" target="Orsolits2024" id="179" weight="4" />
+      <edge source="Liljaniemi2025" target="Speicher2026" id="180" weight="1" />
+      <edge source="Liljaniemi2025" target="Ning2024" id="181" weight="2" />
+      <edge source="Liljaniemi2025" target="Ortiz2025" id="182" weight="2" />
+      <edge source="Liljaniemi2025" target="Rigó2026" id="183" weight="1" />
+      <edge source="Liljaniemi2025" target="Turzhanov2026" id="184" weight="2" />
+      <edge source="Liljaniemi2025" target="Zhou2024" id="185" weight="4" />
+      <edge source="Liljaniemi2025" target="Park2026" id="186" weight="2" />
+      <edge source="Liljaniemi2025" target="Zeneli2026" id="187" weight="2" />
+      <edge source="Liljaniemi2025" target="Sakkas2025" id="188" weight="2" />
+      <edge source="Liljaniemi2025" target="Tarng2024" id="189" weight="2" />
+      <edge source="Liljaniemi2025" target="Wang2025b" id="190" weight="2" />
+      <edge source="Liljaniemi2025" target="Terkaj2024b" id="191" weight="2" />
+      <edge source="Liljaniemi2025" target="Terkaj2024a" id="192" weight="1" />
+      <edge source="Liljaniemi2025" target="Norambuena2025a" id="193" weight="4" />
+      <edge source="Liljaniemi2025" target="Norambuena2025b" id="194" weight="2" />
+      <edge source="Liljaniemi2025" target="Xu2026" id="195" weight="1" />
+      <edge source="Lin2025b" target="Tarng2024" id="196" weight="2" />
+      <edge source="Lin2025b" target="Tjahyadi2023" id="197" weight="1" />
+      <edge source="Lu2025" target="Ii2026" id="198" weight="1" />
+      <edge source="Lu2025" target="Ortiz2025" id="199" weight="4" />
+      <edge source="Lu2025" target="Rigó2026" id="200" weight="1" />
+      <edge source="Lu2025" target="Norambuena2025a" id="201" weight="2" />
+      <edge source="Lu2025" target="Ning2024" id="202" weight="2" />
+      <edge source="Lu2025" target="Ortiz2026" id="203" weight="1" />
+      <edge source="MacHado2024" target="Machado2025" id="204" weight="38" />
+      <edge source="MacHado2024" target="Pang2022" id="205" weight="1" />
+      <edge source="Machado2025" target="Ning2024" id="206" weight="2" />
+      <edge source="Machado2025" target="Pang2022" id="207" weight="1" />
+      <edge source="Machado2025" target="Manbachi2022" id="208" weight="2" />
+      <edge source="Madni2019" target="Ii2026" id="209" weight="1" />
+      <edge source="Madni2019" target="Rigó2026" id="210" weight="1" />
+      <edge source="Madni2019" target="Terkaj2024a" id="211" weight="1" />
+      <edge source="Madni2019" target="Terkaj2024b" id="212" weight="1" />
+      <edge source="Maricic2024" target="Ortiz2025" id="213" weight="2" />
+      <edge source="Mourtzis2022" target="Tarng2024" id="214" weight="2" />
+      <edge source="Mourtzis2022" target="Triltsch2024" id="215" weight="2" />
+      <edge source="Mourtzis2022" target="Toivonen2018" id="216" weight="4" />
+      <edge source="Mourtzis2022" target="Vázquez-Hurtado2024" id="217" weight="2" />
+      <edge source="Mourtzis2022" target="Ortiz2026" id="218" weight="1" />
+      <edge source="Ning2024" target="Risso2025" id="219" weight="6" />
+      <edge source="Ning2024" target="Ortiz2026" id="220" weight="1" />
+      <edge source="Ning2024" target="Ortiz2025" id="221" weight="4" />
+      <edge source="Ning2024" target="Rigó2026" id="222" weight="1" />
+      <edge source="Ning2024" target="Turzhanov2026" id="223" weight="2" />
+      <edge source="Ning2024" target="Sakkas2025" id="224" weight="2" />
+      <edge source="Norambuena2025a" target="Norambuena2025b" id="225" weight="41" />
+      <edge source="Norambuena2025a" target="Speicher2026" id="226" weight="1" />
+      <edge source="Norambuena2025a" target="Xu2026" id="227" weight="1" />
+      <edge source="Norambuena2025a" target="Tarng2024" id="228" weight="2" />
+      <edge source="Norambuena2025b" target="Speicher2026" id="229" weight="1" />
+      <edge source="Norambuena2025b" target="Xu2026" id="230" weight="1" />
+      <edge source="Norambuena2025b" target="Tarng2024" id="231" weight="1" />
+      <edge source="Orsolits2024" target="Speicher2026" id="232" weight="1" />
+      <edge source="Orsolits2024" target="Zhou2024" id="233" weight="2" />
+      <edge source="Orsolits2024" target="Park2026" id="234" weight="2" />
+      <edge source="Orsolits2024" target="Zeneli2026" id="235" weight="1" />
+      <edge source="Orsolits2024" target="Vitkovi2026" id="236" weight="1" />
+      <edge source="Ortiz2025" target="Rigó2026" id="237" weight="1" />
+      <edge source="Ortiz2025" target="Turzhanov2026" id="238" weight="2" />
+      <edge source="Ortiz2025" target="Ortiz2026" id="239" weight="4" />
+      <edge source="Ortiz2026" target="Risso2025" id="240" weight="1" />
+      <edge source="Ortiz2026" target="Rigó2026" id="241" weight="1" />
+      <edge source="Ortiz2026" target="Xu2026" id="242" weight="1" />
+      <edge source="Park2026" target="Zeneli2026" id="243" weight="1" />
+      <edge source="Park2026" target="Zhou2024" id="244" weight="1" />
+      <edge source="Park2026" target="Tarng2024" id="245" weight="1" />
+      <edge source="Rigó2026" target="Ii2026" id="246" weight="1" />
+      <edge source="Rigó2026" target="Terkaj2024a" id="247" weight="1" />
+      <edge source="Rigó2026" target="Terkaj2024b" id="248" weight="1" />
+      <edge source="Rigó2026" target="Turzhanov2026" id="249" weight="1" />
+      <edge source="Rigó2026" target="Speicher2026" id="250" weight="1" />
+      <edge source="Risso2025" target="Sakkas2025" id="251" weight="2" />
+      <edge source="Sakkas2025" target="Tarng2024" id="252" weight="2" />
+      <edge source="Sakkas2025" target="Wang2025b" id="253" weight="2" />
+      <edge source="Tang2023" target="Ii2026" id="254" weight="1" />
+      <edge source="Tarng2024" target="Tjahyadi2023" id="255" weight="2" />
+      <edge source="Tarng2024" target="Wang2025b" id="256" weight="2" />
+      <edge source="Terkaj2024a" target="Ii2026" id="257" weight="1" />
+      <edge source="Terkaj2024a" target="Terkaj2024b" id="258" weight="15" />
+      <edge source="Terkaj2024a" target="Zhou2024" id="259" weight="1" />
+      <edge source="Terkaj2024b" target="Ii2026" id="260" weight="1" />
+      <edge source="Terkaj2024b" target="Zhou2024" id="261" weight="2" />
+      <edge source="Tjahyadi2023" target="Xu2026" id="262" weight="1" />
+      <edge source="Toivonen2018" target="Vázquez-Hurtado2024" id="263" weight="2" />
+      <edge source="Xu2026" target="Zhou2024" id="264" weight="2" />
+      <edge source="Zeneli2026" target="Zhou2024" id="265" weight="1" />
+    </edges>
+  </graph>
+</gexf>

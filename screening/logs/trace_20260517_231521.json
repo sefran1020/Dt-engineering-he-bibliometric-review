@@ -1,0 +1,92 @@
+{
+  "session_id": "20260517_231521",
+  "started_at": "2026-05-17T23:15:21.152992",
+  "config": {
+    "total_articles": 126,
+    "valid_articles": 126,
+    "min_abstract_length": 50,
+    "batch_size": 30,
+    "provider": "Kimi",
+    "model": "kimi-k2-turbo-preview",
+    "use_cache": true,
+    "proposal_screening": false,
+    "audit_prompts": false,
+    "parallel": false,
+    "max_workers": 3,
+    "use_embeddings": false,
+    "consensus_screening": false,
+    "screening_mode": "two_phase",
+    "review_type": "bibliometric",
+    "hierarchical_synthesis": false,
+    "temperature_screening": 0.0,
+    "temperature_analysis": 0.0
+  },
+  "operations": [
+    {
+      "timestamp": "2026-05-17T23:15:48.196894",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 1,
+        "n_articles": 60,
+        "n_themes": 8,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-05-17T23:16:09.271798",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 2,
+        "n_articles": 33,
+        "n_themes": 9,
+        "grounding_score": 0.96,
+        "hallucination_flags": 1
+      }
+    },
+    {
+      "timestamp": "2026-05-17T23:16:23.642084",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 3,
+        "n_articles": 2,
+        "n_themes": 8,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-05-17T23:16:45.247297",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 4,
+        "n_articles": 25,
+        "n_themes": 8,
+        "grounding_score": 0.75,
+        "hallucination_flags": 7
+      }
+    },
+    {
+      "timestamp": "2026-05-17T23:17:04.992044",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 5,
+        "n_articles": 6,
+        "n_themes": 8,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-05-17T23:17:47.216816",
+      "operation": "phase1_complete",
+      "details": {
+        "n_batches": 5,
+        "n_themes_final": 9,
+        "avg_grounding_score": 0.94,
+        "total_hallucination_flags": 8
+      }
+    }
+  ],
+  "completed_at": "2026-05-17T23:17:47.225807"
+}

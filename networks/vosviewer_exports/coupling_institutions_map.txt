@@ -1,0 +1,127 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	George Mason University	-0.9887	2.1507	10	14	17	1	2025.0		
+2	National University of Singapore	2.1626	-1.584	25	6	57	0	2026.0		
+3	Yonsei University	2.1528	-1.6521	25	6	57	0	2026.0		
+4	Tecnológico de Monterrey	-1.6734	1.747	11	17	50	22	2023.5		
+5	Siberian Federal University	1.9399	1.6001	4	0	0	7	2022.0		
+6	University of Bari Aldo Moro	1.5253	2.0815	5	0	0	0	2025.0		
+7	TU Dortmund University	-1.1579	2.2269	10	19	19	28	2023.0		
+8	University of Thessaly	1.0423	2.2811	6	37	678	4	2025.0		
+9	University of New Mexico	1.0115	2.2727	6	37	678	4	2025.0		
+10	International Hellenic University	1.0222	2.3077	6	37	678	4	2025.0		
+11	Brno University of Technology	0.4224	2.4503	7	0	0	8	2022.0		
+12	Chongqing Vocational Institute of Engineering	-0.0664	2.5341	8	0	0	0	2025.0		
+13	Angel Kanchev University of Ruse	-0.7405	2.4221	9	0	0	0	2026.0		
+14	University of Salerno	-2.7916	0.703	13	2	2	0	2025.0		
+15	Massachusetts Institute of Technology	-1.5743	1.5409	11	4	24	3	2021.0		
+16	Kensington Health	-1.5298	1.5695	11	4	24	3	2021.0		
+17	Pennsylvania State University	-1.5775	1.5922	11	19	42	3	2023.5		
+18	Free University of Bozen-Bolzano	-2.1706	0.8117	13	9	13	0	2025.0		
+19	University of Naples Federico II	-2.1119	1.3505	12	0	0	4	2025.0		
+20	Northvolt (Sweden)	-2.2545	0.915	13	22	62	29	2022.0		
+21	University West	-2.2739	0.94	13	22	62	29	2022.0		
+22	Michigan Technological University	-2.315	0.9875	13	15	17	1	2025.5		
+23	University of Florida	-2.471	0.1946	14	0	0	0	2025.0		
+24	Harbin University of Science and Technology	-2.3769	1.0219	13	13	13	0	2025.0		
+25	Heilongjiang University of Science and Technology	-2.2985	1.0438	13	13	13	0	2025.0		
+26	Universidad de León	-2.2889	0.8411	13	39	71	45	2021.0		
+27	Politecnico di Milano	-2.7334	-0.4572	15	23	210	12	2024.5		
+28	Universitat Politècnica de Catalunya	-2.5967	-0.9408	16	7	7	2	2025.0		
+29	Universidad de Las Palmas de Gran Canaria	-1.9439	1.9493	11	5	5	0	2026.0		
+30	University of California, Merced	-2.3129	-0.9553	16	17	32	33	2021.0		
+31	Purdue University West Lafayette	2.4553	0.1345	1	29	70	15	2024.25		
+32	Technische Universität Berlin	-1.4707	-1.9477	19	1	17	24	2023.0		
+33	Fraunhofer Institute for Production Systems and Design Technology	-1.0293	-2.3824	19	1	17	24	2023.0		
+34	Illinois Institute of Technology	2.3657	-0.1729	1	6	9	1	2023.0		
+35	DWI – Leibniz Institute for Interactive Materials	-2.1779	-1.1693	16	5	42	11	2022.0		
+36	RWTH Aachen University	-2.23	-1.2011	16	5	42	11	2022.0		
+37	Université Paris 1 Panthéon-Sorbonne	-2.0821	0.6864	13	3	7	0	2025.0		
+38	CentraleSupélec	-2.0443	0.7406	13	3	7	0	2025.0		
+39	Technical University of Košice	0.5916	-2.2452	22	36	143	0	2026.0		
+40	Seat (Spain)	0.698	-2.5484	22	7	107	0	2026.0		
+41	Poznań University of Technology	0.2729	-2.239	22	7	107	0	2026.0		
+42	West Pomeranian University of Technology in Szczecin	0.1744	-2.5466	22	7	107	0	2026.0		
+43	Maritime University of Szczecin	0.4337	-2.7309	22	7	107	0	2026.0		
+44	Saint Louis University	2.5833	-0.2273	1	7	65	16	2023.0		
+45	Seattle University	2.6601	-0.2457	1	7	65	16	2023.0		
+46	University of Washington	2.655	-0.1651	1	7	65	16	2024.0		
+47	Hoseo University	-2.5682	1.0318	13	3	3	1	2024.0		
+48	Zhejiang Lab	1.758	-1.7853	25	10	51	0	2026.0		
+49	Zhejiang Medicine (China)	1.6804	-1.798	25	10	51	0	2026.0		
+50	Hongzhiwei Technology (China)	1.6889	-1.717	25	10	51	0	2026.0		
+51	University of Patras	-1.7099	1.9067	11	10	65	69	2021.5		
+52	University College Dublin	-1.7533	1.9176	11	3	49	18	2021.0		
+53	University of Peradeniya	2.3617	-0.3033	27	2	28	0	2024.0		
+54	Tecnalia	2.7047	-0.6517	27	2	28	0	2025.0		
+55	University of Exeter	2.2315	-0.7746	27	2	28	0	2025.0		
+56	INTI International University	-2.3874	-0.6661	16	20	24	0	2025.5		
+57	Guangdong Polytechnic of Science and Technology	0.904	-2.3237	23	0	0	0	2025.0		
+58	Yunnan University of Finance And Economics	1.1709	2.3109	6	7	42	1	2024.0		
+59	Chongqing University of Arts and Sciences	1.1569	2.22	6	7	42	1	2024.0		
+60	City University of Hong Kong	2.1209	-1.1817	25	1	2	0	2025.0		
+61	Helsinki Metropolia University of Applied Sciences	-2.3354	0.8845	13	52	112	103	2022.5		
+62	University of Arizona	1.9137	-1.6159	25	14	59	8	2025.0		
+63	Yuan Ze University	-2.5035	-0.8009	16	17	105	2	2025.0		
+64	Lunghwa University of Science and Technology	-2.4936	-0.8447	16	17	105	2	2025.0		
+65	Nanjing University of Science and Technology	2.1834	-1.1063	26	0	0	0	2026.0		
+66	Wenzhou University	-2.3909	0.7763	13	10	18	7	2025.0		
+67	Universidade Federal do Amazonas	0.9213	2.3074	6	9	71	2	2024.5		
+68	University of Southern California	-1.204	2.1149	10	13	33	17	2019.0		
+69	Southern States University	-1.2371	1.9864	10	13	33	17	2019.0		
+70	California Southern University	-1.255	2.0574	10	13	33	17	2019.0		
+71	Intelligent Systems Technology (United States)	-1.1384	2.0739	10	13	33	17	2019.0		
+72	Viterbo University	-1.1629	2.0027	10	13	33	17	2019.0		
+73	British Columbia Institute of Technology	0.6063	2.3691	6	1	2	6	2022.0		
+74	Old Dominion University	2.4216	-0.0152	1	6	25	1	2024.0		
+75	Dominion University College	2.5345	0.0104	1	6	25	1	2024.0		
+76	Juraj Dobrila University of Pula	-2.4319	0.6617	13	2	18	1	2024.0		
+77	University of Rijeka	-2.3854	0.6568	13	2	18	1	2024.0		
+78	Clemson University	2.4751	0.3543	1	2	16	4	2023.0		
+79	University at Buffalo, State University of New York	2.3494	0.3271	1	2	16	4	2023.0		
+80	Skolkovo Institute of Science and Technology	-1.485	1.4414	11	3	3	30	2018.0		
+81	Southwest Minzu University	1.9844	-1.5281	25	21	50	5	2024.0		
+82	Pontificia Universidad Católica de Valparaíso	-2.6848	-0.0915	15	14	192	9	2025.0		
+83	Universidad del Valle	-2.2334	-0.0751	15	13	138	0	2025.0		
+84	X-Fab (Germany)	-2.2808	-0.5371	15	13	138	0	2025.0		
+85	University of Applied Sciences Technikum Wien	-1.641	-1.7916	18	17	69	1	2024.5		
+86	INESC TEC	-1.4973	-1.7399	18	6	51	0	2025.0		
+87	Dyckerhoff (Germany)	-1.5776	-1.6999	18	6	51	0	2025.0		
+88	University of Trás-os-Montes and Alto Douro	-1.5337	-1.8219	18	6	51	0	2025.0		
+89	Universidad de las Fuerzas Armadas ESPE	-2.3819	0.8773	13	32	88	18	2025.5		
+90	Universidad Indoamérica	-2.4006	0.9231	13	28	68	1	2026.0		
+91	Tianjin University of Technology and Education	-2.0631	2.1156	11	5	35	16	2022.0		
+92	TianjinSino-German University of Applied Sciences	-2.0916	2.0888	11	5	35	16	2022.0		
+93	Center for Innovation	2.7004	0.4939	2	2	24	46	2019.0		
+94	Indiana University – Purdue University Indianapolis	2.2272	0.386	2	2	24	46	2019.0		
+95	University of Indianapolis	2.3703	0.8497	2	2	24	46	2019.0		
+96	Arizona Geological Survey	1.949	-1.6758	25	13	58	1	2025.0		
+97	University of Ioannina	1.7404	-1.5317	25	12	20	3	2025.0		
+98	Yarmouk University	2.0134	1.3394	3	1	34	0	2026.0		
+99	Hashemite University	2.4548	0.9046	3	1	34	0	2026.0		
+100	Guangxi University	-1.3323	2.647	10	4	4	2	2023.0		
+101	National Yang Ming Chiao Tung University	-2.3191	-0.7792	16	19	109	12	2024.0		
+102	National Tsing Hua University	-2.3592	-0.7624	16	19	109	12	2024.0		
+103	Tallinn University of Technology	-1.3866	2.1282	10	16	103	9	2024.0		
+104	University of Southern Denmark	-1.4386	2.1156	10	16	103	9	2024.0		
+105	University of Siena	-1.4044	2.0636	10	16	97	4	2024.0		
+106	Pelita Harapan University	-2.3813	-0.9779	16	23	31	13	2023.0		
+107	Tampere University	-1.6502	1.8573	11	4	34	45	2018.0		
+108	Ministry of Economic Affairs and Employment	-1.6163	1.8666	11	4	34	45	2018.0		
+109	Ostfalia University of Applied Sciences	-1.6791	2.0757	11	1	2	1	2024.0		
+110	International Information Technologies University	-2.2025	0.9735	13	6	9	0	2026.0		
+111	École de Biologie Industrielle	-2.1341	-1.4444	17	0	0	2	2024.0		
+112	University of Alberta	-1.6711	1.7893	11	4	30	1	2024.0		
+113	University of Nis	-2.0422	-1.8726	18	2	13	0	2026.0		
+114	Technical University of Cluj-Napoca	-2.0019	-1.9847	18	2	13	0	2026.0		
+115	University of British Columbia	-2.1835	-0.6082	16	6	23	0	2025.0		
+116	University of Toronto	-2.2456	-0.5547	16	6	23	0	2025.0		
+117	Zhejiang University of Technology	1.4051	-1.7406	24	14	82	0	2026.0		
+118	Sanming University	1.7661	-2.0616	24	14	82	0	2026.0		
+119	Artificial Intelligence in Medicine (Canada)	1.3075	-2.2138	24	14	82	0	2026.0		
+120	Aleksandër Moisiu University	-2.5435	0.7941	13	5	6	0	2026.0		
+121	Nanyang Technological University	-0.9377	-2.1776	20	1	24	7	2021.0		
+122	University of Western Australia	-0.4963	-2.6124	20	1	24	7	2021.0		
+123	Beijing University of Chemical Technology	-0.0721	-2.5071	21	0	0	0	2025.0		
+124	The University of Sydney	-2.448	0.831	13	10	21	26	2024.0		
+125	University of Split	-1.2357	2.3005	10	17	25	0	2026.0		
+126	University of Mostar	-1.3084	2.2781	10	17	25	0	2026.0		

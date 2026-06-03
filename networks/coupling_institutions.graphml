@@ -1,0 +1,2965 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d6" for="node" attr.name="pagerank" attr.type="double"/>
+<key id="d5" for="node" attr.name="betweenness_centrality" attr.type="double"/>
+<key id="d4" for="node" attr.name="degree_centrality" attr.type="double"/>
+<key id="d3" for="node" attr.name="community" attr.type="long"/>
+<key id="d2" for="node" attr.name="num_refs" attr.type="long"/>
+<key id="d1" for="node" attr.name="total_cites" attr.type="long"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="George Mason University">
+  <data key="d0">George Mason University</data>
+  <data key="d1">1</data>
+  <data key="d2">30</data>
+  <data key="d3">2</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.00895600760551669</data>
+  <data key="d6">0.004513124616469549</data>
+</node>
+<node id="Yonsei University">
+  <data key="d0">Yonsei University</data>
+  <data key="d1">0</data>
+  <data key="d2">47</data>
+  <data key="d3">24</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">4.9203703331793627e-05</data>
+  <data key="d6">0.010174295349751863</data>
+</node>
+<node id="National University of Singapore">
+  <data key="d0">National University of Singapore</data>
+  <data key="d1">0</data>
+  <data key="d2">47</data>
+  <data key="d3">24</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">4.9203703331793627e-05</data>
+  <data key="d6">0.010174295349751863</data>
+</node>
+<node id="Tecnológico de Monterrey">
+  <data key="d0">Tecnológico de Monterrey</data>
+  <data key="d1">22</data>
+  <data key="d2">108</data>
+  <data key="d3">10</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.07621755099876722</data>
+  <data key="d6">0.010885169286630596</data>
+</node>
+<node id="Siberian Federal University">
+  <data key="d0">Siberian Federal University</data>
+  <data key="d1">7</data>
+  <data key="d2">20</data>
+  <data key="d3">3</data>
+</node>
+<node id="University of Bari Aldo Moro">
+  <data key="d0">University of Bari Aldo Moro</data>
+  <data key="d1">0</data>
+  <data key="d2">20</data>
+  <data key="d3">4</data>
+</node>
+<node id="TU Dortmund University">
+  <data key="d0">TU Dortmund University</data>
+  <data key="d1">28</data>
+  <data key="d2">53</data>
+  <data key="d3">2</data>
+  <data key="d4">0.18627450980392157</data>
+  <data key="d5">0.06340795391854959</data>
+  <data key="d6">0.00506641485963069</data>
+</node>
+<node id="University of New Mexico">
+  <data key="d0">University of New Mexico</data>
+  <data key="d1">4</data>
+  <data key="d2">295</data>
+  <data key="d3">5</data>
+  <data key="d4">0.3627450980392157</data>
+  <data key="d5">0.03368957377209684</data>
+  <data key="d6">0.04614575195690178</data>
+</node>
+<node id="University of Thessaly">
+  <data key="d0">University of Thessaly</data>
+  <data key="d1">4</data>
+  <data key="d2">295</data>
+  <data key="d3">5</data>
+  <data key="d4">0.3627450980392157</data>
+  <data key="d5">0.03368957377209684</data>
+  <data key="d6">0.04614575195690178</data>
+</node>
+<node id="International Hellenic University">
+  <data key="d0">International Hellenic University</data>
+  <data key="d1">4</data>
+  <data key="d2">295</data>
+  <data key="d3">5</data>
+  <data key="d4">0.3627450980392157</data>
+  <data key="d5">0.03368957377209684</data>
+  <data key="d6">0.04614575195690178</data>
+</node>
+<node id="Brno University of Technology">
+  <data key="d0">Brno University of Technology</data>
+  <data key="d1">8</data>
+  <data key="d2">11</data>
+  <data key="d3">6</data>
+</node>
+<node id="Chongqing Vocational Institute of Engineering">
+  <data key="d0">Chongqing Vocational Institute of Engineering</data>
+  <data key="d1">0</data>
+  <data key="d2">2</data>
+  <data key="d3">7</data>
+</node>
+<node id="Angel Kanchev University of Ruse">
+  <data key="d0">Angel Kanchev University of Ruse</data>
+  <data key="d1">0</data>
+  <data key="d2">11</data>
+  <data key="d3">8</data>
+</node>
+<node id="University of Salerno">
+  <data key="d0">University of Salerno</data>
+  <data key="d1">0</data>
+  <data key="d2">26</data>
+  <data key="d3">12</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0011831354641406667</data>
+  <data key="d6">0.00212394648714882</data>
+</node>
+<node id="Massachusetts Institute of Technology">
+  <data key="d0">Massachusetts Institute of Technology</data>
+  <data key="d1">3</data>
+  <data key="d2">11</data>
+  <data key="d3">10</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">0.0008710114708949888</data>
+  <data key="d6">0.007537214956833373</data>
+</node>
+<node id="Kensington Health">
+  <data key="d0">Kensington Health</data>
+  <data key="d1">3</data>
+  <data key="d2">11</data>
+  <data key="d3">10</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">0.0008710114708949888</data>
+  <data key="d6">0.007537214956833373</data>
+</node>
+<node id="Pennsylvania State University">
+  <data key="d0">Pennsylvania State University</data>
+  <data key="d1">3</data>
+  <data key="d2">34</data>
+  <data key="d3">10</data>
+  <data key="d4">0.18627450980392157</data>
+  <data key="d5">0.07140457555004581</data>
+  <data key="d6">0.010489533462713783</data>
+</node>
+<node id="Free University of Bozen-Bolzano">
+  <data key="d0">Free University of Bozen-Bolzano</data>
+  <data key="d1">0</data>
+  <data key="d2">18</data>
+  <data key="d3">12</data>
+  <data key="d4">0.08823529411764705</data>
+  <data key="d5">0.0077736847667300895</data>
+  <data key="d6">0.004413146017357114</data>
+</node>
+<node id="University of Naples Federico II">
+  <data key="d0">University of Naples Federico II</data>
+  <data key="d1">4</data>
+  <data key="d2">38</data>
+  <data key="d3">11</data>
+</node>
+<node id="University West">
+  <data key="d0">University West</data>
+  <data key="d1">29</data>
+  <data key="d2">34</data>
+  <data key="d3">12</data>
+  <data key="d4">0.21568627450980393</data>
+  <data key="d5">0.047917069139456946</data>
+  <data key="d6">0.011176494245167801</data>
+</node>
+<node id="Northvolt (Sweden)">
+  <data key="d0">Northvolt (Sweden)</data>
+  <data key="d1">29</data>
+  <data key="d2">34</data>
+  <data key="d3">12</data>
+  <data key="d4">0.21568627450980393</data>
+  <data key="d5">0.047917069139456946</data>
+  <data key="d6">0.011176494245167801</data>
+</node>
+<node id="Michigan Technological University">
+  <data key="d0">Michigan Technological University</data>
+  <data key="d1">1</data>
+  <data key="d2">10</data>
+  <data key="d3">12</data>
+  <data key="d4">0.14705882352941177</data>
+  <data key="d5">0.03728650131632309</data>
+  <data key="d6">0.00400201626237374</data>
+</node>
+<node id="University of Florida">
+  <data key="d0">University of Florida</data>
+  <data key="d1">0</data>
+  <data key="d2">20</data>
+  <data key="d3">13</data>
+</node>
+<node id="Harbin University of Science and Technology">
+  <data key="d0">Harbin University of Science and Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+  <data key="d3">12</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.007915839962235762</data>
+  <data key="d6">0.0032218282474158633</data>
+</node>
+<node id="Heilongjiang University of Science and Technology">
+  <data key="d0">Heilongjiang University of Science and Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+  <data key="d3">12</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.007915839962235762</data>
+  <data key="d6">0.0032218282474158633</data>
+</node>
+<node id="Universidad de León">
+  <data key="d0">Universidad de León</data>
+  <data key="d1">45</data>
+  <data key="d2">101</data>
+  <data key="d3">12</data>
+  <data key="d4">0.38235294117647056</data>
+  <data key="d5">0.1108493644063815</data>
+  <data key="d6">0.013247843884488079</data>
+</node>
+<node id="Politecnico di Milano">
+  <data key="d0">Politecnico di Milano</data>
+  <data key="d1">12</data>
+  <data key="d2">95</data>
+  <data key="d3">14</data>
+  <data key="d4">0.22549019607843138</data>
+  <data key="d5">0.005144651317727061</data>
+  <data key="d6">0.01970791782984233</data>
+</node>
+<node id="Universitat Politècnica de Catalunya">
+  <data key="d0">Universitat Politècnica de Catalunya</data>
+  <data key="d1">2</data>
+  <data key="d2">7</data>
+  <data key="d3">15</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.012396294519827196</data>
+  <data key="d6">0.002432097441907922</data>
+</node>
+<node id="Universidad de Las Palmas de Gran Canaria">
+  <data key="d0">Universidad de Las Palmas de Gran Canaria</data>
+  <data key="d1">0</data>
+  <data key="d2">15</data>
+  <data key="d3">10</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">0.014981531951975907</data>
+  <data key="d6">0.002436829352262036</data>
+</node>
+<node id="University of California, Merced">
+  <data key="d0">University of California, Merced</data>
+  <data key="d1">33</data>
+  <data key="d2">34</data>
+  <data key="d3">15</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.0036640679693077916</data>
+  <data key="d6">0.005789976479407378</data>
+</node>
+<node id="Purdue University West Lafayette">
+  <data key="d0">Purdue University West Lafayette</data>
+  <data key="d1">15</data>
+  <data key="d2">46</data>
+  <data key="d3">17</data>
+  <data key="d4">0.28431372549019607</data>
+  <data key="d5">0.11804128817694096</data>
+  <data key="d6">0.01572352000705156</data>
+</node>
+<node id="Technische Universität Berlin">
+  <data key="d0">Technische Universität Berlin</data>
+  <data key="d1">24</data>
+  <data key="d2">17</data>
+  <data key="d3">18</data>
+</node>
+<node id="Fraunhofer Institute for Production Systems and Design Technology">
+  <data key="d0">Fraunhofer Institute for Production Systems and Design Technology</data>
+  <data key="d1">24</data>
+  <data key="d2">17</data>
+  <data key="d3">18</data>
+</node>
+<node id="Illinois Institute of Technology">
+  <data key="d0">Illinois Institute of Technology</data>
+  <data key="d1">1</data>
+  <data key="d2">10</data>
+  <data key="d3">17</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.00011648223645894002</data>
+  <data key="d6">0.0032225554739824178</data>
+</node>
+<node id="DWI – Leibniz Institute for Interactive Materials">
+  <data key="d0">DWI – Leibniz Institute for Interactive Materials</data>
+  <data key="d1">11</data>
+  <data key="d2">37</data>
+  <data key="d3">15</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">9.341933751092933e-05</data>
+  <data key="d6">0.009131158478944506</data>
+</node>
+<node id="RWTH Aachen University">
+  <data key="d0">RWTH Aachen University</data>
+  <data key="d1">11</data>
+  <data key="d2">37</data>
+  <data key="d3">15</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">9.341933751092933e-05</data>
+  <data key="d6">0.009131158478944506</data>
+</node>
+<node id="Université Paris 1 Panthéon-Sorbonne">
+  <data key="d0">Université Paris 1 Panthéon-Sorbonne</data>
+  <data key="d1">0</data>
+  <data key="d2">5</data>
+  <data key="d3">12</data>
+  <data key="d4">0.029411764705882353</data>
+  <data key="d5">0.000387711405411641</data>
+  <data key="d6">0.004845366762904816</data>
+</node>
+<node id="CentraleSupélec">
+  <data key="d0">CentraleSupélec</data>
+  <data key="d1">0</data>
+  <data key="d2">5</data>
+  <data key="d3">12</data>
+  <data key="d4">0.029411764705882353</data>
+  <data key="d5">0.000387711405411641</data>
+  <data key="d6">0.004845366762904816</data>
+</node>
+<node id="Poznań University of Technology">
+  <data key="d0">Poznań University of Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">26</data>
+  <data key="d3">21</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0003704782242930175</data>
+  <data key="d6">0.012212436107553567</data>
+</node>
+<node id="Seat (Spain)">
+  <data key="d0">Seat (Spain)</data>
+  <data key="d1">0</data>
+  <data key="d2">26</data>
+  <data key="d3">21</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0003704782242930175</data>
+  <data key="d6">0.012212436107553567</data>
+</node>
+<node id="Maritime University of Szczecin">
+  <data key="d0">Maritime University of Szczecin</data>
+  <data key="d1">0</data>
+  <data key="d2">26</data>
+  <data key="d3">21</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0003704782242930175</data>
+  <data key="d6">0.012212436107553567</data>
+</node>
+<node id="West Pomeranian University of Technology in Szczecin">
+  <data key="d0">West Pomeranian University of Technology in Szczecin</data>
+  <data key="d1">0</data>
+  <data key="d2">26</data>
+  <data key="d3">21</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0003704782242930175</data>
+  <data key="d6">0.012212436107553567</data>
+</node>
+<node id="Technical University of Košice">
+  <data key="d0">Technical University of Košice</data>
+  <data key="d1">0</data>
+  <data key="d2">55</data>
+  <data key="d3">21</data>
+  <data key="d4">0.3529411764705882</data>
+  <data key="d5">0.10724382460561857</data>
+  <data key="d6">0.018245671549930332</data>
+</node>
+<node id="Seattle University">
+  <data key="d0">Seattle University</data>
+  <data key="d1">16</data>
+  <data key="d2">30</data>
+  <data key="d3">17</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.018119022978951956</data>
+  <data key="d6">0.01194633124111292</data>
+</node>
+<node id="Saint Louis University">
+  <data key="d0">Saint Louis University</data>
+  <data key="d1">16</data>
+  <data key="d2">30</data>
+  <data key="d3">17</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.018119022978951956</data>
+  <data key="d6">0.01194633124111292</data>
+</node>
+<node id="University of Washington">
+  <data key="d0">University of Washington</data>
+  <data key="d1">16</data>
+  <data key="d2">30</data>
+  <data key="d3">17</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.018119022978951956</data>
+  <data key="d6">0.01194633124111292</data>
+</node>
+<node id="Hoseo University">
+  <data key="d0">Hoseo University</data>
+  <data key="d1">1</data>
+  <data key="d2">12</data>
+  <data key="d3">12</data>
+  <data key="d4">0.029411764705882353</data>
+  <data key="d5">0.0005592508488525458</data>
+  <data key="d6">0.0018701887363461068</data>
+</node>
+<node id="Hongzhiwei Technology (China)">
+  <data key="d0">Hongzhiwei Technology (China)</data>
+  <data key="d1">0</data>
+  <data key="d2">21</data>
+  <data key="d3">24</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.0043440625005162015</data>
+  <data key="d6">0.009597885006843008</data>
+</node>
+<node id="Zhejiang Lab">
+  <data key="d0">Zhejiang Lab</data>
+  <data key="d1">0</data>
+  <data key="d2">21</data>
+  <data key="d3">24</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.0043440625005162015</data>
+  <data key="d6">0.009597885006843008</data>
+</node>
+<node id="Zhejiang Medicine (China)">
+  <data key="d0">Zhejiang Medicine (China)</data>
+  <data key="d1">0</data>
+  <data key="d2">21</data>
+  <data key="d3">24</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.0043440625005162015</data>
+  <data key="d6">0.009597885006843008</data>
+</node>
+<node id="University of Patras">
+  <data key="d0">University of Patras</data>
+  <data key="d1">69</data>
+  <data key="d2">112</data>
+  <data key="d3">10</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.03844360034371806</data>
+  <data key="d6">0.01457874826672669</data>
+</node>
+<node id="University College Dublin">
+  <data key="d0">University College Dublin</data>
+  <data key="d1">18</data>
+  <data key="d2">45</data>
+  <data key="d3">10</data>
+  <data key="d4">0.029411764705882353</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.010559179830243383</data>
+</node>
+<node id="University of Exeter">
+  <data key="d0">University of Exeter</data>
+  <data key="d1">0</data>
+  <data key="d2">14</data>
+  <data key="d3">26</data>
+</node>
+<node id="University of Peradeniya">
+  <data key="d0">University of Peradeniya</data>
+  <data key="d1">0</data>
+  <data key="d2">14</data>
+  <data key="d3">26</data>
+</node>
+<node id="Tecnalia">
+  <data key="d0">Tecnalia</data>
+  <data key="d1">0</data>
+  <data key="d2">14</data>
+  <data key="d3">26</data>
+</node>
+<node id="INTI International University">
+  <data key="d0">INTI International University</data>
+  <data key="d1">0</data>
+  <data key="d2">24</data>
+  <data key="d3">15</data>
+  <data key="d4">0.19607843137254902</data>
+  <data key="d5">0.09247784334286753</data>
+  <data key="d6">0.0063645267128806995</data>
+</node>
+<node id="Guangdong Polytechnic of Science and Technology">
+  <data key="d0">Guangdong Polytechnic of Science and Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">1</data>
+  <data key="d3">22</data>
+</node>
+<node id="Chongqing University of Arts and Sciences">
+  <data key="d0">Chongqing University of Arts and Sciences</data>
+  <data key="d1">1</data>
+  <data key="d2">18</data>
+  <data key="d3">5</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0053161942124843806</data>
+</node>
+<node id="Yunnan University of Finance And Economics">
+  <data key="d0">Yunnan University of Finance And Economics</data>
+  <data key="d1">1</data>
+  <data key="d2">18</data>
+  <data key="d3">5</data>
+  <data key="d4">0.06862745098039216</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0053161942124843806</data>
+</node>
+<node id="City University of Hong Kong">
+  <data key="d0">City University of Hong Kong</data>
+  <data key="d1">0</data>
+  <data key="d2">24</data>
+  <data key="d3">24</data>
+  <data key="d4">0.00980392156862745</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0017957072762728016</data>
+</node>
+<node id="Helsinki Metropolia University of Applied Sciences">
+  <data key="d0">Helsinki Metropolia University of Applied Sciences</data>
+  <data key="d1">103</data>
+  <data key="d2">112</data>
+  <data key="d3">12</data>
+  <data key="d4">0.5098039215686274</data>
+  <data key="d5">0.10671565119253733</data>
+  <data key="d6">0.01845355305649938</data>
+</node>
+<node id="University of Arizona">
+  <data key="d0">University of Arizona</data>
+  <data key="d1">8</data>
+  <data key="d2">51</data>
+  <data key="d3">24</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.00831502639848582</data>
+  <data key="d6">0.010437559492783842</data>
+</node>
+<node id="Lunghwa University of Science and Technology">
+  <data key="d0">Lunghwa University of Science and Technology</data>
+  <data key="d1">2</data>
+  <data key="d2">76</data>
+  <data key="d3">15</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.016085705434561264</data>
+  <data key="d6">0.01300541797665927</data>
+</node>
+<node id="Yuan Ze University">
+  <data key="d0">Yuan Ze University</data>
+  <data key="d1">2</data>
+  <data key="d2">76</data>
+  <data key="d3">15</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.016085705434561264</data>
+  <data key="d6">0.01300541797665927</data>
+</node>
+<node id="Nanjing University of Science and Technology">
+  <data key="d0">Nanjing University of Science and Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">20</data>
+  <data key="d3">25</data>
+</node>
+<node id="Wenzhou University">
+  <data key="d0">Wenzhou University</data>
+  <data key="d1">7</data>
+  <data key="d2">95</data>
+  <data key="d3">12</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.0008599981673876434</data>
+  <data key="d6">0.004204814082079215</data>
+</node>
+<node id="Universidade Federal do Amazonas">
+  <data key="d0">Universidade Federal do Amazonas</data>
+  <data key="d1">2</data>
+  <data key="d2">153</data>
+  <data key="d3">5</data>
+  <data key="d4">0.08823529411764705</data>
+  <data key="d5">0.019936489447264054</data>
+  <data key="d6">0.008170657223188112</data>
+</node>
+<node id="California Southern University">
+  <data key="d0">California Southern University</data>
+  <data key="d1">17</data>
+  <data key="d2">6</data>
+  <data key="d3">2</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.0016016910416309755</data>
+  <data key="d6">0.007731783065941049</data>
+</node>
+<node id="University of Southern California">
+  <data key="d0">University of Southern California</data>
+  <data key="d1">17</data>
+  <data key="d2">6</data>
+  <data key="d3">2</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.0016016910416309755</data>
+  <data key="d6">0.007731783065941049</data>
+</node>
+<node id="Intelligent Systems Technology (United States)">
+  <data key="d0">Intelligent Systems Technology (United States)</data>
+  <data key="d1">17</data>
+  <data key="d2">6</data>
+  <data key="d3">2</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.0016016910416309755</data>
+  <data key="d6">0.007731783065941049</data>
+</node>
+<node id="Southern States University">
+  <data key="d0">Southern States University</data>
+  <data key="d1">17</data>
+  <data key="d2">6</data>
+  <data key="d3">2</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.0016016910416309755</data>
+  <data key="d6">0.007731783065941049</data>
+</node>
+<node id="Viterbo University">
+  <data key="d0">Viterbo University</data>
+  <data key="d1">17</data>
+  <data key="d2">6</data>
+  <data key="d3">2</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.0016016910416309755</data>
+  <data key="d6">0.007731783065941049</data>
+</node>
+<node id="British Columbia Institute of Technology">
+  <data key="d0">British Columbia Institute of Technology</data>
+  <data key="d1">6</data>
+  <data key="d2">24</data>
+  <data key="d3">5</data>
+  <data key="d4">0.00980392156862745</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0016519250653359093</data>
+</node>
+<node id="Dominion University College">
+  <data key="d0">Dominion University College</data>
+  <data key="d1">1</data>
+  <data key="d2">10</data>
+  <data key="d3">17</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.00011648223645894002</data>
+  <data key="d6">0.006732256092200152</data>
+</node>
+<node id="Old Dominion University">
+  <data key="d0">Old Dominion University</data>
+  <data key="d1">1</data>
+  <data key="d2">10</data>
+  <data key="d3">17</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.00011648223645894002</data>
+  <data key="d6">0.006732256092200152</data>
+</node>
+<node id="University of Rijeka">
+  <data key="d0">University of Rijeka</data>
+  <data key="d1">1</data>
+  <data key="d2">16</data>
+  <data key="d3">12</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.007233187053235194</data>
+</node>
+<node id="Juraj Dobrila University of Pula">
+  <data key="d0">Juraj Dobrila University of Pula</data>
+  <data key="d1">1</data>
+  <data key="d2">16</data>
+  <data key="d3">12</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.007233187053235194</data>
+</node>
+<node id="Clemson University">
+  <data key="d0">Clemson University</data>
+  <data key="d1">4</data>
+  <data key="d2">8</data>
+  <data key="d3">17</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0051893891429321435</data>
+</node>
+<node id="University at Buffalo, State University of New York">
+  <data key="d0">University at Buffalo, State University of New York</data>
+  <data key="d1">4</data>
+  <data key="d2">8</data>
+  <data key="d3">17</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0051893891429321435</data>
+</node>
+<node id="Skolkovo Institute of Science and Technology">
+  <data key="d0">Skolkovo Institute of Science and Technology</data>
+  <data key="d1">30</data>
+  <data key="d2">11</data>
+  <data key="d3">10</data>
+  <data key="d4">0.029411764705882353</data>
+  <data key="d5">0.00902604589267373</data>
+  <data key="d6">0.002202519553249021</data>
+</node>
+<node id="Southwest Minzu University">
+  <data key="d0">Southwest Minzu University</data>
+  <data key="d1">5</data>
+  <data key="d2">108</data>
+  <data key="d3">24</data>
+  <data key="d4">0.20588235294117646</data>
+  <data key="d5">0.02854414232729414</data>
+  <data key="d6">0.009981966400503804</data>
+</node>
+<node id="Pontificia Universidad Católica de Valparaíso">
+  <data key="d0">Pontificia Universidad Católica de Valparaíso</data>
+  <data key="d1">9</data>
+  <data key="d2">88</data>
+  <data key="d3">14</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.000572349200486763</data>
+  <data key="d6">0.01732723870337992</data>
+</node>
+<node id="Universidad del Valle">
+  <data key="d0">Universidad del Valle</data>
+  <data key="d1">0</data>
+  <data key="d2">43</data>
+  <data key="d3">14</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.010659172977500936</data>
+  <data key="d6">0.012589403690012725</data>
+</node>
+<node id="X-Fab (Germany)">
+  <data key="d0">X-Fab (Germany)</data>
+  <data key="d1">0</data>
+  <data key="d2">43</data>
+  <data key="d3">14</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.010659172977500936</data>
+  <data key="d6">0.012589403690012725</data>
+</node>
+<node id="University of Applied Sciences Technikum Wien">
+  <data key="d0">University of Applied Sciences Technikum Wien</data>
+  <data key="d1">1</data>
+  <data key="d2">43</data>
+  <data key="d3">9</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.044283833537900365</data>
+  <data key="d6">0.011928246213984157</data>
+</node>
+<node id="Dyckerhoff (Germany)">
+  <data key="d0">Dyckerhoff (Germany)</data>
+  <data key="d1">0</data>
+  <data key="d2">15</data>
+  <data key="d3">9</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0080148990344063</data>
+</node>
+<node id="University of Trás-os-Montes and Alto Douro">
+  <data key="d0">University of Trás-os-Montes and Alto Douro</data>
+  <data key="d1">0</data>
+  <data key="d2">15</data>
+  <data key="d3">9</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0080148990344063</data>
+</node>
+<node id="INESC TEC">
+  <data key="d0">INESC TEC</data>
+  <data key="d1">0</data>
+  <data key="d2">15</data>
+  <data key="d3">9</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0080148990344063</data>
+</node>
+<node id="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d0">Universidad de las Fuerzas Armadas ESPE</data>
+  <data key="d1">18</data>
+  <data key="d2">91</data>
+  <data key="d3">12</data>
+  <data key="d4">0.3137254901960784</data>
+  <data key="d5">0.10067627734698902</data>
+  <data key="d6">0.01609583669701389</data>
+</node>
+<node id="Universidad Indoamérica">
+  <data key="d0">Universidad Indoamérica</data>
+  <data key="d1">1</data>
+  <data key="d2">39</data>
+  <data key="d3">12</data>
+  <data key="d4">0.27450980392156865</data>
+  <data key="d5">0.11910968693897211</data>
+  <data key="d6">0.011995119046352165</data>
+</node>
+<node id="Tianjin University of Technology and Education">
+  <data key="d0">Tianjin University of Technology and Education</data>
+  <data key="d1">16</data>
+  <data key="d2">31</data>
+  <data key="d3">10</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">0.013424550402017787</data>
+  <data key="d6">0.009695376969646239</data>
+</node>
+<node id="TianjinSino-German University of Applied Sciences">
+  <data key="d0">TianjinSino-German University of Applied Sciences</data>
+  <data key="d1">16</data>
+  <data key="d2">31</data>
+  <data key="d3">10</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">0.013424550402017787</data>
+  <data key="d6">0.009695376969646239</data>
+</node>
+<node id="Indiana University – Purdue University Indianapolis">
+  <data key="d0">Indiana University – Purdue University Indianapolis</data>
+  <data key="d1">46</data>
+  <data key="d2">12</data>
+  <data key="d3">0</data>
+</node>
+<node id="Center for Innovation">
+  <data key="d0">Center for Innovation</data>
+  <data key="d1">46</data>
+  <data key="d2">12</data>
+  <data key="d3">0</data>
+</node>
+<node id="University of Indianapolis">
+  <data key="d0">University of Indianapolis</data>
+  <data key="d1">46</data>
+  <data key="d2">12</data>
+  <data key="d3">0</data>
+</node>
+<node id="Arizona Geological Survey">
+  <data key="d0">Arizona Geological Survey</data>
+  <data key="d1">1</data>
+  <data key="d2">35</data>
+  <data key="d3">24</data>
+  <data key="d4">0.12745098039215685</data>
+  <data key="d5">0.004843061671330704</data>
+  <data key="d6">0.01028501198811655</data>
+</node>
+<node id="University of Ioannina">
+  <data key="d0">University of Ioannina</data>
+  <data key="d1">3</data>
+  <data key="d2">46</data>
+  <data key="d3">24</data>
+  <data key="d4">0.11764705882352941</data>
+  <data key="d5">0.005557492071305885</data>
+  <data key="d6">0.00479339223921244</data>
+</node>
+<node id="Yarmouk University">
+  <data key="d0">Yarmouk University</data>
+  <data key="d1">0</data>
+  <data key="d2">34</data>
+  <data key="d3">1</data>
+</node>
+<node id="Hashemite University">
+  <data key="d0">Hashemite University</data>
+  <data key="d1">0</data>
+  <data key="d2">34</data>
+  <data key="d3">1</data>
+</node>
+<node id="Guangxi University">
+  <data key="d0">Guangxi University</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">2</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">1.2133566297806251e-05</data>
+  <data key="d6">0.0022691060895604453</data>
+</node>
+<node id="National Tsing Hua University">
+  <data key="d0">National Tsing Hua University</data>
+  <data key="d1">12</data>
+  <data key="d2">75</data>
+  <data key="d3">15</data>
+  <data key="d4">0.18627450980392157</data>
+  <data key="d5">0.011049730059062844</data>
+  <data key="d6">0.01679073930869198</data>
+</node>
+<node id="National Yang Ming Chiao Tung University">
+  <data key="d0">National Yang Ming Chiao Tung University</data>
+  <data key="d1">12</data>
+  <data key="d2">75</data>
+  <data key="d3">15</data>
+  <data key="d4">0.18627450980392157</data>
+  <data key="d5">0.011049730059062844</data>
+  <data key="d6">0.01679073930869198</data>
+</node>
+<node id="University of Southern Denmark">
+  <data key="d0">University of Southern Denmark</data>
+  <data key="d1">9</data>
+  <data key="d2">44</data>
+  <data key="d3">2</data>
+  <data key="d4">0.1568627450980392</data>
+  <data key="d5">0.001338081853132192</data>
+  <data key="d6">0.014000512181417428</data>
+</node>
+<node id="Tallinn University of Technology">
+  <data key="d0">Tallinn University of Technology</data>
+  <data key="d1">9</data>
+  <data key="d2">44</data>
+  <data key="d3">2</data>
+  <data key="d4">0.1568627450980392</data>
+  <data key="d5">0.001338081853132192</data>
+  <data key="d6">0.014000512181417428</data>
+</node>
+<node id="University of Siena">
+  <data key="d0">University of Siena</data>
+  <data key="d1">4</data>
+  <data key="d2">38</data>
+  <data key="d3">2</data>
+  <data key="d4">0.1568627450980392</data>
+  <data key="d5">0.001338081853132192</data>
+  <data key="d6">0.013276711134754895</data>
+</node>
+<node id="Pelita Harapan University">
+  <data key="d0">Pelita Harapan University</data>
+  <data key="d1">13</data>
+  <data key="d2">35</data>
+  <data key="d3">15</data>
+  <data key="d4">0.22549019607843138</data>
+  <data key="d5">0.09351666394385227</data>
+  <data key="d6">0.005920683038479198</data>
+</node>
+<node id="Ministry of Economic Affairs and Employment">
+  <data key="d0">Ministry of Economic Affairs and Employment</data>
+  <data key="d1">45</data>
+  <data key="d2">26</data>
+  <data key="d3">10</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">0.0003587360633596566</data>
+  <data key="d6">0.008555120659853331</data>
+</node>
+<node id="Tampere University">
+  <data key="d0">Tampere University</data>
+  <data key="d1">45</data>
+  <data key="d2">26</data>
+  <data key="d3">10</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">0.0003587360633596566</data>
+  <data key="d6">0.008555120659853331</data>
+</node>
+<node id="Ostfalia University of Applied Sciences">
+  <data key="d0">Ostfalia University of Applied Sciences</data>
+  <data key="d1">1</data>
+  <data key="d2">8</data>
+  <data key="d3">10</data>
+  <data key="d4">0.00980392156862745</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0018376036618779658</data>
+</node>
+<node id="International Information Technologies University">
+  <data key="d0">International Information Technologies University</data>
+  <data key="d1">0</data>
+  <data key="d2">22</data>
+  <data key="d3">12</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">0.00038917921353443213</data>
+  <data key="d6">0.0028016789813885092</data>
+</node>
+<node id="École de Biologie Industrielle">
+  <data key="d0">École de Biologie Industrielle</data>
+  <data key="d1">2</data>
+  <data key="d2">26</data>
+  <data key="d3">16</data>
+</node>
+<node id="University of Alberta">
+  <data key="d0">University of Alberta</data>
+  <data key="d1">1</data>
+  <data key="d2">24</data>
+  <data key="d3">10</data>
+  <data key="d4">0.0392156862745098</data>
+  <data key="d5">0.0003975187434709857</data>
+  <data key="d6">0.007134772677470174</data>
+</node>
+<node id="Technical University of Cluj-Napoca">
+  <data key="d0">Technical University of Cluj-Napoca</data>
+  <data key="d1">0</data>
+  <data key="d2">12</data>
+  <data key="d3">9</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0074496726998680134</data>
+</node>
+<node id="University of Nis">
+  <data key="d0">University of Nis</data>
+  <data key="d1">0</data>
+  <data key="d2">12</data>
+  <data key="d3">9</data>
+  <data key="d4">0.0196078431372549</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.0074496726998680134</data>
+</node>
+<node id="University of British Columbia">
+  <data key="d0">University of British Columbia</data>
+  <data key="d1">0</data>
+  <data key="d2">14</data>
+  <data key="d3">15</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">6.1476735908885e-05</data>
+  <data key="d6">0.005994872822488108</data>
+</node>
+<node id="University of Toronto">
+  <data key="d0">University of Toronto</data>
+  <data key="d1">0</data>
+  <data key="d2">14</data>
+  <data key="d3">15</data>
+  <data key="d4">0.058823529411764705</data>
+  <data key="d5">6.1476735908885e-05</data>
+  <data key="d6">0.005994872822488108</data>
+</node>
+<node id="Zhejiang University of Technology">
+  <data key="d0">Zhejiang University of Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">33</data>
+  <data key="d3">23</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.01083986541812159</data>
+  <data key="d6">0.009738371374783828</data>
+</node>
+<node id="Sanming University">
+  <data key="d0">Sanming University</data>
+  <data key="d1">0</data>
+  <data key="d2">33</data>
+  <data key="d3">23</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.01083986541812159</data>
+  <data key="d6">0.009738371374783828</data>
+</node>
+<node id="Artificial Intelligence in Medicine (Canada)">
+  <data key="d0">Artificial Intelligence in Medicine (Canada)</data>
+  <data key="d1">0</data>
+  <data key="d2">33</data>
+  <data key="d3">23</data>
+  <data key="d4">0.13725490196078433</data>
+  <data key="d5">0.01083986541812159</data>
+  <data key="d6">0.009738371374783828</data>
+</node>
+<node id="Aleksandër Moisiu University">
+  <data key="d0">Aleksandër Moisiu University</data>
+  <data key="d1">0</data>
+  <data key="d2">6</data>
+  <data key="d3">12</data>
+  <data key="d4">0.049019607843137254</data>
+  <data key="d5">0.008045068608763688</data>
+  <data key="d6">0.0031215338441023988</data>
+</node>
+<node id="Nanyang Technological University">
+  <data key="d0">Nanyang Technological University</data>
+  <data key="d1">7</data>
+  <data key="d2">24</data>
+  <data key="d3">19</data>
+</node>
+<node id="University of Western Australia">
+  <data key="d0">University of Western Australia</data>
+  <data key="d1">7</data>
+  <data key="d2">24</data>
+  <data key="d3">19</data>
+</node>
+<node id="Beijing University of Chemical Technology">
+  <data key="d0">Beijing University of Chemical Technology</data>
+  <data key="d1">0</data>
+  <data key="d2">5</data>
+  <data key="d3">20</data>
+</node>
+<node id="The University of Sydney">
+  <data key="d0">The University of Sydney</data>
+  <data key="d1">26</data>
+  <data key="d2">51</data>
+  <data key="d3">12</data>
+  <data key="d4">0.09803921568627451</data>
+  <data key="d5">0.00029120559114735004</data>
+  <data key="d6">0.004370307203882056</data>
+</node>
+<node id="University of Split">
+  <data key="d0">University of Split</data>
+  <data key="d1">0</data>
+  <data key="d2">9</data>
+  <data key="d3">2</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.015603609898337182</data>
+  <data key="d6">0.006578136235021186</data>
+</node>
+<node id="University of Mostar">
+  <data key="d0">University of Mostar</data>
+  <data key="d1">0</data>
+  <data key="d2">9</data>
+  <data key="d3">2</data>
+  <data key="d4">0.16666666666666666</data>
+  <data key="d5">0.015603609898337182</data>
+  <data key="d6">0.006578136235021186</data>
+</node>
+<edge source="George Mason University" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="George Mason University" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Hongzhiwei Technology (China)">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Zhejiang Lab">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Zhejiang Medicine (China)">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Wenzhou University">
+  <data key="d7">2</data>
+</edge>
+<edge source="George Mason University" target="California Southern University">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="University of Southern California">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Intelligent Systems Technology (United States)">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Southern States University">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Viterbo University">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="George Mason University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="George Mason University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Yonsei University" target="National University of Singapore">
+  <data key="d7">47</data>
+</edge>
+<edge source="Yonsei University" target="University of Arizona">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yonsei University" target="Southwest Minzu University">
+  <data key="d7">4</data>
+</edge>
+<edge source="Yonsei University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Yonsei University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Yonsei University" target="Arizona Geological Survey">
+  <data key="d7">2</data>
+</edge>
+<edge source="National University of Singapore" target="University of Arizona">
+  <data key="d7">2</data>
+</edge>
+<edge source="National University of Singapore" target="Southwest Minzu University">
+  <data key="d7">4</data>
+</edge>
+<edge source="National University of Singapore" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="National University of Singapore" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="National University of Singapore" target="Arizona Geological Survey">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University of New Mexico">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University of Thessaly">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="International Hellenic University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Massachusetts Institute of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Kensington Health">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Pennsylvania State University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Free University of Bozen-Bolzano">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University West">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Northvolt (Sweden)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Universidad de Las Palmas de Gran Canaria">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University of Patras">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Ministry of Economic Affairs and Employment">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="Tampere University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tecnológico de Monterrey" target="University of Alberta">
+  <data key="d7">24</data>
+</edge>
+<edge source="TU Dortmund University" target="Universidad de Las Palmas de Gran Canaria">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of California, Merced">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="DWI – Leibniz Institute for Interactive Materials">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="RWTH Aachen University">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="California Southern University">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of Southern California">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Intelligent Systems Technology (United States)">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Southern States University">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Viterbo University">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Tianjin University of Technology and Education">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="TianjinSino-German University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="TU Dortmund University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="University of Thessaly">
+  <data key="d7">295</data>
+</edge>
+<edge source="University of New Mexico" target="International Hellenic University">
+  <data key="d7">295</data>
+</edge>
+<edge source="University of New Mexico" target="Pennsylvania State University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="University West">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Northvolt (Sweden)">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Michigan Technological University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Politecnico di Milano">
+  <data key="d7">4</data>
+</edge>
+<edge source="University of New Mexico" target="University of California, Merced">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Chongqing University of Arts and Sciences">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of New Mexico" target="Yunnan University of Finance And Economics">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of New Mexico" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of New Mexico" target="Lunghwa University of Science and Technology">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of New Mexico" target="Yuan Ze University">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of New Mexico" target="Universidade Federal do Amazonas">
+  <data key="d7">20</data>
+</edge>
+<edge source="University of New Mexico" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Universidad del Valle">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="X-Fab (Germany)">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Dyckerhoff (Germany)">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="University of Trás-os-Montes and Alto Douro">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="INESC TEC">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="University of Southern Denmark">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Tallinn University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="University of Siena">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of New Mexico" target="Zhejiang University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Sanming University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of New Mexico" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="International Hellenic University">
+  <data key="d7">295</data>
+</edge>
+<edge source="University of Thessaly" target="Pennsylvania State University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="University West">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Northvolt (Sweden)">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Michigan Technological University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Politecnico di Milano">
+  <data key="d7">4</data>
+</edge>
+<edge source="University of Thessaly" target="University of California, Merced">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Chongqing University of Arts and Sciences">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Thessaly" target="Yunnan University of Finance And Economics">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Thessaly" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of Thessaly" target="Lunghwa University of Science and Technology">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of Thessaly" target="Yuan Ze University">
+  <data key="d7">3</data>
+</edge>
+<edge source="University of Thessaly" target="Universidade Federal do Amazonas">
+  <data key="d7">20</data>
+</edge>
+<edge source="University of Thessaly" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Universidad del Valle">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="X-Fab (Germany)">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Dyckerhoff (Germany)">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="University of Trás-os-Montes and Alto Douro">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="INESC TEC">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="University of Southern Denmark">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Tallinn University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="University of Siena">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Thessaly" target="Zhejiang University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Sanming University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Thessaly" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Pennsylvania State University">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="University West">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Northvolt (Sweden)">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Michigan Technological University">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Politecnico di Milano">
+  <data key="d7">4</data>
+</edge>
+<edge source="International Hellenic University" target="University of California, Merced">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Chongqing University of Arts and Sciences">
+  <data key="d7">6</data>
+</edge>
+<edge source="International Hellenic University" target="Yunnan University of Finance And Economics">
+  <data key="d7">6</data>
+</edge>
+<edge source="International Hellenic University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">3</data>
+</edge>
+<edge source="International Hellenic University" target="Lunghwa University of Science and Technology">
+  <data key="d7">3</data>
+</edge>
+<edge source="International Hellenic University" target="Yuan Ze University">
+  <data key="d7">3</data>
+</edge>
+<edge source="International Hellenic University" target="Universidade Federal do Amazonas">
+  <data key="d7">20</data>
+</edge>
+<edge source="International Hellenic University" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Universidad del Valle">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="X-Fab (Germany)">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Dyckerhoff (Germany)">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="University of Trás-os-Montes and Alto Douro">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="INESC TEC">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="University of Southern Denmark">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Tallinn University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="University of Siena">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="International Hellenic University" target="Zhejiang University of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Sanming University">
+  <data key="d7">2</data>
+</edge>
+<edge source="International Hellenic University" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Salerno" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Salerno" target="Aleksandër Moisiu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Massachusetts Institute of Technology" target="Kensington Health">
+  <data key="d7">11</data>
+</edge>
+<edge source="Massachusetts Institute of Technology" target="Pennsylvania State University">
+  <data key="d7">11</data>
+</edge>
+<edge source="Massachusetts Institute of Technology" target="Skolkovo Institute of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Kensington Health" target="Pennsylvania State University">
+  <data key="d7">11</data>
+</edge>
+<edge source="Kensington Health" target="Skolkovo Institute of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Free University of Bozen-Bolzano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="University West">
+  <data key="d7">2</data>
+</edge>
+<edge source="Pennsylvania State University" target="Northvolt (Sweden)">
+  <data key="d7">2</data>
+</edge>
+<edge source="Pennsylvania State University" target="Universidad de León">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Skolkovo Institute of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="Universidad del Valle">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="X-Fab (Germany)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pennsylvania State University" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">1</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="University West">
+  <data key="d7">1</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="Northvolt (Sweden)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="Université Paris 1 Panthéon-Sorbonne">
+  <data key="d7">1</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="CentraleSupélec">
+  <data key="d7">1</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Free University of Bozen-Bolzano" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="University West" target="Northvolt (Sweden)">
+  <data key="d7">34</data>
+</edge>
+<edge source="University West" target="Michigan Technological University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="University West" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Technical University of Košice">
+  <data key="d7">2</data>
+</edge>
+<edge source="University West" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">3</data>
+</edge>
+<edge source="University West" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="University West" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="University West" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University West" target="International Information Technologies University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Michigan Technological University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Technical University of Košice">
+  <data key="d7">2</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">3</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Northvolt (Sweden)" target="International Information Technologies University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Harbin University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Universidad de León">
+  <data key="d7">2</data>
+</edge>
+<edge source="Michigan Technological University" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Michigan Technological University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="Tianjin University of Technology and Education">
+  <data key="d7">1</data>
+</edge>
+<edge source="Michigan Technological University" target="TianjinSino-German University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Heilongjiang University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Universidad de León">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Harbin University of Science and Technology" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Universidad de León">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Politecnico di Milano">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Heilongjiang University of Science and Technology" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Politecnico di Milano">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="Universitat Politècnica de Catalunya">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="University of California, Merced">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="Purdue University West Lafayette">
+  <data key="d7">3</data>
+</edge>
+<edge source="Universidad de León" target="Université Paris 1 Panthéon-Sorbonne">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="CentraleSupélec">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Poznań University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Seat (Spain)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Maritime University of Szczecin">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="West Pomeranian University of Technology in Szczecin">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Technical University of Košice">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">6</data>
+</edge>
+<edge source="Universidad de León" target="University of Arizona">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="Lunghwa University of Science and Technology">
+  <data key="d7">4</data>
+</edge>
+<edge source="Universidad de León" target="Yuan Ze University">
+  <data key="d7">4</data>
+</edge>
+<edge source="Universidad de León" target="Wenzhou University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="Arizona Geological Survey">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="Pelita Harapan University">
+  <data key="d7">3</data>
+</edge>
+<edge source="Universidad de León" target="Aleksandër Moisiu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de León" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de León" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Politecnico di Milano" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Politecnico di Milano" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">8</data>
+</edge>
+<edge source="Politecnico di Milano" target="Wenzhou University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Politecnico di Milano" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">86</data>
+</edge>
+<edge source="Politecnico di Milano" target="Universidad del Valle">
+  <data key="d7">41</data>
+</edge>
+<edge source="Politecnico di Milano" target="X-Fab (Germany)">
+  <data key="d7">41</data>
+</edge>
+<edge source="Politecnico di Milano" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="Politecnico di Milano" target="Universidad Indoamérica">
+  <data key="d7">2</data>
+</edge>
+<edge source="Politecnico di Milano" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Politecnico di Milano" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Politecnico di Milano" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Politecnico di Milano" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Politecnico di Milano" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="University of California, Merced">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="Purdue University West Lafayette">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="National Tsing Hua University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universitat Politècnica de Catalunya" target="National Yang Ming Chiao Tung University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de Las Palmas de Gran Canaria" target="Universidade Federal do Amazonas">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de Las Palmas de Gran Canaria" target="Tianjin University of Technology and Education">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de Las Palmas de Gran Canaria" target="TianjinSino-German University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of California, Merced" target="Purdue University West Lafayette">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="DWI – Leibniz Institute for Interactive Materials">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="RWTH Aachen University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of California, Merced" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of California, Merced" target="Lunghwa University of Science and Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="Yuan Ze University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="Universidade Federal do Amazonas">
+  <data key="d7">4</data>
+</edge>
+<edge source="University of California, Merced" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of California, Merced" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Illinois Institute of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Seattle University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Saint Louis University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="University of Washington">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Lunghwa University of Science and Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Yuan Ze University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Dominion University College">
+  <data key="d7">10</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Old Dominion University">
+  <data key="d7">10</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Clemson University">
+  <data key="d7">8</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="University at Buffalo, State University of New York">
+  <data key="d7">8</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Purdue University West Lafayette" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technische Universität Berlin" target="Fraunhofer Institute for Production Systems and Design Technology">
+  <data key="d7">17</data>
+</edge>
+<edge source="Illinois Institute of Technology" target="Seattle University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Illinois Institute of Technology" target="Saint Louis University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Illinois Institute of Technology" target="University of Washington">
+  <data key="d7">1</data>
+</edge>
+<edge source="Illinois Institute of Technology" target="Dominion University College">
+  <data key="d7">2</data>
+</edge>
+<edge source="Illinois Institute of Technology" target="Old Dominion University">
+  <data key="d7">2</data>
+</edge>
+<edge source="DWI – Leibniz Institute for Interactive Materials" target="RWTH Aachen University">
+  <data key="d7">37</data>
+</edge>
+<edge source="DWI – Leibniz Institute for Interactive Materials" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="DWI – Leibniz Institute for Interactive Materials" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="RWTH Aachen University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="RWTH Aachen University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Université Paris 1 Panthéon-Sorbonne" target="CentraleSupélec">
+  <data key="d7">5</data>
+</edge>
+<edge source="Poznań University of Technology" target="Seat (Spain)">
+  <data key="d7">26</data>
+</edge>
+<edge source="Poznań University of Technology" target="Maritime University of Szczecin">
+  <data key="d7">26</data>
+</edge>
+<edge source="Poznań University of Technology" target="West Pomeranian University of Technology in Szczecin">
+  <data key="d7">26</data>
+</edge>
+<edge source="Poznań University of Technology" target="Technical University of Košice">
+  <data key="d7">26</data>
+</edge>
+<edge source="Poznań University of Technology" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Poznań University of Technology" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Seat (Spain)" target="Maritime University of Szczecin">
+  <data key="d7">26</data>
+</edge>
+<edge source="Seat (Spain)" target="West Pomeranian University of Technology in Szczecin">
+  <data key="d7">26</data>
+</edge>
+<edge source="Seat (Spain)" target="Technical University of Košice">
+  <data key="d7">26</data>
+</edge>
+<edge source="Seat (Spain)" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Seat (Spain)" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Maritime University of Szczecin" target="West Pomeranian University of Technology in Szczecin">
+  <data key="d7">26</data>
+</edge>
+<edge source="Maritime University of Szczecin" target="Technical University of Košice">
+  <data key="d7">26</data>
+</edge>
+<edge source="Maritime University of Szczecin" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Maritime University of Szczecin" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="West Pomeranian University of Technology in Szczecin" target="Technical University of Košice">
+  <data key="d7">26</data>
+</edge>
+<edge source="West Pomeranian University of Technology in Szczecin" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="West Pomeranian University of Technology in Szczecin" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Hoseo University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Hongzhiwei Technology (China)">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Košice" target="Zhejiang Lab">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Košice" target="Zhejiang Medicine (China)">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Košice" target="INTI International University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Košice" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Wenzhou University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="California Southern University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="University of Southern California">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Intelligent Systems Technology (United States)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Southern States University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Viterbo University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Košice" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="International Information Technologies University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Technical University of Košice" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Seattle University" target="Saint Louis University">
+  <data key="d7">30</data>
+</edge>
+<edge source="Seattle University" target="University of Washington">
+  <data key="d7">30</data>
+</edge>
+<edge source="Seattle University" target="Dominion University College">
+  <data key="d7">1</data>
+</edge>
+<edge source="Seattle University" target="Old Dominion University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Seattle University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Saint Louis University" target="University of Washington">
+  <data key="d7">30</data>
+</edge>
+<edge source="Saint Louis University" target="Dominion University College">
+  <data key="d7">1</data>
+</edge>
+<edge source="Saint Louis University" target="Old Dominion University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Saint Louis University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Washington" target="Dominion University College">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Washington" target="Old Dominion University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Washington" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hoseo University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hoseo University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Zhejiang Lab">
+  <data key="d7">21</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Zhejiang Medicine (China)">
+  <data key="d7">21</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="University of Arizona">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="Arizona Geological Survey">
+  <data key="d7">1</data>
+</edge>
+<edge source="Hongzhiwei Technology (China)" target="University of Ioannina">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="Zhejiang Medicine (China)">
+  <data key="d7">21</data>
+</edge>
+<edge source="Zhejiang Lab" target="University of Arizona">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="Arizona Geological Survey">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Lab" target="University of Ioannina">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="University of Arizona">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="Southwest Minzu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="Arizona Geological Survey">
+  <data key="d7">1</data>
+</edge>
+<edge source="Zhejiang Medicine (China)" target="University of Ioannina">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Patras" target="University College Dublin">
+  <data key="d7">45</data>
+</edge>
+<edge source="University of Patras" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Patras" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Patras" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Patras" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Patras" target="Ministry of Economic Affairs and Employment">
+  <data key="d7">4</data>
+</edge>
+<edge source="University of Patras" target="Tampere University">
+  <data key="d7">4</data>
+</edge>
+<edge source="University of Patras" target="Ostfalia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Patras" target="University of Alberta">
+  <data key="d7">2</data>
+</edge>
+<edge source="University College Dublin" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University College Dublin" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Exeter" target="University of Peradeniya">
+  <data key="d7">14</data>
+</edge>
+<edge source="University of Exeter" target="Tecnalia">
+  <data key="d7">14</data>
+</edge>
+<edge source="University of Peradeniya" target="Tecnalia">
+  <data key="d7">14</data>
+</edge>
+<edge source="INTI International University" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="Lunghwa University of Science and Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="Yuan Ze University">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="University of Ioannina">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="Guangxi University">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="National Tsing Hua University">
+  <data key="d7">3</data>
+</edge>
+<edge source="INTI International University" target="National Yang Ming Chiao Tung University">
+  <data key="d7">3</data>
+</edge>
+<edge source="INTI International University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="University of British Columbia">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="University of Toronto">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="INTI International University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Chongqing University of Arts and Sciences" target="Yunnan University of Finance And Economics">
+  <data key="d7">18</data>
+</edge>
+<edge source="Chongqing University of Arts and Sciences" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Chongqing University of Arts and Sciences" target="University of Arizona">
+  <data key="d7">2</data>
+</edge>
+<edge source="Chongqing University of Arts and Sciences" target="Arizona Geological Survey">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yunnan University of Finance And Economics" target="Helsinki Metropolia University of Applied Sciences">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yunnan University of Finance And Economics" target="University of Arizona">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yunnan University of Finance And Economics" target="Arizona Geological Survey">
+  <data key="d7">2</data>
+</edge>
+<edge source="City University of Hong Kong" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Arizona">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="California Southern University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Southern California">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Intelligent Systems Technology (United States)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Southern States University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Viterbo University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad del Valle">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="X-Fab (Germany)">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Applied Sciences Technikum Wien">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad Indoamérica">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Ioannina">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Guangxi University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Southern Denmark">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Tallinn University of Technology">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Siena">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="International Information Technologies University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of British Columbia">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Toronto">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="Aleksandër Moisiu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="The University of Sydney">
+  <data key="d7">4</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Helsinki Metropolia University of Applied Sciences" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Arizona" target="Southwest Minzu University">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Arizona" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Arizona" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Arizona" target="Arizona Geological Survey">
+  <data key="d7">35</data>
+</edge>
+<edge source="University of Arizona" target="University of Ioannina">
+  <data key="d7">2</data>
+</edge>
+<edge source="Lunghwa University of Science and Technology" target="Yuan Ze University">
+  <data key="d7">76</data>
+</edge>
+<edge source="Lunghwa University of Science and Technology" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Lunghwa University of Science and Technology" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Lunghwa University of Science and Technology" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Yuan Ze University" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yuan Ze University" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yuan Ze University" target="Pelita Harapan University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Wenzhou University" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Wenzhou University" target="Pontificia Universidad Católica de Valparaíso">
+  <data key="d7">2</data>
+</edge>
+<edge source="Wenzhou University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">4</data>
+</edge>
+<edge source="Wenzhou University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Wenzhou University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Wenzhou University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidade Federal do Amazonas" target="British Columbia Institute of Technology">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidade Federal do Amazonas" target="Southwest Minzu University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidade Federal do Amazonas" target="Tianjin University of Technology and Education">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidade Federal do Amazonas" target="TianjinSino-German University of Applied Sciences">
+  <data key="d7">1</data>
+</edge>
+<edge source="California Southern University" target="University of Southern California">
+  <data key="d7">6</data>
+</edge>
+<edge source="California Southern University" target="Intelligent Systems Technology (United States)">
+  <data key="d7">6</data>
+</edge>
+<edge source="California Southern University" target="Southern States University">
+  <data key="d7">6</data>
+</edge>
+<edge source="California Southern University" target="Viterbo University">
+  <data key="d7">6</data>
+</edge>
+<edge source="California Southern University" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="California Southern University" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="California Southern University" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="California Southern University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="California Southern University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern California" target="Intelligent Systems Technology (United States)">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Southern California" target="Southern States University">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Southern California" target="Viterbo University">
+  <data key="d7">6</data>
+</edge>
+<edge source="University of Southern California" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern California" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern California" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern California" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern California" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="Southern States University">
+  <data key="d7">6</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="Viterbo University">
+  <data key="d7">6</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Intelligent Systems Technology (United States)" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southern States University" target="Viterbo University">
+  <data key="d7">6</data>
+</edge>
+<edge source="Southern States University" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southern States University" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southern States University" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southern States University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southern States University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Viterbo University" target="University of Southern Denmark">
+  <data key="d7">1</data>
+</edge>
+<edge source="Viterbo University" target="Tallinn University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Viterbo University" target="University of Siena">
+  <data key="d7">1</data>
+</edge>
+<edge source="Viterbo University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Viterbo University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Dominion University College" target="Old Dominion University">
+  <data key="d7">10</data>
+</edge>
+<edge source="University of Rijeka" target="Juraj Dobrila University of Pula">
+  <data key="d7">16</data>
+</edge>
+<edge source="University of Rijeka" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="Juraj Dobrila University of Pula" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">2</data>
+</edge>
+<edge source="Clemson University" target="University at Buffalo, State University of New York">
+  <data key="d7">8</data>
+</edge>
+<edge source="Southwest Minzu University" target="Universidad de las Fuerzas Armadas ESPE">
+  <data key="d7">5</data>
+</edge>
+<edge source="Southwest Minzu University" target="Universidad Indoamérica">
+  <data key="d7">1</data>
+</edge>
+<edge source="Southwest Minzu University" target="Arizona Geological Survey">
+  <data key="d7">6</data>
+</edge>
+<edge source="Southwest Minzu University" target="University of Ioannina">
+  <data key="d7">2</data>
+</edge>
+<edge source="Southwest Minzu University" target="International Information Technologies University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="Universidad del Valle">
+  <data key="d7">43</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="X-Fab (Germany)">
+  <data key="d7">43</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pontificia Universidad Católica de Valparaíso" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad del Valle" target="X-Fab (Germany)">
+  <data key="d7">43</data>
+</edge>
+<edge source="Universidad del Valle" target="National Tsing Hua University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad del Valle" target="National Yang Ming Chiao Tung University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad del Valle" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad del Valle" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad del Valle" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="X-Fab (Germany)" target="National Tsing Hua University">
+  <data key="d7">1</data>
+</edge>
+<edge source="X-Fab (Germany)" target="National Yang Ming Chiao Tung University">
+  <data key="d7">1</data>
+</edge>
+<edge source="X-Fab (Germany)" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="X-Fab (Germany)" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="X-Fab (Germany)" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="Dyckerhoff (Germany)">
+  <data key="d7">15</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="University of Trás-os-Montes and Alto Douro">
+  <data key="d7">15</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="INESC TEC">
+  <data key="d7">15</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="Technical University of Cluj-Napoca">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="University of Nis">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="Aleksandër Moisiu University">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Applied Sciences Technikum Wien" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Dyckerhoff (Germany)" target="University of Trás-os-Montes and Alto Douro">
+  <data key="d7">15</data>
+</edge>
+<edge source="Dyckerhoff (Germany)" target="INESC TEC">
+  <data key="d7">15</data>
+</edge>
+<edge source="University of Trás-os-Montes and Alto Douro" target="INESC TEC">
+  <data key="d7">15</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="Universidad Indoamérica">
+  <data key="d7">39</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="Arizona Geological Survey">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="International Information Technologies University">
+  <data key="d7">2</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad de las Fuerzas Armadas ESPE" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad Indoamérica" target="Arizona Geological Survey">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad Indoamérica" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad Indoamérica" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Universidad Indoamérica" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tianjin University of Technology and Education" target="TianjinSino-German University of Applied Sciences">
+  <data key="d7">31</data>
+</edge>
+<edge source="Indiana University – Purdue University Indianapolis" target="Center for Innovation">
+  <data key="d7">12</data>
+</edge>
+<edge source="Indiana University – Purdue University Indianapolis" target="University of Indianapolis">
+  <data key="d7">12</data>
+</edge>
+<edge source="Center for Innovation" target="University of Indianapolis">
+  <data key="d7">12</data>
+</edge>
+<edge source="Arizona Geological Survey" target="University of Ioannina">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Ioannina" target="National Tsing Hua University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Ioannina" target="National Yang Ming Chiao Tung University">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Ioannina" target="University of British Columbia">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Ioannina" target="University of Toronto">
+  <data key="d7">2</data>
+</edge>
+<edge source="Yarmouk University" target="Hashemite University">
+  <data key="d7">34</data>
+</edge>
+<edge source="Guangxi University" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Guangxi University" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="National Tsing Hua University" target="National Yang Ming Chiao Tung University">
+  <data key="d7">75</data>
+</edge>
+<edge source="National Tsing Hua University" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="National Tsing Hua University" target="University of British Columbia">
+  <data key="d7">2</data>
+</edge>
+<edge source="National Tsing Hua University" target="University of Toronto">
+  <data key="d7">2</data>
+</edge>
+<edge source="National Yang Ming Chiao Tung University" target="Pelita Harapan University">
+  <data key="d7">2</data>
+</edge>
+<edge source="National Yang Ming Chiao Tung University" target="University of British Columbia">
+  <data key="d7">2</data>
+</edge>
+<edge source="National Yang Ming Chiao Tung University" target="University of Toronto">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Southern Denmark" target="Tallinn University of Technology">
+  <data key="d7">44</data>
+</edge>
+<edge source="University of Southern Denmark" target="University of Siena">
+  <data key="d7">38</data>
+</edge>
+<edge source="University of Southern Denmark" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Southern Denmark" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Southern Denmark" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tallinn University of Technology" target="University of Siena">
+  <data key="d7">38</data>
+</edge>
+<edge source="Tallinn University of Technology" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tallinn University of Technology" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="Tallinn University of Technology" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Siena" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="University of Siena" target="University of Split">
+  <data key="d7">1</data>
+</edge>
+<edge source="University of Siena" target="University of Mostar">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pelita Harapan University" target="Zhejiang University of Technology">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pelita Harapan University" target="Sanming University">
+  <data key="d7">1</data>
+</edge>
+<edge source="Pelita Harapan University" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">1</data>
+</edge>
+<edge source="Ministry of Economic Affairs and Employment" target="Tampere University">
+  <data key="d7">26</data>
+</edge>
+<edge source="Ministry of Economic Affairs and Employment" target="University of Alberta">
+  <data key="d7">2</data>
+</edge>
+<edge source="Tampere University" target="University of Alberta">
+  <data key="d7">2</data>
+</edge>
+<edge source="Technical University of Cluj-Napoca" target="University of Nis">
+  <data key="d7">12</data>
+</edge>
+<edge source="University of British Columbia" target="University of Toronto">
+  <data key="d7">14</data>
+</edge>
+<edge source="Zhejiang University of Technology" target="Sanming University">
+  <data key="d7">33</data>
+</edge>
+<edge source="Zhejiang University of Technology" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">33</data>
+</edge>
+<edge source="Zhejiang University of Technology" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Sanming University" target="Artificial Intelligence in Medicine (Canada)">
+  <data key="d7">33</data>
+</edge>
+<edge source="Sanming University" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Artificial Intelligence in Medicine (Canada)" target="The University of Sydney">
+  <data key="d7">2</data>
+</edge>
+<edge source="Aleksandër Moisiu University" target="The University of Sydney">
+  <data key="d7">1</data>
+</edge>
+<edge source="Nanyang Technological University" target="University of Western Australia">
+  <data key="d7">24</data>
+</edge>
+<edge source="University of Split" target="University of Mostar">
+  <data key="d7">9</data>
+</edge>
+</graph></graphml>

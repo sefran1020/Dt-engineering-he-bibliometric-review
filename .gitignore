@@ -1,0 +1,28 @@
+# Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local config not meant for the public deposit
+.env
+.env.local
+*.secret
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts placed by scripts/build_repository.py
+# (kept locally; the published Zenodo deposit will include them)
+# Comment these out if you want to track populated artifacts in git:
+# data/
+# screening/
+# thematic/
+# networks/
+# impact/
+# spectroscopy/
+# figures/
+# code/
+
+# Logs from the build script
+build_repository.log

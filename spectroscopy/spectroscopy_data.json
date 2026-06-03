@@ -1,0 +1,3082 @@
+{
+  "n_refs_analyzed": 1588,
+  "n_concepts": 1531,
+  "n_top_concepts": 30,
+  "top_concepts": [
+    {
+      "name": "Computer science",
+      "frequency": 1340
+    },
+    {
+      "name": "Engineering",
+      "frequency": 519
+    },
+    {
+      "name": "Engineering management",
+      "frequency": 271
+    },
+    {
+      "name": "Human–computer interaction",
+      "frequency": 264
+    },
+    {
+      "name": "Process (computing)",
+      "frequency": 250
+    },
+    {
+      "name": "Multimedia",
+      "frequency": 249
+    },
+    {
+      "name": "Systems engineering",
+      "frequency": 218
+    },
+    {
+      "name": "Psychology",
+      "frequency": 217
+    },
+    {
+      "name": "Mathematics education",
+      "frequency": 210
+    },
+    {
+      "name": "Knowledge management",
+      "frequency": 209
+    },
+    {
+      "name": "Manufacturing engineering",
+      "frequency": 185
+    },
+    {
+      "name": "Virtual reality",
+      "frequency": 173
+    },
+    {
+      "name": "Data science",
+      "frequency": 151
+    },
+    {
+      "name": "Artificial intelligence",
+      "frequency": 150
+    },
+    {
+      "name": "Software engineering",
+      "frequency": 118
+    },
+    {
+      "name": "Business",
+      "frequency": 117
+    },
+    {
+      "name": "Industry 4.0",
+      "frequency": 115
+    },
+    {
+      "name": "Augmented reality",
+      "frequency": 102
+    },
+    {
+      "name": "The Internet",
+      "frequency": 99
+    },
+    {
+      "name": "Context (archaeology)",
+      "frequency": 96
+    },
+    {
+      "name": "Engineering ethics",
+      "frequency": 95
+    },
+    {
+      "name": "Engineering education",
+      "frequency": 92
+    },
+    {
+      "name": "Automation",
+      "frequency": 89
+    },
+    {
+      "name": "Field (mathematics)",
+      "frequency": 85
+    },
+    {
+      "name": "Work (physics)",
+      "frequency": 80
+    },
+    {
+      "name": "Curriculum",
+      "frequency": 78
+    },
+    {
+      "name": "Pedagogy",
+      "frequency": 76
+    },
+    {
+      "name": "Production (economics)",
+      "frequency": 75
+    },
+    {
+      "name": "Software",
+      "frequency": 72
+    },
+    {
+      "name": "Internet of Things",
+      "frequency": 71
+    }
+  ],
+  "rpys": {
+    "peak_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total_refs": 1588,
+    "year_range": [
+      1962,
+      2026
+    ],
+    "deviation_std": 3.42
+  },
+  "heatmap": {
+    "n_concepts": 30,
+    "year_range": [
+      1962,
+      2026
+    ]
+  },
+  "lifecycles": [
+    {
+      "concept": "Computer science",
+      "emergence_year": 1982,
+      "growth_year": 2013,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 1340,
+      "max_annual": 205
+    },
+    {
+      "concept": "Engineering",
+      "emergence_year": 1971,
+      "growth_year": 2014,
+      "peak_year": 2021,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 519,
+      "max_annual": 66
+    },
+    {
+      "concept": "Engineering management",
+      "emergence_year": 2004,
+      "growth_year": 2014,
+      "peak_year": 2022,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 271,
+      "max_annual": 36
+    },
+    {
+      "concept": "Human–computer interaction",
+      "emergence_year": 2001,
+      "growth_year": 2014,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 264,
+      "max_annual": 50
+    },
+    {
+      "concept": "Process (computing)",
+      "emergence_year": 1990,
+      "growth_year": 2014,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 250,
+      "max_annual": 42
+    },
+    {
+      "concept": "Multimedia",
+      "emergence_year": 2001,
+      "growth_year": 2013,
+      "peak_year": 2022,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 249,
+      "max_annual": 41
+    },
+    {
+      "concept": "Systems engineering",
+      "emergence_year": 2002,
+      "growth_year": 2014,
+      "peak_year": 2022,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 218,
+      "max_annual": 30
+    },
+    {
+      "concept": "Psychology",
+      "emergence_year": 1962,
+      "growth_year": 2006,
+      "peak_year": 2020,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 217,
+      "max_annual": 22
+    },
+    {
+      "concept": "Mathematics education",
+      "emergence_year": 1971,
+      "growth_year": 2007,
+      "peak_year": 2021,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 210,
+      "max_annual": 26
+    },
+    {
+      "concept": "Knowledge management",
+      "emergence_year": 1995,
+      "growth_year": 2013,
+      "peak_year": 2022,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 209,
+      "max_annual": 28
+    },
+    {
+      "concept": "Manufacturing engineering",
+      "emergence_year": 1976,
+      "growth_year": 2014,
+      "peak_year": 2021,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 185,
+      "max_annual": 25
+    },
+    {
+      "concept": "Virtual reality",
+      "emergence_year": 2001,
+      "growth_year": 2014,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 173,
+      "max_annual": 27
+    },
+    {
+      "concept": "Data science",
+      "emergence_year": 2003,
+      "growth_year": 2017,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 151,
+      "max_annual": 26
+    },
+    {
+      "concept": "Artificial intelligence",
+      "emergence_year": 1985,
+      "growth_year": 2015,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 150,
+      "max_annual": 29
+    },
+    {
+      "concept": "Software engineering",
+      "emergence_year": 2003,
+      "growth_year": 2013,
+      "peak_year": 2020,
+      "decline_year": 2024,
+      "last_year": 2026,
+      "total_refs": 118,
+      "max_annual": 19
+    }
+  ],
+  "seminal_works": {
+    "n_rows": 292,
+    "rows": [
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Sweller",
+        "title": "Cognitive Load During Problem Solving: Effects on Learning",
+        "cited_by_count": 8109,
+        "openalex_id": "https://openalex.org/W2130736456"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Shoemake",
+        "title": "Animating rotation with quaternion curves",
+        "cited_by_count": 1722,
+        "openalex_id": "https://openalex.org/W2147774191"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Goodhue",
+        "title": "Task-Technology Fit and Individual Performance",
+        "cited_by_count": 5672,
+        "openalex_id": "https://openalex.org/W1587451402"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Shampine",
+        "title": "The MATLAB ODE Suite",
+        "cited_by_count": 3571,
+        "openalex_id": "https://openalex.org/W2117453669"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Paivio",
+        "title": "Dual coding theory: Retrospect and current status.",
+        "cited_by_count": 2084,
+        "openalex_id": "https://openalex.org/W1985953330"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Faul",
+        "title": "G*Power 3: A flexible statistical power analysis program for the social, behavio",
+        "cited_by_count": 63199,
+        "openalex_id": "https://openalex.org/W2087484885"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Krathwohl",
+        "title": "A Revision of Bloom's Taxonomy: An Overview",
+        "cited_by_count": 7464,
+        "openalex_id": "https://openalex.org/W2162821268"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "He",
+        "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Cla",
+        "cited_by_count": 18681,
+        "openalex_id": "https://openalex.org/W1677182931"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gubbi",
+        "title": "Internet of Things (IoT): A vision, architectural elements, and future direction",
+        "cited_by_count": 11898,
+        "openalex_id": "https://openalex.org/W2111619626"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Virtanen",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "cited_by_count": 11585,
+        "openalex_id": "https://openalex.org/W3103145119"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Virtanen",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "cited_by_count": 37015,
+        "openalex_id": "https://openalex.org/W3003257820"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Li",
+        "title": "A Survey of Convolutional Neural Networks: Analysis, Applications, and Prospects",
+        "cited_by_count": 4720,
+        "openalex_id": "https://openalex.org/W3168997536"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Haleem",
+        "title": "Understanding the role of digital technologies in education: A review",
+        "cited_by_count": 2379,
+        "openalex_id": "https://openalex.org/W4281398834"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Unknown",
+        "title": "Equipment manufacturing technology",
+        "cited_by_count": 122,
+        "openalex_id": "https://openalex.org/W2519559569"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Feisel",
+        "title": "The Role of the Laboratory in Undergraduate Engineering Education",
+        "cited_by_count": 1617,
+        "openalex_id": "https://openalex.org/W2025918266"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tao",
+        "title": "Digital Twin in Industry: State-of-the-Art",
+        "cited_by_count": 3707,
+        "openalex_id": "https://openalex.org/W2910597635"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Xu",
+        "title": "Industry 4.0: state of the art and future trends",
+        "cited_by_count": 3062,
+        "openalex_id": "https://openalex.org/W2789444712"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Xu",
+        "title": "Industry 4.0 and Industry 5.0—Inception, conception and perception",
+        "cited_by_count": 2219,
+        "openalex_id": "https://openalex.org/W3205172848"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Maddikunta",
+        "title": "Industry 5.0: A survey on enabling technologies and potential applications",
+        "cited_by_count": 1728,
+        "openalex_id": "https://openalex.org/W3194459689"
+      },
+      {
+        "concept": "Engineering",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Leng",
+        "title": "Industry 5.0: Prospect and retrospect",
+        "cited_by_count": 1136,
+        "openalex_id": "https://openalex.org/W4300817754"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Feisel",
+        "title": "The Role of the Laboratory in Undergraduate Engineering Education",
+        "cited_by_count": 1617,
+        "openalex_id": "https://openalex.org/W2025918266"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Gomes",
+        "title": "Current Trends in Remote Laboratories",
+        "cited_by_count": 508,
+        "openalex_id": "https://openalex.org/W2111494487"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tao",
+        "title": "Digital Twin in Industry: State-of-the-Art",
+        "cited_by_count": 3707,
+        "openalex_id": "https://openalex.org/W2910597635"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Xu",
+        "title": "Industry 4.0: state of the art and future trends",
+        "cited_by_count": 3062,
+        "openalex_id": "https://openalex.org/W2789444712"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Maddikunta",
+        "title": "Industry 5.0: A survey on enabling technologies and potential applications",
+        "cited_by_count": 1728,
+        "openalex_id": "https://openalex.org/W3194459689"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Opoku",
+        "title": "Digital twin application in the construction industry: A literature review",
+        "cited_by_count": 674,
+        "openalex_id": "https://openalex.org/W3163698194"
+      },
+      {
+        "concept": "Engineering management",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Alizadehsalehi",
+        "title": "From BIM to extended reality in AEC industry",
+        "cited_by_count": 450,
+        "openalex_id": "https://openalex.org/W3025563460"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Bangor",
+        "title": "An Empirical Evaluation of the System Usability Scale",
+        "cited_by_count": 5102,
+        "openalex_id": "https://openalex.org/W2032191478"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Dede",
+        "title": "Immersive Interfaces for Engagement and Learning",
+        "cited_by_count": 1600,
+        "openalex_id": "https://openalex.org/W1970332800"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Dunleavy",
+        "title": "Affordances and Limitations of Immersive Participatory Augmented Reality Simulat",
+        "cited_by_count": 1435,
+        "openalex_id": "https://openalex.org/W2052377591"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gubbi",
+        "title": "Internet of Things (IoT): A vision, architectural elements, and future direction",
+        "cited_by_count": 11898,
+        "openalex_id": "https://openalex.org/W2111619626"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Radianti",
+        "title": "A systematic review of immersive virtual reality applications for higher educati",
+        "cited_by_count": 2977,
+        "openalex_id": "https://openalex.org/W2995065029"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Rengier",
+        "title": "3D printing based on imaging data: review of medical applications",
+        "cited_by_count": 1570,
+        "openalex_id": "https://openalex.org/W2047459256"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Rasheed",
+        "title": "Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+        "cited_by_count": 1662,
+        "openalex_id": "https://openalex.org/W3003667836"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hamilton",
+        "title": "Immersive virtual reality as a pedagogical tool in education: a systematic liter",
+        "cited_by_count": 954,
+        "openalex_id": "https://openalex.org/W3041285464"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Mihai",
+        "title": "Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future ",
+        "cited_by_count": 891,
+        "openalex_id": "https://openalex.org/W4296913260"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Shuell",
+        "title": "Phases of Meaningful Learning",
+        "cited_by_count": 306,
+        "openalex_id": "https://openalex.org/W2146213491"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Unknown",
+        "title": "Data Processing and Reconciliation for Chemical Process Operations",
+        "cited_by_count": 235,
+        "openalex_id": "https://openalex.org/W570619209"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Wood",
+        "title": "Problem based learning",
+        "cited_by_count": 2137,
+        "openalex_id": "https://openalex.org/W2160485643"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Felder",
+        "title": "ACTIVE LEARNING: AN INTRODUCTION *",
+        "cited_by_count": 475,
+        "openalex_id": "https://openalex.org/W151188873"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Clark",
+        "title": "Designing for Knowledge Integration: The Impact of Instructional Time",
+        "cited_by_count": 156,
+        "openalex_id": "https://openalex.org/W2005243874"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Frey",
+        "title": "The future of employment: How susceptible are jobs to computerisation?",
+        "cited_by_count": 8152,
+        "openalex_id": "https://openalex.org/W2526781987"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Ford",
+        "title": "Additive manufacturing and sustainability: an exploratory study of the advantage",
+        "cited_by_count": 1801,
+        "openalex_id": "https://openalex.org/W2388726286"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Qi",
+        "title": "Enabling technologies and tools for digital twin",
+        "cited_by_count": 1455,
+        "openalex_id": "https://openalex.org/W2982689699"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Jones",
+        "title": "Characterising the Digital Twin: A systematic literature review",
+        "cited_by_count": 2107,
+        "openalex_id": "https://openalex.org/W3012041784"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Boje",
+        "title": "Towards a semantic Construction Digital Twin: Directions for future research",
+        "cited_by_count": 1118,
+        "openalex_id": "https://openalex.org/W3013120860"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Botín-Sanabria",
+        "title": "Digital Twin Technology Challenges and Applications: A Comprehensive Review",
+        "cited_by_count": 789,
+        "openalex_id": "https://openalex.org/W4220831070"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Burdea",
+        "title": "Virtual Reality Technology",
+        "cited_by_count": 2292,
+        "openalex_id": "https://openalex.org/W1988455886"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Dede",
+        "title": "Immersive Interfaces for Engagement and Learning",
+        "cited_by_count": 1600,
+        "openalex_id": "https://openalex.org/W1970332800"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Hill",
+        "title": "Toward the holodeck",
+        "cited_by_count": 212,
+        "openalex_id": "https://openalex.org/W2165753447"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gubbi",
+        "title": "Internet of Things (IoT): A vision, architectural elements, and future direction",
+        "cited_by_count": 11898,
+        "openalex_id": "https://openalex.org/W2111619626"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Radianti",
+        "title": "A systematic review of immersive virtual reality applications for higher educati",
+        "cited_by_count": 2977,
+        "openalex_id": "https://openalex.org/W2995065029"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Jensen",
+        "title": "A review of the use of virtual reality head-mounted displays in education and tr",
+        "cited_by_count": 1426,
+        "openalex_id": "https://openalex.org/W2770934685"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hamilton",
+        "title": "Immersive virtual reality as a pedagogical tool in education: a systematic liter",
+        "cited_by_count": 954,
+        "openalex_id": "https://openalex.org/W3041285464"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Al‐Ansi",
+        "title": "Analyzing augmented reality (AR) and virtual reality (VR) recent development in ",
+        "cited_by_count": 597,
+        "openalex_id": "https://openalex.org/W4382300999"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Malbrán",
+        "title": "The Cambridge Handbook of Multimedia Learning",
+        "cited_by_count": 407,
+        "openalex_id": "https://openalex.org/W4206516126"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Grieves",
+        "title": "Product lifecycle management: the new paradigm for enterprises",
+        "cited_by_count": 688,
+        "openalex_id": "https://openalex.org/W2047355416"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Gomes",
+        "title": "Current Trends in Remote Laboratories",
+        "cited_by_count": 508,
+        "openalex_id": "https://openalex.org/W2111494487"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Zoitl",
+        "title": "Different perspectives [Face to face; \"IEC 61499 architecture for distributed au",
+        "cited_by_count": 75,
+        "openalex_id": "https://openalex.org/W2013206563"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tao",
+        "title": "Digital Twin in Industry: State-of-the-Art",
+        "cited_by_count": 3707,
+        "openalex_id": "https://openalex.org/W2910597635"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Tao",
+        "title": "Digital twin-driven product design, manufacturing and service with big data",
+        "cited_by_count": 2727,
+        "openalex_id": "https://openalex.org/W2597150627"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Boje",
+        "title": "Towards a semantic Construction Digital Twin: Directions for future research",
+        "cited_by_count": 1118,
+        "openalex_id": "https://openalex.org/W3013120860"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Semeraro",
+        "title": "Digital twin paradigm: A systematic literature review",
+        "cited_by_count": 860,
+        "openalex_id": "https://openalex.org/W3160372581"
+      },
+      {
+        "concept": "Systems engineering",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Botín-Sanabria",
+        "title": "Digital Twin Technology Challenges and Applications: A Comprehensive Review",
+        "cited_by_count": 789,
+        "openalex_id": "https://openalex.org/W4220831070"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ausubel",
+        "title": "A Subsumption Theory of Meaningful Verbal Learning and Retention",
+        "cited_by_count": 307,
+        "openalex_id": "https://openalex.org/W2003586317"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Gardner",
+        "title": "Multiple Intelligences Go to School: Educational Implications of the Theory of M",
+        "cited_by_count": 639,
+        "openalex_id": "https://openalex.org/W2051793418"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Goodhue",
+        "title": "Task-Technology Fit and Individual Performance",
+        "cited_by_count": 5672,
+        "openalex_id": "https://openalex.org/W1587451402"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Clark",
+        "title": "Dual coding theory and education",
+        "cited_by_count": 2034,
+        "openalex_id": "https://openalex.org/W1963996086"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Wood",
+        "title": "Neuroscience: Exploring the brain",
+        "cited_by_count": 1529,
+        "openalex_id": "https://openalex.org/W274985342"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 179319,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Self-determination theory and the facilitation of intrinsic motivation, social d",
+        "cited_by_count": 33972,
+        "openalex_id": "https://openalex.org/W4242883546"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Fredricks",
+        "title": "School Engagement: Potential of the Concept, State of the Evidence",
+        "cited_by_count": 11592,
+        "openalex_id": "https://openalex.org/W2169570446"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Freeman",
+        "title": "Active learning increases student performance in science, engineering, and mathe",
+        "cited_by_count": 9121,
+        "openalex_id": "https://openalex.org/W2010593734"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Sweller",
+        "title": "Element Interactivity and Intrinsic, Extraneous, and Germane Cognitive Load",
+        "cited_by_count": 1856,
+        "openalex_id": "https://openalex.org/W2040127838"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Sweller",
+        "title": "Cognitive Architecture and Instructional Design: 20 Years Later",
+        "cited_by_count": 1842,
+        "openalex_id": "https://openalex.org/W2913144876"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Guo",
+        "title": "A review of project-based learning in higher education: Student outcomes and mea",
+        "cited_by_count": 1168,
+        "openalex_id": "https://openalex.org/W3026509280"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Zhang",
+        "title": "Suspending Classes Without Stopping Learning: China’s Education Emergency Manage",
+        "cited_by_count": 1060,
+        "openalex_id": "https://openalex.org/W3010682937"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Carrillo",
+        "title": "COVID-19 and teacher education: a literature review of online teaching and learn",
+        "cited_by_count": 1005,
+        "openalex_id": "https://openalex.org/W3085093239"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Gardner",
+        "title": "Multiple Intelligences Go to School: Educational Implications of the Theory of M",
+        "cited_by_count": 639,
+        "openalex_id": "https://openalex.org/W2051793418"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Ormrod",
+        "title": "Educational Psychology: Developing Learners",
+        "cited_by_count": 921,
+        "openalex_id": "https://openalex.org/W1532417392"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Krathwohl",
+        "title": "A Revision of Bloom's Taxonomy: An Overview",
+        "cited_by_count": 7464,
+        "openalex_id": "https://openalex.org/W2162821268"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Boulton‐Lewis",
+        "title": "Teaching for quality learning at university",
+        "cited_by_count": 4950,
+        "openalex_id": "https://openalex.org/W186840447"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Freeman",
+        "title": "Active learning increases student performance in science, engineering, and mathe",
+        "cited_by_count": 9121,
+        "openalex_id": "https://openalex.org/W2010593734"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Ibáñez",
+        "title": "Augmented reality for STEM learning: A systematic review",
+        "cited_by_count": 958,
+        "openalex_id": "https://openalex.org/W2800786311"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Sun",
+        "title": "Situational interest, computer self‐efficacy and self‐regulation: Their impact o",
+        "cited_by_count": 745,
+        "openalex_id": "https://openalex.org/W2143126460"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Guo",
+        "title": "A review of project-based learning in higher education: Student outcomes and mea",
+        "cited_by_count": 1168,
+        "openalex_id": "https://openalex.org/W3026509280"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Zhang",
+        "title": "Suspending Classes Without Stopping Learning: China’s Education Emergency Manage",
+        "cited_by_count": 1060,
+        "openalex_id": "https://openalex.org/W3010682937"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Carrillo",
+        "title": "COVID-19 and teacher education: a literature review of online teaching and learn",
+        "cited_by_count": 1005,
+        "openalex_id": "https://openalex.org/W3085093239"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Goodhue",
+        "title": "Task-Technology Fit and Individual Performance",
+        "cited_by_count": 5672,
+        "openalex_id": "https://openalex.org/W1587451402"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2839,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Wood",
+        "title": "Problem based learning",
+        "cited_by_count": 2137,
+        "openalex_id": "https://openalex.org/W2160485643"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Hermann",
+        "title": "Design Principles for Industrie 4.0 Scenarios",
+        "cited_by_count": 2920,
+        "openalex_id": "https://openalex.org/W2295939521"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Lu",
+        "title": "Industry 4.0: A survey on technologies, applications and open research issues",
+        "cited_by_count": 2911,
+        "openalex_id": "https://openalex.org/W2606213502"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "Service Innovation and Smart Analytics for Industry 4.0 and Big Data Environment",
+        "cited_by_count": 1837,
+        "openalex_id": "https://openalex.org/W2044049559"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3546,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Broo",
+        "title": "Rethinking engineering education at the age of industry 5.0",
+        "cited_by_count": 380,
+        "openalex_id": "https://openalex.org/W3212891812"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Lombardi",
+        "title": "The Curious Construct of Active Learning",
+        "cited_by_count": 353,
+        "openalex_id": "https://openalex.org/W3154222857"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Unknown",
+        "title": "Equipment manufacturing technology",
+        "cited_by_count": 122,
+        "openalex_id": "https://openalex.org/W2519559569"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "ElMaraghy",
+        "title": "Flexible and reconfigurable manufacturing systems paradigms",
+        "cited_by_count": 907,
+        "openalex_id": "https://openalex.org/W2072044896"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Grieves",
+        "title": "Product lifecycle management: the new paradigm for enterprises",
+        "cited_by_count": 688,
+        "openalex_id": "https://openalex.org/W2047355416"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Zoitl",
+        "title": "Different perspectives [Face to face; \"IEC 61499 architecture for distributed au",
+        "cited_by_count": 75,
+        "openalex_id": "https://openalex.org/W2013206563"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tao",
+        "title": "Digital Twin in Industry: State-of-the-Art",
+        "cited_by_count": 3707,
+        "openalex_id": "https://openalex.org/W2910597635"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Zhong",
+        "title": "Intelligent Manufacturing in the Context of Industry 4.0: A Review",
+        "cited_by_count": 2763,
+        "openalex_id": "https://openalex.org/W2767346351"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Maddikunta",
+        "title": "Industry 5.0: A survey on enabling technologies and potential applications",
+        "cited_by_count": 1728,
+        "openalex_id": "https://openalex.org/W3194459689"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Leng",
+        "title": "Digital twins-based smart manufacturing system design in Industry 4.0: A review",
+        "cited_by_count": 702,
+        "openalex_id": "https://openalex.org/W3164356889"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "He",
+        "title": "Digital twin-based sustainable intelligent manufacturing: a review",
+        "cited_by_count": 595,
+        "openalex_id": "https://openalex.org/W3022972893"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Burdea",
+        "title": "Virtual Reality Technology",
+        "cited_by_count": 2292,
+        "openalex_id": "https://openalex.org/W1988455886"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Hill",
+        "title": "Toward the holodeck",
+        "cited_by_count": 212,
+        "openalex_id": "https://openalex.org/W2165753447"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Chen",
+        "title": "A Desktop Virtual Reality Earth Motion System in Astronomy Education.",
+        "cited_by_count": 110,
+        "openalex_id": "https://openalex.org/W2153090965"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Radianti",
+        "title": "A systematic review of immersive virtual reality applications for higher educati",
+        "cited_by_count": 2977,
+        "openalex_id": "https://openalex.org/W2995065029"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Jensen",
+        "title": "A review of the use of virtual reality head-mounted displays in education and tr",
+        "cited_by_count": 1426,
+        "openalex_id": "https://openalex.org/W2770934685"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Makransky",
+        "title": "Adding immersive virtual reality to a science lab simulation causes more presenc",
+        "cited_by_count": 1348,
+        "openalex_id": "https://openalex.org/W2777517149"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hamilton",
+        "title": "Immersive virtual reality as a pedagogical tool in education: a systematic liter",
+        "cited_by_count": 954,
+        "openalex_id": "https://openalex.org/W3041285464"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Al‐Ansi",
+        "title": "Analyzing augmented reality (AR) and virtual reality (VR) recent development in ",
+        "cited_by_count": 597,
+        "openalex_id": "https://openalex.org/W4382300999"
+      },
+      {
+        "concept": "Virtual reality",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Alizadehsalehi",
+        "title": "From BIM to extended reality in AEC industry",
+        "cited_by_count": 450,
+        "openalex_id": "https://openalex.org/W3025563460"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Ma",
+        "title": "Hands-on, simulated, and remote laboratories",
+        "cited_by_count": 953,
+        "openalex_id": "https://openalex.org/W2025691702"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Fisher",
+        "title": "Unlocking the clubhouse",
+        "cited_by_count": 36,
+        "openalex_id": "https://openalex.org/W4247199980"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Al‐Fuqaha",
+        "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applicatio",
+        "cited_by_count": 8240,
+        "openalex_id": "https://openalex.org/W2134295053"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Hermann",
+        "title": "Design Principles for Industrie 4.0 Scenarios",
+        "cited_by_count": 2920,
+        "openalex_id": "https://openalex.org/W2295939521"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Frank",
+        "title": "Industry 4.0 technologies: Implementation patterns in manufacturing companies",
+        "cited_by_count": 2708,
+        "openalex_id": "https://openalex.org/W2908815325"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Li",
+        "title": "A Survey of Convolutional Neural Networks: Analysis, Applications, and Prospects",
+        "cited_by_count": 4720,
+        "openalex_id": "https://openalex.org/W3168997536"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Jones",
+        "title": "Characterising the Digital Twin: A systematic literature review",
+        "cited_by_count": 2107,
+        "openalex_id": "https://openalex.org/W3012041784"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Rasheed",
+        "title": "Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+        "cited_by_count": 1662,
+        "openalex_id": "https://openalex.org/W3003667836"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Sweller",
+        "title": "Cognitive Load During Problem Solving: Effects on Learning",
+        "cited_by_count": 8109,
+        "openalex_id": "https://openalex.org/W2130736456"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Shoemake",
+        "title": "Animating rotation with quaternion curves",
+        "cited_by_count": 1722,
+        "openalex_id": "https://openalex.org/W2147774191"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Prince",
+        "title": "Inductive Teaching and Learning Methods: Definitions, Comparisons, and Research ",
+        "cited_by_count": 2333,
+        "openalex_id": "https://openalex.org/W2115669451"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Siciliano",
+        "title": "Robotics",
+        "cited_by_count": 1169,
+        "openalex_id": "https://openalex.org/W4240172577"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Remondino",
+        "title": "Digital camera calibration methods: Considerations and comparisons",
+        "cited_by_count": 516,
+        "openalex_id": "https://openalex.org/W3029595082"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "He",
+        "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Cla",
+        "cited_by_count": 18681,
+        "openalex_id": "https://openalex.org/W1677182931"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Rengier",
+        "title": "3D printing based on imaging data: review of medical applications",
+        "cited_by_count": 1570,
+        "openalex_id": "https://openalex.org/W2047459256"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Benitti",
+        "title": "Exploring the educational potential of robotics in schools: A systematic review",
+        "cited_by_count": 1152,
+        "openalex_id": "https://openalex.org/W2105335341"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Li",
+        "title": "A Survey of Convolutional Neural Networks: Analysis, Applications, and Prospects",
+        "cited_by_count": 4720,
+        "openalex_id": "https://openalex.org/W3168997536"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Rathore",
+        "title": "The Role of AI, Machine Learning, and Big Data in Digital Twinning: A Systematic",
+        "cited_by_count": 552,
+        "openalex_id": "https://openalex.org/W3132985895"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Elayan",
+        "title": "Digital Twin for Intelligent Context-Aware IoT Healthcare Systems",
+        "cited_by_count": 418,
+        "openalex_id": "https://openalex.org/W3119595909"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Zoitl",
+        "title": "Different perspectives [Face to face; \"IEC 61499 architecture for distributed au",
+        "cited_by_count": 75,
+        "openalex_id": "https://openalex.org/W2013206563"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Unknown",
+        "title": "Systems Engineering with SysML/UML",
+        "cited_by_count": 70,
+        "openalex_id": "https://openalex.org/W4253777588"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Wagenhals",
+        "title": "Synthesizing executable models of object oriented architectures",
+        "cited_by_count": 59,
+        "openalex_id": "https://openalex.org/W2053097971"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Alnæs",
+        "title": "The FEniCS Project Version 1.5",
+        "cited_by_count": 1979,
+        "openalex_id": "https://openalex.org/W2212370034"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Boschert",
+        "title": "Digital Twin—The Simulation Aspect",
+        "cited_by_count": 972,
+        "openalex_id": "https://openalex.org/W2482127302"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Semeraro",
+        "title": "Digital twin paradigm: A systematic literature review",
+        "cited_by_count": 860,
+        "openalex_id": "https://openalex.org/W3160372581"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Aheleroff",
+        "title": "Digital Twin as a Service (DTaaS) in Industry 4.0: An Architecture Reference Mod",
+        "cited_by_count": 610,
+        "openalex_id": "https://openalex.org/W3112130234"
+      },
+      {
+        "concept": "Software engineering",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Alizadehsalehi",
+        "title": "From BIM to extended reality in AEC industry",
+        "cited_by_count": 450,
+        "openalex_id": "https://openalex.org/W3025563460"
+      },
+      {
+        "concept": "Business",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Unknown",
+        "title": "Equipment manufacturing technology",
+        "cited_by_count": 122,
+        "openalex_id": "https://openalex.org/W2519559569"
+      },
+      {
+        "concept": "Business",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Goodhue",
+        "title": "Task-Technology Fit and Individual Performance",
+        "cited_by_count": 5672,
+        "openalex_id": "https://openalex.org/W1587451402"
+      },
+      {
+        "concept": "Business",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Warnecke",
+        "title": "Lean production",
+        "cited_by_count": 63,
+        "openalex_id": "https://openalex.org/W4255093519"
+      },
+      {
+        "concept": "Business",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Grieves",
+        "title": "Product lifecycle management: the new paradigm for enterprises",
+        "cited_by_count": 688,
+        "openalex_id": "https://openalex.org/W2047355416"
+      },
+      {
+        "concept": "Business",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Schneckenberg",
+        "title": "Understanding the real barriers to technology-enhanced innovation in higher educ",
+        "cited_by_count": 211,
+        "openalex_id": "https://openalex.org/W2067844880"
+      },
+      {
+        "concept": "Business",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Frey",
+        "title": "The future of employment: How susceptible are jobs to computerisation?",
+        "cited_by_count": 8152,
+        "openalex_id": "https://openalex.org/W2526781987"
+      },
+      {
+        "concept": "Business",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Xu",
+        "title": "Industry 4.0: state of the art and future trends",
+        "cited_by_count": 3062,
+        "openalex_id": "https://openalex.org/W2789444712"
+      },
+      {
+        "concept": "Business",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Ellabban",
+        "title": "Renewable energy resources: Current status, future prospects and their enabling ",
+        "cited_by_count": 3004,
+        "openalex_id": "https://openalex.org/W1627978401"
+      },
+      {
+        "concept": "Business",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Xu",
+        "title": "Industry 4.0 and Industry 5.0—Inception, conception and perception",
+        "cited_by_count": 2219,
+        "openalex_id": "https://openalex.org/W3205172848"
+      },
+      {
+        "concept": "Business",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Maddikunta",
+        "title": "Industry 5.0: A survey on enabling technologies and potential applications",
+        "cited_by_count": 1728,
+        "openalex_id": "https://openalex.org/W3194459689"
+      },
+      {
+        "concept": "Business",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Gibson",
+        "title": "Additive Manufacturing Technologies",
+        "cited_by_count": 1703,
+        "openalex_id": "https://openalex.org/W4245952513"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Lee",
+        "title": "A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing syste",
+        "cited_by_count": 4750,
+        "openalex_id": "https://openalex.org/W2029608738"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tao",
+        "title": "Digital Twin in Industry: State-of-the-Art",
+        "cited_by_count": 3707,
+        "openalex_id": "https://openalex.org/W2910597635"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Xu",
+        "title": "Industry 4.0: state of the art and future trends",
+        "cited_by_count": 3062,
+        "openalex_id": "https://openalex.org/W2789444712"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Xu",
+        "title": "Industry 4.0 and Industry 5.0—Inception, conception and perception",
+        "cited_by_count": 2219,
+        "openalex_id": "https://openalex.org/W3205172848"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Maddikunta",
+        "title": "Industry 5.0: A survey on enabling technologies and potential applications",
+        "cited_by_count": 1728,
+        "openalex_id": "https://openalex.org/W3194459689"
+      },
+      {
+        "concept": "Industry 4.0",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Leng",
+        "title": "Digital twins-based smart manufacturing system design in Industry 4.0: A review",
+        "cited_by_count": 702,
+        "openalex_id": "https://openalex.org/W3164356889"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Dunleavy",
+        "title": "Affordances and Limitations of Immersive Participatory Augmented Reality Simulat",
+        "cited_by_count": 1435,
+        "openalex_id": "https://openalex.org/W2052377591"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Sigrist",
+        "title": "Augmented visual, auditory, haptic, and multimodal feedback in motor learning: A",
+        "cited_by_count": 1330,
+        "openalex_id": "https://openalex.org/W2058543238"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Lee",
+        "title": "Augmented Reality in Education and Training",
+        "cited_by_count": 1096,
+        "openalex_id": "https://openalex.org/W2148815948"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Billinghurst",
+        "title": "A Survey of Augmented Reality",
+        "cited_by_count": 1084,
+        "openalex_id": "https://openalex.org/W4206434639"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Mihai",
+        "title": "Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future ",
+        "cited_by_count": 891,
+        "openalex_id": "https://openalex.org/W4296913260"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Al‐Ansi",
+        "title": "Analyzing augmented reality (AR) and virtual reality (VR) recent development in ",
+        "cited_by_count": 597,
+        "openalex_id": "https://openalex.org/W4382300999"
+      },
+      {
+        "concept": "Augmented reality",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Zhang",
+        "title": "Artificial Intelligence‐Enabled Sensing Technologies in the 5G/Internet of Thing",
+        "cited_by_count": 431,
+        "openalex_id": "https://openalex.org/W4220847015"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Linn",
+        "title": "WISE design for knowledge integration",
+        "cited_by_count": 413,
+        "openalex_id": "https://openalex.org/W2041271369"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Temeltaş",
+        "title": "Hardware in the loop simulation of robot manipulators through Internet in mechat",
+        "cited_by_count": 32,
+        "openalex_id": "https://openalex.org/W2544555403"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Guo",
+        "title": "A chemical engineering laboratory over distributed control and measurement syste",
+        "cited_by_count": 15,
+        "openalex_id": "https://openalex.org/W2051773772"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gubbi",
+        "title": "Internet of Things (IoT): A vision, architectural elements, and future direction",
+        "cited_by_count": 11898,
+        "openalex_id": "https://openalex.org/W2111619626"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Al‐Fuqaha",
+        "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applicatio",
+        "cited_by_count": 8240,
+        "openalex_id": "https://openalex.org/W2134295053"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Hermann",
+        "title": "Design Principles for Industrie 4.0 Scenarios",
+        "cited_by_count": 2920,
+        "openalex_id": "https://openalex.org/W2295939521"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Mylonas",
+        "title": "Digital Twins From Smart Manufacturing to Smart Cities: A Survey",
+        "cited_by_count": 302,
+        "openalex_id": "https://openalex.org/W3205056669"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Lin",
+        "title": "Metaverse in Education: Vision, Opportunities, and Challenges",
+        "cited_by_count": 254,
+        "openalex_id": "https://openalex.org/W4318147807"
+      },
+      {
+        "concept": "The Internet",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Hu",
+        "title": "Digital Twin-Assisted Real-Time Traffic Data Prediction Method for 5G-Enabled In",
+        "cited_by_count": 235,
+        "openalex_id": "https://openalex.org/W3165735421"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Wood",
+        "title": "Problem based learning",
+        "cited_by_count": 2137,
+        "openalex_id": "https://openalex.org/W2160485643"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Zhong",
+        "title": "Intelligent Manufacturing in the Context of Industry 4.0: A Review",
+        "cited_by_count": 2763,
+        "openalex_id": "https://openalex.org/W2767346351"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Lu",
+        "title": "Digital Twin-driven smart manufacturing: Connotation, reference model, applicati",
+        "cited_by_count": 1439,
+        "openalex_id": "https://openalex.org/W2966906878"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Wu",
+        "title": "Continuance intention to use MOOCs: Integrating the technology acceptance model ",
+        "cited_by_count": 1091,
+        "openalex_id": "https://openalex.org/W2547364233"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Mihai",
+        "title": "Digital Twins: A Survey on Enabling Technologies, Challenges, Trends and Future ",
+        "cited_by_count": 891,
+        "openalex_id": "https://openalex.org/W4296913260"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Flores",
+        "title": "Teacher education in times of COVID-19 pandemic in Portugal: national, instituti",
+        "cited_by_count": 510,
+        "openalex_id": "https://openalex.org/W3045749111"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Elayan",
+        "title": "Digital Twin for Intelligent Context-Aware IoT Healthcare Systems",
+        "cited_by_count": 418,
+        "openalex_id": "https://openalex.org/W3119595909"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2839,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Jong",
+        "title": "Physical and Virtual Laboratories in Science and Engineering Education",
+        "cited_by_count": 924,
+        "openalex_id": "https://openalex.org/W2007295025"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Karabulut‐Ilgu",
+        "title": "A systematic review of research on the flipped learning method in engineering ed",
+        "cited_by_count": 568,
+        "openalex_id": "https://openalex.org/W2589361247"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Ford",
+        "title": "Invited review article: Where and how 3D printing is used in teaching and educat",
+        "cited_by_count": 401,
+        "openalex_id": "https://openalex.org/W2898205838"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3546,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Haleem",
+        "title": "Understanding the role of digital technologies in education: A review",
+        "cited_by_count": 2379,
+        "openalex_id": "https://openalex.org/W4281398834"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Braun",
+        "title": "Is thematic analysis used well in health psychology? A critical review of publis",
+        "cited_by_count": 516,
+        "openalex_id": "https://openalex.org/W4317478735"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Feisel",
+        "title": "The Role of the Laboratory in Undergraduate Engineering Education",
+        "cited_by_count": 1617,
+        "openalex_id": "https://openalex.org/W2025918266"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Gomes",
+        "title": "Current Trends in Remote Laboratories",
+        "cited_by_count": 508,
+        "openalex_id": "https://openalex.org/W2111494487"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Karabulut‐Ilgu",
+        "title": "A systematic review of research on the flipped learning method in engineering ed",
+        "cited_by_count": 568,
+        "openalex_id": "https://openalex.org/W2589361247"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Hernández-de-Menéndez",
+        "title": "Active learning in engineering education. A review of fundamentals, best practic",
+        "cited_by_count": 277,
+        "openalex_id": "https://openalex.org/W2913620112"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Motyl",
+        "title": "How will Change the Future Engineers’ Skills in the Industry 4.0 Framework? A Qu",
+        "cited_by_count": 276,
+        "openalex_id": "https://openalex.org/W2754688462"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Beemt",
+        "title": "Interdisciplinary engineering education: A review of vision, teaching, and suppo",
+        "cited_by_count": 354,
+        "openalex_id": "https://openalex.org/W3021051128"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Chen",
+        "title": "Forms of implementation and challenges of PBL in engineering education: a review",
+        "cited_by_count": 351,
+        "openalex_id": "https://openalex.org/W3006408013"
+      },
+      {
+        "concept": "Engineering education",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Soliman",
+        "title": "The Application of Virtual Reality in Engineering Education",
+        "cited_by_count": 267,
+        "openalex_id": "https://openalex.org/W3136429035"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Ma",
+        "title": "Hands-on, simulated, and remote laboratories",
+        "cited_by_count": 953,
+        "openalex_id": "https://openalex.org/W2025691702"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Cubero",
+        "title": "Industrial Robotics: Theory, Modelling and Control",
+        "cited_by_count": 86,
+        "openalex_id": "https://openalex.org/W125092486"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Zoitl",
+        "title": "Different perspectives [Face to face; \"IEC 61499 architecture for distributed au",
+        "cited_by_count": 75,
+        "openalex_id": "https://openalex.org/W2013206563"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Boyes",
+        "title": "The industrial internet of things (IIoT): An analysis framework",
+        "cited_by_count": 1404,
+        "openalex_id": "https://openalex.org/W2805611890"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Vaidya",
+        "title": "Industry 4.0 – A Glimpse",
+        "cited_by_count": 1305,
+        "openalex_id": "https://openalex.org/W2791987562"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Altıntaş",
+        "title": "Manufacturing Automation",
+        "cited_by_count": 1121,
+        "openalex_id": "https://openalex.org/W2538346096"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Javaid",
+        "title": "Critical Components of Industry 5.0 Towards a Successful Adoption in the Field o",
+        "cited_by_count": 282,
+        "openalex_id": "https://openalex.org/W3041439006"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Pérez",
+        "title": "Digital Twin and Virtual Reality Based Methodology for Multi-Robot Manufacturing",
+        "cited_by_count": 181,
+        "openalex_id": "https://openalex.org/W3031534555"
+      },
+      {
+        "concept": "Automation",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Matulis",
+        "title": "A robot arm digital twin utilising reinforcement learning",
+        "cited_by_count": 173,
+        "openalex_id": "https://openalex.org/W3127332340"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Coffield",
+        "title": "Learning styles and pedagogy in post-16 learning: a systematic and critical revi",
+        "cited_by_count": 1823,
+        "openalex_id": "https://openalex.org/W1729856091"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Cassidy",
+        "title": "Learning Styles: An overview of theories, models, and measures",
+        "cited_by_count": 996,
+        "openalex_id": "https://openalex.org/W2006001320"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Rasila",
+        "title": "Automatic assessment of mathematics exercises: Experiences and future prospects",
+        "cited_by_count": 24,
+        "openalex_id": "https://openalex.org/W2727592352"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Al‐Fuqaha",
+        "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applicatio",
+        "cited_by_count": 8240,
+        "openalex_id": "https://openalex.org/W2134295053"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Negri",
+        "title": "A Review of the Roles of Digital Twin in CPS-based Production Systems",
+        "cited_by_count": 1526,
+        "openalex_id": "https://openalex.org/W2755214325"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Barricelli",
+        "title": "A Survey on Digital Twin: Definitions, Characteristics, Applications, and Design",
+        "cited_by_count": 1329,
+        "openalex_id": "https://openalex.org/W2988359971"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Leng",
+        "title": "Digital twins-based smart manufacturing system design in Industry 4.0: A review",
+        "cited_by_count": 702,
+        "openalex_id": "https://openalex.org/W3164356889"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Aheleroff",
+        "title": "Digital Twin as a Service (DTaaS) in Industry 4.0: An Architecture Reference Mod",
+        "cited_by_count": 610,
+        "openalex_id": "https://openalex.org/W3112130234"
+      },
+      {
+        "concept": "Field (mathematics)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Sharma",
+        "title": "Digital Twins: State of the art theory and practice, challenges, and open resear",
+        "cited_by_count": 498,
+        "openalex_id": "https://openalex.org/W3097471692"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Scheyvens",
+        "title": "Experimenting with Active Learning in Geography: Dispelling the Myths that Perpe",
+        "cited_by_count": 125,
+        "openalex_id": "https://openalex.org/W2135188855"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Patrick",
+        "title": "The WIL (Work Integrated Learning) report : a national scoping study [Final Repo",
+        "cited_by_count": 92,
+        "openalex_id": "https://openalex.org/W55232736"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Loizides",
+        "title": "Positioning and Power in Academic Publishing: Players, Agents and Agendas",
+        "cited_by_count": 998,
+        "openalex_id": "https://openalex.org/W2736977076"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Fantini",
+        "title": "Placing the operator at the centre of Industry 4.0 design: Modelling and assessi",
+        "cited_by_count": 283,
+        "openalex_id": "https://openalex.org/W2790113577"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Hernández-de-Menéndez",
+        "title": "Active learning in engineering education. A review of fundamentals, best practic",
+        "cited_by_count": 277,
+        "openalex_id": "https://openalex.org/W2913620112"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Romero",
+        "title": "Towards The Resilient Operator 5.0: The Future of Work in Smart Resilient Manufa",
+        "cited_by_count": 293,
+        "openalex_id": "https://openalex.org/W3217773219"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Petersen",
+        "title": "Workforce Framework for Cybersecurity (NICE Framework)",
+        "cited_by_count": 150,
+        "openalex_id": "https://openalex.org/W3043379545"
+      },
+      {
+        "concept": "Work (physics)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Vasarainen",
+        "title": "A Systematic Literature Review on Extended Reality: Virtual, Augmented and Mixed",
+        "cited_by_count": 121,
+        "openalex_id": "https://openalex.org/W3209002111"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Wood",
+        "title": "Problem based learning",
+        "cited_by_count": 2137,
+        "openalex_id": "https://openalex.org/W2160485643"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Linn",
+        "title": "WISE design for knowledge integration",
+        "cited_by_count": 413,
+        "openalex_id": "https://openalex.org/W2041271369"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Santos",
+        "title": "Augmented Reality Learning Experiences: Survey of Prototype Design and Evaluatio",
+        "cited_by_count": 459,
+        "openalex_id": "https://openalex.org/W2008423668"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Abele",
+        "title": "Learning factories for future oriented research and education in manufacturing",
+        "cited_by_count": 344,
+        "openalex_id": "https://openalex.org/W2736053348"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Edström",
+        "title": "PBL and CDIO: complementary models for engineering education development",
+        "cited_by_count": 262,
+        "openalex_id": "https://openalex.org/W1988397149"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Martinez",
+        "title": "Invent To Learn: Making, Tinkering and Engineering in the Classroom",
+        "cited_by_count": 471,
+        "openalex_id": "https://openalex.org/W2598495917"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Beemt",
+        "title": "Interdisciplinary engineering education: A review of vision, teaching, and suppo",
+        "cited_by_count": 354,
+        "openalex_id": "https://openalex.org/W3021051128"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hernández-de-Menéndez",
+        "title": "Engineering education for smart 4.0 technology: a review",
+        "cited_by_count": 134,
+        "openalex_id": "https://openalex.org/W3045744139"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Skolnik",
+        "title": "The relevancy of science curriculums to professional careers in industry",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W2086107216"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Felder",
+        "title": "Learning and Teaching Styles in Engineering Education.",
+        "cited_by_count": 3489,
+        "openalex_id": "https://openalex.org/W3170775390"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Gardner",
+        "title": "Multiple Intelligences Go to School: Educational Implications of the Theory of M",
+        "cited_by_count": 639,
+        "openalex_id": "https://openalex.org/W2051793418"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Ormrod",
+        "title": "Educational Psychology: Developing Learners",
+        "cited_by_count": 921,
+        "openalex_id": "https://openalex.org/W1532417392"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6904,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2839,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Dym",
+        "title": "Engineering Design Thinking, Teaching, and Learning",
+        "cited_by_count": 2738,
+        "openalex_id": "https://openalex.org/W2013513928"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Dichev",
+        "title": "Gamifying education: what is known, what is believed and what remains uncertain:",
+        "cited_by_count": 1326,
+        "openalex_id": "https://openalex.org/W2590009086"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Bond",
+        "title": "Digital transformation in German higher education: student and teacher perceptio",
+        "cited_by_count": 638,
+        "openalex_id": "https://openalex.org/W2906023844"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Au",
+        "title": "Virtual reality in education: a tool for learning in the experience age",
+        "cited_by_count": 290,
+        "openalex_id": "https://openalex.org/W4251044642"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Carrillo",
+        "title": "COVID-19 and teacher education: a literature review of online teaching and learn",
+        "cited_by_count": 1005,
+        "openalex_id": "https://openalex.org/W3085093239"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Flores",
+        "title": "Teacher education in times of COVID-19 pandemic in Portugal: national, instituti",
+        "cited_by_count": 510,
+        "openalex_id": "https://openalex.org/W3045749111"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Lombardi",
+        "title": "The Curious Construct of Active Learning",
+        "cited_by_count": 353,
+        "openalex_id": "https://openalex.org/W3154222857"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Warnecke",
+        "title": "Lean production",
+        "cited_by_count": 63,
+        "openalex_id": "https://openalex.org/W4255093519"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Chacón",
+        "title": "An integration architecture for the automation of a continuous production comple",
+        "cited_by_count": 15,
+        "openalex_id": "https://openalex.org/W2013722669"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Öztemel",
+        "title": "Literature review of Industry 4.0 and related technologies",
+        "cited_by_count": 2079,
+        "openalex_id": "https://openalex.org/W2883908928"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Ford",
+        "title": "Additive manufacturing and sustainability: an exploratory study of the advantage",
+        "cited_by_count": 1801,
+        "openalex_id": "https://openalex.org/W2388726286"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Negri",
+        "title": "A Review of the Roles of Digital Twin in CPS-based Production Systems",
+        "cited_by_count": 1526,
+        "openalex_id": "https://openalex.org/W2755214325"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Arden",
+        "title": "Industry 4.0 for pharmaceutical manufacturing: Preparing for the smart factories",
+        "cited_by_count": 375,
+        "openalex_id": "https://openalex.org/W3145485668"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Alves",
+        "title": "Is Industry 5.0 a Human-Centred Approach? A Systematic Review",
+        "cited_by_count": 312,
+        "openalex_id": "https://openalex.org/W4313890603"
+      },
+      {
+        "concept": "Production (economics)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Guo",
+        "title": "Application of Digital Twins in multiple fields",
+        "cited_by_count": 119,
+        "openalex_id": "https://openalex.org/W4213377940"
+      },
+      {
+        "concept": "Software",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Temeltaş",
+        "title": "Hardware in the loop simulation of robot manipulators through Internet in mechat",
+        "cited_by_count": 32,
+        "openalex_id": "https://openalex.org/W2544555403"
+      },
+      {
+        "concept": "Software",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Lucena",
+        "title": "Teaching software engineering for embedded systems: an experience report from th",
+        "cited_by_count": 15,
+        "openalex_id": "https://openalex.org/W2012850287"
+      },
+      {
+        "concept": "Software",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Alnæs",
+        "title": "The FEniCS Project Version 1.5",
+        "cited_by_count": 1979,
+        "openalex_id": "https://openalex.org/W2212370034"
+      },
+      {
+        "concept": "Software",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Nee",
+        "title": "Augmented reality applications in design and manufacturing",
+        "cited_by_count": 742,
+        "openalex_id": "https://openalex.org/W2090925739"
+      },
+      {
+        "concept": "Software",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Mondada",
+        "title": "Bringing Robotics to Formal Education: The Thymio Open-Source Hardware Robot",
+        "cited_by_count": 142,
+        "openalex_id": "https://openalex.org/W2567565366"
+      },
+      {
+        "concept": "Software",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Agalianos",
+        "title": "Discrete Event Simulation and Digital Twins: Review and Challenges for Logistics",
+        "cited_by_count": 137,
+        "openalex_id": "https://openalex.org/W3098698939"
+      },
+      {
+        "concept": "Software",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Cheong",
+        "title": "Py-Feat: Python Facial Expression Analysis Toolbox",
+        "cited_by_count": 130,
+        "openalex_id": "https://openalex.org/W3142113686"
+      },
+      {
+        "concept": "Software",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Solmaz",
+        "title": "A practical development of engineering simulation-assisted educational AR enviro",
+        "cited_by_count": 64,
+        "openalex_id": "https://openalex.org/W3121396115"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gubbi",
+        "title": "Internet of Things (IoT): A vision, architectural elements, and future direction",
+        "cited_by_count": 11898,
+        "openalex_id": "https://openalex.org/W2111619626"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Al‐Fuqaha",
+        "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applicatio",
+        "cited_by_count": 8240,
+        "openalex_id": "https://openalex.org/W2134295053"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Hermann",
+        "title": "Design Principles for Industrie 4.0 Scenarios",
+        "cited_by_count": 2920,
+        "openalex_id": "https://openalex.org/W2295939521"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Zhang",
+        "title": "Artificial Intelligence‐Enabled Sensing Technologies in the 5G/Internet of Thing",
+        "cited_by_count": 431,
+        "openalex_id": "https://openalex.org/W4220847015"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Kamble",
+        "title": "Digital twin for sustainable manufacturing supply chains: Current trends, future",
+        "cited_by_count": 337,
+        "openalex_id": "https://openalex.org/W4205585136"
+      },
+      {
+        "concept": "Internet of Things",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Lo",
+        "title": "A review of digital twin in product design and development",
+        "cited_by_count": 336,
+        "openalex_id": "https://openalex.org/W3159371311"
+      }
+    ]
+  },
+  "cooccurrence": {
+    "n_refs_with_multiple_concepts": 1372,
+    "n_unique_pairs": 404,
+    "top_pairs": [
+      {
+        "concepts": [
+          "Computer science",
+          "Engineering"
+        ],
+        "count": 446
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Human–computer interaction"
+        ],
+        "count": 264
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Multimedia"
+        ],
+        "count": 247
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Process (computing)"
+        ],
+        "count": 238
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Engineering management"
+        ],
+        "count": 230
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Systems engineering"
+        ],
+        "count": 214
+      },
+      {
+        "concepts": [
+          "Engineering",
+          "Engineering management"
+        ],
+        "count": 199
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Knowledge management"
+        ],
+        "count": 171
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Manufacturing engineering"
+        ],
+        "count": 170
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Virtual reality"
+        ],
+        "count": 167
+      },
+      {
+        "concepts": [
+          "Engineering",
+          "Manufacturing engineering"
+        ],
+        "count": 163
+      },
+      {
+        "concepts": [
+          "Engineering",
+          "Systems engineering"
+        ],
+        "count": 159
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Mathematics education"
+        ],
+        "count": 158
+      },
+      {
+        "concepts": [
+          "Artificial intelligence",
+          "Computer science"
+        ],
+        "count": 150
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Data science"
+        ],
+        "count": 148
+      },
+      {
+        "concepts": [
+          "Human–computer interaction",
+          "Multimedia"
+        ],
+        "count": 133
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Psychology"
+        ],
+        "count": 120
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Software engineering"
+        ],
+        "count": 118
+      },
+      {
+        "concepts": [
+          "Human–computer interaction",
+          "Virtual reality"
+        ],
+        "count": 117
+      },
+      {
+        "concepts": [
+          "Engineering",
+          "Process (computing)"
+        ],
+        "count": 113
+      }
+    ]
+  }
+}

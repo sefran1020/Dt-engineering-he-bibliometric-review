@@ -1,0 +1,2710 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d1" for="node" attr.name="community" attr.type="long"/>
+<key id="d0" for="node" attr.name="frequency" attr.type="long"/>
+<graph edgedefault="undirected"><node id="digital transformation">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="engineering education">
+  <data key="d0">32</data>
+  <data key="d1">1</data>
+</node>
+<node id="higher education">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="digital learning">
+  <data key="d0">4</data>
+  <data key="d1">1</data>
+</node>
+<node id="active learning">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="active learning (machine learning)">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="digital technology">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="educational technology">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="industry 4.0">
+  <data key="d0">12</data>
+  <data key="d1">1</data>
+</node>
+<node id="curricula">
+  <data key="d0">10</data>
+  <data key="d1">0</data>
+</node>
+<node id="world wide web">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="digital twin">
+  <data key="d0">25</data>
+  <data key="d1">1</data>
+</node>
+<node id="students">
+  <data key="d0">12</data>
+  <data key="d1">0</data>
+</node>
+<node id="engineering">
+  <data key="d0">17</data>
+  <data key="d1">3</data>
+</node>
+<node id="computer science">
+  <data key="d0">26</data>
+  <data key="d1">2</data>
+</node>
+<node id="simulation">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="architectural engineering">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="computer systems design and related services (except video game design and development)">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="experiential learning">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="real-time control">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="context (archaeology)">
+  <data key="d0">4</data>
+  <data key="d1">1</data>
+</node>
+<node id="process (computing)">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="manufacturing engineering">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="mechanical engineering">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="mathematics education">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="psychology">
+  <data key="d0">7</data>
+  <data key="d1">3</data>
+</node>
+<node id="teaching method">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="engineering management">
+  <data key="d0">13</data>
+  <data key="d1">3</data>
+</node>
+<node id="multimedia">
+  <data key="d0">11</data>
+  <data key="d1">2</data>
+</node>
+<node id="engineering laboratories">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="virtual lab">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="testing laboratories">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="iot">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="education">
+  <data key="d0">9</data>
+  <data key="d1">2</data>
+</node>
+<node id="internet of things">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="curriculum">
+  <data key="d0">9</data>
+  <data key="d1">3</data>
+</node>
+<node id="teaching">
+  <data key="d0">12</data>
+  <data key="d1">0</data>
+</node>
+<node id="technology">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="digital twin (dt)">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="sensor">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="real - time system">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="system">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="modular design">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="engineering services">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="human">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="article">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="sustainability">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="virtual reality">
+  <data key="d0">12</data>
+  <data key="d1">2</data>
+</node>
+<node id="thermodynamics">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="laboratory class">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="education computing">
+  <data key="d0">9</data>
+  <data key="d1">0</data>
+</node>
+<node id="remote laboratory">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="pedagogy">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="e-learning">
+  <data key="d0">11</data>
+  <data key="d1">0</data>
+</node>
+<node id="the internet">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="laboratories">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="digital manufacturing">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="computer aided design">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="sustainable development">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="manufacturing concepts">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="teaching module">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="interface (matter)">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="computer aided manufacturing">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="computer aided instruction">
+  <data key="d0">5</data>
+  <data key="d1">0</data>
+</node>
+<node id="smart manufacturing">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="educational robotics">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="robot">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="digital twins">
+  <data key="d0">11</data>
+  <data key="d1">2</data>
+</node>
+<node id="key (lock)">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="technologies">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="embedded systems">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="learning systems">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="debugging">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="real- time">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="timing circuits">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="stem education">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="computer circuits">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="embedded system">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="scalability">
+  <data key="d0">5</data>
+  <data key="d1">1</data>
+</node>
+<node id="research and development in the  physical, engineering and life sciences">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="operating system">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="hands-on learning">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="computational fluid dynamics">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="chemical engineering">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="programming language">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="synchronization (alternating current)">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="teaching methods">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="workforce">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="course (navigation)">
+  <data key="d0">3</data>
+  <data key="d1">1</data>
+</node>
+<node id="virtual learning environment">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="engineering ethics">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="internet">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="human–computer interaction">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="visualization">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="artificial intelligence">
+  <data key="d0">8</data>
+  <data key="d1">2</data>
+</node>
+<node id="process control">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="real time systems">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="immersive">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="control (management)">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="remote laboratories">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="mechatronics">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="field (mathematics)">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="personnel training">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="digital technologies">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="quality (philosophy)">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="business">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="industrial engineering">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="implementation">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="automation">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="usability">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="cognitive load">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="robotics">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="remote lab">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="experimental teaching">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="augmented reality">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="virtual laboratory">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="gamification">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="collaborative learning">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="virtual laboratories">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="work (physics)">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="political science">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="sociology">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<edge source="digital transformation" target="engineering education">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital transformation" target="higher education">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital transformation" target="digital twin">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital transformation" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital transformation" target="engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital transformation" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital transformation" target="computer science">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital transformation" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital transformation" target="manufacturing engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="digital learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="active learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="active learning (machine learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="higher education">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="digital technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="educational technology">
+  <data key="d2">6</data>
+</edge>
+<edge source="engineering education" target="industry 4.0">
+  <data key="d2">11</data>
+</edge>
+<edge source="engineering education" target="digital twin">
+  <data key="d2">22</data>
+</edge>
+<edge source="engineering education" target="real-time control">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computer science">
+  <data key="d2">20</data>
+</edge>
+<edge source="engineering education" target="context (archaeology)">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="process (computing)">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering education" target="manufacturing engineering">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="engineering">
+  <data key="d2">13</data>
+</edge>
+<edge source="engineering education" target="mechanical engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="mathematics education">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="simulation">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering education" target="teaching method">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="engineering laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="engineering management">
+  <data key="d2">10</data>
+</edge>
+<edge source="engineering education" target="virtual lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="testing laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="multimedia">
+  <data key="d2">8</data>
+</edge>
+<edge source="engineering education" target="iot">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="internet of things">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering education" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="real - time system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="curricula">
+  <data key="d2">9</data>
+</edge>
+<edge source="engineering education" target="curriculum">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering education" target="system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="modular design">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="education">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering education" target="engineering services">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="teaching">
+  <data key="d2">12</data>
+</edge>
+<edge source="engineering education" target="thermodynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="world wide web">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="laboratory class">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="education computing">
+  <data key="d2">9</data>
+</edge>
+<edge source="engineering education" target="students">
+  <data key="d2">11</data>
+</edge>
+<edge source="engineering education" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="pedagogy">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="e-learning">
+  <data key="d2">11</data>
+</edge>
+<edge source="engineering education" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="laboratories">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="sustainable development">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="teaching module">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="interface (matter)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computer aided instruction">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering education" target="smart manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="robot">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="educational robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="key (lock)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="digital twins">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering education" target="technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="learning systems">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="embedded systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="debugging">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="real- time">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="timing circuits">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="stem education">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computer circuits">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="scalability">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="operating system">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="hands-on learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="computational fluid dynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="chemical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="programming language">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="workforce">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="virtual learning environment">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="engineering ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="course (navigation)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="virtual reality">
+  <data key="d2">8</data>
+</edge>
+<edge source="engineering education" target="internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="human–computer interaction">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering education" target="real time systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="control (management)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="immersive">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="artificial intelligence">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="remote laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="mechatronics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="field (mathematics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="personnel training">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="digital technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="quality (philosophy)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="automation">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="usability">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering education" target="cognitive load">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="augmented reality">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="work (physics)">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="industry 4.0">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="digital twin">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="computer science">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital learning" target="digital technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital learning" target="educational technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="active learning (machine learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="industry 4.0">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning (machine learning)" target="industry 4.0">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital technology" target="digital twin">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="industry 4.0">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="mathematics education">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="computer science">
+  <data key="d2">5</data>
+</edge>
+<edge source="educational technology" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="digital twin">
+  <data key="d2">3</data>
+</edge>
+<edge source="educational technology" target="engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="engineering management">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="virtual learning environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="educational technology" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="multimedia">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="teaching">
+  <data key="d2">4</data>
+</edge>
+<edge source="educational technology" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="mathematics education">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="simulation">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="digital twin">
+  <data key="d2">9</data>
+</edge>
+<edge source="industry 4.0" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="process (computing)">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="engineering laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="engineering">
+  <data key="d2">4</data>
+</edge>
+<edge source="industry 4.0" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="testing laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="computer science">
+  <data key="d2">7</data>
+</edge>
+<edge source="industry 4.0" target="multimedia">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="education computing">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="students">
+  <data key="d2">5</data>
+</edge>
+<edge source="industry 4.0" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="teaching module">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="e-learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="smart manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="virtual learning environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="virtual reality">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="human–computer interaction">
+  <data key="d2">3</data>
+</edge>
+<edge source="industry 4.0" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="real- time">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="operating system">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="industry 4.0" target="automation">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="world wide web">
+  <data key="d2">3</data>
+</edge>
+<edge source="curricula" target="simulation">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="digital twin">
+  <data key="d2">9</data>
+</edge>
+<edge source="curricula" target="students">
+  <data key="d2">6</data>
+</edge>
+<edge source="curricula" target="engineering">
+  <data key="d2">5</data>
+</edge>
+<edge source="curricula" target="computer science">
+  <data key="d2">6</data>
+</edge>
+<edge source="curricula" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="process (computing)">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="engineering management">
+  <data key="d2">4</data>
+</edge>
+<edge source="curricula" target="education">
+  <data key="d2">3</data>
+</edge>
+<edge source="curricula" target="engineering services">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="teaching">
+  <data key="d2">8</data>
+</edge>
+<edge source="curricula" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="education computing">
+  <data key="d2">4</data>
+</edge>
+<edge source="curricula" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="multimedia">
+  <data key="d2">4</data>
+</edge>
+<edge source="curricula" target="e-learning">
+  <data key="d2">8</data>
+</edge>
+<edge source="curricula" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="sustainable development">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="interface (matter)">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="computer aided instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="curricula" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="robot">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="virtual reality">
+  <data key="d2">3</data>
+</edge>
+<edge source="curricula" target="augmented reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="work (physics)">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="digital twin">
+  <data key="d2">4</data>
+</edge>
+<edge source="world wide web" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="computer science">
+  <data key="d2">4</data>
+</edge>
+<edge source="world wide web" target="remote laboratory">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="engineering management">
+  <data key="d2">2</data>
+</edge>
+<edge source="world wide web" target="multimedia">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="world wide web" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="world wide web" target="the internet">
+  <data key="d2">3</data>
+</edge>
+<edge source="world wide web" target="laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="world wide web" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="world wide web" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="simulation">
+  <data key="d2">5</data>
+</edge>
+<edge source="digital twin" target="students">
+  <data key="d2">10</data>
+</edge>
+<edge source="digital twin" target="computer systems design and related services (except video game design and development)">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="engineering">
+  <data key="d2">11</data>
+</edge>
+<edge source="digital twin" target="computer science">
+  <data key="d2">17</data>
+</edge>
+<edge source="digital twin" target="real-time control">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="context (archaeology)">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="process (computing)">
+  <data key="d2">6</data>
+</edge>
+<edge source="digital twin" target="manufacturing engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="mechanical engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="mathematics education">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="psychology">
+  <data key="d2">5</data>
+</edge>
+<edge source="digital twin" target="engineering laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="engineering management">
+  <data key="d2">8</data>
+</edge>
+<edge source="digital twin" target="virtual lab">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="testing laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="multimedia">
+  <data key="d2">8</data>
+</edge>
+<edge source="digital twin" target="iot">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="internet of things">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twin" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="real - time system">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twin" target="modular design">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="education">
+  <data key="d2">6</data>
+</edge>
+<edge source="digital twin" target="engineering services">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="teaching">
+  <data key="d2">9</data>
+</edge>
+<edge source="digital twin" target="sustainability">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="virtual reality">
+  <data key="d2">8</data>
+</edge>
+<edge source="digital twin" target="education computing">
+  <data key="d2">7</data>
+</edge>
+<edge source="digital twin" target="remote laboratory">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="pedagogy">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="e-learning">
+  <data key="d2">10</data>
+</edge>
+<edge source="digital twin" target="the internet">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="laboratories">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twin" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="teaching module">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="interface (matter)">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="computer aided instruction">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twin" target="technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="embedded systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="debugging">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="real- time">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="timing circuits">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="computer circuits">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="scalability">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="operating system">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="virtual learning environment">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="engineering ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="course (navigation)">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="human–computer interaction">
+  <data key="d2">5</data>
+</edge>
+<edge source="digital twin" target="real time systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="control (management)">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twin" target="immersive">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="artificial intelligence">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twin" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="robot">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twin" target="work (physics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="simulation">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="engineering">
+  <data key="d2">5</data>
+</edge>
+<edge source="students" target="computer science">
+  <data key="d2">10</data>
+</edge>
+<edge source="students" target="thermodynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="laboratory class">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="education computing">
+  <data key="d2">7</data>
+</edge>
+<edge source="students" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="multimedia">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="e-learning">
+  <data key="d2">7</data>
+</edge>
+<edge source="students" target="teaching">
+  <data key="d2">8</data>
+</edge>
+<edge source="students" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="teaching module">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="computer aided instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="hands-on learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="process (computing)">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="programming language">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="control (management)">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="artificial intelligence">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="remote laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="digital twins">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="operating system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="simulation">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering" target="architectural engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="computer science">
+  <data key="d2">15</data>
+</edge>
+<edge source="engineering" target="context (archaeology)">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="process (computing)">
+  <data key="d2">6</data>
+</edge>
+<edge source="engineering" target="manufacturing engineering">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="mechanical engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="mathematics education">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="psychology">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering" target="teaching method">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="engineering management">
+  <data key="d2">13</data>
+</edge>
+<edge source="engineering" target="virtual lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="multimedia">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering" target="internet of things">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="curriculum">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering" target="technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="education">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="teaching">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering" target="thermodynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="laboratory class">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="education computing">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="pedagogy">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering" target="e-learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="computational fluid dynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="chemical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="virtual learning environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="engineering ethics">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering" target="virtual reality">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="human–computer interaction">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="quality (philosophy)">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="business">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="operating system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering" target="sociology">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering" target="political science">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="simulation">
+  <data key="d2">6</data>
+</edge>
+<edge source="computer science" target="architectural engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="context (archaeology)">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="process (computing)">
+  <data key="d2">7</data>
+</edge>
+<edge source="computer science" target="manufacturing engineering">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="mechanical engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="mathematics education">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="computer science" target="teaching method">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="engineering laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="engineering management">
+  <data key="d2">11</data>
+</edge>
+<edge source="computer science" target="virtual lab">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="testing laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="multimedia">
+  <data key="d2">11</data>
+</edge>
+<edge source="computer science" target="iot">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="internet of things">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="digital twin (dt)">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="curriculum">
+  <data key="d2">5</data>
+</edge>
+<edge source="computer science" target="system">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="education">
+  <data key="d2">6</data>
+</edge>
+<edge source="computer science" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="teaching">
+  <data key="d2">9</data>
+</edge>
+<edge source="computer science" target="thermodynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="laboratory class">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="education computing">
+  <data key="d2">7</data>
+</edge>
+<edge source="computer science" target="remote laboratory">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="pedagogy">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="e-learning">
+  <data key="d2">7</data>
+</edge>
+<edge source="computer science" target="the internet">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="laboratories">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="embedded systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="operating system">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer science" target="hands-on learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="computational fluid dynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="chemical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="programming language">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="virtual learning environment">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="engineering ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="virtual reality">
+  <data key="d2">8</data>
+</edge>
+<edge source="computer science" target="human–computer interaction">
+  <data key="d2">10</data>
+</edge>
+<edge source="computer science" target="visualization">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="artificial intelligence">
+  <data key="d2">7</data>
+</edge>
+<edge source="computer science" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="control (management)">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="computer aided instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer science" target="remote laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="digital twins">
+  <data key="d2">5</data>
+</edge>
+<edge source="computer science" target="field (mathematics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="quality (philosophy)">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="robot">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="educational robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="process (computing)">
+  <data key="d2">3</data>
+</edge>
+<edge source="simulation" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="simulation" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="architectural engineering" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="architectural engineering" target="internet of things">
+  <data key="d2">2</data>
+</edge>
+<edge source="architectural engineering" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="architectural engineering" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="architectural engineering" target="engineering management">
+  <data key="d2">2</data>
+</edge>
+<edge source="experiential learning" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="manufacturing engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="mechanical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="engineering management">
+  <data key="d2">4</data>
+</edge>
+<edge source="process (computing)" target="virtual lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="multimedia">
+  <data key="d2">3</data>
+</edge>
+<edge source="process (computing)" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="modular design">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="education">
+  <data key="d2">4</data>
+</edge>
+<edge source="process (computing)" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="key (lock)">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="computational fluid dynamics">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="chemical engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="process (computing)" target="process control">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="implementation">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="control (management)">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="visualization">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="virtual laboratory">
+  <data key="d2">3</data>
+</edge>
+<edge source="process (computing)" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="process (computing)" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="manufacturing engineering" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="manufacturing engineering" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="manufacturing engineering" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="mechanical engineering" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="mechanical engineering" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="mathematics education" target="psychology">
+  <data key="d2">4</data>
+</edge>
+<edge source="mathematics education" target="teaching method">
+  <data key="d2">2</data>
+</edge>
+<edge source="mathematics education" target="engineering management">
+  <data key="d2">3</data>
+</edge>
+<edge source="mathematics education" target="multimedia">
+  <data key="d2">2</data>
+</edge>
+<edge source="mathematics education" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="mathematics education" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="teaching method">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="engineering management">
+  <data key="d2">4</data>
+</edge>
+<edge source="psychology" target="multimedia">
+  <data key="d2">4</data>
+</edge>
+<edge source="psychology" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="education computing">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="pedagogy">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="virtual learning environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="field (mathematics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching method" target="engineering management">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="virtual lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="multimedia">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering management" target="internet of things">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="sensor">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="curriculum">
+  <data key="d2">7</data>
+</edge>
+<edge source="engineering management" target="technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="education">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering management" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="teaching">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering management" target="education computing">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="pedagogy">
+  <data key="d2">5</data>
+</edge>
+<edge source="engineering management" target="e-learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering management" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="engineering ethics">
+  <data key="d2">4</data>
+</edge>
+<edge source="engineering management" target="quality (philosophy)">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="business">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="operating system">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="industrial engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="sociology">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering management" target="political science">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering management" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="virtual lab">
+  <data key="d2">3</data>
+</edge>
+<edge source="multimedia" target="education computing">
+  <data key="d2">4</data>
+</edge>
+<edge source="multimedia" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="remote laboratory">
+  <data key="d2">3</data>
+</edge>
+<edge source="multimedia" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="e-learning">
+  <data key="d2">6</data>
+</edge>
+<edge source="multimedia" target="teaching">
+  <data key="d2">5</data>
+</edge>
+<edge source="multimedia" target="the internet">
+  <data key="d2">3</data>
+</edge>
+<edge source="multimedia" target="laboratories">
+  <data key="d2">4</data>
+</edge>
+<edge source="multimedia" target="human–computer interaction">
+  <data key="d2">6</data>
+</edge>
+<edge source="multimedia" target="visualization">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="artificial intelligence">
+  <data key="d2">4</data>
+</edge>
+<edge source="multimedia" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="control (management)">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="operating system">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="virtual reality">
+  <data key="d2">4</data>
+</edge>
+<edge source="multimedia" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="multimedia" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering laboratories" target="testing laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering laboratories" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering laboratories" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="testing laboratories" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="testing laboratories" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="iot" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="internet of things">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="modular design">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="teaching">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="real- time">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="research and development in the  physical, engineering and life sciences">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="chemical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="virtual reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="internet of things" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="internet of things" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="internet of things" target="embedded systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="internet of things" target="embedded system">
+  <data key="d2">3</data>
+</edge>
+<edge source="internet of things" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="curriculum" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="curriculum" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="curriculum" target="pedagogy">
+  <data key="d2">5</data>
+</edge>
+<edge source="curriculum" target="course (navigation)">
+  <data key="d2">2</data>
+</edge>
+<edge source="curriculum" target="engineering ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="curriculum" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="curriculum" target="embedded system">
+  <data key="d2">2</data>
+</edge>
+<edge source="curriculum" target="sociology">
+  <data key="d2">3</data>
+</edge>
+<edge source="curriculum" target="political science">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="education computing">
+  <data key="d2">6</data>
+</edge>
+<edge source="teaching" target="remote laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="e-learning">
+  <data key="d2">9</data>
+</edge>
+<edge source="teaching" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="sustainable development">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="interface (matter)">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="computer aided instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="learning systems">
+  <data key="d2">4</data>
+</edge>
+<edge source="teaching" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="remote laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="digital twins">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="virtual reality">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="augmented reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="work (physics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology" target="laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="sensor" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="real - time system" target="modular design">
+  <data key="d2">2</data>
+</edge>
+<edge source="real - time system" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="real - time system" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="modular design" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="modular design" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="virtual learning environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="human–computer interaction">
+  <data key="d2">8</data>
+</edge>
+<edge source="virtual reality" target="digital twins">
+  <data key="d2">5</data>
+</edge>
+<edge source="virtual reality" target="real- time">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="usability">
+  <data key="d2">3</data>
+</edge>
+<edge source="virtual reality" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="e-learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="virtual reality" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="augmented reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="work (physics)">
+  <data key="d2">3</data>
+</edge>
+<edge source="virtual reality" target="robot">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual reality" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="thermodynamics" target="laboratory class">
+  <data key="d2">2</data>
+</edge>
+<edge source="thermodynamics" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="laboratory class" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="e-learning">
+  <data key="d2">7</data>
+</edge>
+<edge source="education computing" target="laboratories">
+  <data key="d2">3</data>
+</edge>
+<edge source="education computing" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="computer aided instruction">
+  <data key="d2">4</data>
+</edge>
+<edge source="education computing" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="education computing" target="programming language">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="remote laboratory" target="e-learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="remote laboratory" target="the internet">
+  <data key="d2">4</data>
+</edge>
+<edge source="remote laboratory" target="laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="remote laboratory" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="remote laboratory" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="pedagogy" target="engineering ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="pedagogy" target="sociology">
+  <data key="d2">3</data>
+</edge>
+<edge source="pedagogy" target="political science">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="the internet">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="laboratories">
+  <data key="d2">4</data>
+</edge>
+<edge source="e-learning" target="digital manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="sustainable development">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="interface (matter)">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="computer aided instruction">
+  <data key="d2">4</data>
+</edge>
+<edge source="e-learning" target="learning systems">
+  <data key="d2">4</data>
+</edge>
+<edge source="e-learning" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="debugging">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="robot">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="augmented reality">
+  <data key="d2">2</data>
+</edge>
+<edge source="e-learning" target="work (physics)">
+  <data key="d2">3</data>
+</edge>
+<edge source="the internet" target="laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="the internet" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="the internet" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital manufacturing" target="computer aided design">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital manufacturing" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital manufacturing" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided design" target="manufacturing concepts">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided design" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="manufacturing concepts" target="computer aided manufacturing">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided instruction" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided instruction" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided instruction" target="digital technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer aided instruction" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational robotics" target="robot">
+  <data key="d2">3</data>
+</edge>
+<edge source="educational robotics" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational robotics" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational robotics" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="robot" target="digital twins">
+  <data key="d2">2</data>
+</edge>
+<edge source="robot" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="robot" target="robotics">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twins" target="key (lock)">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twins" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="digital twins" target="human–computer interaction">
+  <data key="d2">4</data>
+</edge>
+<edge source="digital twins" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twins" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="digital twins" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="debugging" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="timing circuits" target="computer circuits">
+  <data key="d2">2</data>
+</edge>
+<edge source="embedded system" target="business">
+  <data key="d2">2</data>
+</edge>
+<edge source="scalability" target="synchronization (alternating current)">
+  <data key="d2">2</data>
+</edge>
+<edge source="scalability" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="scalability" target="cognitive load">
+  <data key="d2">2</data>
+</edge>
+<edge source="operating system" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational fluid dynamics" target="chemical engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="virtual learning environment" target="human–computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering ethics" target="sociology">
+  <data key="d2">2</data>
+</edge>
+<edge source="human–computer interaction" target="visualization">
+  <data key="d2">2</data>
+</edge>
+<edge source="human–computer interaction" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="human–computer interaction" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="human–computer interaction" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="human–computer interaction" target="virtual laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="human–computer interaction" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="visualization" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="visualization" target="virtual laboratory">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="control (management)">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="remote laboratories">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="experimental teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="remote lab">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="robotics">
+  <data key="d2">2</data>
+</edge>
+<edge source="real time systems" target="immersive">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="usability">
+  <data key="d2">2</data>
+</edge>
+<edge source="usability" target="cognitive load">
+  <data key="d2">2</data>
+</edge>
+<edge source="usability" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="augmented reality" target="work (physics)">
+  <data key="d2">2</data>
+</edge>
+<edge source="political science" target="sociology">
+  <data key="d2">2</data>
+</edge>
+</graph></graphml>

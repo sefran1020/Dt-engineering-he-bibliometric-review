@@ -1,0 +1,6628 @@
+{
+  "quality_metrics": {
+    "modularity_q": 0.1182,
+    "mean_silhouette": 0.038,
+    "cluster_silhouettes": {
+      "1": 0.0413,
+      "0": -0.014,
+      "3": 0.0064,
+      "4": 0.1248,
+      "2": 0.7492
+    }
+  },
+  "burst_detection": {
+    "keywords": [
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 106,
+        "duration": 9,
+        "entity": "engineering education",
+        "entity_type": "keywords",
+        "total_occurrences": 106
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 77,
+        "duration": 9,
+        "entity": "computer science",
+        "entity_type": "keywords",
+        "total_occurrences": 77
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 67,
+        "duration": 9,
+        "entity": "digital twin",
+        "entity_type": "keywords",
+        "total_occurrences": 67
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 58,
+        "duration": 9,
+        "entity": "students",
+        "entity_type": "keywords",
+        "total_occurrences": 58
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 54,
+        "duration": 9,
+        "entity": "e-learning",
+        "entity_type": "keywords",
+        "total_occurrences": 54
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 52,
+        "duration": 9,
+        "entity": "engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 52
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 41,
+        "duration": 9,
+        "entity": "virtual reality",
+        "entity_type": "keywords",
+        "total_occurrences": 41
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 41,
+        "duration": 6,
+        "entity": "teaching",
+        "entity_type": "keywords",
+        "total_occurrences": 41
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 39,
+        "duration": 9,
+        "entity": "education computing",
+        "entity_type": "keywords",
+        "total_occurrences": 39
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 34,
+        "duration": 9,
+        "entity": "curricula",
+        "entity_type": "keywords",
+        "total_occurrences": 34
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 34,
+        "duration": 8,
+        "entity": "industry 4.0",
+        "entity_type": "keywords",
+        "total_occurrences": 34
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 31,
+        "duration": 8,
+        "entity": "engineering management",
+        "entity_type": "keywords",
+        "total_occurrences": 31
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 27,
+        "duration": 6,
+        "entity": "digital twins",
+        "entity_type": "keywords",
+        "total_occurrences": 27
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 27,
+        "duration": 9,
+        "entity": "human–computer interaction",
+        "entity_type": "keywords",
+        "total_occurrences": 27
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 26,
+        "duration": 8,
+        "entity": "multimedia",
+        "entity_type": "keywords",
+        "total_occurrences": 26
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 24,
+        "duration": 7,
+        "entity": "artificial intelligence",
+        "entity_type": "keywords",
+        "total_occurrences": 24
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 22,
+        "duration": 8,
+        "entity": "learning systems",
+        "entity_type": "keywords",
+        "total_occurrences": 22
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 21,
+        "duration": 9,
+        "entity": "education",
+        "entity_type": "keywords",
+        "total_occurrences": 21
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 19,
+        "duration": 7,
+        "entity": "process (computing)",
+        "entity_type": "keywords",
+        "total_occurrences": 19
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2025,
+        "strength": 15,
+        "duration": 7,
+        "entity": "manufacturing engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 15
+      },
+      {
+        "level": 3,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 15,
+        "duration": 9,
+        "entity": "personnel training",
+        "entity_type": "keywords",
+        "total_occurrences": 15
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 14,
+        "duration": 5,
+        "entity": "computer aided instruction",
+        "entity_type": "keywords",
+        "total_occurrences": 14
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 13,
+        "duration": 8,
+        "entity": "mathematics education",
+        "entity_type": "keywords",
+        "total_occurrences": 13
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 13,
+        "duration": 8,
+        "entity": "psychology",
+        "entity_type": "keywords",
+        "total_occurrences": 13
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 13,
+        "duration": 7,
+        "entity": "curriculum",
+        "entity_type": "keywords",
+        "total_occurrences": 13
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 12,
+        "duration": 8,
+        "entity": "systems engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 12
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 12,
+        "duration": 6,
+        "entity": "laboratories",
+        "entity_type": "keywords",
+        "total_occurrences": 12
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 12,
+        "duration": 9,
+        "entity": "internet of things",
+        "entity_type": "keywords",
+        "total_occurrences": 12
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 12,
+        "duration": 8,
+        "entity": "industrial research",
+        "entity_type": "keywords",
+        "total_occurrences": 12
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 11,
+        "duration": 5,
+        "entity": "mechanical engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 11
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 10,
+        "duration": 8,
+        "entity": "software engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 10
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 10,
+        "duration": 8,
+        "entity": "digital learning",
+        "entity_type": "keywords",
+        "total_occurrences": 10
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 10,
+        "duration": 8,
+        "entity": "educational technology",
+        "entity_type": "keywords",
+        "total_occurrences": 10
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 10,
+        "duration": 7,
+        "entity": "higher education",
+        "entity_type": "keywords",
+        "total_occurrences": 10
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 10,
+        "duration": 7,
+        "entity": "automation",
+        "entity_type": "keywords",
+        "total_occurrences": 10
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 9,
+        "entity": "simulation",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 5,
+        "entity": "case-studies",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 5,
+        "entity": "robot",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 6,
+        "entity": "augmented reality",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 9,
+        "duration": 8,
+        "entity": "operating system",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 8,
+        "entity": "digital manufacturing",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 6,
+        "entity": "factory (object-oriented programming)",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 6,
+        "entity": "the internet",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 9,
+        "duration": 5,
+        "entity": "embedded system",
+        "entity_type": "keywords",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 8,
+        "entity": "experiential learning",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 5,
+        "entity": "field (mathematics)",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 5,
+        "entity": "robotics",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 6,
+        "entity": "training",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 6,
+        "entity": "smart manufacturing",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 4,
+        "entity": "learning factory",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 4,
+        "entity": "visualization",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 8,
+        "duration": 5,
+        "entity": "work (physics)",
+        "entity_type": "keywords",
+        "total_occurrences": 8
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 9,
+        "entity": "context (archaeology)",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 6,
+        "entity": "mechatronics",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 5,
+        "entity": "quality (philosophy)",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 3,
+        "entity": "production (economics)",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 6,
+        "entity": "training (meteorology)",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 7,
+        "duration": 3,
+        "entity": "control (management)",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 2,
+        "entity": "scalability",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 7,
+        "entity": "engineering research",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 6,
+        "entity": "cloud computing",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 7,
+        "duration": 8,
+        "entity": "virtual learning environment",
+        "entity_type": "keywords",
+        "total_occurrences": 7
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 9,
+        "entity": "real time systems",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 5,
+        "entity": "digital transformation",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 6,
+        "entity": "world wide web",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 4,
+        "entity": "technological innovation",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 5,
+        "entity": "'current",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 6,
+        "entity": "pedagogy",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 6,
+        "entity": "remote laboratory",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 5,
+        "entity": "3d printing",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 5,
+        "entity": "high educations",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 4,
+        "entity": "sustainable development",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 5,
+        "entity": "task (project management)",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 4,
+        "entity": "real- time",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 5,
+        "entity": "remote laboratories",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 4,
+        "entity": "immersive",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 4,
+        "entity": "usability",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 4,
+        "entity": "virtual environments",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 8,
+        "entity": "engineering ethics",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 7,
+        "entity": "business",
+        "entity_type": "keywords",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 6,
+        "entity": "real-time systems",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 9,
+        "entity": "architectural engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 3,
+        "entity": "teachers'",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 4,
+        "entity": "virtual laboratory",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2024,
+        "strength": 5,
+        "duration": 3,
+        "entity": "virtual lab",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 8,
+        "entity": "iot",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 4,
+        "entity": "knowledge engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 4,
+        "entity": "manufacturing",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 4,
+        "entity": "intelligent manufacturing",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 8,
+        "entity": "life cycle",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 5,
+        "entity": "production line",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 7,
+        "entity": "educational innovation",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 6,
+        "entity": "knowledge management",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 5,
+        "entity": "3-d printing",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 5,
+        "entity": "3d-printing",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 9,
+        "entity": "computer aided design",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 2,
+        "entity": "key (lock)",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 5,
+        "entity": "embedded systems",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 3,
+        "entity": "stem education",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 8,
+        "entity": "learning environment",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 4,
+        "entity": "learning environments",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2023,
+        "strength": 5,
+        "duration": 5,
+        "entity": "product (mathematics)",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 6,
+        "entity": "digital technologies",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 5,
+        "duration": 4,
+        "entity": "virtualization",
+        "entity_type": "keywords",
+        "total_occurrences": 5
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 4,
+        "entity": "active learning",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "educational innovations",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "cyber physical system",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "network security",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "cyber security",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "engineering laboratories",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 2,
+        "entity": "modular design",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "technology",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "domain (mathematical analysis)",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 4,
+        "entity": "sustainability",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "sociology",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 5,
+        "entity": "multidisciplinary approach",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "solid modeling",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "practical teachings",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 8,
+        "entity": "political science",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "learning experiences",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2023,
+        "strength": 4,
+        "duration": 6,
+        "entity": "product design",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "innovative approaches",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 3,
+        "entity": "bridging (networking)",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 9,
+        "entity": "problem solving",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 3,
+        "entity": "three dimensional computer graphics",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 5,
+        "entity": "debugging",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2023,
+        "strength": 4,
+        "duration": 3,
+        "entity": "control engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "chemistry",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "deep learning",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 4,
+        "entity": "metaverse",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 4,
+        "entity": "industrial robots",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 2,
+        "entity": "process engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "computer graphics (images)",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 7,
+        "entity": "course (navigation)",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 4,
+        "entity": "experimental teaching",
+        "entity_type": "keywords",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 6,
+        "entity": "undergraduate students",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "industries",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "digital technology",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "active learning (machine learning)",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "mathematics",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "digital skills",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "testing laboratories",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2023,
+        "strength": 3,
+        "duration": 2,
+        "entity": "teaching method",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "article",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "engineering design",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "data visualization",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2022,
+        "strength": 3,
+        "duration": 3,
+        "entity": "virtual commissioning",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "teaching model",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "plc",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 7,
+        "entity": "industrial automation",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "architectural design",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "computer architecture",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "project based learning",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "educational experiences",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2022,
+        "strength": 3,
+        "duration": 3,
+        "entity": "manufacture",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 6,
+        "entity": "programmable logic controllers",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "learning algorithms",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "asset administration shell",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 6,
+        "entity": "manufacturing concepts",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "programming language",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "flexibility (engineering)",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 6,
+        "entity": "distance learning",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "mechanical",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "information management",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "open-source",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "educational robotics",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "big data",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 6,
+        "entity": "cyber-physical systems",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "cloud-computing",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 4,
+        "entity": "computer security",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "industrial production",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "stem (science, technology, engineering and mathematics)",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "open systems",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "open source software",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 6,
+        "entity": "arduino",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 5,
+        "entity": "software",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "controllers",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 6,
+        "entity": "cost effectiveness",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2023,
+        "strength": 3,
+        "duration": 5,
+        "entity": "new product development",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2023,
+        "strength": 3,
+        "duration": 6,
+        "entity": "product development",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 5,
+        "entity": "chemical engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 5,
+        "entity": "physics",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "implementation",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "computer-integrated manufacturing",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "teaching methods",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "computer software",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "workforce",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "program debugging",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "fifth industrial revolution",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "federated learning",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "process control",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "industrial engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2023,
+        "strength": 3,
+        "duration": 6,
+        "entity": "product life cycle management",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "safety engineering",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "intelligent robots",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 8,
+        "entity": "process management",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2023,
+        "strength": 3,
+        "duration": 2,
+        "entity": "experimental teachings",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "immersive learning",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 9,
+        "entity": "test (biology)",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "gamification",
+        "entity_type": "keywords",
+        "total_occurrences": 3
+      }
+    ],
+    "authors": [],
+    "references": [
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 9,
+        "duration": 6,
+        "entity": "Antti Liljaniemi (2020) — Using Digital Twin Technology in Engineering Education – Course Concept to Explo",
+        "entity_type": "references",
+        "total_occurrences": 9
+      },
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 8,
+        "entity": "Michael Grieves (2016) — Digital Twin: Mitigating Unpredictable, Undesirable Emergent Behavior in Complex",
+        "entity_type": "references",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2020,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 7,
+        "entity": "Werner Kritzinger (2018) — Digital Twin in manufacturing: A categorical literature review and classificatio",
+        "entity_type": "references",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 6,
+        "entity": "Fei Tao (2019) — Digital Twin in Industry: State-of-the-Art",
+        "entity_type": "references",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 5,
+        "entity": "Samad M. E. Sepasgozar (2020) — Digital Twin and Web-Based Virtual Gaming Technologies for Online Education: A C",
+        "entity_type": "references",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 6,
+        "duration": 6,
+        "entity": "Jaziar Radianti (2019) — A systematic review of immersive virtual reality applications for higher educati",
+        "entity_type": "references",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 5,
+        "entity": "omid:br/061901429754 10.1109/tii.2018.2873186 openalex:W2910597635",
+        "entity_type": "references",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 5,
+        "duration": 3,
+        "entity": "David Jones (2020) — Characterising the Digital Twin: A systematic literature review",
+        "entity_type": "references",
+        "total_occurrences": 5
+      },
+      {
+        "level": 2,
+        "begin_year": 2021,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 6,
+        "entity": "Fei Tao (2017) — Digital twin-driven product design, manufacturing and service with big data",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "M.A. Hazrat (2023) — Developing a Skilled Workforce for Future Industry Demand: The Potential of Digi",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2023,
+        "strength": 4,
+        "duration": 3,
+        "entity": "Lyle D. Feisel (2005) — The Role of the Laboratory in Undergraduate Engineering Education",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 2,
+        "entity": "Jie Zhang (2024) — The Effectiveness of a Digital Twin Learning System in Assisting Engineering Edu",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "omid:br/06402377227 10.1515/eng-2020-0040 openalex:W3028098624",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2020,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 6,
+        "entity": "omid:br/061901160969 10.1016/j.ifacol.2018.08.474 openalex:W2890904471",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 2,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 5,
+        "entity": "Qinglin Qi (2018) — Digital Twin and Big Data Towards Smart Manufacturing and Industry 4.0: 360 Degr",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 5,
+        "entity": "omid:br/06220662115 10.1016/j.compedu.2019.103778 openalex:W2995065029",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "Zelin Zhou (2024) — Applications of augmented reality (AR) in chemical engineering education: Virtua",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 2,
+        "entity": "A. R. Muzata (2024) — Immersive Learning: A Systematic Literature Review on Transforming Engineering E",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 2,
+        "entity": "Jaiden A. di Lanzo (2020) — A review of the uses of virtual reality in engineering education",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 4,
+        "duration": 3,
+        "entity": "omid:br/062202594669 10.3390/app10134678 openalex:W3041166419",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 4,
+        "duration": 2,
+        "entity": "omid:br/06301311983 10.1016/j.cirpj.2020.02.002 openalex:W3012041784",
+        "entity_type": "references",
+        "total_occurrences": 4
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "James G. Acker (2023) — Low-Cost Digital Twin Approach and Tools to Support Industry and Academia: A Cas",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "omid:br/06130805155 10.1007/s00170-017-0233-1 openalex:W2597150627",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "omid:br/061404135457 10.3390/su152316433",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 5,
+        "entity": "Claudius Terkowsky (2019) — Online engineering education for manufacturing technology: Is a remote experimen",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "Diego M. Botín-Sanabria (2022) — Digital Twin Technology Challenges and Applications: A Comprehensive Review",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "Jairo Viola (2020) — Digital Twin Enabled Smart Control Engineering as an Industrial AI: A New Framew",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Saleh Alsaleh (2022) — ReImagine Lab: Bridging the Gap Between Hands-On, Virtual and Remote Control Eng",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Maulshree Singh (2022) — Applications of Digital Twin across Industries: A Review",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Furkan Guc (2021) — Digital Twins Enabled Remote Laboratory Learning Experience for Mechatronics Edu",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "omid:br/06403876638 10.1109/access.2022.3199371 openalex:W4292261731",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "omid:br/062603424118 10.1109/iai50351.2020.9262203 openalex:W3108590301",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "omid:br/061402534121 10.1109/dtpi52967.2021.9540196 openalex:W3203568412",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "Felipe Baena (2017) — Learning Factory: The Path to Industry 4.0",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "Selim Coşkun (2019) — Adapting Engineering Education to Industry 4.0 Vision",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "Osama Halabi (2019) — Immersive virtual reality to enforce teaching in engineering education",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "Sammy Verslype (2020) — Remote laboratory setup for software verification in an embedded systems and mec",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 5,
+        "entity": "omid:br/06802021022 10.1109/et50336.2020.9238151 openalex:W3095859638",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Azad M. Madni (2020) — Exploiting Digital Twin Technology to Teach Engineering Fundamentals and Afford ",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 4,
+        "entity": "Dimitris Mourtzis (2018) — Cyber- Physical Systems and Education 4.0 –The Teaching Factory 4.0 Concept",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2021,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 4,
+        "entity": "omid:br/06601266975 10.1016/j.promfg.2018.04.005 openalex:W2801203615",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 4,
+        "entity": "Thomas H.-J. Uhlemann (2017) — The Digital Twin: Realizing the Cyber-Physical Production System for Industry 4.",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "omid:br/06103030870 10.1002/cae.22243 openalex:W3020034426",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "April Lia Hananto (2024) — Digital Twin and 3D Digital Twin: Concepts, Applications, and Challenges in Indu",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2022,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 4,
+        "entity": "Othmane Zine (2018) — SEITI RMLab: A costless and effective remote measurement laboratory in electrica",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 7,
+        "entity": "Eberhard Abele (2017) — Learning factories for future oriented research and education in manufacturing",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2018,
+        "end_year": 2024,
+        "strength": 3,
+        "duration": 7,
+        "entity": "omid:br/06601064453 10.1016/j.cirp.2017.05.005 openalex:W2736053348",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "omid:br/06310466293 10.1016/j.compchemeng.2024.108784",
+        "entity_type": "references",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Igor Verner (2022) — Augmented and Virtual Reality Experiences for Learning Robotics and Training Int",
+        "entity_type": "references",
+        "total_occurrences": 3
+      }
+    ],
+    "journals": [
+      {
+        "level": 1,
+        "begin_year": 2019,
+        "end_year": 2025,
+        "strength": 7,
+        "duration": 7,
+        "entity": "ASEE Annual Conference and Exposition, Conference Proceedings",
+        "entity_type": "journals",
+        "total_occurrences": 7
+      },
+      {
+        "level": 2,
+        "begin_year": 2019,
+        "end_year": 2026,
+        "strength": 7,
+        "duration": 8,
+        "entity": "nan",
+        "entity_type": "journals",
+        "total_occurrences": 7
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 6,
+        "duration": 3,
+        "entity": "Lecture Notes in Networks and Systems",
+        "entity_type": "journals",
+        "total_occurrences": 6
+      },
+      {
+        "level": 1,
+        "begin_year": 2023,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 3,
+        "entity": "Proceedings - Frontiers in Education Conference, FIE",
+        "entity_type": "journals",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 3,
+        "entity": "Electronics (Switzerland)",
+        "entity_type": "journals",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2024,
+        "end_year": 2025,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Experimental Technology and Management",
+        "entity_type": "journals",
+        "total_occurrences": 3
+      },
+      {
+        "level": 1,
+        "begin_year": 2025,
+        "end_year": 2026,
+        "strength": 3,
+        "duration": 2,
+        "entity": "Lecture Notes in Computer Science",
+        "entity_type": "journals",
+        "total_occurrences": 3
+      }
+    ]
+  },
+  "pivot_nodes": [
+    {
+      "node": "Furkan Guc (2021) — Digital Twins Enabled Remote Laboratory Learning Experience for Mechatronics Edu",
+      "cluster": 9,
+      "betweenness": 0.013693,
+      "n_neighbor_clusters": 2,
+      "neighbor_clusters": [
+        8,
+        11
+      ],
+      "bridge_score": 0.027386,
+      "degree": 55
+    },
+    {
+      "node": "omid:br/061402534121 10.1109/dtpi52967.2021.9540196 openalex:W3203568412",
+      "cluster": 9,
+      "betweenness": 0.013693,
+      "n_neighbor_clusters": 2,
+      "neighbor_clusters": [
+        8,
+        11
+      ],
+      "bridge_score": 0.027386,
+      "degree": 55
+    },
+    {
+      "node": "Jaiden A. di Lanzo (2020) — A review of the uses of virtual reality in engineering education",
+      "cluster": 7,
+      "betweenness": 0.013471,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        15
+      ],
+      "bridge_score": 0.013471,
+      "degree": 17
+    },
+    {
+      "node": "Jaziar Radianti (2019) — A systematic review of immersive virtual reality applications for higher educati",
+      "cluster": 15,
+      "betweenness": 0.010017,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        7
+      ],
+      "bridge_score": 0.010017,
+      "degree": 12
+    },
+    {
+      "node": "omid:br/06220662115 10.1016/j.compedu.2019.103778 openalex:W2995065029",
+      "cluster": 15,
+      "betweenness": 0.005813,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        7
+      ],
+      "bridge_score": 0.005813,
+      "degree": 9
+    },
+    {
+      "node": "Sammy Verslype (2020) — Remote laboratory setup for software verification in an embedded systems and mec",
+      "cluster": 9,
+      "betweenness": 0.000681,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        11
+      ],
+      "bridge_score": 0.000681,
+      "degree": 39
+    },
+    {
+      "node": "omid:br/06802021022 10.1109/et50336.2020.9238151 openalex:W3095859638",
+      "cluster": 9,
+      "betweenness": 0.000681,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        11
+      ],
+      "bridge_score": 0.000681,
+      "degree": 39
+    },
+    {
+      "node": "Jairo Viola (2020) — Digital Twin Enabled Smart Control Engineering as an Industrial AI: A New Framew",
+      "cluster": 11,
+      "betweenness": 0.00012,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.00012,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/062603424118 10.1109/iai50351.2020.9262203 openalex:W3108590301",
+      "cluster": 11,
+      "betweenness": 0.00012,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.00012,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/06103030870 10.1002/cae.22243 openalex:W3020034426",
+      "cluster": 15,
+      "betweenness": 1.8e-05,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        7
+      ],
+      "bridge_score": 1.8e-05,
+      "degree": 3
+    },
+    {
+      "node": "Gašper Mušič (2022) — Distance Learning of Programmable Logic Control: An Implementation Example",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "M. Elías-Espinosa (2022) — Evaluating Digital Twins as Training Centers: A Case Study",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "Laure Buysse (2021) — FPGA-based digital twins of microcontroller peripherals for verification of embe",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "Angeliki Boltsi (2024) — Digital Tools, Technologies, and Learning Methodologies for Education 4.0 Framew",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "Saleh Alsaleh (2022) — ReImagine Lab: Bridging the Gap Between Hands-On, Virtual and Remote Control Eng",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/06102922232 10.1109/et52713.2021.9579770 openalex:W3211961441",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/06403876638 10.1109/access.2022.3199371 openalex:W4292261731",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/062603026428 10.1109/iciet55102.2022.9778983 openalex:W4281551937",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/061803476071 10.1109/iwssip55020.2022.9854423 openalex:W4299699242",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/06204630358 10.1109/access.2024.3355282",
+      "cluster": 8,
+      "betweenness": 0.0,
+      "n_neighbor_clusters": 1,
+      "neighbor_clusters": [
+        9
+      ],
+      "bridge_score": 0.0,
+      "degree": 11
+    }
+  ],
+  "sigma_rankings": [
+    {
+      "node": "Jaziar Radianti (2019) — A systematic review of immersive virtual reality applications for higher educati",
+      "betweenness": 0.010017,
+      "burstness": 6,
+      "sigma": 1.061627,
+      "degree": 12
+    },
+    {
+      "node": "Jaiden A. di Lanzo (2020) — A review of the uses of virtual reality in engineering education",
+      "betweenness": 0.013471,
+      "burstness": 4,
+      "sigma": 1.054981,
+      "degree": 17
+    },
+    {
+      "node": "Antti Liljaniemi (2020) — Using Digital Twin Technology in Engineering Education – Course Concept to Explo",
+      "betweenness": 0.00558,
+      "burstness": 9,
+      "sigma": 1.05136,
+      "degree": 11
+    },
+    {
+      "node": "Furkan Guc (2021) — Digital Twins Enabled Remote Laboratory Learning Experience for Mechatronics Edu",
+      "betweenness": 0.013693,
+      "burstness": 3,
+      "sigma": 1.041645,
+      "degree": 55
+    },
+    {
+      "node": "omid:br/061402534121 10.1109/dtpi52967.2021.9540196 openalex:W3203568412",
+      "betweenness": 0.013693,
+      "burstness": 3,
+      "sigma": 1.041645,
+      "degree": 55
+    },
+    {
+      "node": "Samad M. E. Sepasgozar (2020) — Digital Twin and Web-Based Virtual Gaming Technologies for Online Education: A C",
+      "betweenness": 0.004194,
+      "burstness": 6,
+      "sigma": 1.025429,
+      "degree": 6
+    },
+    {
+      "node": "omid:br/06220662115 10.1016/j.compedu.2019.103778 openalex:W2995065029",
+      "betweenness": 0.005813,
+      "burstness": 4,
+      "sigma": 1.023455,
+      "degree": 9
+    },
+    {
+      "node": "Werner Kritzinger (2018) — Digital Twin in manufacturing: A categorical literature review and classificatio",
+      "betweenness": 0.003167,
+      "burstness": 7,
+      "sigma": 1.022379,
+      "degree": 6
+    },
+    {
+      "node": "Fei Tao (2019) — Digital Twin in Industry: State-of-the-Art",
+      "betweenness": 0.002322,
+      "burstness": 7,
+      "sigma": 1.016369,
+      "degree": 10
+    },
+    {
+      "node": "Michael Grieves (2016) — Digital Twin: Mitigating Unpredictable, Undesirable Emergent Behavior in Complex",
+      "betweenness": 0.001441,
+      "burstness": 7,
+      "sigma": 1.010133,
+      "degree": 15
+    },
+    {
+      "node": "omid:br/06402377227 10.1515/eng-2020-0040 openalex:W3028098624",
+      "betweenness": 0.0022,
+      "burstness": 4,
+      "sigma": 1.008829,
+      "degree": 8
+    },
+    {
+      "node": "Jie Zhang (2024) — The Effectiveness of a Digital Twin Learning System in Assisting Engineering Edu",
+      "betweenness": 0.001722,
+      "burstness": 4,
+      "sigma": 1.006904,
+      "degree": 41
+    },
+    {
+      "node": "A. R. Muzata (2024) — Immersive Learning: A Systematic Literature Review on Transforming Engineering E",
+      "betweenness": 0.001642,
+      "burstness": 4,
+      "sigma": 1.006582,
+      "degree": 42
+    },
+    {
+      "node": "Igor Verner (2022) — Augmented and Virtual Reality Experiences for Learning Robotics and Training Int",
+      "betweenness": 0.001722,
+      "burstness": 3,
+      "sigma": 1.005174,
+      "degree": 41
+    },
+    {
+      "node": "Maulshree Singh (2022) — Applications of Digital Twin across Industries: A Review",
+      "betweenness": 0.001441,
+      "burstness": 3,
+      "sigma": 1.00433,
+      "degree": 15
+    },
+    {
+      "node": "David Jones (2020) — Characterising the Digital Twin: A systematic literature review",
+      "betweenness": 0.00044,
+      "burstness": 5,
+      "sigma": 1.002204,
+      "degree": 3
+    },
+    {
+      "node": "Sammy Verslype (2020) — Remote laboratory setup for software verification in an embedded systems and mec",
+      "betweenness": 0.000681,
+      "burstness": 3,
+      "sigma": 1.002043,
+      "degree": 39
+    },
+    {
+      "node": "omid:br/06802021022 10.1109/et50336.2020.9238151 openalex:W3095859638",
+      "betweenness": 0.000681,
+      "burstness": 3,
+      "sigma": 1.002043,
+      "degree": 39
+    },
+    {
+      "node": "Lyle D. Feisel (2005) — The Role of the Laboratory in Undergraduate Engineering Education",
+      "betweenness": 0.00044,
+      "burstness": 4,
+      "sigma": 1.001763,
+      "degree": 2
+    },
+    {
+      "node": "Maged Soliman (2021) — The Application of Virtual Reality in Engineering Education",
+      "betweenness": 0.001642,
+      "burstness": 0,
+      "sigma": 1.001642,
+      "degree": 42
+    },
+    {
+      "node": "April Lia Hananto (2024) — Digital Twin and 3D Digital Twin: Concepts, Applications, and Challenges in Indu",
+      "betweenness": 0.00036,
+      "burstness": 3,
+      "sigma": 1.001081,
+      "degree": 6
+    },
+    {
+      "node": "M.A. Hazrat (2023) — Developing a Skilled Workforce for Future Industry Demand: The Potential of Digi",
+      "betweenness": 0.00016,
+      "burstness": 4,
+      "sigma": 1.000641,
+      "degree": 7
+    },
+    {
+      "node": "omid:br/061404135457 10.3390/su152316433",
+      "betweenness": 0.00016,
+      "burstness": 3,
+      "sigma": 1.000481,
+      "degree": 7
+    },
+    {
+      "node": "Alberto Martínez-Gutiérrez (2023) — Convergence of Virtual Reality and Digital Twin technologies to enhance digital ",
+      "betweenness": 0.000467,
+      "burstness": 0,
+      "sigma": 1.000467,
+      "degree": 3
+    },
+    {
+      "node": "omid:br/0627083705 10.1016/j.ijhcs.2023.103136 openalex:W4386056967",
+      "betweenness": 0.000467,
+      "burstness": 0,
+      "sigma": 1.000467,
+      "degree": 3
+    },
+    {
+      "node": "Jairo Viola (2020) — Digital Twin Enabled Smart Control Engineering as an Industrial AI: A New Framew",
+      "betweenness": 0.00012,
+      "burstness": 3,
+      "sigma": 1.00036,
+      "degree": 11
+    },
+    {
+      "node": "omid:br/062603424118 10.1109/iai50351.2020.9262203 openalex:W3108590301",
+      "betweenness": 0.00012,
+      "burstness": 3,
+      "sigma": 1.00036,
+      "degree": 11
+    },
+    {
+      "node": "Li Da Xu (2018) — Industry 4.0: state of the art and future trends",
+      "betweenness": 0.0002,
+      "burstness": 0,
+      "sigma": 1.0002,
+      "degree": 3
+    },
+    {
+      "node": "omid:br/0640412294 10.1080/00207543.2018.1444806 openalex:W2789444712",
+      "betweenness": 0.0002,
+      "burstness": 0,
+      "sigma": 1.0002,
+      "degree": 3
+    },
+    {
+      "node": "omid:br/061901160969 10.1016/j.ifacol.2018.08.474 openalex:W2890904471",
+      "betweenness": 1.8e-05,
+      "burstness": 4,
+      "sigma": 1.000071,
+      "degree": 3
+    },
+    {
+      "node": "Selim Coşkun (2019) — Adapting Engineering Education to Industry 4.0 Vision",
+      "betweenness": 1.8e-05,
+      "burstness": 3,
+      "sigma": 1.000053,
+      "degree": 5
+    },
+    {
+      "node": "omid:br/06103030870 10.1002/cae.22243 openalex:W3020034426",
+      "betweenness": 1.8e-05,
+      "burstness": 3,
+      "sigma": 1.000053,
+      "degree": 3
+    },
+    {
+      "node": "omid:br/06102294324 10.3390/technologies7010010 openalex:W2963021509",
+      "betweenness": 5.1e-05,
+      "burstness": 0,
+      "sigma": 1.000051,
+      "degree": 5
+    },
+    {
+      "node": "Mirjana Maksimović (2022) — The role of Digital Twin technology in transforming engineering education",
+      "betweenness": 3.3e-05,
+      "burstness": 0,
+      "sigma": 1.000033,
+      "degree": 2
+    },
+    {
+      "node": "omid:br/06260609934 10.1007/s11042-019-08214-8 openalex:W2993372843",
+      "betweenness": 3.3e-05,
+      "burstness": 0,
+      "sigma": 1.000033,
+      "degree": 3
+    },
+    {
+      "node": "Fei Tao (2017) — Digital twin-driven product design, manufacturing and service with big data",
+      "betweenness": 0.0,
+      "burstness": 4,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "omid:br/06130805155 10.1007/s00170-017-0233-1 openalex:W2597150627",
+      "betweenness": 0.0,
+      "burstness": 3,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "James G. Acker (2023) — Low-Cost Digital Twin Approach and Tools to Support Industry and Academia: A Cas",
+      "betweenness": 0.0,
+      "burstness": 3,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "Jessica S. Ortiz (2025) — Digital Twin-Based Active Learning for Industrial Process Control and Supervisio",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "Maurizio Bevilacqua (2020) — Digital Twin Reference Model Development to Prevent Operators’ Risk in Process P",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "omid:br/061401920234 10.3390/su12031088 openalex:W3004089638",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 1
+    },
+    {
+      "node": "Abid Haleem (2022) — Understanding the role of digital technologies in education: A review",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 3
+    },
+    {
+      "node": "omid:br/06220929254 10.1016/j.susoc.2022.05.004 openalex:W4281398834",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 3
+    },
+    {
+      "node": "Zelin Zhou (2024) — Applications of augmented reality (AR) in chemical engineering education: Virtua",
+      "betweenness": 0.0,
+      "burstness": 4,
+      "sigma": 1.0,
+      "degree": 5
+    },
+    {
+      "node": "Jiewu Leng (2022) — Industry 5.0: Prospect and retrospect",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 5
+    },
+    {
+      "node": "omid:br/061903520095 10.1016/j.jmsy.2022.09.017 openalex:W4300817754",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 5
+    },
+    {
+      "node": "omid:br/06310466293 10.1016/j.compchemeng.2024.108784",
+      "betweenness": 0.0,
+      "burstness": 3,
+      "sigma": 1.0,
+      "degree": 5
+    },
+    {
+      "node": "Mario Hermann (2016) — Design Principles for Industrie 4.0 Scenarios",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 2
+    },
+    {
+      "node": "Konrad Boettcher (2021) — Using Virtual Reality for Teaching the Derivation of Conservation Laws in Fluid ",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 2
+    },
+    {
+      "node": "Ines Aubel (2022) — Adaptable Digital Labs - Motivation and Vision of the CrossLab Project",
+      "betweenness": 0.0,
+      "burstness": 0,
+      "sigma": 1.0,
+      "degree": 2
+    }
+  ],
+  "research_fronts": [
+    {
+      "cluster_id": 15,
+      "intellectual_base_size": 21,
+      "research_front_size": 23,
+      "citing_articles": [
+        "Boltsi2025",
+        "Cortes2020",
+        "DeMarchi2025",
+        "Eriksson2022",
+        "Fatima2025",
+        "Fu2025",
+        "Fuertes2021",
+        "Galeazzi2024",
+        "Guimaraes2026",
+        "Kwateng2026",
+        "Liljaniemi2020",
+        "Liljaniemi2025",
+        "Ning2024",
+        "Orsolits2024",
+        "Ortiz2025",
+        "Ortiz2026",
+        "Park2026",
+        "Rigó2026",
+        "Speicher2026",
+        "Terkaj2024b"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "digital twin",
+        "computer science",
+        "industry 4.0",
+        "teaching",
+        "engineering",
+        "virtual reality",
+        "engineering management",
+        "automation",
+        "education computing"
+      ],
+      "label": "engineering education; digital twin; computer science",
+      "year_range": [
+        2020,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "intellectual_base_size": 13,
+      "research_front_size": 13,
+      "citing_articles": [
+        "Boettcher2023",
+        "Fuertes2021",
+        "Gallego2025",
+        "Guc2021",
+        "Herrmann2022",
+        "Kuleshov2024",
+        "Kwateng2026",
+        "Liljaniemi2025",
+        "Lin2025b",
+        "Sakkas2025",
+        "Tarng2024",
+        "Tjahyadi2023",
+        "Wang2025b"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "computer science",
+        "digital twin",
+        "virtual reality",
+        "students",
+        "human–computer interaction",
+        "multimedia",
+        "education computing",
+        "engineering",
+        "e-learning"
+      ],
+      "label": "engineering education; computer science; digital twin",
+      "year_range": [
+        2021,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "intellectual_base_size": 17,
+      "research_front_size": 10,
+      "citing_articles": [
+        "Boettcher2023",
+        "Boltsi2025",
+        "Liljaniemi2020",
+        "Liljaniemi2025",
+        "Madni2019",
+        "Rigó2026",
+        "Terkaj2024a",
+        "Terkaj2024b",
+        "Zhou2024",
+        "Ii2026"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "digital twin",
+        "computer science",
+        "engineering",
+        "engineering management",
+        "industry 4.0",
+        "multimedia",
+        "process (computing)",
+        "virtual lab",
+        "psychology"
+      ],
+      "label": "engineering education; digital twin; computer science",
+      "year_range": [
+        2019,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 18,
+      "intellectual_base_size": 45,
+      "research_front_size": 7,
+      "citing_articles": [
+        "Boltsi2025",
+        "Liljaniemi2025",
+        "Norambuena2025a",
+        "Norambuena2025b",
+        "Speicher2026",
+        "Tarng2024",
+        "Xu2026"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "virtual reality",
+        "digital twin",
+        "industry 4.0",
+        "computer science",
+        "digital twins",
+        "iot",
+        "education",
+        "engineering",
+        "simulation"
+      ],
+      "label": "engineering education; virtual reality; digital twin",
+      "year_range": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "intellectual_base_size": 8,
+      "research_front_size": 6,
+      "citing_articles": [
+        "Ang2026",
+        "Jiang2026",
+        "Ning2024",
+        "Ortiz2026",
+        "Risso2025",
+        "Sakkas2025"
+      ],
+      "top_keywords": [
+        "engineering",
+        "computer science",
+        "engineering education",
+        "digital twin",
+        "scalability",
+        "teaching",
+        "crowdsourcing",
+        "curricula",
+        "students",
+        "architectural engineering"
+      ],
+      "label": "engineering; computer science; engineering education",
+      "year_range": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "intellectual_base_size": 38,
+      "research_front_size": 5,
+      "citing_articles": [
+        "Boltsi2025",
+        "Guc2021",
+        "MacHado2024",
+        "Machado2025",
+        "Pang2022"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "computer science",
+        "teaching",
+        "digital twin",
+        "engineering",
+        "mechatronics",
+        "students",
+        "remote laboratories",
+        "artificial intelligence",
+        "remote laboratory"
+      ],
+      "label": "engineering education; computer science; teaching",
+      "year_range": [
+        2021,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "intellectual_base_size": 2,
+      "research_front_size": 4,
+      "citing_articles": [
+        "Ahmed2025",
+        "Fuertes2021",
+        "Lu2025",
+        "Ii2026"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "education computing",
+        "students",
+        "computer science",
+        "industry 4.0",
+        "e-learning",
+        "teaching",
+        "systems engineering",
+        "curricula"
+      ],
+      "label": "digital twin; engineering education; education computing",
+      "year_range": [
+        2021,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "intellectual_base_size": 2,
+      "research_front_size": 4,
+      "citing_articles": [
+        "Ahmed2025",
+        "Jiang2026",
+        "Ortiz2026",
+        "Rigó2026"
+      ],
+      "top_keywords": [
+        "scalability",
+        "synchronization (alternating current)",
+        "digital twin",
+        "engineering education",
+        "systems engineering",
+        "real time systems",
+        "virtual reality",
+        "real-time systems",
+        "digital twins",
+        "automation"
+      ],
+      "label": "scalability; synchronization (alternating current); digital twin",
+      "year_range": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "intellectual_base_size": 10,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Boltsi2025",
+        "Machado2025",
+        "Ning2024"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "teaching",
+        "engineering",
+        "computer science",
+        "education",
+        "engineering design process",
+        "internet of things",
+        "curriculum",
+        "engineering management",
+        "educational technology"
+      ],
+      "label": "engineering education; teaching; engineering",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "intellectual_base_size": 8,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Boltsi2025",
+        "Guc2021",
+        "MacHado2024"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "digital twin",
+        "engineering",
+        "computer science",
+        "mechatronics",
+        "education",
+        "teaching",
+        "engineering design process",
+        "systems engineering",
+        "remote laboratory"
+      ],
+      "label": "engineering education; digital twin; engineering",
+      "year_range": [
+        2021,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "intellectual_base_size": 2,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Boltsi2025",
+        "Tjahyadi2023",
+        "Xu2026"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "curricula",
+        "engineering design process",
+        "engineering",
+        "engineering services",
+        "process (computing)",
+        "computer science",
+        "virtual reality",
+        "digital twin (dt)"
+      ],
+      "label": "digital twin; engineering education; curricula",
+      "year_range": [
+        2023,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 19,
+      "intellectual_base_size": 2,
+      "research_front_size": 3,
+      "citing_articles": [
+        "DeMarchi2025",
+        "Fuertes2021",
+        "Hu2025"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "industry 4.0",
+        "cyber physical system",
+        "learning systems",
+        "learning factory",
+        "factory (object-oriented programming)",
+        "cloud computing",
+        "e-learning",
+        "bim"
+      ],
+      "label": "digital twin; engineering education; industry 4.0",
+      "year_range": [
+        2021,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 24,
+      "intellectual_base_size": 2,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Heidarinejad2023",
+        "Hussein2023",
+        "Mao2024"
+      ],
+      "top_keywords": [
+        "curricula",
+        "engineering education",
+        "virtual reality",
+        "students",
+        "computer science",
+        "e-learning",
+        "education computing",
+        "teaching",
+        "three dimensional computer graphics",
+        "visualization"
+      ],
+      "label": "curricula; engineering education; virtual reality",
+      "year_range": [
+        2023,
+        2024
+      ]
+    },
+    {
+      "cluster_id": 25,
+      "intellectual_base_size": 4,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Keaveney2021",
+        "Mourtzis2022",
+        "Tarng2024"
+      ],
+      "top_keywords": [
+        "computer science",
+        "engineering education",
+        "digital manufacturing",
+        "digital technologies",
+        "manufacturing engineering",
+        "engineering",
+        "virtual reality",
+        "inverse kinematics",
+        "3d printing",
+        "augment reliaty"
+      ],
+      "label": "computer science; engineering education; digital manufacturing",
+      "year_range": [
+        2021,
+        2024
+      ]
+    },
+    {
+      "cluster_id": 31,
+      "intellectual_base_size": 7,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Lu2025",
+        "Ortiz2025",
+        "Ortiz2026"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "real time systems",
+        "students",
+        "immersive",
+        "computer science",
+        "control (management)",
+        "artificial intelligence",
+        "industry 4.0",
+        "article"
+      ],
+      "label": "digital twin; engineering education; real time systems",
+      "year_range": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "cluster_id": 21,
+      "intellectual_base_size": 4,
+      "research_front_size": 3,
+      "citing_articles": [
+        "Mourtzis2022",
+        "Toivonen2018",
+        "Vázquez-Hurtado2024"
+      ],
+      "top_keywords": [
+        "engineering",
+        "computer science",
+        "education computing",
+        "engineering education",
+        "factory (object-oriented programming)",
+        "virtual reality",
+        "human–computer interaction",
+        "robotics",
+        "hybrid teaching",
+        "personalized perception"
+      ],
+      "label": "engineering; computer science; education computing",
+      "year_range": [
+        2018,
+        2024
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Ahmed2025",
+        "Ortiz2025"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "systems engineering",
+        "students",
+        "computer science",
+        "engineering",
+        "process control",
+        "mbse",
+        "sysml",
+        "battery management systems"
+      ],
+      "label": "digital twin; engineering education; systems engineering",
+      "year_range": [
+        2025,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "intellectual_base_size": 3,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Behr2023",
+        "Boettcher2023"
+      ],
+      "top_keywords": [
+        "artificial intelligence",
+        "engineering education",
+        "industry 4.0",
+        "virtual reality",
+        "computer science",
+        "multimedia",
+        "laboratory education",
+        "data mining",
+        "e-learning",
+        "extraction"
+      ],
+      "label": "artificial intelligence; engineering education; industry 4.0",
+      "year_range": [
+        2023,
+        2023
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Boltsi2025",
+        "Rodriguez-Calderon2024"
+      ],
+      "top_keywords": [
+        "engineering",
+        "engineering education",
+        "curricula",
+        "teaching",
+        "engineering design process",
+        "computer science",
+        "engineering management",
+        "software engineering",
+        "automation",
+        "digital twin (dt)"
+      ],
+      "label": "engineering; engineering education; curricula",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "intellectual_base_size": 6,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Boltsi2025",
+        "Li2024"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "teaching",
+        "digital twin",
+        "engineering design process",
+        "engineering",
+        "computer science",
+        "digital twin (dt)",
+        "engineering design process (edp)",
+        "iot",
+        "sensors and actuators"
+      ],
+      "label": "engineering education; teaching; digital twin",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "intellectual_base_size": 3,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Boltsi2025",
+        "Lin2025b"
+      ],
+      "top_keywords": [
+        "engineering design process",
+        "engineering",
+        "computer science",
+        "digital twin (dt)",
+        "engineering design process (edp)",
+        "engineering education",
+        "iot",
+        "sensors and actuators",
+        "smart systems",
+        "technology"
+      ],
+      "label": "engineering design process; engineering; computer science",
+      "year_range": [
+        2025,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 17,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Boltsi2025",
+        "Orsolits2025"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "curricula",
+        "teaching",
+        "digital twin",
+        "engineering design process",
+        "engineering",
+        "computer science",
+        "digital twin (dt)",
+        "engineering design process (edp)",
+        "iot"
+      ],
+      "label": "engineering education; curricula; teaching",
+      "year_range": [
+        2025,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 20,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Eriksson2022",
+        "Tjahyadi2023"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "automation",
+        "virtual reality",
+        "virtual lab",
+        "industry 4.0",
+        "process (computing)",
+        "computer science",
+        "cyber-physical",
+        "seamless transfer",
+        "virtual commissioning"
+      ],
+      "label": "digital twin; automation; virtual reality",
+      "year_range": [
+        2022,
+        2023
+      ]
+    },
+    {
+      "cluster_id": 23,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Fuertes2021",
+        "Risso2025"
+      ],
+      "top_keywords": [
+        "industries",
+        "engineering education",
+        "industry 4.0",
+        "teaching",
+        "computer science",
+        "protocols",
+        "cloud computing",
+        "digital twin",
+        "standards",
+        "computer security"
+      ],
+      "label": "industries; engineering education; industry 4.0",
+      "year_range": [
+        2021,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 26,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Li2024",
+        "Risso2025"
+      ],
+      "top_keywords": [
+        "teaching",
+        "engineering education",
+        "computer science",
+        "comparison of teaching methods",
+        "construction engineering education",
+        "digital twin",
+        "economic benefit",
+        "student interaction",
+        "learning effect",
+        "e-learning"
+      ],
+      "label": "teaching; engineering education; computer science",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 27,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Li2024",
+        "Liljaniemi2025"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "computer science",
+        "psychology",
+        "mechanical engineering",
+        "comparison of teaching methods",
+        "construction engineering education",
+        "economic benefit",
+        "student interaction",
+        "learning effect"
+      ],
+      "label": "digital twin; engineering education; computer science",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 28,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Li2025a",
+        "Ning2024"
+      ],
+      "top_keywords": [
+        "metaverse",
+        "virtual reality",
+        "engineering education",
+        "teaching",
+        "computer science",
+        "smart city",
+        "digital twin",
+        "educational metaverse",
+        "generative ai",
+        "virtual learning environment"
+      ],
+      "label": "metaverse; virtual reality; engineering education",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 30,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Lu2025",
+        "Ning2024"
+      ],
+      "top_keywords": [
+        "educational technology",
+        "engineering education",
+        "teaching",
+        "computer science",
+        "smart city",
+        "digital twin",
+        "immersive education",
+        "learning engagement",
+        "programming education",
+        "skill acquisition"
+      ],
+      "label": "educational technology; engineering education; teaching",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 32,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Lu2025",
+        "Norambuena2025a"
+      ],
+      "top_keywords": [
+        "digital twin",
+        "engineering education",
+        "students",
+        "computer science",
+        "virtual reality",
+        "educational technology",
+        "immersive education",
+        "learning engagement",
+        "programming education",
+        "skill acquisition"
+      ],
+      "label": "digital twin; engineering education; students",
+      "year_range": [
+        2025,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Machado2025",
+        "Manbachi2022"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "computer science",
+        "experiential learning",
+        "automatic correction",
+        "convolutional neural networks (cnns)",
+        "digital twins",
+        "distant learning experiments",
+        "generative artificial intelligence (ai)",
+        "mechatronic laboratories",
+        "remote laboratories"
+      ],
+      "label": "engineering education; computer science; experiential learning",
+      "year_range": [
+        2022,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 16,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Maricic2024",
+        "Ortiz2025"
+      ],
+      "top_keywords": [
+        "engineering",
+        "engineering education",
+        "students",
+        "computer science",
+        "engineering management",
+        "process control",
+        "cae",
+        "education",
+        "node-red",
+        "simulation solutions"
+      ],
+      "label": "engineering; engineering education; students",
+      "year_range": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "cluster_id": 22,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Mourtzis2022",
+        "Triltsch2024"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "computer aided instruction",
+        "computer science",
+        "hybrid teaching",
+        "personalized perception",
+        "phygital education",
+        "education computing",
+        "manufacture",
+        "personnel training",
+        "safety engineering"
+      ],
+      "label": "engineering education; computer aided instruction; computer science",
+      "year_range": [
+        2022,
+        2024
+      ]
+    },
+    {
+      "cluster_id": 29,
+      "intellectual_base_size": 2,
+      "research_front_size": 2,
+      "citing_articles": [
+        "Xu2026",
+        "Zhou2024"
+      ],
+      "top_keywords": [
+        "engineering education",
+        "curricula",
+        "digital twin",
+        "e-learning",
+        "virtual reality",
+        "work (physics)",
+        "augmented reality",
+        "collaborative learning environment",
+        "digital twin-based robotic arm",
+        "mechatronics engineering"
+      ],
+      "label": "engineering education; curricula; digital twin",
+      "year_range": [
+        2024,
+        2026
+      ]
+    }
+  ],
+  "cluster_labels": {
+    "0": {
+      "cluster_id": 0,
+      "size": 2,
+      "n_citing_articles": 4,
+      "tfidf_terms": [
+        {
+          "term": "vt",
+          "score": 0.285
+        },
+        {
+          "term": "pt",
+          "score": 0.2443
+        },
+        {
+          "term": "industrial",
+          "score": 0.1748
+        },
+        {
+          "term": "programming",
+          "score": 0.1673
+        },
+        {
+          "term": "systems",
+          "score": 0.1596
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "programming",
+          "score": 9.4327
+        },
+        {
+          "term": "introductory",
+          "score": 9.0862
+        },
+        {
+          "term": "battery",
+          "score": 8.9986
+        },
+        {
+          "term": "production",
+          "score": 8.7578
+        },
+        {
+          "term": "systems",
+          "score": 7.9644
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "electrical",
+          "score": 3.215
+        },
+        {
+          "term": "behavioral",
+          "score": 3.0224
+        },
+        {
+          "term": "introductory",
+          "score": 2.8524
+        },
+        {
+          "term": "academic",
+          "score": 2.8524
+        },
+        {
+          "term": "creating",
+          "score": 2.7004
+        }
+      ],
+      "label_tfidf": "vt; pt; industrial",
+      "label_llr": "programming; introductory; battery"
+    },
+    "1": {
+      "cluster_id": 1,
+      "size": 2,
+      "n_citing_articles": 4,
+      "tfidf_terms": [
+        {
+          "term": "vt",
+          "score": 0.2673
+        },
+        {
+          "term": "pt",
+          "score": 0.2291
+        },
+        {
+          "term": "physical",
+          "score": 0.2199
+        },
+        {
+          "term": "systems",
+          "score": 0.1945
+        },
+        {
+          "term": "communication",
+          "score": 0.1836
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "systems",
+          "score": 18.2859
+        },
+        {
+          "term": "state",
+          "score": 18.0075
+        },
+        {
+          "term": "communication",
+          "score": 17.3169
+        },
+        {
+          "term": "physical",
+          "score": 16.8807
+        },
+        {
+          "term": "synchronization",
+          "score": 13.274
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "exchange",
+          "score": 3.4374
+        },
+        {
+          "term": "deterministic",
+          "score": 3.4374
+        },
+        {
+          "term": "opc",
+          "score": 3.4374
+        },
+        {
+          "term": "scalability",
+          "score": 3.4374
+        },
+        {
+          "term": "representation",
+          "score": 3.4374
+        }
+      ],
+      "label_tfidf": "vt; pt; physical",
+      "label_llr": "systems; state; communication"
+    },
+    "2": {
+      "cluster_id": 2,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "vt",
+          "score": 0.435
+        },
+        {
+          "term": "pt",
+          "score": 0.3729
+        },
+        {
+          "term": "systems engineering",
+          "score": 0.2165
+        },
+        {
+          "term": "battery",
+          "score": 0.1864
+        },
+        {
+          "term": "systems",
+          "score": 0.1705
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "battery",
+          "score": 14.0179
+        },
+        {
+          "term": "systems",
+          "score": 10.8351
+        },
+        {
+          "term": "principles",
+          "score": 9.5225
+        },
+        {
+          "term": "mbse",
+          "score": 9.3453
+        },
+        {
+          "term": "rover",
+          "score": 9.3453
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "operated",
+          "score": 4.0224
+        },
+        {
+          "term": "principles",
+          "score": 3.1155
+        },
+        {
+          "term": "behavior",
+          "score": 2.8524
+        },
+        {
+          "term": "tools",
+          "score": 2.3219
+        },
+        {
+          "term": "between",
+          "score": 1.6301
+        }
+      ],
+      "label_tfidf": "vt; pt; systems engineering",
+      "label_llr": "battery; systems; principles"
+    },
+    "3": {
+      "cluster_id": 3,
+      "size": 8,
+      "n_citing_articles": 6,
+      "tfidf_terms": [
+        {
+          "term": "communication",
+          "score": 0.1844
+        },
+        {
+          "term": "virtual",
+          "score": 0.1597
+        },
+        {
+          "term": "synchronization",
+          "score": 0.1576
+        },
+        {
+          "term": "physical",
+          "score": 0.1529
+        },
+        {
+          "term": "platform",
+          "score": 0.1448
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "crowdsourced",
+          "score": 18.767
+        },
+        {
+          "term": "bps",
+          "score": 18.767
+        },
+        {
+          "term": "communication",
+          "score": 12.5299
+        },
+        {
+          "term": "scalability",
+          "score": 10.4632
+        },
+        {
+          "term": "synchronization",
+          "score": 10.129
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "deterministic",
+          "score": 2.8524
+        },
+        {
+          "term": "found",
+          "score": 2.8524
+        },
+        {
+          "term": "scalability",
+          "score": 2.8524
+        },
+        {
+          "term": "representation",
+          "score": 2.8524
+        },
+        {
+          "term": "offering",
+          "score": 2.6301
+        }
+      ],
+      "label_tfidf": "communication; virtual; synchronization",
+      "label_llr": "crowdsourced; bps; communication"
+    },
+    "4": {
+      "cluster_id": 4,
+      "size": 3,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "laboratory",
+          "score": 0.3715
+        },
+        {
+          "term": "methods",
+          "score": 0.2753
+        },
+        {
+          "term": "experiment",
+          "score": 0.2365
+        },
+        {
+          "term": "engine",
+          "score": 0.2088
+        },
+        {
+          "term": "reality",
+          "score": 0.1962
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "methods",
+          "score": 17.9663
+        },
+        {
+          "term": "laboratory",
+          "score": 17.8229
+        },
+        {
+          "term": "extraction",
+          "score": 17.3022
+        },
+        {
+          "term": "experiment",
+          "score": 16.5559
+        },
+        {
+          "term": "lecture",
+          "score": 13.5097
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "unreal",
+          "score": 5.0224
+        },
+        {
+          "term": "engine",
+          "score": 3.8524
+        },
+        {
+          "term": "conventional",
+          "score": 3.215
+        },
+        {
+          "term": "methods",
+          "score": 2.8524
+        },
+        {
+          "term": "were",
+          "score": 2.5629
+        }
+      ],
+      "label_tfidf": "laboratory; methods; experiment",
+      "label_llr": "methods; laboratory; extraction"
+    },
+    "5": {
+      "cluster_id": 5,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "experiments",
+          "score": 0.3266
+        },
+        {
+          "term": "remote",
+          "score": 0.2405
+        },
+        {
+          "term": "experiential",
+          "score": 0.2359
+        },
+        {
+          "term": "experiential learning",
+          "score": 0.2359
+        },
+        {
+          "term": "correcting experiments",
+          "score": 0.2153
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "velp",
+          "score": 25.2133
+        },
+        {
+          "term": "experiments",
+          "score": 25.0705
+        },
+        {
+          "term": "grids",
+          "score": 16.8089
+        },
+        {
+          "term": "remote",
+          "score": 14.8379
+        },
+        {
+          "term": "experiential",
+          "score": 14.5132
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "intelligence",
+          "score": 3.8524
+        },
+        {
+          "term": "artificial",
+          "score": 3.8524
+        },
+        {
+          "term": "access",
+          "score": 2.4988
+        },
+        {
+          "term": "remote",
+          "score": 2.4374
+        },
+        {
+          "term": "physical",
+          "score": 1.2675
+        }
+      ],
+      "label_tfidf": "experiments; remote; experiential",
+      "label_llr": "velp; experiments; grids"
+    },
+    "6": {
+      "cluster_id": 6,
+      "size": 13,
+      "n_citing_articles": 13,
+      "tfidf_terms": [
+        {
+          "term": "laboratory",
+          "score": 0.239
+        },
+        {
+          "term": "virtual",
+          "score": 0.2042
+        },
+        {
+          "term": "vr",
+          "score": 0.1881
+        },
+        {
+          "term": "avionics",
+          "score": 0.1746
+        },
+        {
+          "term": "aircraft",
+          "score": 0.1338
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "avionics",
+          "score": 31.369
+        },
+        {
+          "term": "attacks",
+          "score": 22.4064
+        },
+        {
+          "term": "aircraft",
+          "score": 18.3403
+        },
+        {
+          "term": "reaction",
+          "score": 17.9251
+        },
+        {
+          "term": "aviation",
+          "score": 17.9251
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "awareness",
+          "score": 3.3219
+        },
+        {
+          "term": "python",
+          "score": 2.737
+        },
+        {
+          "term": "simulating",
+          "score": 2.737
+        },
+        {
+          "term": "concerns",
+          "score": 2.737
+        },
+        {
+          "term": "revealed",
+          "score": 2.3219
+        }
+      ],
+      "label_tfidf": "laboratory; virtual; vr",
+      "label_llr": "avionics; attacks; aircraft"
+    },
+    "7": {
+      "cluster_id": 7,
+      "size": 17,
+      "n_citing_articles": 10,
+      "tfidf_terms": [
+        {
+          "term": "virtual",
+          "score": 0.2546
+        },
+        {
+          "term": "virtual labs",
+          "score": 0.213
+        },
+        {
+          "term": "labs",
+          "score": 0.2079
+        },
+        {
+          "term": "technologies",
+          "score": 0.1591
+        },
+        {
+          "term": "ar",
+          "score": 0.1553
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "labs",
+          "score": 24.7795
+        },
+        {
+          "term": "requirements",
+          "score": 13.3712
+        },
+        {
+          "term": "purposes",
+          "score": 10.9349
+        },
+        {
+          "term": "afford",
+          "score": 10.7292
+        },
+        {
+          "term": "what",
+          "score": 10.7292
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "competencies",
+          "score": 3.7004
+        },
+        {
+          "term": "managers",
+          "score": 3.1155
+        },
+        {
+          "term": "companies",
+          "score": 2.7004
+        },
+        {
+          "term": "together",
+          "score": 2.7004
+        },
+        {
+          "term": "analyze",
+          "score": 2.7004
+        }
+      ],
+      "label_tfidf": "virtual; virtual labs; labs",
+      "label_llr": "labs; requirements; purposes"
+    },
+    "8": {
+      "cluster_id": 8,
+      "size": 10,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "experiments",
+          "score": 0.2227
+        },
+        {
+          "term": "smart",
+          "score": 0.1908
+        },
+        {
+          "term": "correcting experiments",
+          "score": 0.1468
+        },
+        {
+          "term": "correcting",
+          "score": 0.1468
+        },
+        {
+          "term": "design",
+          "score": 0.1302
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "experiments",
+          "score": 17.8447
+        },
+        {
+          "term": "correcting",
+          "score": 10.7123
+        },
+        {
+          "term": "smart",
+          "score": 10.2385
+        },
+        {
+          "term": "teaching",
+          "score": 7.7237
+        },
+        {
+          "term": "city",
+          "score": 7.4761
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "optimizing",
+          "score": 3.1155
+        },
+        {
+          "term": "contributing",
+          "score": 2.6301
+        },
+        {
+          "term": "comprehensive",
+          "score": 2.1155
+        },
+        {
+          "term": "effectively",
+          "score": 1.978
+        },
+        {
+          "term": "better",
+          "score": 1.7935
+        }
+      ],
+      "label_tfidf": "experiments; smart; correcting experiments",
+      "label_llr": "experiments; correcting; smart"
+    },
+    "9": {
+      "cluster_id": 9,
+      "size": 38,
+      "n_citing_articles": 5,
+      "tfidf_terms": [
+        {
+          "term": "mechatronics",
+          "score": 0.2989
+        },
+        {
+          "term": "remote",
+          "score": 0.2683
+        },
+        {
+          "term": "area",
+          "score": 0.2232
+        },
+        {
+          "term": "experiments",
+          "score": 0.2008
+        },
+        {
+          "term": "laboratory",
+          "score": 0.1673
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "remote",
+          "score": 34.4425
+        },
+        {
+          "term": "mechatronics",
+          "score": 31.9635
+        },
+        {
+          "term": "area",
+          "score": 24.5261
+        },
+        {
+          "term": "experiments",
+          "score": 21.4731
+        },
+        {
+          "term": "activities",
+          "score": 13.6934
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "activity",
+          "score": 4.1155
+        },
+        {
+          "term": "efficiently",
+          "score": 3.7004
+        },
+        {
+          "term": "especially",
+          "score": 3.478
+        },
+        {
+          "term": "evolved",
+          "score": 3.3785
+        },
+        {
+          "term": "correction",
+          "score": 3.3785
+        }
+      ],
+      "label_tfidf": "mechatronics; remote; area",
+      "label_llr": "remote; mechatronics; area"
+    },
+    "10": {
+      "cluster_id": 10,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "laboratory",
+          "score": 0.1841
+        },
+        {
+          "term": "flexible",
+          "score": 0.1605
+        },
+        {
+          "term": "smart building",
+          "score": 0.1473
+        },
+        {
+          "term": "smart",
+          "score": 0.1473
+        },
+        {
+          "term": "design",
+          "score": 0.1436
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "elements",
+          "score": 11.6531
+        },
+        {
+          "term": "flexible",
+          "score": 11.0349
+        },
+        {
+          "term": "experimentation",
+          "score": 8.7154
+        },
+        {
+          "term": "fact",
+          "score": 8.5714
+        },
+        {
+          "term": "configured",
+          "score": 8.5714
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "proposal",
+          "score": 3.4374
+        },
+        {
+          "term": "era",
+          "score": 3.3219
+        },
+        {
+          "term": "experimentation",
+          "score": 2.6301
+        },
+        {
+          "term": "proposed",
+          "score": 2.4374
+        },
+        {
+          "term": "systems",
+          "score": 1.3219
+        }
+      ],
+      "label_tfidf": "laboratory; flexible; smart building",
+      "label_llr": "elements; flexible; experimentation"
+    },
+    "11": {
+      "cluster_id": 11,
+      "size": 8,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "mechatronics",
+          "score": 0.3199
+        },
+        {
+          "term": "area",
+          "score": 0.2133
+        },
+        {
+          "term": "intelligent digital",
+          "score": 0.2005
+        },
+        {
+          "term": "practical activities",
+          "score": 0.2005
+        },
+        {
+          "term": "intelligent",
+          "score": 0.1837
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "mechatronics",
+          "score": 28.289
+        },
+        {
+          "term": "area",
+          "score": 17.8539
+        },
+        {
+          "term": "intelligent",
+          "score": 16.5852
+        },
+        {
+          "term": "activities",
+          "score": 15.625
+        },
+        {
+          "term": "help",
+          "score": 14.1426
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "mechatronics",
+          "score": 3.4374
+        },
+        {
+          "term": "end",
+          "score": 2.2675
+        },
+        {
+          "term": "introduced",
+          "score": 2.1895
+        },
+        {
+          "term": "building",
+          "score": 2.1895
+        },
+        {
+          "term": "ieee",
+          "score": 2.1895
+        }
+      ],
+      "label_tfidf": "mechatronics; area; intelligent digital",
+      "label_llr": "mechatronics; area; intelligent"
+    },
+    "12": {
+      "cluster_id": 12,
+      "size": 2,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "laboratory",
+          "score": 0.2198
+        },
+        {
+          "term": "arm platform",
+          "score": 0.2004
+        },
+        {
+          "term": "based robotic",
+          "score": 0.2004
+        },
+        {
+          "term": "arm",
+          "score": 0.1861
+        },
+        {
+          "term": "robotic arm",
+          "score": 0.1861
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "arm",
+          "score": 12.708
+        },
+        {
+          "term": "robotic",
+          "score": 12.1992
+        },
+        {
+          "term": "laboratory",
+          "score": 9.8747
+        },
+        {
+          "term": "requires",
+          "score": 7.6197
+        },
+        {
+          "term": "another",
+          "score": 7.6197
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "proposes",
+          "score": 2.6301
+        },
+        {
+          "term": "important",
+          "score": 2.4374
+        },
+        {
+          "term": "approaches",
+          "score": 2.1155
+        },
+        {
+          "term": "interaction",
+          "score": 1.978
+        },
+        {
+          "term": "learners",
+          "score": 1.978
+        }
+      ],
+      "label_tfidf": "laboratory; arm platform; based robotic",
+      "label_llr": "arm; robotic; laboratory"
+    },
+    "13": {
+      "cluster_id": 13,
+      "size": 6,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "construction engineering",
+          "score": 0.2108
+        },
+        {
+          "term": "construction",
+          "score": 0.1429
+        },
+        {
+          "term": "discipline",
+          "score": 0.1405
+        },
+        {
+          "term": "learning effects",
+          "score": 0.1405
+        },
+        {
+          "term": "smart building",
+          "score": 0.137
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "scene",
+          "score": 9.1442
+        },
+        {
+          "term": "reconstruction",
+          "score": 9.1442
+        },
+        {
+          "term": "discipline",
+          "score": 9.1442
+        },
+        {
+          "term": "construction",
+          "score": 8.0553
+        },
+        {
+          "term": "within",
+          "score": 6.7844
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "introduced",
+          "score": 2.7744
+        },
+        {
+          "term": "further",
+          "score": 2.3785
+        },
+        {
+          "term": "future",
+          "score": 2.0682
+        },
+        {
+          "term": "application",
+          "score": 1.7744
+        },
+        {
+          "term": "traditional",
+          "score": 1.6301
+        }
+      ],
+      "label_tfidf": "construction engineering; construction; discipline",
+      "label_llr": "scene; reconstruction; discipline"
+    },
+    "14": {
+      "cluster_id": 14,
+      "size": 3,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "multimedia",
+          "score": 0.2494
+        },
+        {
+          "term": "multimedia learning",
+          "score": 0.2494
+        },
+        {
+          "term": "auditory",
+          "score": 0.2042
+        },
+        {
+          "term": "visual",
+          "score": 0.2042
+        },
+        {
+          "term": "framework",
+          "score": 0.1471
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "multimedia",
+          "score": 19.6993
+        },
+        {
+          "term": "visfactory",
+          "score": 15.7026
+        },
+        {
+          "term": "visual",
+          "score": 15.7026
+        },
+        {
+          "term": "haptic",
+          "score": 15.7026
+        },
+        {
+          "term": "auditory",
+          "score": 15.7026
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "extends",
+          "score": 3.3219
+        },
+        {
+          "term": "introduces",
+          "score": 2.9349
+        },
+        {
+          "term": "parameters",
+          "score": 2.6301
+        },
+        {
+          "term": "providing",
+          "score": 2.6301
+        },
+        {
+          "term": "incorporating",
+          "score": 2.5629
+        }
+      ],
+      "label_tfidf": "multimedia; multimedia learning; auditory",
+      "label_llr": "multimedia; visfactory; visual"
+    },
+    "15": {
+      "cluster_id": 15,
+      "size": 21,
+      "n_citing_articles": 23,
+      "tfidf_terms": [
+        {
+          "term": "technologies",
+          "score": 0.1809
+        },
+        {
+          "term": "industrial",
+          "score": 0.1756
+        },
+        {
+          "term": "dt",
+          "score": 0.1698
+        },
+        {
+          "term": "ar",
+          "score": 0.1669
+        },
+        {
+          "term": "technology",
+          "score": 0.1653
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "tunnel",
+          "score": 21.1531
+        },
+        {
+          "term": "feminist",
+          "score": 14.102
+        },
+        {
+          "term": "physics",
+          "score": 14.102
+        },
+        {
+          "term": "metauniversity",
+          "score": 14.102
+        },
+        {
+          "term": "prepare",
+          "score": 10.5765
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "shadow",
+          "score": 2.4988
+        },
+        {
+          "term": "elsevier",
+          "score": 2.4988
+        },
+        {
+          "term": "advancement",
+          "score": 2.4988
+        },
+        {
+          "term": "indicated",
+          "score": 2.4988
+        },
+        {
+          "term": "should",
+          "score": 2.4988
+        }
+      ],
+      "label_tfidf": "technologies; industrial; dt",
+      "label_llr": "tunnel; feminist; physics"
+    },
+    "16": {
+      "cluster_id": 16,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "cocoa",
+          "score": 0.1844
+        },
+        {
+          "term": "industrial process",
+          "score": 0.1844
+        },
+        {
+          "term": "simulation",
+          "score": 0.1653
+        },
+        {
+          "term": "twin technology",
+          "score": 0.1606
+        },
+        {
+          "term": "process",
+          "score": 0.1556
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "aided",
+          "score": 10.866
+        },
+        {
+          "term": "primarily",
+          "score": 8.7603
+        },
+        {
+          "term": "cae",
+          "score": 8.7603
+        },
+        {
+          "term": "independent",
+          "score": 8.7603
+        },
+        {
+          "term": "written",
+          "score": 8.7603
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "only",
+          "score": 3.7004
+        },
+        {
+          "term": "accuracy",
+          "score": 3.215
+        },
+        {
+          "term": "principles",
+          "score": 3.1155
+        },
+        {
+          "term": "incorporating",
+          "score": 2.5629
+        },
+        {
+          "term": "under",
+          "score": 2.3219
+        }
+      ],
+      "label_tfidf": "cocoa; industrial process; simulation",
+      "label_llr": "aided; primarily; cae"
+    },
+    "17": {
+      "cluster_id": 17,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "robotics",
+          "score": 0.3352
+        },
+        {
+          "term": "ar",
+          "score": 0.1776
+        },
+        {
+          "term": "robot",
+          "score": 0.1676
+        },
+        {
+          "term": "smart building",
+          "score": 0.1326
+        },
+        {
+          "term": "smart",
+          "score": 0.1326
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "robotics",
+          "score": 21.6545
+        },
+        {
+          "term": "fundamentals",
+          "score": 8.4687
+        },
+        {
+          "term": "growing",
+          "score": 8.3446
+        },
+        {
+          "term": "efforts",
+          "score": 8.3446
+        },
+        {
+          "term": "placed",
+          "score": 8.3446
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "associated",
+          "score": 3.215
+        },
+        {
+          "term": "approaches",
+          "score": 2.7004
+        },
+        {
+          "term": "proposed",
+          "score": 2.4374
+        },
+        {
+          "term": "application",
+          "score": 1.7744
+        },
+        {
+          "term": "between",
+          "score": 1.6301
+        }
+      ],
+      "label_tfidf": "robotics; ar; robot",
+      "label_llr": "robotics; fundamentals; growing"
+    },
+    "18": {
+      "cluster_id": 18,
+      "size": 45,
+      "n_citing_articles": 7,
+      "tfidf_terms": [
+        {
+          "term": "vr",
+          "score": 0.2293
+        },
+        {
+          "term": "virtual",
+          "score": 0.1961
+        },
+        {
+          "term": "robot",
+          "score": 0.1693
+        },
+        {
+          "term": "user",
+          "score": 0.1451
+        },
+        {
+          "term": "virtual reality",
+          "score": 0.1397
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "user",
+          "score": 14.1217
+        },
+        {
+          "term": "robot",
+          "score": 13.4394
+        },
+        {
+          "term": "mechanical",
+          "score": 11.0928
+        },
+        {
+          "term": "sensorized",
+          "score": 8.2143
+        },
+        {
+          "term": "engine",
+          "score": 7.6054
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "sensorized",
+          "score": 3.6301
+        },
+        {
+          "term": "synchronized",
+          "score": 2.6301
+        },
+        {
+          "term": "mechanical",
+          "score": 2.4077
+        },
+        {
+          "term": "visualize",
+          "score": 2.4077
+        },
+        {
+          "term": "user",
+          "score": 2.3405
+        }
+      ],
+      "label_tfidf": "vr; virtual; robot",
+      "label_llr": "user; robot; mechanical"
+    },
+    "19": {
+      "cluster_id": 19,
+      "size": 2,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "learning factory",
+          "score": 0.4643
+        },
+        {
+          "term": "factory",
+          "score": 0.457
+        },
+        {
+          "term": "industrial",
+          "score": 0.206
+        },
+        {
+          "term": "twin native",
+          "score": 0.1746
+        },
+        {
+          "term": "new",
+          "score": 0.1343
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "factory",
+          "score": 44.5439
+        },
+        {
+          "term": "agv",
+          "score": 15.2689
+        },
+        {
+          "term": "conveyors",
+          "score": 15.2689
+        },
+        {
+          "term": "native",
+          "score": 14.7189
+        },
+        {
+          "term": "fully",
+          "score": 11.4942
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "factories",
+          "score": 4.1155
+        },
+        {
+          "term": "factory",
+          "score": 3.1155
+        },
+        {
+          "term": "cloud",
+          "score": 2.737
+        },
+        {
+          "term": "digitalization",
+          "score": 2.6301
+        },
+        {
+          "term": "applied",
+          "score": 2.5305
+        }
+      ],
+      "label_tfidf": "learning factory; factory; industrial",
+      "label_llr": "factory; agv; conveyors"
+    },
+    "20": {
+      "cluster_id": 20,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "dts",
+          "score": 0.3867
+        },
+        {
+          "term": "laboratory",
+          "score": 0.2878
+        },
+        {
+          "term": "dt",
+          "score": 0.2092
+        },
+        {
+          "term": "physical",
+          "score": 0.2092
+        },
+        {
+          "term": "dt technologies",
+          "score": 0.1941
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "dts",
+          "score": 31.4576
+        },
+        {
+          "term": "laboratory",
+          "score": 16.0478
+        },
+        {
+          "term": "thus",
+          "score": 12.7014
+        },
+        {
+          "term": "need",
+          "score": 10.7748
+        },
+        {
+          "term": "every",
+          "score": 10.4859
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "aspect",
+          "score": 4.4374
+        },
+        {
+          "term": "pandemic",
+          "score": 3.8524
+        },
+        {
+          "term": "covid",
+          "score": 3.8524
+        },
+        {
+          "term": "cost",
+          "score": 3.7004
+        },
+        {
+          "term": "increase",
+          "score": 3.5629
+        }
+      ],
+      "label_tfidf": "dts; laboratory; dt",
+      "label_llr": "dts; laboratory; thus"
+    },
+    "21": {
+      "cluster_id": 21,
+      "size": 4,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "virtual",
+          "score": 0.2706
+        },
+        {
+          "term": "learning environment",
+          "score": 0.2557
+        },
+        {
+          "term": "environment",
+          "score": 0.2406
+        },
+        {
+          "term": "factory",
+          "score": 0.2251
+        },
+        {
+          "term": "fms",
+          "score": 0.2166
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "software",
+          "score": 18.7711
+        },
+        {
+          "term": "versatile",
+          "score": 15.4851
+        },
+        {
+          "term": "tecnologico",
+          "score": 15.4851
+        },
+        {
+          "term": "monterrey",
+          "score": 15.4851
+        },
+        {
+          "term": "fms",
+          "score": 13.8354
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "over",
+          "score": 4.1155
+        },
+        {
+          "term": "become",
+          "score": 3.1155
+        },
+        {
+          "term": "factory",
+          "score": 3.1155
+        },
+        {
+          "term": "created",
+          "score": 2.737
+        },
+        {
+          "term": "models",
+          "score": 2.737
+        }
+      ],
+      "label_tfidf": "virtual; learning environment; environment",
+      "label_llr": "software; versatile; tecnologico"
+    },
+    "22": {
+      "cluster_id": 22,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "factory",
+          "score": 0.2706
+        },
+        {
+          "term": "technologies",
+          "score": 0.253
+        },
+        {
+          "term": "machine",
+          "score": 0.2459
+        },
+        {
+          "term": "communication",
+          "score": 0.2087
+        },
+        {
+          "term": "hybrid",
+          "score": 0.1939
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "aas",
+          "score": 16.3402
+        },
+        {
+          "term": "sessions",
+          "score": 16.3402
+        },
+        {
+          "term": "machine",
+          "score": 14.5713
+        },
+        {
+          "term": "hybrid",
+          "score": 11.7321
+        },
+        {
+          "term": "factory",
+          "score": 9.7548
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "levels",
+          "score": 4.7004
+        },
+        {
+          "term": "factory",
+          "score": 3.7004
+        },
+        {
+          "term": "well",
+          "score": 3.1155
+        },
+        {
+          "term": "concept",
+          "score": 2.7004
+        },
+        {
+          "term": "group",
+          "score": 2.4988
+        }
+      ],
+      "label_tfidf": "factory; technologies; machine",
+      "label_llr": "aas; sessions; machine"
+    },
+    "23": {
+      "cluster_id": 23,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "industry",
+          "score": 0.3098
+        },
+        {
+          "term": "industrial",
+          "score": 0.27
+        },
+        {
+          "term": "technologies",
+          "score": 0.1964
+        },
+        {
+          "term": "improve engineering",
+          "score": 0.1572
+        },
+        {
+          "term": "mineral processing",
+          "score": 0.1572
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "industry",
+          "score": 20.3098
+        },
+        {
+          "term": "industrial",
+          "score": 11.7036
+        },
+        {
+          "term": "mineral",
+          "score": 9.1857
+        },
+        {
+          "term": "processing",
+          "score": 8.6683
+        },
+        {
+          "term": "coursework",
+          "score": 8.479
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "set",
+          "score": 3.215
+        },
+        {
+          "term": "processing",
+          "score": 2.9349
+        },
+        {
+          "term": "critical",
+          "score": 2.9349
+        },
+        {
+          "term": "automation",
+          "score": 2.4988
+        },
+        {
+          "term": "address",
+          "score": 2.4988
+        }
+      ],
+      "label_tfidf": "industry; industrial; technologies",
+      "label_llr": "industry; industrial; mineral"
+    },
+    "24": {
+      "cluster_id": 24,
+      "size": 2,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "digital twinning",
+          "score": 0.3455
+        },
+        {
+          "term": "twinning",
+          "score": 0.3455
+        },
+        {
+          "term": "3d",
+          "score": 0.2989
+        },
+        {
+          "term": "parts",
+          "score": 0.245
+        },
+        {
+          "term": "paper",
+          "score": 0.1586
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "twinning",
+          "score": 35.6927
+        },
+        {
+          "term": "parts",
+          "score": 24.0837
+        },
+        {
+          "term": "simulator",
+          "score": 22.6404
+        },
+        {
+          "term": "scans",
+          "score": 20.6848
+        },
+        {
+          "term": "defects",
+          "score": 20.6848
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "overall",
+          "score": 4.8524
+        },
+        {
+          "term": "curriculum",
+          "score": 4.8524
+        },
+        {
+          "term": "society",
+          "score": 4.1155
+        },
+        {
+          "term": "could",
+          "score": 3.8524
+        },
+        {
+          "term": "american",
+          "score": 3.8524
+        }
+      ],
+      "label_tfidf": "digital twinning; twinning; 3d",
+      "label_llr": "twinning; parts; simulator"
+    },
+    "25": {
+      "cluster_id": 25,
+      "size": 4,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "robot",
+          "score": 0.3576
+        },
+        {
+          "term": "robotics",
+          "score": 0.2554
+        },
+        {
+          "term": "manufacturing",
+          "score": 0.1941
+        },
+        {
+          "term": "learning motivation",
+          "score": 0.1865
+        },
+        {
+          "term": "kinematics",
+          "score": 0.1732
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "demonstrator",
+          "score": 33.2109
+        },
+        {
+          "term": "turbine",
+          "score": 30.8599
+        },
+        {
+          "term": "robot",
+          "score": 24.5265
+        },
+        {
+          "term": "speed",
+          "score": 15.43
+        },
+        {
+          "term": "robotics",
+          "score": 13.2805
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "successfully",
+          "score": 4.1155
+        },
+        {
+          "term": "four",
+          "score": 3.8524
+        },
+        {
+          "term": "challenging",
+          "score": 3.2675
+        },
+        {
+          "term": "different",
+          "score": 2.978
+        },
+        {
+          "term": "high",
+          "score": 2.1895
+        }
+      ],
+      "label_tfidf": "robot; robotics; manufacturing",
+      "label_llr": "demonstrator; turbine; robot"
+    },
+    "26": {
+      "cluster_id": 26,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "construction engineering",
+          "score": 0.2621
+        },
+        {
+          "term": "industry",
+          "score": 0.2191
+        },
+        {
+          "term": "construction",
+          "score": 0.1777
+        },
+        {
+          "term": "discipline",
+          "score": 0.1747
+        },
+        {
+          "term": "learning effects",
+          "score": 0.1747
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "scene",
+          "score": 9.8318
+        },
+        {
+          "term": "reconstruction",
+          "score": 9.8318
+        },
+        {
+          "term": "discipline",
+          "score": 9.8318
+        },
+        {
+          "term": "mineral",
+          "score": 9.8318
+        },
+        {
+          "term": "industry",
+          "score": 9.568
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "large",
+          "score": 4.215
+        },
+        {
+          "term": "improving",
+          "score": 3.8524
+        },
+        {
+          "term": "provides",
+          "score": 2.4374
+        },
+        {
+          "term": "significantly",
+          "score": 2.1155
+        },
+        {
+          "term": "interactive",
+          "score": 2.0682
+        }
+      ],
+      "label_tfidf": "construction engineering; industry; construction",
+      "label_llr": "scene; reconstruction; discipline"
+    },
+    "27": {
+      "cluster_id": 27,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "holodeck",
+          "score": 0.2584
+        },
+        {
+          "term": "construction engineering",
+          "score": 0.2225
+        },
+        {
+          "term": "vr",
+          "score": 0.2101
+        },
+        {
+          "term": "research",
+          "score": 0.1808
+        },
+        {
+          "term": "student",
+          "score": 0.1657
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "holodeck",
+          "score": 14.446
+        },
+        {
+          "term": "student",
+          "score": 9.8058
+        },
+        {
+          "term": "scene",
+          "score": 9.478
+        },
+        {
+          "term": "reconstruction",
+          "score": 9.478
+        },
+        {
+          "term": "discipline",
+          "score": 9.478
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "various",
+          "score": 3.7004
+        },
+        {
+          "term": "explores",
+          "score": 2.8524
+        },
+        {
+          "term": "more",
+          "score": 2.4374
+        },
+        {
+          "term": "student",
+          "score": 2.4374
+        },
+        {
+          "term": "further",
+          "score": 2.3785
+        }
+      ],
+      "label_tfidf": "holodeck; construction engineering; vr",
+      "label_llr": "holodeck; student; scene"
+    },
+    "28": {
+      "cluster_id": 28,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "metaverse",
+          "score": 0.5345
+        },
+        {
+          "term": "content",
+          "score": 0.1743
+        },
+        {
+          "term": "city",
+          "score": 0.1634
+        },
+        {
+          "term": "graduate students",
+          "score": 0.1634
+        },
+        {
+          "term": "smart city",
+          "score": 0.1634
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "metaverse",
+          "score": 57.1563
+        },
+        {
+          "term": "linear",
+          "score": 24.4956
+        },
+        {
+          "term": "generated",
+          "score": 24.4956
+        },
+        {
+          "term": "cityu",
+          "score": 24.4956
+        },
+        {
+          "term": "teaching",
+          "score": 16.836
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "professional",
+          "score": 4.4374
+        },
+        {
+          "term": "tests",
+          "score": 3.8524
+        },
+        {
+          "term": "outcomes",
+          "score": 2.8524
+        },
+        {
+          "term": "training",
+          "score": 1.8931
+        },
+        {
+          "term": "traditional",
+          "score": 1.6301
+        }
+      ],
+      "label_tfidf": "metaverse; content; city",
+      "label_llr": "metaverse; linear; generated"
+    },
+    "29": {
+      "cluster_id": 29,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "ar",
+          "score": 0.3813
+        },
+        {
+          "term": "arm platform",
+          "score": 0.2502
+        },
+        {
+          "term": "based robotic",
+          "score": 0.2502
+        },
+        {
+          "term": "arm",
+          "score": 0.2324
+        },
+        {
+          "term": "robotic",
+          "score": 0.2324
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "arm",
+          "score": 17.5809
+        },
+        {
+          "term": "robotic",
+          "score": 17.0499
+        },
+        {
+          "term": "chemical",
+          "score": 10.96
+        },
+        {
+          "term": "platform",
+          "score": 10.8793
+        },
+        {
+          "term": "cfd",
+          "score": 10.1008
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "addition",
+          "score": 3.3219
+        },
+        {
+          "term": "important",
+          "score": 3.0224
+        },
+        {
+          "term": "courses",
+          "score": 2.7004
+        },
+        {
+          "term": "information",
+          "score": 2.0224
+        },
+        {
+          "term": "also",
+          "score": 1.978
+        }
+      ],
+      "label_tfidf": "ar; arm platform; based robotic",
+      "label_llr": "arm; robotic; chemical"
+    },
+    "30": {
+      "cluster_id": 30,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "group",
+          "score": 0.2273
+        },
+        {
+          "term": "programming",
+          "score": 0.2241
+        },
+        {
+          "term": "skill acquisition",
+          "score": 0.1793
+        },
+        {
+          "term": "skill",
+          "score": 0.1703
+        },
+        {
+          "term": "experimental",
+          "score": 0.1691
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "group",
+          "score": 20.282
+        },
+        {
+          "term": "programming",
+          "score": 14.6815
+        },
+        {
+          "term": "teaching",
+          "score": 14.4043
+        },
+        {
+          "term": "skill",
+          "score": 12.9447
+        },
+        {
+          "term": "experimental",
+          "score": 11.6785
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "empirical",
+          "score": 3.8524
+        },
+        {
+          "term": "theory",
+          "score": 3.5629
+        },
+        {
+          "term": "quasi",
+          "score": 3.5629
+        },
+        {
+          "term": "skill",
+          "score": 2.9349
+        },
+        {
+          "term": "effectively",
+          "score": 2.5629
+        }
+      ],
+      "label_tfidf": "group; programming; skill acquisition",
+      "label_llr": "group; programming; teaching"
+    },
+    "31": {
+      "cluster_id": 31,
+      "size": 7,
+      "n_citing_articles": 3,
+      "tfidf_terms": [
+        {
+          "term": "programming",
+          "score": 0.2152
+        },
+        {
+          "term": "skill acquisition",
+          "score": 0.1722
+        },
+        {
+          "term": "communication",
+          "score": 0.1574
+        },
+        {
+          "term": "acquisition",
+          "score": 0.1554
+        },
+        {
+          "term": "engagement",
+          "score": 0.1484
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "programming",
+          "score": 13.0743
+        },
+        {
+          "term": "acquisition",
+          "score": 10.384
+        },
+        {
+          "term": "coding",
+          "score": 9.4518
+        },
+        {
+          "term": "engagement",
+          "score": 9.0405
+        },
+        {
+          "term": "communication",
+          "score": 8.8373
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "supervision",
+          "score": 3.2675
+        },
+        {
+          "term": "highlight",
+          "score": 3.1155
+        },
+        {
+          "term": "hmi",
+          "score": 2.978
+        },
+        {
+          "term": "conditions",
+          "score": 2.737
+        },
+        {
+          "term": "often",
+          "score": 2.737
+        }
+      ],
+      "label_tfidf": "programming; skill acquisition; communication",
+      "label_llr": "programming; acquisition; coding"
+    },
+    "32": {
+      "cluster_id": 32,
+      "size": 2,
+      "n_citing_articles": 2,
+      "tfidf_terms": [
+        {
+          "term": "programming",
+          "score": 0.2609
+        },
+        {
+          "term": "skill acquisition",
+          "score": 0.2087
+        },
+        {
+          "term": "acquisition",
+          "score": 0.1884
+        },
+        {
+          "term": "engagement",
+          "score": 0.1799
+        },
+        {
+          "term": "engagement skill",
+          "score": 0.177
+        }
+      ],
+      "llr_terms": [
+        {
+          "term": "programming",
+          "score": 16.2211
+        },
+        {
+          "term": "acquisition",
+          "score": 12.8986
+        },
+        {
+          "term": "engagement",
+          "score": 11.4995
+        },
+        {
+          "term": "coding",
+          "score": 11.39
+        },
+        {
+          "term": "skill",
+          "score": 9.8424
+        }
+      ],
+      "mi_terms": [
+        {
+          "term": "offers",
+          "score": 3.4374
+        },
+        {
+          "term": "visualization",
+          "score": 2.4374
+        },
+        {
+          "term": "interactive",
+          "score": 2.0682
+        },
+        {
+          "term": "novel",
+          "score": 2.0224
+        },
+        {
+          "term": "theoretical",
+          "score": 1.6648
+        }
+      ],
+      "label_tfidf": "programming; skill acquisition; acquisition",
+      "label_llr": "programming; acquisition; engagement"
+    }
+  },
+  "keyword_clusters": {
+    "1": {
+      "cluster_id": 1,
+      "size": 45,
+      "tfidf_terms": [
+        {
+          "term": "computer science",
+          "score": 77.0
+        },
+        {
+          "term": "engineering",
+          "score": 52.0
+        },
+        {
+          "term": "engineering management",
+          "score": 31.0
+        },
+        {
+          "term": "manufacturing engineering",
+          "score": 15.0
+        },
+        {
+          "term": "psychology",
+          "score": 13.0
+        }
+      ],
+      "label_tfidf": "computer science; engineering; engineering management",
+      "label_llr": ""
+    },
+    "0": {
+      "cluster_id": 0,
+      "size": 65,
+      "tfidf_terms": [
+        {
+          "term": "students",
+          "score": 58.0
+        },
+        {
+          "term": "e-learning",
+          "score": 54.0
+        },
+        {
+          "term": "teaching",
+          "score": 41.0
+        },
+        {
+          "term": "education computing",
+          "score": 39.0
+        },
+        {
+          "term": "curricula",
+          "score": 34.0
+        }
+      ],
+      "label_tfidf": "students; e-learning; teaching",
+      "label_llr": ""
+    },
+    "3": {
+      "cluster_id": 3,
+      "size": 59,
+      "tfidf_terms": [
+        {
+          "term": "engineering education",
+          "score": 106.0
+        },
+        {
+          "term": "digital twin",
+          "score": 67.0
+        },
+        {
+          "term": "industry 4.0",
+          "score": 34.0
+        },
+        {
+          "term": "digital twins",
+          "score": 27.0
+        },
+        {
+          "term": "education",
+          "score": 21.0
+        }
+      ],
+      "label_tfidf": "engineering education; digital twin; industry 4.0",
+      "label_llr": ""
+    },
+    "4": {
+      "cluster_id": 4,
+      "size": 26,
+      "tfidf_terms": [
+        {
+          "term": "virtual reality",
+          "score": 41.0
+        },
+        {
+          "term": "human–computer interaction",
+          "score": 27.0
+        },
+        {
+          "term": "multimedia",
+          "score": 26.0
+        },
+        {
+          "term": "artificial intelligence",
+          "score": 24.0
+        },
+        {
+          "term": "laboratories",
+          "score": 12.0
+        }
+      ],
+      "label_tfidf": "virtual reality; human–computer interaction; multimedia",
+      "label_llr": ""
+    },
+    "2": {
+      "cluster_id": 2,
+      "size": 4,
+      "tfidf_terms": [
+        {
+          "term": "higher education",
+          "score": 10.0
+        },
+        {
+          "term": "high educations",
+          "score": 6.0
+        },
+        {
+          "term": "educational innovation",
+          "score": 5.0
+        },
+        {
+          "term": "educational innovations",
+          "score": 4.0
+        }
+      ],
+      "label_tfidf": "higher education; high educations; educational innovation",
+      "label_llr": ""
+    }
+  }
+}

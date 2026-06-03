@@ -1,0 +1,179 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	Digital Twin	-2.4591	1.0841	14	3	7	3			
+2	Journal of Environmental Management	0.3644	2.797	8	2	4	2			
+3	Journal of Professional Issues in Engineering Education and Practice	2.3222	0.979	3	0	0	3			
+4	PLoS ONE	1.9329	1.4591	4	7	14	2			
+5	Nurse Education in Practice	-1.7575	1.2567	14	1	2	2			
+6	Robotics and Computer-Integrated Manufacturing	1.4105	2.0927	6	19	48	8			
+7	Journal of Chemical Education	-2.0125	1.2332	14	5	13	5			
+8	Journal of Engineering for Gas Turbines and Power	-2.1865	1.125	14	11	22	2			
+9	IEEE Latin America Transactions	0.3252	2.3372	8	13	31	5			
+10	2021 IEEE Frontiers in Education Conference (FIE)	0.2715	2.6957	8	4	8	2			
+11	Manufacturing Letters	0.1941	2.4623	8	11	25	5			
+12	2022 VI International Conference on Information Technologies in Engineering Education (Inforino)	0.1534	2.1531	8	1	2	2			
+13	Robotics	0.4328	2.383	8	23	53	6			
+14	Machines	1.3804	2.3813	6	11	24	4			
+15	Virtual Worlds	0.3999	2.4182	8	14	32	4			
+16	Results in Engineering	0.5657	2.7504	8	4	8	3			
+17	Educational Research Review	-2.0581	1.1647	14	2	4	3			
+18	Computers & Education	-2.2045	1.2609	14	48	132	16			
+19	Coatings	0.5034	2.4237	8	12	24	2			
+20	Quality and Reliability Engineering International	0.3567	2.6754	8	7	14	2			
+21	Journal of Computer Assisted Learning	2.0395	1.1901	4	2	4	2			
+22	IEEE Transactions on Learning Technologies	-0.5726	2.5207	10	15	31	5			
+23	Proceedings of the ... ISARC	-1.4979	2.0531	12	0	0	2			
+24	IFAC Proceedings Volumes	1.349	1.8593	6	4	9	4			
+25	International Journal on Engineering Science and Technology	-1.9086	1.6167	13	0	0	2			
+26	TechTrends	-2.3487	1.137	14	6	12	3			
+27	Production Engineering	-2.3064	0.7868	15	0	0	2			
+28	International Journal of Product Development	1.6147	1.8174	6	1	2	2			
+29	Automation in Construction	0.4312	2.5782	8	15	36	7			
+30	European Journal of Education	-2.6694	0.1171	16	4	8	3			
+31	Lecture notes in mechanical engineering	1.2777	2.2824	6	12	29	6			
+32	2021 4th International Conference of Computer and Informatics Engineering (IC2IE)	-0.4091	2.6292	10	10	20	2			
+33	IEEE Transactions on Education	-0.4295	2.5245	10	10	20	2			
+34	Expert Systems with Applications	0.3226	2.5785	8	8	16	2			
+35	Journal of Manufacturing Systems	2.0473	1.5224	4	48	149	16			
+36	Proceedings of the Design Society	-2.5106	-0.2258	17	0	0	2			
+37	Computer Networks	1.0985	2.1025	6	5	10	2			
+38	ACM Computing Surveys	1.311	2.3408	6	3	7	3			
+39	IEEE Transactions on Consumer Electronics	2.1324	1.4992	4	8	19	3			
+40	VBN Forskningsportal (Aalborg Universitet)	0.9897	2.2589	6	1	2	2			
+41	Scientific Reports	0.2941	2.127	8	1	2	2			
+42	International Journal of Human-Computer Studies	0.2842	2.5309	8	10	20	3			
+43	Heliyon	2.095	1.4139	4	10	24	4			
+44	PRESENCE Virtual and Augmented Reality	-2.2683	1.5974	14	1	2	2			
+45	IEEE Revista Iberoamericana de Tecnologias del Aprendizaje	-0.5068	2.4736	10	10	20	3			
+46	Multimedia Tools and Applications	1.3941	1.9586	6	10	22	6			
+47	Sustainability	0.4612	2.498	8	62	169	16			
+48	Safety Science	-2.4085	-0.7717	18	0	0	2			
+49	Energies	0.4551	2.4222	8	15	35	4			
+50	British Journal of Educational Technology	-2.1343	1.3732	14	6	12	3			
+51	Advances in transdisciplinary engineering	1.0384	2.4718	6	1	2	2			
+52	Symmetry	0.1343	2.3357	8	3	6	2			
+53	International journal of engineering education	-2.1738	-1.3089	19	0	0	2			
+54	Smart Learning Environments	-0.5611	2.5989	10	10	21	3			
+55	Lecture notes in computer science	1.2103	2.0125	6	30	77	10			
+56	Engineering Construction & Architectural Management	0.6566	2.5569	8	3	6	3			
+57	Frontiers in Psychology	-2.2445	1.2963	14	4	8	3			
+58	Renewable and Sustainable Energy Reviews	0.4254	2.6297	8	12	25	5			
+59	Cogent Education	0.6176	2.681	8	4	8	3			
+60	Journal of Network and Computer Applications	1.5203	2.0178	6	3	6	2			
+61	Information	0.4183	2.3438	8	12	27	4			
+62	Education for Chemical Engineers	-1.9479	1.2118	14	10	24	8			
+63	Buildings	0.3654	2.5844	8	18	41	5			
+64	Frontiers in Built Environment	0.1508	2.4874	8	6	12	2			
+65	Advances in intelligent systems and computing	1.249	2.1576	6	17	41	6			
+66	Sustainable Operations and Computers	0.4974	2.7489	8	2	4	2			
+67	Computer Applications in Engineering Education	-2.1423	1.1916	14	42	110	12			
+68	Construction Robotics	1.9161	1.5152	4	13	29	3			
+69	Cambridge University Press eBooks	-1.6165	-2.0051	21	0	0	2			
+70	Journal of Industrial Information Integration	1.2381	2.0819	6	24	60	7			
+71	Science & Education	2.0896	1.683	4	3	6	2			
+72	Computers & Chemical Engineering	-2.0056	1.1845	14	18	36	6			
+73	2021 ASEE Virtual Annual Conference Content Access Proceedings	-1.1516	-2.2288	22	0	0	3			
+74	Developments in the Built Environment	-2.2011	1.4696	14	3	6	3			
+75	Interdisciplinary Journal of Problem-based Learning	0.6448	2.779	8	1	2	2			
+76	Computers	0.3841	2.3732	8	22	59	6			
+77	International Journal on Interactive Design and Manufacturing (IJIDeM)	1.1623	2.0057	6	11	23	5			
+78	IEEE Access	-0.6742	2.3957	10	64	185	19			
+79	CIRP journal of manufacturing science and technology	-2.2841	1.1956	14	24	61	9			
+80	2022 IEEE Global Engineering Education Conference (EDUCON)	0.0641	2.2253	8	2	4	2			
+81	Preprints.org	0.4452	2.2288	8	3	6	2			
+82	International Journal of Information Management	-0.672	-2.4908	23	0	0	2			
+83	2022 IEEE Frontiers in Education Conference (FIE)	-1.0075	2.1471	10	1	2	3			
+84	IEEE Communications Surveys & Tutorials	-0.4156	2.3947	10	20	42	5			
+85	IEEE/ASME Transactions on Mechatronics	-0.0533	-2.5081	24	0	0	2			
+86	Advanced Engineering Informatics	2.0613	1.3246	4	14	33	6			
+87	IntechOpen eBooks	-0.6993	1.9789	10	2	4	2			
+88	Procedia CIRP	1.3309	2.1283	6	66	220	27			
+89	Applied Sciences	0.3096	2.4269	8	90	281	22			
+90	The International Journal of Advanced Manufacturing Technology	1.2888	2.239	6	22	51	9			
+91	Education Sciences	0.3721	2.5118	8	34	87	10			
+92	Procedia Technology	0.3819	-2.5424	25	0	0	2			
+93	Journal of Physics Conference Series	1.3661	2.2683	6	7	15	3			
+94	Computers and Education Artificial Intelligence	1.6092	2.3602	6	1	2	2			
+95	IEEE Transactions on Industrial Electronics	-2.3751	1.3936	14	3	6	3			
+96	International Journal of Engineering Pedagogy (iJEP)	-2.4669	0.0192	16	4	8	3			
+97	IFIP advances in information and communication technology	0.841	-2.3388	26	0	0	2			
+98	IFAC-PapersOnLine	1.3205	1.9961	6	21	51	13			
+99	Communications in computer and information science	0.7456	2.5222	8	2	4	5			
+100	Technology Knowledge and Learning	1.2649	-2.1028	27	0	0	2			
+101	Journal of Intelligent Manufacturing	1.3493	2.1935	6	29	75	9			
+102	International Journal of Mechanical Engineering Education	1.6635	2.0131	6	1	2	2			
+103	Educational Psychology Review	-2.2374	1.3974	14	14	32	6			
+104	2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)	1.0423	1.9909	6	2	4	2			
+105	Zenodo (CERN European Organization for Nuclear Research)	1.6924	-1.8266	28	0	0	3			
+106	Frontiers in Education	2.0218	-1.3356	29	0	0	2			
+107	Measurement Sensors	-0.0106	2.4623	8	1	2	2			
+108	European Journal of Engineering Education	-2.5488	0.3416	16	14	31	9			
+109	IEEE Robotics & Automation Magazine	2.2967	-1.0388	30	0	0	2			
+110	International Journal of Interactive Mobile Technologies (iJIM)	0.0031	2.3345	8	1	2	2			
+111	IoT	0.4972	2.38	8	12	24	2			
+112	Computers & Industrial Engineering	1.9716	1.5285	4	10	25	4			
+113	Journal of Science Education and Technology	-2.2335	1.1662	14	11	26	3			
+114	Procedia Manufacturing	1.366	2.0792	6	39	128	22			
+115	ISPRS International Journal of Geo-Information	2.49	-0.5643	31	0	0	2			
+116	Elsevier eBooks	1.4442	2.1941	6	14	33	5			
+117	Decision Analytics Journal	0.2823	2.3091	8	9	18	2			
+118	Systems Engineering	2.138	1.0089	4	1	2	2			
+119	Computers in Human Behavior	-2.1432	1.3185	14	10	26	5			
+120	IEEE Transactions on Industrial Informatics	1.2299	2.2111	6	41	99	13			
+121	Lecture notes in networks and systems	1.2061	2.1147	6	16	39	9			
+122	Behavior Research Methods	-2.0483	0.9514	14	3	6	2			
+123	CIRP Annals	1.4387	2.1412	6	9	25	6			
+124	Procedia - Social and Behavioral Sciences	-1.8865	-1.7264	20	0	0	2			
+125	Journal of Computers in Education	-2.5575	1.1197	14	2	4	3			
+126	International Journal of Human-Computer Interaction	0.9872	1.7651	6	1	2	2			
+127	International Journal of Production Research	1.2794	2.1168	6	23	64	7			
+128	2021 XXX International Scientific Conference Electronics (ET)	-0.4377	2.1606	10	3	6	2			
+129	International Journal of Online and Biomedical Engineering (iJOE)	-2.3731	0.2439	16	5	10	3			
+130	Procedia Computer Science	1.2715	2.0394	6	23	58	8			
+131	Electronics	0.4362	2.4567	8	30	73	8			
+132	Technological Forecasting and Social Change	2.4336	0.0098	1	0	0	2			
+133	Eurasia Journal of Mathematics Science and Technology Education	2.4857	0.5118	2	0	0	2			
+134	SSRN Electronic Journal	1.4361	2.27	6	14	32	7			
+135	Proceedings of the Estonian Academy of Sciences	-2.2238	1.1206	14	11	22	2			
+136	Systems	2.104	1.1446	4	11	22	6			
+137	Creative Education	0.7227	2.4342	8	2	4	2			
+138	Applied System Innovation	0.1929	2.5672	8	6	12	2			
+139	Interactive Learning Environments	2.1825	1.6148	4	2	4	2			
+140	Journal of Building Engineering	0.7894	2.4414	8	1	2	2			
+141	International Journal of Educational Technology in Higher Education	-2.3124	1.3332	14	9	19	5			
+142	Multimodal Technologies and Interaction	-2.08	1.249	14	7	15	4			
+143	Software Practice and Experience	-0.9427	2.7031	10	2	4	2			
+144	Journal of Management in Engineering	1.7166	1.7969	5	0	0	2			
+145	Journal of Educational Computing Research	-1.9815	1.1094	14	3	7	3			
+146	Remote Sensing	0.158	2.5386	8	8	16	3			
+147	Education and Information Technologies	-2.1319	1.1461	14	18	45	6			
+148	arXiv (Cornell University)	0.7943	2.3084	7	0	0	2			
+149	Frontiers in Virtual Reality	-2.414	1.0204	14	3	6	2			
+150	Cognitive Robotics	0.353	2.2742	8	9	18	2			
+151	International Journal of Technology and Design Education	-1.8123	1.125	14	3	6	2			
+152	EAI/Springer Innovations in Communication and Computing	1.7337	2.067	6	1	2	2			
+153	Proceedings of the Canadian Engineering Education Association (CEEA)	1.4583	1.7315	6	1	2	3			
+154	Science	-2.3737	1.305	14	5	10	3			
+155	Springer series in advanced manufacturing	1.5804	2.1408	6	2	5	3			
+156	Review of Educational Research	-2.3041	1.062	14	4	8	2			
+157	Engineering	-0.1497	2.5496	9	0	0	3			
+158	Open Engineering	1.3039	2.0681	6	23	60	9			
+159	Fluids	0.4702	2.3465	8	12	24	2			
+160	Journal of Engineering Education	-2.3777	0.5428	16	4	9	7			
+161	2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)	-0.485	2.6206	10	10	20	2			
+162	2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)	-0.3487	2.4677	10	10	20	2			
+163	AIP conference proceedings	1.9951	1.6473	4	6	14	5			
+164	International Journal of Computer Integrated Manufacturing	2.0212	1.4425	4	16	37	4			
+165	Journal of Ambient Intelligence and Humanized Computing	-1.0671	2.3602	10	4	8	2			
+166	Technologies	1.2514	1.9454	6	10	23	4			
+167	Higher Education	-1.0838	2.1564	11	0	0	2			
+168	Computers in Industry	1.1421	2.1561	6	11	23	4			
+169	IEEE Internet of Things Journal	1.258	2.4701	6	5	10	3			
+170	2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)	-0.4909	2.3846	10	11	24	3			
+171	Technology in Society	-0.8273	2.1411	10	5	11	4			
+172	Educational Psychology	-2.2604	1.0252	14	4	8	2			
+173	International Journal of Electrical Engineering Education	-0.3501	2.56	10	11	22	3			
+174	International Journal of Production Economics	1.5179	1.9133	6	2	4	2			
+175	Sensors	0.3371	2.4499	8	54	152	14			
+176	Annual Reviews in Control	-1.0542	2.5021	10	4	8	2			
+177	Virtual Reality	-2.2038	1.1998	14	12	30	4			
+178	Future Generation Computer Systems	1.0998	2.5315	6	1	2	2			

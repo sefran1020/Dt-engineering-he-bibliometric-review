@@ -1,0 +1,19 @@
+{
+  "session_id": "20260519_113529",
+  "started_at": "2026-05-19T11:35:29.167886",
+  "config": {
+    "total_articles": 126,
+    "extractable_articles": 126,
+    "min_abstract_length": 50,
+    "batch_size": 11,
+    "provider": "DeepSeek",
+    "model": "deepseek-chat",
+    "use_cache": true
+  },
+  "operations": [],
+  "completed_at": "2026-05-19T11:41:04.873486",
+  "stats": {
+    "n_extracted": 126,
+    "n_hallucination_nulled": 59
+  }
+}

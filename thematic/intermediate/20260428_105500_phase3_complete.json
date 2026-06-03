@@ -1,0 +1,466 @@
+{
+  "session_id": "20260428_105500",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-04-28T19:14:22.996693",
+  "data": {
+    "alternative_formulations": [
+      {
+        "id": "F1",
+        "approach": "By Data Source and Analytical Goal",
+        "rationale": "This organization directly reflects the primary difference between the two themes: one focuses on predictive modeling using behavioral data (logs, sensors), while the other focuses on emotion detection using textual or survey data. It maps seamlessly onto the data-driven inductive results.",
+        "review_question": {
+          "full_text": "How are data-driven methods applied to student and faculty mental health in higher education, specifically (1) using behavioral data for predictive mental health modeling and (2) using textual and survey data for emotion and stress detection?",
+          "population_context": "Students and faculty in higher education",
+          "concept_phenomenon": "Data-driven methods for mental health prediction and emotion detection",
+          "context_setting": "Educational settings using learning analytics and data mining"
+        },
+        "general_objective": "To systematically review the literature on data-driven approaches to mental health in education, distinguishing between predictive modeling from behavioral data and emotion detection from textual/survey data.",
+        "specific_objectives": [
+          {
+            "id": "OE1",
+            "text": "To analyze the effectiveness, methods, and ethical considerations of machine learning models that predict student mental health conditions from behavioral data such as internet logs, mobile sensors, and academic records.",
+            "primary_theme": "Predicting Student Mental Health from Behavioral Data",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Predicting Student Mental Health from Behavioral Data"
+            ],
+            "analysis_type": "comparative",
+            "contribution": "Addresses the first part of the review question by synthesizing predictive approaches and their common features (privacy, explainability)."
+          },
+          {
+            "id": "OE2",
+            "text": "To examine the techniques and outcomes of sentiment analysis, data mining, and multimodal sensing for detecting emotions and stress in students and faculty, including intervention frameworks.",
+            "primary_theme": "Emotion and Stress in Learning Analytics",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Emotion and Stress in Learning Analytics"
+            ],
+            "analysis_type": "descriptive",
+            "contribution": "Addresses the second part of the review question by summarizing emotion detection methods and their application to both populations."
+          }
+        ],
+        "coverage_matrix": {
+          "Predicting Student Mental Health from Behavioral Data": [
+            "OE1"
+          ],
+          "Emotion and Stress in Learning Analytics": [
+            "OE2"
+          ]
+        },
+        "advantages": [
+          "Clear mapping to themes",
+          "Covers all studies without overlap",
+          "Highlights methodological differences"
+        ],
+        "limitations": [
+          "Does not explicitly address the gap in combining both approaches",
+          "May reinforce separation rather than integration"
+        ],
+        "estimated_coverage_pct": 100,
+        "generalizability": "This structure is easily generalizable to larger corpora with similar theme distinctions; it relies on clear data source and goal differences."
+      },
+      {
+        "id": "F2",
+        "approach": "By Target Population and Ethical Sensitivity",
+        "rationale": "The themes differ not only in data and goal but also in target population (students only vs. students and faculty) and ethical focus (privacy/explainability present vs. absent). This organization highlights these often-overlooked dimensions and points to gaps.",
+        "review_question": {
+          "full_text": "How does the literature on data-driven mental health analytics in education vary with respect to target population (students vs. faculty) and the inclusion of privacy and ethical considerations?",
+          "population_context": "Students and faculty in higher education",
+          "concept_phenomenon": "Data-driven mental health analytics with differential attention to privacy and populations",
+          "context_setting": "Educational data mining and learning analytics"
+        },
+        "general_objective": "To systematically review the literature on data-driven mental health analytics in education, contrasting studies focused solely on students with those including faculty, and examining the role of privacy and ethics.",
+        "specific_objectives": [
+          {
+            "id": "OE1",
+            "text": "To synthesize studies that predict student mental health from behavioral data, assessing how they incorporate privacy-preserving techniques and explainable AI.",
+            "primary_theme": "Predicting Student Mental Health from Behavioral Data",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Predicting Student Mental Health from Behavioral Data"
+            ],
+            "analysis_type": "relational",
+            "contribution": "Focuses on the subset of studies that explicitly address privacy and explainability, revealing best practices and gaps."
+          },
+          {
+            "id": "OE2",
+            "text": "To analyze studies that detect emotions and stress in both students and faculty using textual and survey data, evaluating the extent to which they address ethical concerns such as data privacy.",
+            "primary_theme": "Emotion and Stress in Learning Analytics",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Emotion and Stress in Learning Analytics"
+            ],
+            "analysis_type": "comparative",
+            "contribution": "Compares the ethical treatment across populations and highlights the absence of privacy measures in this theme."
+          }
+        ],
+        "coverage_matrix": {
+          "Predicting Student Mental Health from Behavioral Data": [
+            "OE1"
+          ],
+          "Emotion and Stress in Learning Analytics": [
+            "OE2"
+          ]
+        },
+        "advantages": [
+          "Reveals gaps in faculty mental health prediction",
+          "Highlights ethical disparities between themes",
+          "Encourages cross-pollination"
+        ],
+        "limitations": [
+          "May not fully capture methodological differences",
+          "One theme includes both populations but not exclusively, so comparison is asymmetrical"
+        ],
+        "estimated_coverage_pct": 100,
+        "generalizability": "Works well for reviews where themes have demographic and ethical dimensions; may be less suitable if populations are homogeneous."
+      }
+    ],
+    "recommended": "F1",
+    "recommendation_rationale": "F1 is recommended because it directly mirrors the inductive themes and maintains high methodological fidelity. Its data source and goal distinction is clearly present in the literature, ensuring that objectives are mutually exclusive and cover all studies. F2, while insightful, relies on secondary dimensions (population and ethics) that are not equally distributed across themes and might introduce interpretation bias. F1 is more generalizable to similar reviews.",
+    "comparison_summary": "Both formulations align with the two themes and ensure no overlap in primary scope. F1 organizes by data source and analytical goal, which are the primary differentiators in the taxonomy. F2 organizes by target population and ethical sensitivity, offering a different perspective but risking overinterpretation. F1 is more empirically grounded.",
+    "all_formulations": [
+      {
+        "id": "F1",
+        "approach": "By Data Source and Analytical Goal",
+        "rationale": "This organization directly reflects the primary difference between the two themes: one focuses on predictive modeling using behavioral data (logs, sensors), while the other focuses on emotion detection using textual or survey data. It maps seamlessly onto the data-driven inductive results.",
+        "review_question": {
+          "full_text": "How are data-driven methods applied to student and faculty mental health in higher education, specifically (1) using behavioral data for predictive mental health modeling and (2) using textual and survey data for emotion and stress detection?",
+          "population_context": "Students and faculty in higher education",
+          "concept_phenomenon": "Data-driven methods for mental health prediction and emotion detection",
+          "context_setting": "Educational settings using learning analytics and data mining"
+        },
+        "general_objective": "To systematically review the literature on data-driven approaches to mental health in education, distinguishing between predictive modeling from behavioral data and emotion detection from textual/survey data.",
+        "specific_objectives": [
+          {
+            "id": "OE1",
+            "text": "To analyze the effectiveness, methods, and ethical considerations of machine learning models that predict student mental health conditions from behavioral data such as internet logs, mobile sensors, and academic records.",
+            "primary_theme": "Predicting Student Mental Health from Behavioral Data",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Predicting Student Mental Health from Behavioral Data"
+            ],
+            "analysis_type": "comparative",
+            "contribution": "Addresses the first part of the review question by synthesizing predictive approaches and their common features (privacy, explainability)."
+          },
+          {
+            "id": "OE2",
+            "text": "To examine the techniques and outcomes of sentiment analysis, data mining, and multimodal sensing for detecting emotions and stress in students and faculty, including intervention frameworks.",
+            "primary_theme": "Emotion and Stress in Learning Analytics",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Emotion and Stress in Learning Analytics"
+            ],
+            "analysis_type": "descriptive",
+            "contribution": "Addresses the second part of the review question by summarizing emotion detection methods and their application to both populations."
+          }
+        ],
+        "coverage_matrix": {
+          "Predicting Student Mental Health from Behavioral Data": [
+            "OE1"
+          ],
+          "Emotion and Stress in Learning Analytics": [
+            "OE2"
+          ]
+        },
+        "advantages": [
+          "Clear mapping to themes",
+          "Covers all studies without overlap",
+          "Highlights methodological differences"
+        ],
+        "limitations": [
+          "Does not explicitly address the gap in combining both approaches",
+          "May reinforce separation rather than integration"
+        ],
+        "estimated_coverage_pct": 100,
+        "generalizability": "This structure is easily generalizable to larger corpora with similar theme distinctions; it relies on clear data source and goal differences."
+      },
+      {
+        "id": "F2",
+        "approach": "By Target Population and Ethical Sensitivity",
+        "rationale": "The themes differ not only in data and goal but also in target population (students only vs. students and faculty) and ethical focus (privacy/explainability present vs. absent). This organization highlights these often-overlooked dimensions and points to gaps.",
+        "review_question": {
+          "full_text": "How does the literature on data-driven mental health analytics in education vary with respect to target population (students vs. faculty) and the inclusion of privacy and ethical considerations?",
+          "population_context": "Students and faculty in higher education",
+          "concept_phenomenon": "Data-driven mental health analytics with differential attention to privacy and populations",
+          "context_setting": "Educational data mining and learning analytics"
+        },
+        "general_objective": "To systematically review the literature on data-driven mental health analytics in education, contrasting studies focused solely on students with those including faculty, and examining the role of privacy and ethics.",
+        "specific_objectives": [
+          {
+            "id": "OE1",
+            "text": "To synthesize studies that predict student mental health from behavioral data, assessing how they incorporate privacy-preserving techniques and explainable AI.",
+            "primary_theme": "Predicting Student Mental Health from Behavioral Data",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Predicting Student Mental Health from Behavioral Data"
+            ],
+            "analysis_type": "relational",
+            "contribution": "Focuses on the subset of studies that explicitly address privacy and explainability, revealing best practices and gaps."
+          },
+          {
+            "id": "OE2",
+            "text": "To analyze studies that detect emotions and stress in both students and faculty using textual and survey data, evaluating the extent to which they address ethical concerns such as data privacy.",
+            "primary_theme": "Emotion and Stress in Learning Analytics",
+            "secondary_themes": [],
+            "themes_covered": [
+              "Emotion and Stress in Learning Analytics"
+            ],
+            "analysis_type": "comparative",
+            "contribution": "Compares the ethical treatment across populations and highlights the absence of privacy measures in this theme."
+          }
+        ],
+        "coverage_matrix": {
+          "Predicting Student Mental Health from Behavioral Data": [
+            "OE1"
+          ],
+          "Emotion and Stress in Learning Analytics": [
+            "OE2"
+          ]
+        },
+        "advantages": [
+          "Reveals gaps in faculty mental health prediction",
+          "Highlights ethical disparities between themes",
+          "Encourages cross-pollination"
+        ],
+        "limitations": [
+          "May not fully capture methodological differences",
+          "One theme includes both populations but not exclusively, so comparison is asymmetrical"
+        ],
+        "estimated_coverage_pct": 100,
+        "generalizability": "Works well for reviews where themes have demographic and ethical dimensions; may be less suitable if populations are homogeneous."
+      }
+    ],
+    "recommended_formulation_id": "F1",
+    "review_question": {
+      "full_text": "How are data-driven methods applied to student and faculty mental health in higher education, specifically (1) using behavioral data for predictive mental health modeling and (2) using textual and survey data for emotion and stress detection?",
+      "population_context": "Students and faculty in higher education",
+      "concept_phenomenon": "Data-driven methods for mental health prediction and emotion detection",
+      "context_setting": "Educational settings using learning analytics and data mining"
+    },
+    "general_objective": "To systematically review the literature on data-driven approaches to mental health in education, distinguishing between predictive modeling from behavioral data and emotion detection from textual/survey data.",
+    "specific_objectives": [
+      {
+        "id": "OE1",
+        "text": "To analyze the effectiveness, methods, and ethical considerations of machine learning models that predict student mental health conditions from behavioral data such as internet logs, mobile sensors, and academic records.",
+        "primary_theme": "Predicting Student Mental Health from Behavioral Data",
+        "secondary_themes": [],
+        "themes_covered": [
+          "Predicting Student Mental Health from Behavioral Data"
+        ],
+        "analysis_type": "comparative",
+        "contribution": "Addresses the first part of the review question by synthesizing predictive approaches and their common features (privacy, explainability).",
+        "article_keys": [
+          "Alam2024",
+          "Biswas2025",
+          "Chawla2025",
+          "Ghosh2026",
+          "Gulnaz2025",
+          "Guo2022",
+          "Islam2026",
+          "Jia2024",
+          "Miranda2025",
+          "Moon2022",
+          "Murugananthan2017",
+          "Nnadi2026",
+          "Nuankaew2022",
+          "Pallavi2024",
+          "Quan2018",
+          "Saban2025",
+          "Zhang2024"
+        ],
+        "n_articles": 17
+      },
+      {
+        "id": "OE2",
+        "text": "To examine the techniques and outcomes of sentiment analysis, data mining, and multimodal sensing for detecting emotions and stress in students and faculty, including intervention frameworks.",
+        "primary_theme": "Emotion and Stress in Learning Analytics",
+        "secondary_themes": [],
+        "themes_covered": [
+          "Emotion and Stress in Learning Analytics"
+        ],
+        "analysis_type": "descriptive",
+        "contribution": "Addresses the second part of the review question by summarizing emotion detection methods and their application to both populations.",
+        "article_keys": [
+          "Alfredo2023",
+          "Alharbi2019",
+          "Alharbi2020",
+          "Asha2025",
+          "Avramova2026",
+          "Bojorque2024",
+          "Bojorque2025",
+          "II2025",
+          "Mayeron2026",
+          "Paulchamy2024",
+          "Yildirim2026",
+          "Yue2024"
+        ],
+        "n_articles": 12
+      }
+    ],
+    "coverage_matrix": {
+      "Predicting Student Mental Health from Behavioral Data": [
+        "OE1"
+      ],
+      "Emotion and Stress in Learning Analytics": [
+        "OE2"
+      ]
+    },
+    "advantages": [
+      "Clear mapping to themes",
+      "Covers all studies without overlap",
+      "Highlights methodological differences"
+    ],
+    "limitations": [
+      "Does not explicitly address the gap in combining both approaches",
+      "May reinforce separation rather than integration"
+    ],
+    "estimated_coverage_pct": 100,
+    "generalizability": "This structure is easily generalizable to larger corpora with similar theme distinctions; it relies on clear data source and goal differences.",
+    "approach": "By Data Source and Analytical Goal",
+    "_theme_reference_check": {
+      "valid_references": 2,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    },
+    "article_objective_mapping": {
+      "articles_by_objective": {
+        "OE1": [
+          "Alam2024",
+          "Biswas2025",
+          "Chawla2025",
+          "Ghosh2026",
+          "Gulnaz2025",
+          "Guo2022",
+          "Islam2026",
+          "Jia2024",
+          "Miranda2025",
+          "Moon2022",
+          "Murugananthan2017",
+          "Nnadi2026",
+          "Nuankaew2022",
+          "Pallavi2024",
+          "Quan2018",
+          "Saban2025",
+          "Zhang2024"
+        ],
+        "OE2": [
+          "Alfredo2023",
+          "Alharbi2019",
+          "Alharbi2020",
+          "Asha2025",
+          "Avramova2026",
+          "Bojorque2024",
+          "Bojorque2025",
+          "II2025",
+          "Mayeron2026",
+          "Paulchamy2024",
+          "Yildirim2026",
+          "Yue2024"
+        ]
+      },
+      "objective_by_article": {
+        "Alam2024": [
+          "OE1"
+        ],
+        "Biswas2025": [
+          "OE1"
+        ],
+        "Chawla2025": [
+          "OE1"
+        ],
+        "Ghosh2026": [
+          "OE1"
+        ],
+        "Gulnaz2025": [
+          "OE1"
+        ],
+        "Guo2022": [
+          "OE1"
+        ],
+        "Islam2026": [
+          "OE1"
+        ],
+        "Jia2024": [
+          "OE1"
+        ],
+        "Miranda2025": [
+          "OE1"
+        ],
+        "Moon2022": [
+          "OE1"
+        ],
+        "Murugananthan2017": [
+          "OE1"
+        ],
+        "Nnadi2026": [
+          "OE1"
+        ],
+        "Nuankaew2022": [
+          "OE1"
+        ],
+        "Pallavi2024": [
+          "OE1"
+        ],
+        "Quan2018": [
+          "OE1"
+        ],
+        "Saban2025": [
+          "OE1"
+        ],
+        "Zhang2024": [
+          "OE1"
+        ],
+        "Alfredo2023": [
+          "OE2"
+        ],
+        "Alharbi2019": [
+          "OE2"
+        ],
+        "Alharbi2020": [
+          "OE2"
+        ],
+        "Asha2025": [
+          "OE2"
+        ],
+        "Avramova2026": [
+          "OE2"
+        ],
+        "Bojorque2024": [
+          "OE2"
+        ],
+        "Bojorque2025": [
+          "OE2"
+        ],
+        "II2025": [
+          "OE2"
+        ],
+        "Mayeron2026": [
+          "OE2"
+        ],
+        "Paulchamy2024": [
+          "OE2"
+        ],
+        "Yildirim2026": [
+          "OE2"
+        ],
+        "Yue2024": [
+          "OE2"
+        ]
+      },
+      "unassigned_articles": [],
+      "review_needed": [],
+      "summary": {
+        "total_articles": 29,
+        "assigned_articles": 29,
+        "unassigned_articles": 0,
+        "review_needed": 0,
+        "assignment_rate": 100.0,
+        "transitive_assigned": 29,
+        "keyword_assigned": 0,
+        "hallucinated_keys_removed": 0
+      }
+    }
+  }
+}

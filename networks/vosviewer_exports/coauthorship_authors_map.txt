@@ -1,0 +1,491 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	Syed Waqas Ahmed	2.2793	0.2174	1	1	1	1	2025.0		
+2	Abbas K. Zaidi	2.7207	-0.2174	1	1	1	1	2025.0		
+3	Jonathan Álvarez Ariza	2.7164	-0.0707	2	1	1	1	2026.0		
+4	Carola Hernández Hernández	2.275	0.3641	2	1	1	1	2026.0		
+5	Yu Qian Ang	2.358	0.045	3	4	4	1	2026.0		
+6	Lester Ong	2.6818	0.0954	3	4	4	1	2026.0		
+7	J. C. Teo	2.2066	0.335	3	4	4	1	2026.0		
+8	Jielong Vincent Gan	2.4374	0.5686	3	4	4	1	2026.0		
+9	Jung Min Han	2.7302	0.4206	3	4	4	1	2026.0		
+10	Romeo Ballinas	2.3621	0.6964	4	2	2	1	2024.0		
+11	Rodrigo Urcid Puga	2.2873	0.2231	4	2	2	1	2024.0		
+12	Juan Pablo Medrano	2.7345	0.3949	4	2	2	1	2024.0		
+13	V. N. Baranov	2.518	0.318	5	5	5	1	2022.0		
+14	A. I. Bezrukikh	2.2465	0.3749	5	5	5	1	2022.0		
+15	И. Л. Константинов	2.1589	0.6385	5	5	5	1	2022.0		
+16	Edward A. Rudnitsky	2.7038	0.5252	5	5	5	1	2022.0		
+17	N. S. Solopeko	2.6162	0.7888	5	5	5	1	2022.0		
+18	Yuriy Viktorovich Baykovskiy	2.3447	0.8456	5	5	5	1	2022.0		
+19	Vita Santa Barletta	2.6655	0.6669	6	5	5	1	2025.0		
+20	Danilo Caivano	2.3064	0.9873	6	5	5	1	2025.0		
+21	Christian Catalano	2.2082	0.5166	6	5	5	1	2025.0		
+22	Adriano Gentile	2.4797	0.4597	6	5	5	1	2025.0		
+23	Davide Pio Posa	2.5779	0.9305	6	5	5	1	2025.0		
+24	Antonio Piccinno	2.1205	0.7802	6	5	5	1	2025.0		
+25	Alexander S. Behr	2.6357	0.9648	7	7	7	1	2023.0		
+26	Laura Neuendorf	2.4417	1.0445	7	7	7	1	2023.0		
+27	Piriyanth Sakthithasan	2.5337	0.7828	7	7	7	1	2023.0		
+28	Michael Karan	2.5021	0.9189	7	7	7	1	2023.0		
+29	Q. Fang	2.5558	1.055	7	7	7	1	2023.0		
+30	Konrad Boettcher	2.3311	0.8119	7	11	12	2	2023.0		
+31	Claudius Terkowsky	2.3027	0.893	7	11	12	2	2023.0		
+32	Norbert Kockmann	2.6303	0.8439	7	7	7	1	2023.0		
+33	Marcel Schade	2.1448	0.6505	7	5	5	1	2023.0		
+34	Dean Brandner	1.9893	0.8033	7	5	5	1	2023.0		
+35	Sabrina Grünendahl	2.032	0.6848	7	5	5	1	2023.0		
+36	B. Pasaliu	2.0578	0.899	7	5	5	1	2023.0		
+37	Angeliki Boltsi	2.4908	0.8014	8	4	4	1	2025.0		
+38	Dimitrios Kosmanos	2.2464	1.2746	8	4	4	1	2025.0		
+39	Apostolos Xenakis	2.5392	1.1266	8	4	4	1	2025.0		
+40	Periklis Chatzimisios	2.0156	1.041	8	4	4	1	2025.0		
+41	Costas Chaikalis	2.1669	0.751	8	4	4	1	2025.0		
+42	Francesco Bonavolonta	1.9792	1.222	9	3	3	1	2026.0		
+43	María Teresa Verde	2.3193	1.3812	9	3	3	1	2026.0		
+44	Rosario Schiano Lo Moriello	2.4792	1.0414	9	3	3	1	2026.0		
+45	Annalisa Liccardo	2.1391	0.8822	9	3	3	1	2026.0		
+46	Jakub Brazina	2.1135	1.5363	10	4	4	1	2022.0		
+47	Vojtech Stepanek	2.0341	1.0127	10	4	4	1	2022.0		
+48	Michal Holub	2.4063	1.3883	10	4	4	1	2022.0		
+49	Jan Vetiška	1.8827	1.3026	10	4	4	1	2022.0		
+50	František Bradáč	2.3579	1.063	10	4	4	1	2022.0		
+51	Jianhua Cao	2.0785	1.3861	11	6	6	1	2024.0		
+52	Zhigang Jiang	1.9956	1.1092	11	6	6	1	2024.0		
+53	Wei Hu	1.8863	1.5989	11	6	6	1	2024.0		
+54	Xuhui Xia	1.7988	1.3218	11	6	6	1	2024.0		
+55	Xiang Liu	2.277	1.1725	11	6	6	1	2024.0		
+56	Xiaoqin Liu	2.1691	1.6603	11	6	6	1	2024.0		
+57	Xiong Bao	2.3633	1.447	11	6	6	1	2024.0		
+58	Rolando Chacón	1.8115	1.2979	12	5	5	1	2018.0		
+59	Martí Sánchez‐Juny	2.2688	1.4482	12	5	5	1	2018.0		
+60	E. Real	2.1812	1.7118	12	5	5	1	2018.0		
+61	Xavier Gironella	2.083	1.2411	12	5	5	1	2018.0		
+62	Jaume Puigagut Juárez	1.7239	1.5615	12	5	5	1	2018.0		
+63	Alberto Ledesma	1.9097	1.7687	12	5	5	1	2018.0		
+64	Shuaihua Chen	2.1253	1.4021	13	1	1	1	2025.0		
+65	Yajuan Chen	1.6839	1.8368	13	1	1	1	2025.0		
+66	Veselin Chobanov	1.6322	1.5134	14	2	2	1	2026.0		
+67	Aneliya Manukova	2.0795	1.6852	14	2	2	1	2026.0		
+68	Snezhinka Zaharieva	1.7071	1.9866	14	2	2	1	2026.0		
+69	Francesco Colace	1.4255	1.8735	15	4	4	1	2025.0		
+70	Flavia Ferrandino	1.9491	1.9592	15	4	4	1	2025.0		
+71	Marco Lombardi	1.9007	1.6339	15	4	4	1	2025.0		
+72	Angelo Lorusso	1.6563	2.1071	15	4	4	1	2025.0		
+73	Carmine Valentino	1.5769	1.5835	15	4	4	1	2025.0		
+74	Daniel Cortés	1.8137	1.9357	16	5	5	1	2020.0		
+75	José Ramírez	1.8078	1.8086	16	5	5	1	2020.0		
+76	Luis E. Villagómez	1.7068	1.7351	16	5	5	1	2020.0		
+77	Rafael Batres	1.7005	1.9595	16	5	5	1	2020.0		
+78	Virgilio Vásquez López	1.5349	1.9604	16	7	7	2	2022.5		
+79	Arturo Molina	1.6147	1.8057	16	5	5	1	2020.0		
+80	Luis Alberto Cruz Salazar	1.1992	2.0603	17	4	4	1	2025.0		
+81	Hamilton Steven Tovar	1.7228	2.1459	17	4	4	1	2025.0		
+82	Edwin Alexander Prada Salamanca	1.3506	1.7703	17	4	4	1	2025.0		
+83	Juan Carlos Márquez Juárez	1.43	2.2939	17	4	4	1	2025.0		
+84	Ernesto Monroy Cruz	1.6744	1.8207	17	4	4	1	2025.0		
+85	Joseph D. Cuiffi	1.0819	2.158	18	5	5	1	2021.0		
+86	Haifeng Wang	1.4411	1.8375	18	5	5	1	2021.0		
+87	Josephine Heim	1.6269	2.0447	18	5	5	1	2021.0		
+88	Brian Anthony	1.2678	2.3651	18	5	5	1	2021.0		
+89	Sangwoon Kim	1.1696	1.8944	18	5	5	1	2021.0		
+90	David Donghyun Kim	1.5392	2.3083	18	5	5	1	2021.0		
+91	Matteo De Marchi	1.3189	2.4267	19	3	3	1	2025.0		
+92	Andrea Revolti	1.1386	1.9277	19	3	3	1	2025.0		
+93	Patrick Dallasega	1.4788	2.0869	19	3	3	1	2025.0		
+94	Erwin Rauch	0.9788	2.2675	19	3	3	1	2025.0		
+95	Sabri Deniz	1.189	2.495	20	3	3	1	2022.0		
+96	Ulf Christian Müller	1.0087	1.9961	20	3	3	1	2022.0		
+97	Ivo Steiner	1.3489	2.1552	20	3	3	1	2022.0		
+98	Thomas Sergi	0.8489	2.3359	20	3	3	1	2022.0		
+99	Erika Elefante	1.1859	2.0888	21	1	1	1	2024.0		
+100	Pedro Gabriel Vindrola	0.7445	2.5235	21	1	1	1	2024.0		
+101	Kristina Eriksson	1.0782	2.2685	22	3	3	1	2022.0		
+102	Abdlkarim Alsaleh	0.738	2.1093	22	3	3	1	2022.0		
+103	Shervin Behzad Far	0.5782	2.4491	22	3	3	1	2022.0		
+104	David Stjern	0.9183	2.6083	22	3	3	1	2022.0		
+105	Anis Fatima	0.7313	2.4102	23	3	3	2	2025.5		
+106	John L. Irwin	0.9967	2.4522	23	1	1	1	2025.0		
+107	Vitoria de Melo Freires	0.2961	2.5299	24	3	3	1	2025.0		
+108	Atila Lucas	0.6362	2.6891	24	3	3	1	2025.0		
+109	Roberto Higino Pereira Silva	0.4559	2.1901	24	3	3	1	2025.0		
+110	Ely Almeida	0.7961	2.3493	24	3	3	1	2025.0		
+111	Feral Foskett	0.3028	2.7257	25	2	2	1	2025.0		
+112	Chady Elias	0.2279	2.2525	25	2	2	1	2025.0		
+113	R. R. A. Issa	0.6752	2.4242	25	2	2	1	2025.0		
+114	Xiangfu Fu	0.1573	2.745	26	2	2	1	2025.0		
+115	Yaping Wang	0.5297	2.4436	26	2	2	1	2025.0		
+116	Yuqi Fan	0.0824	2.2718	26	2	2	1	2025.0		
+117	Juan J. Fuertes	0.2949	2.7045	27	5	5	1	2021.0		
+118	Miguel A. Prada	0.1967	2.2338	27	5	5	1	2021.0		
+119	Jose Ramon Rodriguez-Ossorio	0.3825	2.4409	27	5	5	1	2021.0		
+120	Raúl González-Herbón	-0.0748	2.2906	27	5	5	1	2021.0		
+121	Daniel Pérez	0.0234	2.7614	27	5	5	1	2021.0		
+122	Manuel Domí­nguez	-0.1624	2.5542	27	5	5	1	2021.0		
+123	Andrea Galeazzi	0.0512	2.775	28	6	6	1	2024.0		
+124	Paolo Marenghi	-0.1223	2.2238	28	6	6	1	2024.0		
+125	Lamberto Duò	-0.2316	2.7135	28	6	6	1	2024.0		
+126	Maurizio Galardo	0.2454	2.5616	28	6	6	1	2024.0		
+127	Renato Rota	-0.0394	2.5007	28	6	6	1	2024.0		
+128	Susanna Sancassani	-0.3191	2.4364	28	6	6	1	2024.0		
+129	Flavio Manenti	0.159	2.2871	28	6	6	1	2024.0		
+130	Jaime Gallego	-0.4041	2.7106	29	1	1	1	2025.0		
+131	Francesc Vallverdú	0.0374	2.2759	29	1	1	1	2025.0		
+132	D. Garcia	-0.4542	2.2303	30	4	4	1	2026.0		
+133	Isabel Alonso Correa	-0.3747	2.7539	30	4	4	1	2026.0		
+134	Sergio García González	-0.0819	2.6059	30	4	4	1	2026.0		
+135	A.A Reyes Sanchez	-0.6055	2.5203	30	4	4	1	2026.0		
+136	Gabriel Villarrubia González	-0.1304	2.2807	30	4	4	1	2026.0		
+137	José Alejandro González-Medina	-0.5734	2.7128	31	2	2	1	2026.0		
+138	Paula González-Suárez	-0.6483	2.2396	31	2	2	1	2026.0		
+139	Pedro M. Hernández-Castellano	-0.201	2.4114	31	2	2	1	2026.0		
+140	Furkan Guc	-0.7166	2.6808	32	2	2	1	2021.0		
+141	Jairo Viola	-0.3443	2.3793	32	2	2	1	2021.0		
+142	YangQuan Chen	-0.7915	2.2076	32	2	2	1	2021.0		
+143	Thiago A. Guimarães	-0.9793	2.5995	33	1	1	1	2026.0		
+144	James Canino	-0.5379	2.1648	33	1	1	1	2026.0		
+145	Matthew Guo	-0.8132	2.2222	34	5	7	2	2024.0		
+146	Zhiyun Zhang	-1.172	2.0813	34	3	3	1	2025.0		
+147	Pablo Orduña	-1.0023	2.4271	34	5	7	2	2024.0		
+148	Rania Hussein	-0.9687	2.2672	34	5	7	2	2024.0		
+149	Polina Häfner	-1.1191	2.5406	35	5	5	1	2024.0		
+150	Viktoria Bergmann	-0.9458	2.013	35	5	5	1	2024.0		
+151	Victor Häfner	-1.3049	2.3335	35	5	5	1	2024.0		
+152	Felix Longge Michels	-1.2173	2.0699	35	5	5	1	2024.0		
+153	Michael Grethler	-0.76	2.2202	35	5	5	1	2024.0		
+154	Abhijit Karande	-0.8476	2.4838	35	5	5	1	2024.0		
+155	Lisa Hagedorn	-1.3383	1.9973	36	2	2	1	2023.0		
+156	Theresa Riedelsheimer	-1.2635	2.4705	36	2	2	1	2023.0		
+157	Rainer Stark	-0.8911	2.1691	36	2	2	1	2023.0		
+158	Mohammad Heidarinejad	-1.0714	1.9228	37	1	1	1	2023.0		
+159	Ankit Srivastava	-1.5128	2.3576	37	1	1	1	2023.0		
+160	Stefan Herrmann	-1.6995	2.2589	38	13	13	1	2022.0		
+161	Daniel Felder	-1.7608	1.9876	38	13	13	1	2022.0		
+162	Maria Padligur	-1.3914	1.9713	38	13	13	1	2022.0		
+163	Sebastian Brosch	-1.6192	1.8763	38	13	13	1	2022.0		
+164	Matthias Geiger	-1.5252	1.7382	38	13	13	1	2022.0		
+165	Felix Stockmeier	-1.1682	1.821	38	13	13	1	2022.0		
+166	Kristina Baitalow	-1.1516	1.9884	38	13	13	1	2022.0		
+167	Deniz Rall	-1.3406	1.7525	38	13	13	1	2022.0		
+168	Robert Femmer	-1.188	2.2894	38	13	13	1	2022.0		
+169	Florian Roghmans	-1.6227	2.105	38	13	13	1	2022.0		
+170	Martin Hauser	-1.5355	2.3545	38	13	13	1	2022.0		
+171	Jannik Mehlis	-1.0867	2.1381	38	13	13	1	2022.0		
+172	John Linkhorst	-1.3504	2.3905	38	13	13	1	2022.0		
+173	Matthias Weßling	-1.3774	2.1777	38	13	13	1	2022.0		
+174	Wenxuan Hu	-1.8102	2.0161	39	4	4	1	2025.0		
+175	Zhuoxuan Cao	-1.2866	2.1018	39	4	4	1	2025.0		
+176	Ali Messaoudi	-1.335	1.7765	39	4	4	1	2025.0		
+177	Peilin Li	-1.6588	1.7261	39	4	4	1	2025.0		
+178	Zhiguo Zeng	-1.5794	2.2497	39	4	4	1	2025.0		
+179	Yanrong Hu	-1.6224	1.8737	40	0	0	1	2026.0		
+180	Jozef Husár	-2.0047	1.871	41	3	3	1	2026.0		
+181	Justyna Trojanowska	-1.6646	2.0302	41	3	3	1	2026.0		
+182	Stella Hrehová	-1.8449	1.5312	41	3	3	1	2026.0		
+183	Piotr Trojanowski	-1.5047	1.6904	41	3	3	1	2026.0		
+184	Pedro Amarante	-0.7991	2.5956	34	4	4	1	2023.0		
+185	Luis Rodríguez-Gil	-0.6271	2.4076	34	4	4	1	2023.0		
+186	Eugene Jeon	-1.583	1.6314	42	2	2	1	2024.0		
+187	Yeon Hee Kim	-1.9554	1.9329	42	2	2	1	2024.0		
+188	Gyeongmin Lee	-2.0303	1.4597	42	2	2	1	2024.0		
+189	Fan Jiang	-2.2374	1.7056	43	8	8	1	2026.0		
+190	Feizhou Jiang	-2.2104	1.3712	43	8	8	1	2026.0		
+191	Y. Xu	-1.7315	1.3388	43	8	8	1	2026.0		
+192	Yang Zhuang	-1.972	1.2662	43	8	8	1	2026.0		
+193	Jun Qian	-1.6374	1.6111	43	8	8	1	2026.0		
+194	Hongxing Liu	-1.7965	1.819	43	8	8	1	2026.0		
+195	Xiaoxiong Su	-2.0288	1.8521	43	8	8	1	2026.0		
+196	Senyang Chen	-2.0945	1.5503	43	8	8	1	2026.0		
+197	Xue Chen	-1.8532	1.5512	43	8	8	1	2026.0		
+198	Shane Keaveney	-1.8064	1.3841	44	5	5	1	2021.0		
+199	Lydia Athanasopoulou	-2.0262	1.3359	44	5	5	1	2021.0		
+200	Vasilis Siatras	-1.8547	1.2605	44	5	5	1	2021.0		
+201	Panagiotis Stavropoulos	-1.9866	1.2212	44	5	5	1	2021.0		
+202	Dimitris Mourtzis	-2.0911	1.4923	44	7	7	2	2021.5		
+203	Denis P. Dowling	-1.9012	1.4647	44	5	5	1	2021.0		
+204	Muhammad S Khan	0.4967	2.4766	23	2	2	1	2026.0		
+205	John Irwin	0.5286	2.2745	23	2	2	1	2026.0		
+206	Yury A. Kuleshov	-2.2197	1.2339	45	9	9	1	2024.0		
+207	Kabir Nagpal	-2.4027	1.4578	45	9	9	1	2024.0		
+208	Korel Ucpinar	-2.2406	1.6111	45	9	9	1	2024.0		
+209	Alisha Gadaginmath	-2.435	1.2104	45	9	9	1	2024.0		
+210	Sanjana Gadaginmath	-1.8278	1.2079	45	9	9	1	2024.0		
+211	Katie O’Daniel	-2.219	1.0083	45	9	9	1	2024.0		
+212	Dalbert Sun	-1.9834	1.047	45	9	9	1	2024.0		
+213	Lucas Tan	-2.0527	1.3855	45	9	9	1	2024.0		
+214	Nathan Veatch	-1.822	1.4477	45	9	9	1	2024.0		
+215	Hridhay Monangi	-2.0069	1.6245	45	9	9	1	2024.0		
+216	E. M. H. K. Kumarasinghe	-2.3034	1.2347	46	6	8	2	2024.0		
+217	N. N. Liyanawaduge	-2.2011	1.154	46	6	8	2	2024.0		
+218	Asela K. Kulatunga	-2.08	1.2008	46	6	8	2	2024.0		
+219	Dammika Seneviratne	-2.045	1.446	46	4	4	1	2025.0		
+220	M. Darmawardana	-2.2646	1.4783	46	4	4	1	2025.0		
+221	Francis Kwateng	-2.4822	1.2832	47	1	1	1	2026.0		
+222	Wai Yie Leong	-2.0407	0.8484	47	1	1	2	2025.5		
+223	Bin Lei	-2.32	0.9317	48	7	7	1	2025.0		
+224	Zixuan Zhang	-2.4298	0.6556	48	7	7	1	2025.0		
+225	Minghui Chen	-2.0989	1.1348	48	7	7	1	2025.0		
+226	Junhao Li	-2.5679	1.1015	48	7	7	1	2025.0		
+227	Yukun Deng	-2.1723	0.671	48	7	7	1	2025.0		
+228	Shurong Chen	-2.024	0.885	48	7	7	1	2025.0		
+229	Hui Zhang	-2.6068	0.8433	48	7	7	1	2025.0		
+230	Jiang Su	-2.3411	1.2268	48	7	7	1	2025.0		
+231	Hongying Li	-2.0975	0.7502	49	2	2	1	2024.0		
+232	Xinyi Yang	-2.5448	0.5785	49	2	2	1	2024.0		
+233	Yeping Lu	-2.4699	1.0517	49	2	2	1	2024.0		
+234	Yicong Li	-2.1658	0.7807	50	4	4	1	2025.0		
+235	Elston Chun Hei Pang	-2.2142	0.4554	50	4	4	1	2025.0		
+236	Clarence Ng	-2.6894	0.695	50	4	4	1	2025.0		
+237	M. Azim	-2.538	0.405	50	4	4	1	2025.0		
+238	Howard Leung	-2.4586	0.9286	50	4	4	1	2025.0		
+239	Xin Li	-2.415	0.5864	51	0	0	1	2025.0		
+240	Antti Liljaniemi	-2.2524	0.1483	52	1	2	2	2022.5		
+241	Heikki Paavilainen	-2.6938	0.5831	52	1	2	2	2022.5		
+242	Yu-Zheng Lin	-2.4902	0.2204	53	7	7	1	2025.0		
+243	Karan Patel	-2.3425	-0.0403	53	7	7	1	2025.0		
+244	Ahmed Hussain J Alhamadah	-2.6	-0.0557	53	7	7	1	2025.0		
+245	Sujan Ghimire	-2.2691	0.4235	53	7	7	1	2025.0		
+246	Jesús Pacheco	-2.1942	0.1737	53	7	7	1	2025.0		
+247	Banafsheh Saber Latibari	-2.5113	0.5155	53	7	7	1	2025.0		
+248	Soheil Salehi	-2.7381	0.3902	53	7	7	1	2025.0		
+249	Pratik Satam	-2.777	0.132	53	7	7	1	2025.0		
+250	Tsung-Ching Lin	-2.7489	0.1637	54	3	3	1	2025.0		
+251	Cheng‐Nan Chiu	-2.4088	0.3229	54	3	3	1	2025.0		
+252	Po-Tong Wang	-2.2489	-0.0169	54	3	3	1	2025.0		
+253	Li-Der Fang	-2.589	-0.1761	54	3	3	1	2025.0		
+254	Boyang Liu	-2.7714	-0.0167	55	5	5	1	2026.0		
+255	Jie Ding	-2.2265	-0.13	55	5	5	1	2026.0		
+256	Tenglong Zhu	-2.5856	0.1904	55	5	5	1	2026.0		
+257	Liang Jiao	-2.4123	-0.3372	55	5	5	1	2026.0		
+258	Shule Zhang	-2.3141	0.1336	55	5	5	1	2026.0		
+259	Qin Zhong	-2.6837	-0.2803	55	5	5	1	2026.0		
+260	Smirthya Somaskantha Iyer	-2.3503	0.949	46	4	4	1	2023.0		
+261	Gihan Lakmal	-2.1206	0.9138	46	4	4	1	2023.0		
+262	Ming Lu	-2.2696	-0.4373	56	1	1	1	2025.0		
+263	Zhongyi Hu	-2.711	-0.0025	56	1	1	1	2025.0		
+264	Guido Soprano Machado	-2.5046	-0.3624	57	8	10	2	2024.5		
+265	Wollace de Souza Picanço	-2.7738	-0.3376	57	5	5	1	2024.0		
+266	Marenice Melo de Carvalho	-2.7171	-0.4905	57	5	5	1	2024.0		
+267	Claudia Monteiro da Silva	-2.69	-0.1979	57	5	5	1	2024.0		
+268	Renan Landau Paiva de Medeiros	-2.4666	-0.4593	57	8	10	2	2024.5		
+269	Vicente Ferreira de Lucena	-2.4491	-0.2744	57	8	10	2	2024.5		
+270	Thiago R. M. Salgado	-2.2553	-0.5314	57	5	5	1	2025.0		
+271	Florindo A. C. Ayres	-2.2277	-0.2436	57	5	5	1	2025.0		
+272	Iury Bessa	-2.1738	-0.3942	57	5	5	1	2025.0		
+273	Azad M. Madni	-2.5465	-0.252	58	2	2	1	2019.0		
+274	Dan Erwin	-2.6214	-0.7252	58	2	2	1	2019.0		
+275	Ayesha Madni	-2.1742	-0.5534	58	2	2	1	2019.0		
+276	Moein Manbachi	-2.1925	-0.8703	59	1	1	1	2022.0		
+277	Mona Hammami	-2.6339	-0.4356	59	1	1	1	2022.0		
+278	Huachao Mao	-2.5448	-1.0084	60	2	2	1	2024.0		
+279	Yujie Shan	-2.0975	-0.8367	60	2	2	1	2024.0		
+280	Hamid Eisazadeh	-2.4699	-0.5352	60	2	2	1	2024.0		
+281	Sven Maričić	-2.5701	-0.8409	61	3	3	1	2024.0		
+282	Zeljko Krnjajic	-2.23	-0.6817	61	3	3	1	2024.0		
+283	Marko Kršulja	-2.4102	-1.1807	61	3	3	1	2024.0		
+284	Damir Karabaić	-2.0701	-1.0215	61	3	3	1	2024.0		
+285	John Morris	-2.4822	-0.8484	62	1	1	1	2023.0		
+286	John R. Wagner	-2.0407	-1.2832	62	1	1	1	2023.0		
+287	Nikos Panopoulos	-2.3893	1.6322	44	2	2	1	2022.0		
+288	John Angelopoulos	-2.2617	1.7741	44	2	2	1	2022.0		
+289	S. Nikolaev	-1.9361	-1.1165	64	5	5	1	2018.0		
+290	Marjan Gušev	-2.0343	-1.5872	64	5	5	1	2018.0		
+291	Daniil I. Padalitsa	-2.2076	-1.0596	64	5	5	1	2018.0		
+292	Е. Р. Моженков	-2.3935	-1.2668	64	5	5	1	2018.0		
+293	С. А. Мишин	-2.3058	-1.5304	64	5	5	1	2018.0		
+294	Ighor Uzhinsky	-1.8485	-1.3801	64	5	5	1	2018.0		
+295	G B Ning	-2.1298	-1.6951	65	3	3	1	2024.0		
+296	Haidan Luo	-1.9495	-1.1961	65	3	3	1	2024.0		
+297	Yin Wei	-2.2897	-1.3553	65	3	3	1	2024.0		
+298	Yin Zhang	-1.7897	-1.5359	65	3	3	1	2024.0		
+299	Nicolás Norambuena	-1.7914	-1.5892	66	7	10	2	2025.0		
+300	Julio Ortega	-2.204	-1.615	66	6	6	1	2025.0		
+301	Felipe Muñoz-La Rivera	-1.8777	-1.446	66	7	10	2	2025.0		
+302	Mario Covarrubias	-2.0978	-1.7937	66	6	6	1	2025.0		
+303	José Luis Valín Rivera	-1.9645	-1.5838	66	7	10	2	2025.0		
+304	Edgar Ramirez	-1.8907	-1.8141	66	6	6	1	2025.0		
+305	Cristóbal Ignacio Galleguillos Ketterer	-2.0436	-1.4296	66	7	10	2	2025.0		
+306	Alexis Toledo Bórquez	-1.7407	-1.2312	66	4	4	1	2025.0		
+307	Horst Orsolits	-1.7546	-1.7807	68	4	4	2	2024.5		
+308	Sebastian Felix Rauh	-1.493	-1.8181	68	2	2	1	2024.0		
+309	Robert Fellner	-1.5387	-1.6283	68	2	2	1	2024.0		
+310	Katrin Clauss	-1.9709	-1.9331	68	2	2	1	2025.0		
+311	Paulo Moura Oliveira	-2.0166	-1.7433	68	2	2	1	2025.0		
+312	Jessica S. Ortiz	-1.5385	-1.9481	70	5	5	2	2025.5		
+313	Evelin K. Quishpe	-1.3975	-2.1125	70	3	3	1	2025.0		
+314	Grace X. Sailema	-1.489	-2.2307	70	3	3	1	2025.0		
+315	Nathaly S. Guamán	-1.6153	-2.1507	70	3	3	1	2025.0		
+316	Víctor H. Andaluz	-1.4943	-1.6858	70	2	2	1	2026.0		
+317	Christian P. Carvajal	-1.6694	-1.7164	70	2	2	1	2026.0		
+318	Farshad Oveissi	-1.4566	-2.045	71	3	3	2	2022.5		
+319	Amirali Ebrahimi Ghadi	-1.7106	-1.9486	71	1	1	1	2021.0		
+320	Xudong Pan	-0.996	-2.1864	72	7	7	1	2022.0		
+321	Hongwei Fan	-1.4018	-2.4158	72	7	7	1	2022.0		
+322	Zhaoyang Zeng	-1.3131	-1.8446	72	7	7	1	2022.0		
+323	Bo Peng	-1.54	-1.9699	72	7	7	1	2022.0		
+324	Jiaxin Li	-1.5789	-2.2281	72	7	7	1	2022.0		
+325	Yuhong Wang	-1.0709	-1.9366	72	7	7	1	2022.0		
+326	Yuan Pan	-1.2921	-2.1397	72	7	7	1	2022.0		
+327	Jiayu Yuan	-1.1443	-2.4004	72	7	7	1	2022.0		
+328	Dangfeng Pang	-0.8911	-2.2556	73	2	2	1	2022.0		
+329	Shigang Cui	-1.3383	-2.4273	73	2	2	1	2022.0		
+330	Genghuang Yang	-1.2635	-1.9541	73	2	2	1	2022.0		
+331	Jungjin Park	-1.1316	-2.0186	74	2	2	1	2026.0		
+332	Chu Yan Ho	-1.2065	-2.4918	74	2	2	1	2026.0		
+333	Larry K.B. Li	-0.7593	-2.3201	74	2	2	1	2026.0		
+334	Posio, Juho	-1.0219	-2.5814	75	4	4	1	2023.0		
+335	Maljamäki, Petteri	-0.6981	-2.531	75	4	4	1	2023.0		
+336	Haavikko, Marko	-0.6497	-2.2058	75	4	4	1	2023.0		
+337	Tepsa, Tauno	-0.9425	-2.0578	75	4	4	1	2023.0		
+338	Väätäjä , Heli	-1.1733	-2.2915	75	4	4	1	2023.0		
+339	Rapeepan Promyoo	-0.8577	-2.1239	76	2	2	1	2019.0		
+340	Shashank Alai	-0.9326	-2.5971	76	2	2	1	2019.0		
+341	Hazim El-Mounayri	-0.4854	-2.4254	76	2	2	1	2019.0		
+342	Erick Ramírez-Cedillo	-0.7915	-2.6375	77	2	2	1	2024.0		
+343	Alexandro Ortiz-Espinoza	-0.3443	-2.4658	77	2	2	1	2024.0		
+344	Adriana Vargas‐Martínez	-0.7166	-2.1643	77	2	2	1	2024.0		
+345	Riess, Christian	-0.7242	-2.3643	78	3	3	1	2023.0		
+346	Walter, Michael S.J.	-0.3841	-2.2051	78	3	3	1	2023.0		
+347	Tyroller, Maria	-0.2242	-2.5449	78	3	3	1	2023.0		
+348	Nierlich, Robert	-0.5643	-2.7041	78	3	3	1	2023.0		
+349	Ladislav Rigó	-0.5793	-2.3879	79	3	3	1	2026.0		
+350	Jana Fabianová	-0.0793	-2.5685	79	3	3	1	2026.0		
+351	Lucia Čabaníková	-0.4195	-2.7277	79	3	3	1	2026.0		
+352	Ján Palinský	-0.2392	-2.2287	79	3	3	1	2026.0		
+353	Nathalie Risso	0.0899	-2.5365	80	2	2	1	2025.0		
+354	Matias Saavedra	-0.3574	-2.7083	80	2	2	1	2025.0		
+355	Jinhong Zhang	-0.2825	-2.2351	80	2	2	1	2025.0		
+356	Rosalino Rodríguez-Calderón	0.184	-2.7171	81	1	1	1	2024.0		
+357	Rubén Belmonte-Izquierdo	-0.2574	-2.2824	81	1	1	1	2024.0		
+358	HARINI S	0.0984	-2.5093	82	0	0	1	2026.0		
+359	Konstantinos Sakkas	0.0615	-2.273	83	6	6	1	2025.0		
+360	Niki Eleni Ntagka	0.2537	-2.4859	83	6	6	1	2025.0		
+361	Michail Spyridakis	0.3443	-2.2116	83	6	6	1	2025.0		
+362	Ανδρέας Μιλτιάδους	0.1708	-2.7627	83	6	6	1	2025.0		
+363	Euripidis Glavas	0.4522	-2.6994	83	6	6	1	2025.0		
+364	Alexandros T. Tzallas	0.5386	-2.4249	83	6	6	1	2025.0		
+365	Νικόλαος Γιαννακέας	-0.026	-2.5502	83	6	6	1	2025.0		
+366	Ali Shehadeh	0.1258	-2.4254	84	4	4	1	2026.0		
+367	Odey Alshboul	0.3566	-2.1918	84	4	4	1	2026.0		
+368	Musab Abuaddous	0.601	-2.665	84	4	4	1	2026.0		
+369	Hamsa F. Nimer	0.6494	-2.3398	84	4	4	1	2026.0		
+370	Mwaffaq Otoom	0.2771	-2.7154	84	4	4	1	2026.0		
+371	Terrance L. Speicher	0.2699	-2.3976	85	4	4	1	2026.0		
+372	Joanna DeFranco	0.4213	-2.6876	85	4	4	1	2026.0		
+373	Charles Stricker	0.5007	-2.1639	85	4	4	1	2026.0		
+374	Soundar Kumara	0.7451	-2.6372	85	4	4	1	2026.0		
+375	Sven Bilen	0.7935	-2.3119	85	4	4	1	2026.0		
+376	Norbert Szántó	0.5891	-2.1452	86	2	2	1	2024.0		
+377	Gergő Dávid Monek	0.9615	-2.4466	86	2	2	1	2024.0		
+378	Szabolcs Fischer	0.5143	-2.6184	86	2	2	1	2024.0		
+379	Yuexia Tang	0.6075	-2.1415	87	1	1	1	2023.0		
+380	Guangping Li	1.0489	-2.5762	87	1	1	1	2023.0		
+381	Wernhuar Tarng	0.6827	-2.3695	88	6	6	1	2024.0		
+382	Yu-Jung Wu	1.0531	-2.0309	88	6	6	1	2024.0		
+383	L.-X. Ye	1.2473	-2.2443	88	6	6	1	2024.0		
+384	Chun‐Wei Tang	0.7702	-2.0924	88	6	6	1	2024.0		
+385	Yun‐Chen Lu	1.1609	-2.5188	88	6	6	1	2024.0		
+386	Tzu‐Ling Wang	0.8795	-2.5821	88	6	6	1	2024.0		
+387	Chien-Lung Li	0.9624	-2.3052	88	6	6	1	2024.0		
+388	Walter Terkaj	1.3168	-2.1836	89	5	7	2	2024.0		
+389	Kari Kleine	1.2006	-1.9673	89	5	7	2	2024.0		
+390	Vladimir Kuts	0.9719	-2.0576	89	5	7	2	2024.0		
+391	Elena Pessot	1.3002	-2.4673	89	5	5	1	2024.0		
+392	Yevhen Bondarenko	0.8021	-2.2854	89	5	5	1	2024.0		
+393	Simone Luca Pizzagalli	1.0017	-2.5122	89	5	5	1	2024.0		
+394	Hendra Tjahyadi	1.502	-2.2204	90	2	2	1	2023.0		
+395	Kusno Prasetya	1.0547	-2.3922	90	2	2	1	2023.0		
+396	I. Made Murwantara	1.1296	-1.919	90	2	2	1	2023.0		
+397	Ville Toivonen	1.2643	-2.3508	91	3	3	1	2018.0		
+398	Minna Lanz	1.6044	-2.1916	91	3	3	1	2018.0		
+399	Hasse Nylund	1.4445	-1.8518	91	3	3	1	2018.0		
+400	Harri Nieminen	1.1044	-2.011	91	3	3	1	2018.0		
+401	U. Triltsch	1.2547	-1.8008	92	1	1	1	2024.0		
+402	H. Brüggemann	1.6961	-2.2356	92	1	1	1	2024.0		
+403	Umitkhan Turzhanov	1.4065	-2.1351	93	5	5	1	2026.0		
+404	Miras Uali	1.8638	-1.9848	93	5	5	1	2026.0		
+405	Madina Ipalakova	1.3188	-1.8715	93	5	5	1	2026.0		
+406	Dana Tsoy	1.7761	-1.7212	93	5	5	1	2026.0		
+407	Yevgeniya Daineko	1.6779	-2.192	93	5	5	1	2026.0		
+408	Akkyz Mustafina	1.5047	-1.6644	93	5	5	1	2026.0		
+409	Muhammad Usman	1.9749	-1.8747	94	2	2	1	2023.0		
+410	A. U. Usmani	1.6025	-1.5732	94	2	2	1	2023.0		
+411	Mojgan Jadidi	1.5277	-2.0464	94	2	2	1	2023.0		
+412	Karen Silva Vargas	1.7609	-1.4527	95	4	4	1	2024.0		
+413	Marc Lavarde	2.0053	-1.9259	95	4	4	1	2024.0		
+414	Mohamed Fadhel Ben Aissa	1.5301	-1.6864	95	4	4	1	2024.0		
+415	Sandra Kirollos	2.0537	-1.6007	95	4	4	1	2024.0		
+416	Rabah Azouani	1.6815	-1.9763	95	4	4	1	2024.0		
+417	Andrés Alberto García-León	1.2308	2.0315	16	2	2	1	2025.0		
+418	Óscar López-Suárez	1.3212	2.1887	16	2	2	1	2025.0		
+419	Carlos Vázquez Hurtado	2.0842	-1.2296	97	6	6	1	2024.0		
+420	Edison Altamirano-Avila	1.9107	-1.7807	97	6	6	1	2024.0		
+421	Consuelo Rodriguez-Padilla	1.8014	-1.2911	97	6	6	1	2024.0		
+422	Rafiq Ahmad	2.2785	-1.443	97	6	6	1	2024.0		
+423	José I. Gómez Quiñones	1.7139	-1.5682	97	6	6	1	2024.0		
+424	José Manuel Rodríguez-Delgado	1.9936	-1.5039	97	6	6	1	2024.0		
+425	Adán Flores-Ramírez	2.1921	-1.7175	97	6	6	1	2024.0		
+426	Maité Sylla‐Iyarreta Veitía	1.7152	-1.343	98	19	19	1	2025.0		
+427	Christian Cousquer	2.2561	-1.0738	98	19	19	1	2025.0		
+428	Rebeca Garcia	1.8749	-1.0696	98	19	19	1	2025.0		
+429	Sohayb Khaoulani	2.1867	-1.4354	98	19	19	1	2025.0		
+430	Fanny Hauquier	2.4607	-1.4277	98	19	19	1	2025.0		
+431	Catherine Gomez	2.0169	-1.1478	98	19	19	1	2025.0		
+432	Vincent Caqueret	2.1034	-1.5905	98	19	19	1	2025.0		
+433	Marion Pommet	1.9363	-1.4853	98	19	19	1	2025.0		
+434	Mathieu Gervais	1.9602	-1.7267	98	19	19	1	2025.0		
+435	Nathalie Lagarde	2.3996	-1.1743	98	19	19	1	2025.0		
+436	Guillaume Miquelard‐Garnier	2.3611	-1.5513	98	19	19	1	2025.0		
+437	Wafa Guiga	1.7889	-1.2076	98	19	19	1	2025.0		
+438	Jean-Louis Havet	2.175	-1.2411	98	19	19	1	2025.0		
+439	Christelle Chapet	2.1333	-1.7528	98	19	19	1	2025.0		
+440	Nicolas Habay	2.3519	-1.3228	98	19	19	1	2025.0		
+441	Laure Bertrand	2.0899	-1.0055	98	19	19	1	2025.0		
+442	Clément Haustant	2.295	-1.6875	98	19	19	1	2025.0		
+443	Antoine Auchet	1.736	-1.5038	98	19	19	1	2025.0		
+444	Benjamin Roecker	1.8314	-1.6357	98	19	19	1	2025.0		
+445	Anaïs Texier	1.9521	-1.3197	98	19	19	1	2025.0		
+446	Nikola Vitković	1.9741	-1.4675	99	5	5	1	2026.0		
+447	A.P. Trajkovic	2.4314	-1.3172	99	5	5	1	2026.0		
+448	Rajko Turudija	1.8864	-1.2039	99	5	5	1	2026.0		
+449	Jovan Arandjelovic	2.3438	-1.0536	99	5	5	1	2026.0		
+450	Monica Maria Elena Rauca	2.0723	-0.9968	99	5	5	1	2026.0		
+451	Diana Elena Horincar	2.2456	-1.5244	99	5	5	1	2026.0		
+452	Jiong Wang	2.13	-0.8735	100	2	2	1	2025.0		
+453	Ping Fan	2.5024	-1.1749	100	2	2	1	2025.0		
+454	Hua Zhang	2.0551	-1.3467	100	2	2	1	2025.0		
+455	Xiaoye Michael Wang	2.3819	-0.7494	101	3	3	1	2025.0		
+456	Jackie Liu	2.5418	-1.0892	101	3	3	1	2025.0		
+457	Timothy N. Welsh	2.0418	-0.9086	101	3	3	1	2025.0		
+458	Ariel Chan	2.2016	-1.2484	101	3	3	1	2025.0		
+459	Tian Wang	2.2473	-0.6045	102	2	2	1	2025.0		
+460	Jiao Wang	2.1724	-1.0777	102	2	2	1	2025.0		
+461	Jie Chen	2.6196	-0.9059	102	2	2	1	2025.0		
+462	Tao Wu	2.472	-0.6851	103	0	0	1	2025.0		
+463	Zhao Xinyi	2.6521	-0.7992	104	1	1	1	2025.0		
+464	Lv Liye	2.2106	-0.3645	104	1	1	1	2025.0		
+465	Hongfei Xu	2.3621	-0.1799	105	2	2	1	2026.0		
+466	Yupeng Zheng	2.2873	-0.6531	105	2	2	1	2026.0		
+467	Jeremy S Liang	2.7345	-0.4814	105	2	2	1	2026.0		
+468	Rongling Yin	2.4593	-0.2658	106	0	0	1	2025.0		
+469	Manjola Zeneli	2.7164	-0.3641	107	1	1	1	2026.0		
+470	Uendi Cerma	2.275	0.0707	107	1	1	1	2026.0		
+471	Xinan Zhang	-2.1062	-1.5843	67	3	3	1	2021.0		
+472	Ran Li	-1.6062	-1.765	67	3	3	1	2021.0		
+473	Yuxuan Wang	-1.9463	-1.9241	67	3	3	1	2021.0		
+474	Ujjal Manandhar	-1.7661	-1.4251	67	3	3	1	2021.0		
+475	Runfeng Zhang	-1.9234	-1.8385	69	4	4	1	2023.0		
+476	Yuxin Tang	-1.3998	-1.7529	69	4	4	1	2023.0		
+477	Zhenzhong Liu	-1.6926	-1.6049	69	4	4	1	2023.0		
+478	Yanfang Sun	-1.772	-2.1285	69	4	4	1	2023.0		
+479	Jianguo Wu	-1.4482	-2.0781	69	4	4	1	2023.0		
+480	Ming-Qing Zhang	-1.996	-1.3942	63	4	4	1	2025.0		
+481	Yuan Xu	-2.3198	-1.4446	63	4	4	1	2025.0		
+482	Yan-Lin He	-2.4712	-1.1546	63	4	4	1	2025.0		
+483	Yang Zhang	-2.2404	-0.921	63	4	4	1	2025.0		
+484	Xiao-Lu Song	-1.9476	-1.0689	63	4	4	1	2025.0		
+485	Zelin Zhou	-1.2106	-2.0278	71	2	2	1	2024.0		
+486	T.A.G. Langrish	-1.2841	-2.2213	71	2	2	1	2024.0		
+487	Marina Crnjac	1.6546	-1.5291	96	3	3	1	2026.0		
+488	Amanda Aljinović Meštrović	1.8145	-1.8689	96	3	3	1	2026.0		
+489	Boris Crnokić	2.1546	-1.7097	96	3	3	1	2026.0		
+490	Ivan Peko	1.9947	-1.3699	96	3	3	1	2026.0		

@@ -1,0 +1,919 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="total_cites" type="long" />
+      <attribute id="1" title="num_refs" type="long" />
+      <attribute id="2" title="community" type="long" />
+      <attribute id="3" title="degree_centrality" type="double" />
+      <attribute id="4" title="betweenness_centrality" type="double" />
+      <attribute id="5" title="pagerank" type="double" />
+    </attributes>
+    <nodes>
+      <node id="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" label="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.10909090909090909" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.01049703692062679" />
+        </attvalues>
+      </node>
+      <node id="Journal of Building Performance Simulation" label="Journal of Building Performance Simulation">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="47" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.05454545454545454" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0085348649855251" />
+        </attvalues>
+      </node>
+      <node id="2024 IEEE Global Engineering Education Conference (EDUCON)" label="2024 IEEE Global Engineering Education Conference (EDUCON)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0047570035808312825" />
+        </attvalues>
+      </node>
+      <node id="Vysshee Obrazovanie v Rossii" label="Vysshee Obrazovanie v Rossii">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="CHItaly 2025 - Proceedings of the 16th Biannual Conference of the Italian SIGCHI Chapter" label="CHItaly 2025 - Proceedings of the 16th Biannual Conference of the Italian SIGCHI Chapter">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Lecture Notes in Networks and Systems" label="Lecture Notes in Networks and Systems">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="115" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.0469323101141283" />
+          <attvalue for="5" value="0.026191902960899748" />
+        </attvalues>
+      </node>
+      <node id="European Journal of Engineering Education" label="European Journal of Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.0737434208141279" />
+          <attvalue for="5" value="0.017438064215845785" />
+        </attvalues>
+      </node>
+      <node id="Sensors (14248220)" label="Sensors (14248220)">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="351" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.4727272727272727" />
+          <attvalue for="4" value="0.09450410716899131" />
+          <attvalue for="5" value="0.07234410769642825" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the 2022 20th International Conference on Mechatronics - Mechatronika, ME 2022" label="Proceedings of the 2022 20th International Conference on Mechatronics - Mechatronika, ME 2022">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="EUCEET 2018 - 4th International Conference on Civil Engineering Education: Challenges for the Third Millennium" label="EUCEET 2018 - 4th International Conference on Civil Engineering Education: Challenges for the Third Millennium">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of 2025 International Conference on Artificial Intelligence and Smart Manufacturing, ICAISM 2025" label="Proceedings of 2025 International Conference on Artificial Intelligence and Smart Manufacturing, ICAISM 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="2026 25th International Symposium INFOTEH-JAHORINA (INFOTEH)" label="2026 25th International Symposium INFOTEH-JAHORINA (INFOTEH)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Proceedings - Frontiers in Education Conference, FIE" label="Proceedings - Frontiers in Education Conference, FIE">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="120" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.0420603096865723" />
+          <attvalue for="5" value="0.044381919670869616" />
+        </attvalues>
+      </node>
+      <node id="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" label="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020">
+        <attvalues>
+          <attvalue for="0" value="19" />
+          <attvalue for="1" value="31" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.007993510417752842" />
+          <attvalue for="5" value="0.012793680076973585" />
+        </attvalues>
+      </node>
+      <node id="IFAC-PapersOnLine" label="IFAC-PapersOnLine">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.003428457665754018" />
+        </attvalues>
+      </node>
+      <node id="ASEE Annual Conference and Exposition, Conference Proceedings" label="ASEE Annual Conference and Exposition, Conference Proceedings">
+        <attvalues>
+          <attvalue for="0" value="33" />
+          <attvalue for="1" value="73" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.23636363636363636" />
+          <attvalue for="4" value="0.060053124952114845" />
+          <attvalue for="5" value="0.019169061298382566" />
+        </attvalues>
+      </node>
+      <node id="Lecture Notes in Mechanical Engineering" label="Lecture Notes in Mechanical Engineering">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="52" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Advances in Transdisciplinary Engineering" label="Advances in Transdisciplinary Engineering">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.32727272727272727" />
+          <attvalue for="4" value="0.07628744288875007" />
+          <attvalue for="5" value="0.02511589861614562" />
+        </attvalues>
+      </node>
+      <node id="Manufacturing Letters" label="Manufacturing Letters">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.16363636363636364" />
+          <attvalue for="4" value="0.032277295557152946" />
+          <attvalue for="5" value="0.012854926259907454" />
+        </attvalues>
+      </node>
+      <node id="Computing in Civil Engineering 2025: Resilient, Robotic, and Educational Systems - Selected Papers from the ASCE International Conference on Computing in Civil Engineering 2025" label="Computing in Civil Engineering 2025: Resilient, Robotic, and Educational Systems - Selected Papers from the ASCE International Conference on Computing in Civil Engineering 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" label="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.017795899551692782" />
+          <attvalue for="5" value="0.009767087652143796" />
+        </attvalues>
+      </node>
+      <node id="IEEE Access" label="IEEE Access">
+        <attvalues>
+          <attvalue for="0" value="45" />
+          <attvalue for="1" value="101" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.45454545454545453" />
+          <attvalue for="4" value="0.10220026490971232" />
+          <attvalue for="5" value="0.04777151753209382" />
+        </attvalues>
+      </node>
+      <node id="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" label="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.01478232236218749" />
+        </attvalues>
+      </node>
+      <node id="2025 11th International Conference on Virtual Reality, ICVR 2025" label="2025 11th International Conference on Virtual Reality, ICVR 2025">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.07272727272727272" />
+          <attvalue for="4" value="0.009077671299893522" />
+          <attvalue for="5" value="0.006314213978284144" />
+        </attvalues>
+      </node>
+      <node id="Safe and Sustainable Value Creation by Design" label="Safe and Sustainable Value Creation by Design">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.07272727272727272" />
+          <attvalue for="4" value="0.038565015231681904" />
+          <attvalue for="5" value="0.009781074483182755" />
+        </attvalues>
+      </node>
+      <node id="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" label="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021">
+        <attvalues>
+          <attvalue for="0" value="33" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.013699846730149763" />
+          <attvalue for="5" value="0.022182738136036762" />
+        </attvalues>
+      </node>
+      <node id="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" label="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.017795899551692782" />
+          <attvalue for="5" value="0.009767087652143796" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the Design Society" label="Proceedings of the Design Society">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="Education for Chemical Engineers" label="Education for Chemical Engineers">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.07272727272727272" />
+          <attvalue for="4" value="0.0017508417508417513" />
+          <attvalue for="5" value="0.00713808953428207" />
+        </attvalues>
+      </node>
+      <node id="11th 2025 International Conference on Control, Decision and Information Technologies, CoDIT 2025" label="11th 2025 International Conference on Control, Decision and Information Technologies, CoDIT 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.03636363636363636" />
+          <attvalue for="4" value="0.0015712682379349049" />
+          <attvalue for="5" value="0.004529352188135052" />
+        </attvalues>
+      </node>
+      <node id="Advances in Lean Manufacturing, Volume 1" label="Advances in Lean Manufacturing, Volume 1">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.00356133100284777" />
+        </attvalues>
+      </node>
+      <node id="2024 9th International Conference on Integrated Circuits and Microsystems, ICICM 2024" label="2024 9th International Conference on Integrated Circuits and Microsystems, ICICM 2024">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.03636363636363636" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.004480371381189679" />
+        </attvalues>
+      </node>
+      <node id="Procedia CIRP" label="Procedia CIRP">
+        <attvalues>
+          <attvalue for="0" value="18" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.03636363636363636" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.008792956403186204" />
+        </attvalues>
+      </node>
+      <node id="AIAA SciTech Forum and Exposition, 2024" label="AIAA SciTech Forum and Exposition, 2024">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="22" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.10909090909090909" />
+          <attvalue for="4" value="0.0018180416665265155" />
+          <attvalue for="5" value="0.012019375104430314" />
+        </attvalues>
+      </node>
+      <node id="Eurasia Journal of Mathematics, Science and Technology Education" label="Eurasia Journal of Mathematics, Science and Technology Education">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.07630815620417522" />
+          <attvalue for="5" value="0.015924617247439918" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of 2024 2nd International Conference on Information Education and Artificial Intelligence, ICIEAI 2024" label="Proceedings of 2024 2nd International Conference on Information Education and Artificial Intelligence, ICIEAI 2024">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the 2025 IEEE International Conference on Computation, Big-Data and Engineering, ICCBE 2025" label="Proceedings of the 2025 IEEE International Conference on Computation, Big-Data and Engineering, ICCBE 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0033403039609534286" />
+        </attvalues>
+      </node>
+      <node id="Learning and Analytics in Intelligent Systems" label="Learning and Analytics in Intelligent Systems">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.05454545454545454" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.01052882392074664" />
+        </attvalues>
+      </node>
+      <node id="Lecture Notes in Computer Science" label="Lecture Notes in Computer Science">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="61" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.09090909090909091" />
+          <attvalue for="4" value="0.0003353268504783657" />
+          <attvalue for="5" value="0.01219987608749118" />
+        </attvalues>
+      </node>
+      <node id="Open Engineering" label="Open Engineering">
+        <attvalues>
+          <attvalue for="0" value="102" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.2545454545454545" />
+          <attvalue for="4" value="0.06229465501598595" />
+          <attvalue for="5" value="0.017945347609813176" />
+        </attvalues>
+      </node>
+      <node id="Cogent Education" label="Cogent Education">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="102" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.5272727272727272" />
+          <attvalue for="4" value="0.06562529370016003" />
+          <attvalue for="5" value="0.05999236283509449" />
+        </attvalues>
+      </node>
+      <node id="JOURNAL OF CHEMICAL EDUCATION" label="JOURNAL OF CHEMICAL EDUCATION">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Computers" label="Computers">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="95" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.003602450673157744" />
+          <attvalue for="5" value="0.01499203059288984" />
+        </attvalues>
+      </node>
+      <node id="Applied Sciences (Switzerland)" label="Applied Sciences (Switzerland)">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="213" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.23636363636363636" />
+          <attvalue for="4" value="0.06052113244032433" />
+          <attvalue for="5" value="0.08151029682404552" />
+        </attvalues>
+      </node>
+      <node id="Proceedings - 2022 IEEE 2nd International Conference on Intelligent Reality, ICIR 2022" label="Proceedings - 2022 IEEE 2nd International Conference on Intelligent Reality, ICIR 2022">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0039268742137510936" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Computer Integrated Manufacturing" label="International Journal of Computer Integrated Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="51" />
+          <attvalue for="1" value="71" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.09090909090909091" />
+          <attvalue for="4" value="0.0006580867691978804" />
+          <attvalue for="5" value="0.019260185534696717" />
+        </attvalues>
+      </node>
+      <node id="IFIP Advances in Information and Communication Technology" label="IFIP Advances in Information and Communication Technology">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0036969656224608155" />
+        </attvalues>
+      </node>
+      <node id="Sustainability (Switzerland)" label="Sustainability (Switzerland)">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="108" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.19999999999999998" />
+          <attvalue for="4" value="0.0031253146404661555" />
+          <attvalue for="5" value="0.029046166435108753" />
+        </attvalues>
+      </node>
+      <node id="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" label="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="43" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.10909090909090909" />
+          <attvalue for="4" value="0.017177966066854955" />
+          <attvalue for="5" value="0.033287544192550964" />
+        </attvalues>
+      </node>
+      <node id="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" label="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.19999999999999998" />
+          <attvalue for="4" value="0.03886959148991235" />
+          <attvalue for="5" value="0.022119851885613783" />
+        </attvalues>
+      </node>
+      <node id="Sensors" label="Sensors">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="39" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.2909090909090909" />
+          <attvalue for="4" value="0.13864102788345212" />
+          <attvalue for="5" value="0.023002458612988046" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Emerging Technologies in Learning" label="International Journal of Emerging Technologies in Learning">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="31" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.09090909090909091" />
+          <attvalue for="4" value="0.02863532277673691" />
+          <attvalue for="5" value="0.008095013318648538" />
+        </attvalues>
+      </node>
+      <node id="Computers and Education: X Reality" label="Computers and Education: X Reality">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.10909090909090909" />
+          <attvalue for="4" value="0.019104770914040076" />
+          <attvalue for="5" value="0.009801644007308133" />
+        </attvalues>
+      </node>
+      <node id="2024 World Engineering Education Forum - Global Engineering Deans Council (WEEF-GEDC)" label="2024 World Engineering Education Forum - Global Engineering Deans Council (WEEF-GEDC)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Machines" label="Machines">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="29" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.3090909090909091" />
+          <attvalue for="4" value="0.11729896739997751" />
+          <attvalue for="5" value="0.020409001445791476" />
+        </attvalues>
+      </node>
+      <node id="2025 IEEE Global Engineering Education Conference (EDUCON)" label="2025 IEEE Global Engineering Education Conference (EDUCON)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.10909090909090909" />
+          <attvalue for="4" value="0.005350360451370553" />
+          <attvalue for="5" value="0.015722299640989007" />
+        </attvalues>
+      </node>
+      <node id="IEEE Andescon, ANDESCON 2024 - Proceedings" label="IEEE Andescon, ANDESCON 2024 - Proceedings">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="6" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.004178343902936607" />
+        </attvalues>
+      </node>
+      <node id="Electronics (Switzerland)" label="Electronics (Switzerland)">
+        <attvalues>
+          <attvalue for="0" value="15" />
+          <attvalue for="1" value="119" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.2727272727272727" />
+          <attvalue for="4" value="0.04599514402544706" />
+          <attvalue for="5" value="0.02879492270574815" />
+        </attvalues>
+      </node>
+      <node id="Array" label="Array">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Industry and Higher Education" label="Industry and Higher Education">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="23" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.10264501491774221" />
+          <attvalue for="5" value="0.0138093225030049" />
+        </attvalues>
+      </node>
+      <node id="Lecture Notes on Data Engineering and Communications Technologies" label="Lecture Notes on Data Engineering and Communications Technologies">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.05454545454545454" />
+          <attvalue for="4" value="0.00017102239324461548" />
+          <attvalue for="5" value="0.005521495076347338" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the Estonian Academy of Sciences" label="Proceedings of the Estonian Academy of Sciences">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.16363636363636364" />
+          <attvalue for="4" value="0.029993613811201452" />
+          <attvalue for="5" value="0.022057328242222375" />
+        </attvalues>
+      </node>
+      <node id="AIP Conference Proceedings" label="AIP Conference Proceedings">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.16363636363636364" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.025585665791188428" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Information and Education Technology" label="International Journal of Information and Education Technology">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.21818181818181817" />
+          <attvalue for="4" value="0.03677208874178572" />
+          <attvalue for="5" value="0.019102683660127052" />
+        </attvalues>
+      </node>
+      <node id="Procedia Manufacturing" label="Procedia Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="45" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.03636363636363636" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.008980689684742034" />
+        </attvalues>
+      </node>
+      <node id="Interaction Design and Architecture(s)" label="Interaction Design and Architecture(s)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Advances in Manufacturing V" label="Advances in Manufacturing V">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.01818181818181818" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0036681872500299913" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Mechanical Engineering Education" label="International Journal of Mechanical Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.12727272727272726" />
+          <attvalue for="4" value="0.028061284020879988" />
+          <attvalue for="5" value="0.009770168097734885" />
+        </attvalues>
+      </node>
+      <node id="Communications in Computer and Information Science" label="Communications in Computer and Information Science">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0.2909090909090909" />
+          <attvalue for="4" value="0.0901322525980874" />
+          <attvalue for="5" value="0.01953781064057266" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of 2021 31st Australasian Universities Power Engineering Conference, AUPEC 2021" label="Proceedings of 2021 31st Australasian Universities Power Engineering Conference, AUPEC 2021">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Computers and Chemical Engineering" label="Computers and Chemical Engineering">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="11" />
+          <attvalue for="3" value="0.14545454545454545" />
+          <attvalue for="4" value="0.0012738739001365265" />
+          <attvalue for="5" value="0.01579727709863066" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="Sensors (14248220)" id="0" weight="2" />
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="ASEE Annual Conference and Exposition, Conference Proceedings" id="1" weight="1" />
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="IEEE Access" id="2" weight="2" />
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="Computers" id="3" weight="2" />
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="Machines" id="4" weight="1" />
+      <edge source="2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025" target="Communications in Computer and Information Science" id="5" weight="1" />
+      <edge source="Journal of Building Performance Simulation" target="Sustainability (Switzerland)" id="6" weight="4" />
+      <edge source="Journal of Building Performance Simulation" target="Sensors" id="7" weight="1" />
+      <edge source="Journal of Building Performance Simulation" target="2025 IEEE Global Engineering Education Conference (EDUCON)" id="8" weight="2" />
+      <edge source="2024 IEEE Global Engineering Education Conference (EDUCON)" target="Safe and Sustainable Value Creation by Design" id="9" weight="1" />
+      <edge source="Lecture Notes in Networks and Systems" target="European Journal of Engineering Education" id="10" weight="3" />
+      <edge source="Lecture Notes in Networks and Systems" target="Sensors (14248220)" id="11" weight="2" />
+      <edge source="Lecture Notes in Networks and Systems" target="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" id="12" weight="2" />
+      <edge source="Lecture Notes in Networks and Systems" target="Advances in Transdisciplinary Engineering" id="13" weight="1" />
+      <edge source="Lecture Notes in Networks and Systems" target="IEEE Access" id="14" weight="2" />
+      <edge source="Lecture Notes in Networks and Systems" target="11th 2025 International Conference on Control, Decision and Information Technologies, CoDIT 2025" id="15" weight="1" />
+      <edge source="Lecture Notes in Networks and Systems" target="Open Engineering" id="16" weight="1" />
+      <edge source="Lecture Notes in Networks and Systems" target="Cogent Education" id="17" weight="2" />
+      <edge source="Lecture Notes in Networks and Systems" target="International Journal of Computer Integrated Manufacturing" id="18" weight="4" />
+      <edge source="Lecture Notes in Networks and Systems" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="19" weight="2" />
+      <edge source="Lecture Notes in Networks and Systems" target="Industry and Higher Education" id="20" weight="1" />
+      <edge source="Lecture Notes in Networks and Systems" target="Procedia Manufacturing" id="21" weight="2" />
+      <edge source="European Journal of Engineering Education" target="ASEE Annual Conference and Exposition, Conference Proceedings" id="22" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Safe and Sustainable Value Creation by Design" id="23" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" id="24" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Education for Chemical Engineers" id="25" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Open Engineering" id="26" weight="1" />
+      <edge source="European Journal of Engineering Education" target="International Journal of Emerging Technologies in Learning" id="27" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Machines" id="28" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Proceedings of the Estonian Academy of Sciences" id="29" weight="1" />
+      <edge source="European Journal of Engineering Education" target="AIP Conference Proceedings" id="30" weight="1" />
+      <edge source="European Journal of Engineering Education" target="International Journal of Information and Education Technology" id="31" weight="1" />
+      <edge source="European Journal of Engineering Education" target="Communications in Computer and Information Science" id="32" weight="1" />
+      <edge source="Sensors (14248220)" target="Proceedings - Frontiers in Education Conference, FIE" id="33" weight="10" />
+      <edge source="Sensors (14248220)" target="IFAC-PapersOnLine" id="34" weight="1" />
+      <edge source="Sensors (14248220)" target="Advances in Transdisciplinary Engineering" id="35" weight="2" />
+      <edge source="Sensors (14248220)" target="Manufacturing Letters" id="36" weight="1" />
+      <edge source="Sensors (14248220)" target="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" id="37" weight="1" />
+      <edge source="Sensors (14248220)" target="IEEE Access" id="38" weight="2" />
+      <edge source="Sensors (14248220)" target="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" id="39" weight="2" />
+      <edge source="Sensors (14248220)" target="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" id="40" weight="2" />
+      <edge source="Sensors (14248220)" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="41" weight="1" />
+      <edge source="Sensors (14248220)" target="Learning and Analytics in Intelligent Systems" id="42" weight="6" />
+      <edge source="Sensors (14248220)" target="Lecture Notes in Computer Science" id="43" weight="4" />
+      <edge source="Sensors (14248220)" target="Cogent Education" id="44" weight="5" />
+      <edge source="Sensors (14248220)" target="Computers" id="45" weight="4" />
+      <edge source="Sensors (14248220)" target="Applied Sciences (Switzerland)" id="46" weight="14" />
+      <edge source="Sensors (14248220)" target="Sustainability (Switzerland)" id="47" weight="6" />
+      <edge source="Sensors (14248220)" target="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" id="48" weight="1" />
+      <edge source="Sensors (14248220)" target="Sensors" id="49" weight="5" />
+      <edge source="Sensors (14248220)" target="Machines" id="50" weight="2" />
+      <edge source="Sensors (14248220)" target="IEEE Andescon, ANDESCON 2024 - Proceedings" id="51" weight="2" />
+      <edge source="Sensors (14248220)" target="Industry and Higher Education" id="52" weight="1" />
+      <edge source="Sensors (14248220)" target="Proceedings of the Estonian Academy of Sciences" id="53" weight="1" />
+      <edge source="Sensors (14248220)" target="AIP Conference Proceedings" id="54" weight="2" />
+      <edge source="Sensors (14248220)" target="International Journal of Information and Education Technology" id="55" weight="1" />
+      <edge source="Sensors (14248220)" target="International Journal of Mechanical Engineering Education" id="56" weight="2" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="ASEE Annual Conference and Exposition, Conference Proceedings" id="57" weight="1" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" id="58" weight="4" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="Proceedings of the 2025 IEEE International Conference on Computation, Big-Data and Engineering, ICCBE 2025" id="59" weight="1" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="Applied Sciences (Switzerland)" id="60" weight="38" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="International Journal of Emerging Technologies in Learning" id="61" weight="1" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="International Journal of Information and Education Technology" id="62" weight="1" />
+      <edge source="Proceedings - Frontiers in Education Conference, FIE" target="Communications in Computer and Information Science" id="63" weight="1" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="ASEE Annual Conference and Exposition, Conference Proceedings" id="64" weight="1" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="Advances in Transdisciplinary Engineering" id="65" weight="1" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="Open Engineering" id="66" weight="1" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="Cogent Education" id="67" weight="2" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="68" weight="2" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="Industry and Higher Education" id="69" weight="1" />
+      <edge source="Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020" target="International Journal of Information and Education Technology" id="70" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Eurasia Journal of Mathematics, Science and Technology Education" id="71" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Open Engineering" id="72" weight="2" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Cogent Education" id="73" weight="2" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="IFIP Advances in Information and Communication Technology" id="74" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Machines" id="75" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Electronics (Switzerland)" id="76" weight="2" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Proceedings of the Estonian Academy of Sciences" id="77" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="AIP Conference Proceedings" id="78" weight="1" />
+      <edge source="ASEE Annual Conference and Exposition, Conference Proceedings" target="Communications in Computer and Information Science" id="79" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Manufacturing Letters" id="80" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" id="81" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="IEEE Access" id="82" weight="2" />
+      <edge source="Advances in Transdisciplinary Engineering" target="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" id="83" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="84" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Eurasia Journal of Mathematics, Science and Technology Education" id="85" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Lecture Notes in Computer Science" id="86" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Open Engineering" id="87" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Cogent Education" id="88" weight="3" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Sustainability (Switzerland)" id="89" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="90" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Sensors" id="91" weight="1" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Machines" id="92" weight="2" />
+      <edge source="Advances in Transdisciplinary Engineering" target="Industry and Higher Education" id="93" weight="2" />
+      <edge source="Advances in Transdisciplinary Engineering" target="International Journal of Information and Education Technology" id="94" weight="2" />
+      <edge source="Manufacturing Letters" target="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" id="95" weight="1" />
+      <edge source="Manufacturing Letters" target="IEEE Access" id="96" weight="2" />
+      <edge source="Manufacturing Letters" target="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" id="97" weight="1" />
+      <edge source="Manufacturing Letters" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="98" weight="1" />
+      <edge source="Manufacturing Letters" target="Cogent Education" id="99" weight="2" />
+      <edge source="Manufacturing Letters" target="Sensors" id="100" weight="1" />
+      <edge source="Manufacturing Letters" target="International Journal of Emerging Technologies in Learning" id="101" weight="1" />
+      <edge source="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" target="IEEE Access" id="102" weight="1" />
+      <edge source="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" target="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" id="103" weight="1" />
+      <edge source="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="104" weight="1" />
+      <edge source="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" target="Cogent Education" id="105" weight="1" />
+      <edge source="Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025" target="Sensors" id="106" weight="1" />
+      <edge source="IEEE Access" target="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" id="107" weight="2" />
+      <edge source="IEEE Access" target="2025 11th International Conference on Virtual Reality, ICVR 2025" id="108" weight="1" />
+      <edge source="IEEE Access" target="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" id="109" weight="2" />
+      <edge source="IEEE Access" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="110" weight="1" />
+      <edge source="IEEE Access" target="11th 2025 International Conference on Control, Decision and Information Technologies, CoDIT 2025" id="111" weight="1" />
+      <edge source="IEEE Access" target="Advances in Lean Manufacturing, Volume 1" id="112" weight="1" />
+      <edge source="IEEE Access" target="AIAA SciTech Forum and Exposition, 2024" id="113" weight="2" />
+      <edge source="IEEE Access" target="Eurasia Journal of Mathematics, Science and Technology Education" id="114" weight="1" />
+      <edge source="IEEE Access" target="Cogent Education" id="115" weight="6" />
+      <edge source="IEEE Access" target="Computers" id="116" weight="2" />
+      <edge source="IEEE Access" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="117" weight="2" />
+      <edge source="IEEE Access" target="Sensors" id="118" weight="1" />
+      <edge source="IEEE Access" target="Computers and Education: X Reality" id="119" weight="1" />
+      <edge source="IEEE Access" target="2025 IEEE Global Engineering Education Conference (EDUCON)" id="120" weight="2" />
+      <edge source="IEEE Access" target="Electronics (Switzerland)" id="121" weight="2" />
+      <edge source="IEEE Access" target="Industry and Higher Education" id="122" weight="1" />
+      <edge source="IEEE Access" target="International Journal of Information and Education Technology" id="123" weight="3" />
+      <edge source="IEEE Access" target="Communications in Computer and Information Science" id="124" weight="2" />
+      <edge source="IEEE Access" target="Computers and Chemical Engineering" id="125" weight="2" />
+      <edge source="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" target="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" id="126" weight="1" />
+      <edge source="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" target="Cogent Education" id="127" weight="4" />
+      <edge source="34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering" target="Sensors" id="128" weight="2" />
+      <edge source="2025 11th International Conference on Virtual Reality, ICVR 2025" target="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" id="129" weight="1" />
+      <edge source="2025 11th International Conference on Virtual Reality, ICVR 2025" target="AIAA SciTech Forum and Exposition, 2024" id="130" weight="1" />
+      <edge source="2025 11th International Conference on Virtual Reality, ICVR 2025" target="Electronics (Switzerland)" id="131" weight="1" />
+      <edge source="Safe and Sustainable Value Creation by Design" target="Applied Sciences (Switzerland)" id="132" weight="1" />
+      <edge source="Safe and Sustainable Value Creation by Design" target="International Journal of Emerging Technologies in Learning" id="133" weight="1" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="Education for Chemical Engineers" id="134" weight="2" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="AIAA SciTech Forum and Exposition, 2024" id="135" weight="2" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="Eurasia Journal of Mathematics, Science and Technology Education" id="136" weight="1" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="Open Engineering" id="137" weight="1" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="Applied Sciences (Switzerland)" id="138" weight="2" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="Electronics (Switzerland)" id="139" weight="2" />
+      <edge source="Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021" target="International Journal of Information and Education Technology" id="140" weight="2" />
+      <edge source="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" target="Cogent Education" id="141" weight="1" />
+      <edge source="AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026" target="Sensors" id="142" weight="1" />
+      <edge source="Education for Chemical Engineers" target="Cogent Education" id="143" weight="1" />
+      <edge source="Education for Chemical Engineers" target="International Journal of Information and Education Technology" id="144" weight="1" />
+      <edge source="2024 9th International Conference on Integrated Circuits and Microsystems, ICICM 2024" target="Sensors" id="145" weight="1" />
+      <edge source="2024 9th International Conference on Integrated Circuits and Microsystems, ICICM 2024" target="Machines" id="146" weight="1" />
+      <edge source="Procedia CIRP" target="International Journal of Computer Integrated Manufacturing" id="147" weight="4" />
+      <edge source="Procedia CIRP" target="Electronics (Switzerland)" id="148" weight="2" />
+      <edge source="AIAA SciTech Forum and Exposition, 2024" target="Eurasia Journal of Mathematics, Science and Technology Education" id="149" weight="1" />
+      <edge source="AIAA SciTech Forum and Exposition, 2024" target="Electronics (Switzerland)" id="150" weight="2" />
+      <edge source="AIAA SciTech Forum and Exposition, 2024" target="International Journal of Information and Education Technology" id="151" weight="2" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Cogent Education" id="152" weight="1" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Machines" id="153" weight="1" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Electronics (Switzerland)" id="154" weight="3" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Industry and Higher Education" id="155" weight="1" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Lecture Notes on Data Engineering and Communications Technologies" id="156" weight="1" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="International Journal of Information and Education Technology" id="157" weight="1" />
+      <edge source="Eurasia Journal of Mathematics, Science and Technology Education" target="Communications in Computer and Information Science" id="158" weight="1" />
+      <edge source="Learning and Analytics in Intelligent Systems" target="Cogent Education" id="159" weight="2" />
+      <edge source="Learning and Analytics in Intelligent Systems" target="2025 IEEE Global Engineering Education Conference (EDUCON)" id="160" weight="2" />
+      <edge source="Lecture Notes in Computer Science" target="Cogent Education" id="161" weight="2" />
+      <edge source="Lecture Notes in Computer Science" target="Sustainability (Switzerland)" id="162" weight="4" />
+      <edge source="Lecture Notes in Computer Science" target="Machines" id="163" weight="1" />
+      <edge source="Open Engineering" target="Cogent Education" id="164" weight="1" />
+      <edge source="Open Engineering" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="165" weight="1" />
+      <edge source="Open Engineering" target="Machines" id="166" weight="1" />
+      <edge source="Open Engineering" target="Industry and Higher Education" id="167" weight="1" />
+      <edge source="Open Engineering" target="Lecture Notes on Data Engineering and Communications Technologies" id="168" weight="1" />
+      <edge source="Open Engineering" target="Proceedings of the Estonian Academy of Sciences" id="169" weight="1" />
+      <edge source="Open Engineering" target="AIP Conference Proceedings" id="170" weight="2" />
+      <edge source="Open Engineering" target="Communications in Computer and Information Science" id="171" weight="1" />
+      <edge source="Cogent Education" target="Applied Sciences (Switzerland)" id="172" weight="4" />
+      <edge source="Cogent Education" target="Sustainability (Switzerland)" id="173" weight="2" />
+      <edge source="Cogent Education" target="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" id="174" weight="2" />
+      <edge source="Cogent Education" target="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" id="175" weight="4" />
+      <edge source="Cogent Education" target="Sensors" id="176" weight="2" />
+      <edge source="Cogent Education" target="Computers and Education: X Reality" id="177" weight="2" />
+      <edge source="Cogent Education" target="Machines" id="178" weight="1" />
+      <edge source="Cogent Education" target="Electronics (Switzerland)" id="179" weight="2" />
+      <edge source="Cogent Education" target="Industry and Higher Education" id="180" weight="1" />
+      <edge source="Cogent Education" target="Proceedings of the Estonian Academy of Sciences" id="181" weight="1" />
+      <edge source="Cogent Education" target="AIP Conference Proceedings" id="182" weight="2" />
+      <edge source="Cogent Education" target="International Journal of Mechanical Engineering Education" id="183" weight="1" />
+      <edge source="Cogent Education" target="Communications in Computer and Information Science" id="184" weight="2" />
+      <edge source="Cogent Education" target="Computers and Chemical Engineering" id="185" weight="4" />
+      <edge source="Computers" target="Applied Sciences (Switzerland)" id="186" weight="2" />
+      <edge source="Computers" target="Sustainability (Switzerland)" id="187" weight="2" />
+      <edge source="Computers" target="Sensors" id="188" weight="1" />
+      <edge source="Computers" target="Machines" id="189" weight="1" />
+      <edge source="Computers" target="Communications in Computer and Information Science" id="190" weight="1" />
+      <edge source="Applied Sciences (Switzerland)" target="Proceedings - 2022 IEEE 2nd International Conference on Intelligent Reality, ICIR 2022" id="191" weight="2" />
+      <edge source="Applied Sciences (Switzerland)" target="Sustainability (Switzerland)" id="192" weight="2" />
+      <edge source="Applied Sciences (Switzerland)" target="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" id="193" weight="41" />
+      <edge source="Applied Sciences (Switzerland)" target="International Journal of Emerging Technologies in Learning" id="194" weight="1" />
+      <edge source="Applied Sciences (Switzerland)" target="Electronics (Switzerland)" id="195" weight="2" />
+      <edge source="Applied Sciences (Switzerland)" target="Industry and Higher Education" id="196" weight="1" />
+      <edge source="Applied Sciences (Switzerland)" target="International Journal of Mechanical Engineering Education" id="197" weight="1" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Sensors" id="198" weight="1" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Electronics (Switzerland)" id="199" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Procedia Manufacturing" id="200" weight="4" />
+      <edge source="Sustainability (Switzerland)" target="Sensors" id="201" weight="1" />
+      <edge source="Sustainability (Switzerland)" target="Machines" id="202" weight="1" />
+      <edge source="Sustainability (Switzerland)" target="2025 IEEE Global Engineering Education Conference (EDUCON)" id="203" weight="6" />
+      <edge source="Sustainability (Switzerland)" target="Electronics (Switzerland)" id="204" weight="2" />
+      <edge source="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" target="Electronics (Switzerland)" id="205" weight="1" />
+      <edge source="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" target="Industry and Higher Education" id="206" weight="1" />
+      <edge source="Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025" target="International Journal of Mechanical Engineering Education" id="207" weight="1" />
+      <edge source="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" target="Computers and Education: X Reality" id="208" weight="2" />
+      <edge source="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" target="Industry and Higher Education" id="209" weight="1" />
+      <edge source="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" target="Advances in Manufacturing V" id="210" weight="1" />
+      <edge source="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" target="Communications in Computer and Information Science" id="211" weight="1" />
+      <edge source="Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024" target="Computers and Chemical Engineering" id="212" weight="2" />
+      <edge source="Sensors" target="Machines" id="213" weight="1" />
+      <edge source="Sensors" target="2025 IEEE Global Engineering Education Conference (EDUCON)" id="214" weight="1" />
+      <edge source="Sensors" target="International Journal of Mechanical Engineering Education" id="215" weight="1" />
+      <edge source="Computers and Education: X Reality" target="Electronics (Switzerland)" id="216" weight="1" />
+      <edge source="Computers and Education: X Reality" target="Communications in Computer and Information Science" id="217" weight="1" />
+      <edge source="Computers and Education: X Reality" target="Computers and Chemical Engineering" id="218" weight="1" />
+      <edge source="Machines" target="Industry and Higher Education" id="219" weight="1" />
+      <edge source="Machines" target="Proceedings of the Estonian Academy of Sciences" id="220" weight="1" />
+      <edge source="Machines" target="AIP Conference Proceedings" id="221" weight="1" />
+      <edge source="Machines" target="Communications in Computer and Information Science" id="222" weight="1" />
+      <edge source="2025 IEEE Global Engineering Education Conference (EDUCON)" target="Electronics (Switzerland)" id="223" weight="2" />
+      <edge source="Electronics (Switzerland)" target="International Journal of Information and Education Technology" id="224" weight="2" />
+      <edge source="Lecture Notes on Data Engineering and Communications Technologies" target="Communications in Computer and Information Science" id="225" weight="1" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="AIP Conference Proceedings" id="226" weight="15" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Communications in Computer and Information Science" id="227" weight="1" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Computers and Chemical Engineering" id="228" weight="1" />
+      <edge source="AIP Conference Proceedings" target="Communications in Computer and Information Science" id="229" weight="1" />
+      <edge source="AIP Conference Proceedings" target="Computers and Chemical Engineering" id="230" weight="2" />
+      <edge source="International Journal of Information and Education Technology" target="International Journal of Mechanical Engineering Education" id="231" weight="1" />
+      <edge source="International Journal of Mechanical Engineering Education" target="Computers and Chemical Engineering" id="232" weight="2" />
+      <edge source="Communications in Computer and Information Science" target="Computers and Chemical Engineering" id="233" weight="1" />
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-05-19T10:19:38.765149",
+  "threshold": 50.0,
+  "summary": {
+    "total_articles": 126,
+    "evaluated": 126,
+    "above_threshold": 112,
+    "below_threshold": 14,
+    "pct_above_threshold": 88.89
+  },
+  "quality_levels": {
+    "high": 11,
+    "medium": 115,
+    "low": 0
+  },
+  "statistics": {
+    "overall": {
+      "mean": 60.05,
+      "median": 60.2,
+      "std": 7.43,
+      "min": 45.9,
+      "max": 78.0,
+      "n": 126
+    },
+    "completeness": {
+      "mean": 25.24,
+      "median": 24.0,
+      "std": 16.34,
+      "min": 0.0,
+      "max": 64.0,
+      "n": 126
+    },
+    "structure": {
+      "mean": 87.38,
+      "median": 90.0,
+      "std": 13.46,
+      "min": 35.0,
+      "max": 100.0,
+      "n": 126
+    },
+    "informativeness": {
+      "mean": 82.62,
+      "median": 85.0,
+      "std": 12.37,
+      "min": 40.0,
+      "max": 100.0,
+      "n": 126
+    },
+    "readability": {
+      "mean": 58.14,
+      "median": 60.0,
+      "std": 17.78,
+      "min": 40,
+      "max": 88.0,
+      "n": 126
+    }
+  },
+  "quality_flags": {
+    "no_quantitative_data": 108,
+    "missing_conclusion": 88,
+    "missing_objective": 70,
+    "missing_results": 66,
+    "missing_methods": 61,
+    "low_technical_content": 13,
+    "long_abstract": 7,
+    "truncated_ends_abruptly": 3,
+    "short_abstract": 1
+  },
+  "by_year": {}
+}

@@ -1,0 +1,653 @@
+{
+  "structural_gaps": [
+    {
+      "item_a": "neural network",
+      "item_b": "e-learning",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 1596.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "virtual reality",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 1302.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "human–computer interaction",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 910.0
+    },
+    {
+      "item_a": "simulation",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 765.0
+    },
+    {
+      "item_a": "experiment",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 760.0
+    },
+    {
+      "item_a": "experiment",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 570.0
+    },
+    {
+      "item_a": "case study",
+      "item_b": "research and development in the physical, engineering and life sciences",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 485.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "robotics",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 448.0
+    },
+    {
+      "item_a": "machine learning",
+      "item_b": "research and development in the physical, engineering and life sciences",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 425.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "security",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 352.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "energy",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 323.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "energy",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 306.0
+    },
+    {
+      "item_a": "survey",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 288.0
+    },
+    {
+      "item_a": "survey",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 288.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "robotics",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 266.0
+    },
+    {
+      "item_a": "case study",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 260.0
+    },
+    {
+      "item_a": "case study",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 260.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "energy",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 255.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "robotics",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 252.0
+    },
+    {
+      "item_a": "machine learning",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 248.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "robotics",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 210.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "security",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 209.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "security",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 198.0
+    },
+    {
+      "item_a": "case study",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 195.0
+    },
+    {
+      "item_a": "machine learning",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 186.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "security",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 165.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "sustainability",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 152.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "research and development in the physical, engineering and life sciences",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 145.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "sustainability",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 144.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 128.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 128.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "sustainability",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 120.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "research and development in the physical, engineering and life sciences",
+      "dimension_a": "Methods",
+      "dimension_b": "Concepts",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 105.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 96.0
+    },
+    {
+      "item_a": "quantitative",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 96.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 76.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 76.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 72.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 72.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "cybersecurity",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 60.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "renewable",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 60.0
+    },
+    {
+      "item_a": "deep learning",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 57.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 54.0
+    },
+    {
+      "item_a": "qualitative",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 54.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "battery",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 45.0
+    },
+    {
+      "item_a": "neural network",
+      "item_b": "sentiment",
+      "dimension_a": "Methods",
+      "dimension_b": "Applications",
+      "freq_a": 0,
+      "freq_b": 0,
+      "priority": 45.0
+    }
+  ],
+  "declared_gaps": [
+    {
+      "sentence": "0 highlights its technological features and benefits; however, there is a lack of studies that assess its impact on students’ learning outcomes",
+      "article_key": "ÁlvarezAriza2026",
+      "year": 2026
+    },
+    {
+      "sentence": "Future work should measure retention and transfer, disentangle gamification and scaffolding effects, and evaluate mixed-reality overlays during live-lab operation",
+      "article_key": "Park2026",
+      "year": 2026
+    }
+  ],
+  "frontiers": [
+    {
+      "item": "cyber-physical systems (cps)",
+      "type": "",
+      "growth_ratio": "new",
+      "recent_count": 4,
+      "uncovered_combinations": 0
+    },
+    {
+      "item": "wind",
+      "type": "",
+      "growth_ratio": "new",
+      "recent_count": 2,
+      "uncovered_combinations": 0
+    },
+    {
+      "item": "battery",
+      "type": "",
+      "growth_ratio": "new",
+      "recent_count": 2,
+      "uncovered_combinations": 0
+    },
+    {
+      "item": "multimedia",
+      "type": "",
+      "growth_ratio": "new",
+      "recent_count": 2,
+      "uncovered_combinations": 0
+    },
+    {
+      "item": "manufacturing engineering",
+      "type": "",
+      "growth_ratio": "new",
+      "recent_count": 2,
+      "uncovered_combinations": 0
+    },
+    {
+      "item": "case study",
+      "type": "",
+      "growth_ratio": 2.8,
+      "recent_count": 14,
+      "uncovered_combinations": 0
+    }
+  ],
+  "emergent_gaps": [
+    {
+      "item": "",
+      "growth_ratio": "new",
+      "uncovered_combinations": 7
+    },
+    {
+      "item": "",
+      "growth_ratio": 2.8,
+      "uncovered_combinations": 4
+    }
+  ],
+  "taxonomy": {
+    "structural": {
+      "count": 46,
+      "description": "Combinations of frequent items that never co-occur",
+      "top_gaps": [
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "neural network",
+          "item_a_freq": 21,
+          "dimension_b": "Concepts",
+          "item_b": "e-learning",
+          "item_b_freq": 76,
+          "priority": 1596.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "neural network",
+          "item_a_freq": 21,
+          "dimension_b": "Concepts",
+          "item_b": "virtual reality",
+          "item_b_freq": 62,
+          "priority": 1302.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "qualitative",
+          "item_a_freq": 26,
+          "dimension_b": "Concepts",
+          "item_b": "human–computer interaction",
+          "item_b_freq": 35,
+          "priority": 910.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "simulation",
+          "item_a_freq": 255,
+          "dimension_b": "Applications",
+          "item_b": "sentiment",
+          "item_b_freq": 3,
+          "priority": 765.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "experiment",
+          "item_a_freq": 190,
+          "dimension_b": "Applications",
+          "item_b": "cybersecurity",
+          "item_b_freq": 4,
+          "priority": 760.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "experiment",
+          "item_a_freq": 190,
+          "dimension_b": "Applications",
+          "item_b": "battery",
+          "item_b_freq": 3,
+          "priority": 570.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "case study",
+          "item_a_freq": 97,
+          "dimension_b": "Concepts",
+          "item_b": "research and development in the physical, engineering and life sciences",
+          "item_b_freq": 5,
+          "priority": 485.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "quantitative",
+          "item_a_freq": 32,
+          "dimension_b": "Applications",
+          "item_b": "robotics",
+          "item_b_freq": 14,
+          "priority": 448.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "machine learning",
+          "item_a_freq": 85,
+          "dimension_b": "Concepts",
+          "item_b": "research and development in the physical, engineering and life sciences",
+          "item_b_freq": 5,
+          "priority": 425.0
+        },
+        {
+          "type": "structural",
+          "dimension_a": "Methods",
+          "item_a": "quantitative",
+          "item_a_freq": 32,
+          "dimension_b": "Applications",
+          "item_b": "security",
+          "item_b_freq": 11,
+          "priority": 352.0
+        }
+      ]
+    },
+    "declared": {
+      "count": 2,
+      "description": "Gaps explicitly stated by authors in abstracts",
+      "top_gaps": [
+        {
+          "type": "declared",
+          "source": "abstract",
+          "article_key": "ÁlvarezAriza2026",
+          "year": 2026,
+          "sentence": "0 highlights its technological features and benefits; however, there is a lack of studies that assess its impact on students’ learning outcomes",
+          "journal": "Informatics"
+        },
+        {
+          "type": "declared",
+          "source": "abstract",
+          "article_key": "Park2026",
+          "year": 2026,
+          "sentence": "Future work should measure retention and transfer, disentangle gamification and scaffolding effects, and evaluate mixed-reality overlays during live-lab operation",
+          "journal": "Computers and Education: X Reality"
+        }
+      ]
+    },
+    "emergent": {
+      "count": 2,
+      "description": "Growing topics lacking coverage in existing methods/data",
+      "top_gaps": [
+        {
+          "type": "emergent",
+          "frontier_item": "battery",
+          "frontier_dimension": "applications",
+          "growth_ratio": "new",
+          "recent_count": 2,
+          "uncovered_combinations": 7,
+          "example_gaps": [
+            "experiment x battery",
+            "survey x battery",
+            "machine learning x battery",
+            "quantitative x battery",
+            "deep learning x battery"
+          ]
+        },
+        {
+          "type": "emergent",
+          "frontier_item": "case study",
+          "frontier_dimension": "methods",
+          "growth_ratio": 2.8,
+          "recent_count": 14,
+          "uncovered_combinations": 4,
+          "example_gaps": [
+            "case study x research and development in the physical, engineering and life sciences",
+            "case study x cybersecurity",
+            "case study x renewable",
+            "case study x sentiment"
+          ]
+        }
+      ]
+    }
+  },
+  "evolution_periods": 3,
+  "performance_metrics_count": 0
+}

@@ -1,0 +1,483 @@
+{
+  "session_id": "20260516_195712",
+  "data": {
+    "review_type": "bibliometric",
+    "protocol": {
+      "title": "Digital Twins in Higher Education Engineering and STEM Education: A Systematic Review",
+      "domain": "digital twins in engineering and stem education",
+      "review_question": "How are Digital Twins being applied in higher education engineering and STEM\neducation contexts?",
+      "source_format": "structured_text",
+      "has_structured_sections": true
+    },
+    "criterion_matrix": [
+      {
+        "id": "IC1",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Conducted in higher education / university-level context",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC2",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Domain is engineering education or STEM education",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC3",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Explicitly involves any type of Digital Twin",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC4",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Focus on educational implementation, deployment, evaluation or use of the Digital Twin",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC5",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Empirical research study",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC6",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Journal article, conference paper or early-access article",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "IC7",
+        "type": "inclusion",
+        "dimension": "eligibility",
+        "criterion": "Qualitative, quantitative or mixed-method empirical evidence",
+        "justification": "Derived from eligibility_framework.inclusion_criteria",
+        "source": "protocol.eligibility_framework.inclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC1",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Review/secondary study (systematic, scoping, mapping, narrative) or survey",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC2",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Industrial or operational Digital Twin without explicit educational use",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC3",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Non-university education (K-12, primary, secondary, vocational not linked to higher education)",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC4",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Non-empirical publication (editorial, opinion paper, abstract, poster, keynote summary)",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC5",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Simulation, virtual lab, XR, metaverse or CPS WITHOUT an explicit Digital Twin implementation",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC6",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Purely technical architecture without educational application or evaluation",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC7",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Duplicate record across databases",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "EC8",
+        "type": "exclusion",
+        "dimension": "eligibility",
+        "criterion": "Insufficient methodological or contextual information",
+        "justification": "Derived from eligibility_framework.exclusion_criteria",
+        "source": "protocol.eligibility_framework.exclusion_criteria",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "UA1",
+        "type": "unit_of_analysis",
+        "dimension": "document_type",
+        "criterion": "Eligible: empirical journal articles, full conference papers and early-access\nempirical articles. Ineligible: any review (systematic, scoping, mapping,\nnarrative) or survey; editorials, opinion papers, abstracts, posters and\nkeynote summaries. This is a hard gate applied before thematic relevance.",
+        "justification": "Derived from unit_of_analysis.document_rule",
+        "source": "protocol.unit_of_analysis.document_rule",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "SC1",
+        "type": "scope",
+        "dimension": "review_scope",
+        "criterion": "Empirical studies (qualitative, quantitative or mixed) conducted in\nhigher-education / university settings in engineering or STEM, that implement,\ndeploy, evaluate or use any type of Digital Twin for an educational purpose.",
+        "justification": "Derived from eligibility_framework.scope_of_review",
+        "source": "protocol.eligibility_framework.scope_of_review",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "TC1",
+        "type": "terminological",
+        "dimension": "DigitalTwin",
+        "criterion": "Record should be assessed against this conceptual block: digital twin*, educational digital twin*",
+        "justification": "Derived from search_strategy.conceptual_blocks; used for non-irreversible terminological control",
+        "source": "protocol.search_strategy.conceptual_blocks",
+        "status": "proposed",
+        "history": []
+      },
+      {
+        "id": "TC2",
+        "type": "terminological",
+        "dimension": "EngineeringEducation",
+        "criterion": "Record should be assessed against this conceptual block: engineering education, engineering training, technical education, STEM education",
+        "justification": "Derived from search_strategy.conceptual_blocks; used for non-irreversible terminological control",
+        "source": "protocol.search_strategy.conceptual_blocks",
+        "status": "proposed",
+        "history": []
+      }
+    ],
+    "phase_1_terminological": {
+      "description": "Lexical screening — keyword matching against protocol conceptual blocks",
+      "source": "structured_text",
+      "inclusion_criteria": {
+        "must_contain_one_of_each_concept": [
+          {
+            "DigitalTwin": [
+              "digital twin*",
+              "educational digital twin*"
+            ]
+          },
+          {
+            "EngineeringEducation": [
+              "engineering education",
+              "engineering training",
+              "technical education",
+              "STEM education"
+            ]
+          }
+        ]
+      },
+      "exclusion_criteria": {
+        "must_not_contain": [
+          "editorial",
+          "book review",
+          "errata",
+          "corrigendum",
+          "retraction",
+          "letter to the editor"
+        ]
+      },
+      "search_string_parsed": "(\"digital twin*\" OR \"educational digital twin*\") AND (\"engineering education\"\nOR \"engineering training\" OR \"technical education\" OR \"STEM education\")",
+      "n_conceptual_blocks": 2
+    },
+    "phase_2_semantic": {
+      "description": "Semantic screening by 3 specialized reviewers (unanimity required)",
+      "n_agents": 3,
+      "decision_logic": "Unanimity required: all reviewers must agree for a definitive decision; any split or uncertain vote → human review",
+      "llm_prompt": {
+        "system_role": "You are an expert researcher in digital twins in engineering and stem education. Screening articles for: How are Digital Twins being applied in higher education engineering and STEM\neducation contexts?",
+        "task_instruction": "Determine whether this article belongs to the review corpus.\n\nInclude when:\n- The document is an empirical research article, a full conference paper, or an early-access article\n- Title and abstract substantively address a Digital Twin (not just a simulation, VR or CPS)\n- The study is set in higher-education engineering or STEM\n- The Digital Twin is used for an educational purpose (teaching, laboratory, training, assessment)\n- The study reports empirical evidence or learning outcomes\n\nExclude when:\n- The article is any kind of review, mapping study or survey\n- The article is an editorial, opinion paper, abstract, poster or keynote summary\n- The Digital Twin is industrial/operational with no educational use\n- The setting is K-12, secondary or vocational not linked to higher education\n- The technology is a simulation, virtual lab, XR, metaverse or CPS WITHOUT an explicit Digital Twin\n- The paper is purely technical architecture with no educational application or evaluation\n- The Digital Twin or the educational context is mentioned only incidentally"
+      },
+      "uncertain_guidance": "Use \"uncertain\" when the abstract does not let you confirm whether a true\nDigital Twin (vs. a simulation/VR/CPS) is implemented, or whether the\neducational context is genuinely higher-education engineering/STEM.",
+      "justification_style": "Concise, evidence-based rationales grounded only in title, abstract and keywords.",
+      "conceptual_blocks": [
+        {
+          "name": "DigitalTwin",
+          "keywords": [
+            "digital twin*",
+            "educational digital twin*"
+          ]
+        },
+        {
+          "name": "EngineeringEducation",
+          "keywords": [
+            "engineering education",
+            "engineering training",
+            "technical education",
+            "STEM education"
+          ]
+        }
+      ],
+      "criterion_matrix": [
+        {
+          "id": "IC1",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Conducted in higher education / university-level context",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC2",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Domain is engineering education or STEM education",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC3",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Explicitly involves any type of Digital Twin",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC4",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Focus on educational implementation, deployment, evaluation or use of the Digital Twin",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC5",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Empirical research study",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC6",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Journal article, conference paper or early-access article",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "IC7",
+          "type": "inclusion",
+          "dimension": "eligibility",
+          "criterion": "Qualitative, quantitative or mixed-method empirical evidence",
+          "justification": "Derived from eligibility_framework.inclusion_criteria",
+          "source": "protocol.eligibility_framework.inclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC1",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Review/secondary study (systematic, scoping, mapping, narrative) or survey",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC2",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Industrial or operational Digital Twin without explicit educational use",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC3",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Non-university education (K-12, primary, secondary, vocational not linked to higher education)",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC4",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Non-empirical publication (editorial, opinion paper, abstract, poster, keynote summary)",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC5",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Simulation, virtual lab, XR, metaverse or CPS WITHOUT an explicit Digital Twin implementation",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC6",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Purely technical architecture without educational application or evaluation",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC7",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Duplicate record across databases",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "EC8",
+          "type": "exclusion",
+          "dimension": "eligibility",
+          "criterion": "Insufficient methodological or contextual information",
+          "justification": "Derived from eligibility_framework.exclusion_criteria",
+          "source": "protocol.eligibility_framework.exclusion_criteria",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "UA1",
+          "type": "unit_of_analysis",
+          "dimension": "document_type",
+          "criterion": "Eligible: empirical journal articles, full conference papers and early-access\nempirical articles. Ineligible: any review (systematic, scoping, mapping,\nnarrative) or survey; editorials, opinion papers, abstracts, posters and\nkeynote summaries. This is a hard gate applied before thematic relevance.",
+          "justification": "Derived from unit_of_analysis.document_rule",
+          "source": "protocol.unit_of_analysis.document_rule",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "SC1",
+          "type": "scope",
+          "dimension": "review_scope",
+          "criterion": "Empirical studies (qualitative, quantitative or mixed) conducted in\nhigher-education / university settings in engineering or STEM, that implement,\ndeploy, evaluate or use any type of Digital Twin for an educational purpose.",
+          "justification": "Derived from eligibility_framework.scope_of_review",
+          "source": "protocol.eligibility_framework.scope_of_review",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "TC1",
+          "type": "terminological",
+          "dimension": "DigitalTwin",
+          "criterion": "Record should be assessed against this conceptual block: digital twin*, educational digital twin*",
+          "justification": "Derived from search_strategy.conceptual_blocks; used for non-irreversible terminological control",
+          "source": "protocol.search_strategy.conceptual_blocks",
+          "status": "proposed",
+          "history": []
+        },
+        {
+          "id": "TC2",
+          "type": "terminological",
+          "dimension": "EngineeringEducation",
+          "criterion": "Record should be assessed against this conceptual block: engineering education, engineering training, technical education, STEM education",
+          "justification": "Derived from search_strategy.conceptual_blocks; used for non-irreversible terminological control",
+          "source": "protocol.search_strategy.conceptual_blocks",
+          "status": "proposed",
+          "history": []
+        }
+      ],
+      "inclusion_criteria": "- Conducted in higher education / university-level context\n- Domain is engineering education or STEM education\n- Explicitly involves any type of Digital Twin\n- Focus on educational implementation, deployment, evaluation or use of the Digital Twin\n- Empirical research study\n- Journal article, conference paper or early-access article\n- Qualitative, quantitative or mixed-method empirical evidence",
+      "exclusion_criteria": "- Review/secondary study (systematic, scoping, mapping, narrative) or survey\n- Industrial or operational Digital Twin without explicit educational use\n- Non-university education (K-12, primary, secondary, vocational not linked to higher education)\n- Non-empirical publication (editorial, opinion paper, abstract, poster, keynote summary)\n- Simulation, virtual lab, XR, metaverse or CPS WITHOUT an explicit Digital Twin implementation\n- Purely technical architecture without educational application or evaluation\n- Duplicate record across databases\n- Insufficient methodological or contextual information",
+      "eligibility_rules": {
+        "eligible_document_types": [
+          "original_research_article",
+          "conference_paper",
+          "early_access_article"
+        ],
+        "ineligible_document_types": [
+          "systematic_review",
+          "scoping_review",
+          "mapping_study",
+          "narrative_review",
+          "survey",
+          "editorial",
+          "opinion_paper",
+          "abstract",
+          "poster",
+          "keynote_summary"
+        ],
+        "document_rule": "Eligible: empirical journal articles, full conference papers and early-access\nempirical articles. Ineligible: any review (systematic, scoping, mapping,\nnarrative) or survey; editorials, opinion papers, abstracts, posters and\nkeynote summaries. This is a hard gate applied before thematic relevance.",
+        "scope_of_review": "Empirical studies (qualitative, quantitative or mixed) conducted in\nhigher-education / university settings in engineering or STEM, that implement,\ndeploy, evaluate or use any type of Digital Twin for an educational purpose."
+      }
+    }
+  }
+}

@@ -1,0 +1,395 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	microcontrollers	2.713	-0.0316	1	6	12	2	2023.0		
+2	students	2.4912	-0.0209	1	238	1026	58	2023.72		
+3	curricula	2.5323	0.0942	1	112	487	34	2024.09		
+4	engineering	-1.2475	2.173	3	171	842	3	2025.0		
+5	education computing	2.5375	0.0287	1	153	662	39	2023.92		
+6	engineering education	-2.5107	-0.0077	4	376	1870	103	2023.87		
+7	computer science	-1.2443	2.1577	3	248	1275	1	2026.0		
+8	system of systems	-1.0519	1.9863	3	10	20	2	2022.0		
+9	undergraduate students	-1.2024	2.0159	3	9	23	3	2022.67		
+10	real-time systems	-2.4004	-0.0437	4	17	48	5	2024.2		
+11	real time systems	-2.4066	0.0002	4	21	61	6	2022.33		
+12	systems engineering	-1.166	2.1247	3	48	167	1	2025.0		
+13	software engineering	-1.1377	2.1303	3	32	113	0			
+14	industries	2.6655	0.1646	1	10	22	3	2023.67		
+15	digital twin	-2.4407	0.0588	4	241	1112	67	2023.96		
+16	digital twins	1.2629	2.2158	2	87	309	27	2024.44		
+17	virtual reality	1.2801	-2.2184	6	128	597	32	2024.5		
+18	electronic data interchange	-2.2467	0.0677	4	4	8	2	2025.0		
+19	digital transformation	-1.3252	2.3406	3	17	42	2	2024.5		
+20	industry 4.0	-2.5522	-0.003	4	131	515	29	2023.66		
+21	higher education	2.4142	0.0753	1	28	99	8	2024.0		
+22	digital learning	1.1559	-2.0899	6	31	87	2	2025.0		
+23	educational technology	1.1801	-2.1599	6	30	114	7	2025.14		
+24	active learning (machine learning)	0.9444	-2.1064	6	7	15	0			
+25	student engagement	-2.7775	0.2064	4	1	2	2	2025.0		
+26	active learning	-2.6448	-0.0135	4	15	33	4	2024.75		
+27	digital technology	-2.5476	0.2172	4	3	7	3	2025.67		
+28	computer systems design and related services (except video game design and development)	-2.1458	0.224	4	1	2	2	2025.0		
+29	architectural engineering	-1.3516	2.1597	3	12	32	0			
+30	science education	2.547	-0.4105	1	2	4	2	2025.5		
+31	digital elevation model	-1.0268	2.4053	3	3	6	2	2025.0		
+32	simulation	-1.2349	2.2527	3	27	86	3	2023.67		
+33	world wide web	-1.3711	-2.1952	5	23	72	0			
+34	experiential learning	1.2353	-2.1042	6	24	71	6	2023.5		
+35	real-time control	-2.2334	0.0103	4	2	4	2	2024.5		
+36	remote sensing	-2.8558	0.0019	4	1	2	2	2025.0		
+37	laboratories	-1.4265	-2.2553	5	43	171	12	2023.58		
+38	teaching	2.4613	0.0799	1	141	639	41	2024.41		
+39	learning systems	1.2927	-2.1481	6	77	331	22	2024.0		
+40	engineering management	-1.2291	2.202	3	104	477	0			
+41	education	1.2057	2.2606	2	73	280	21	2023.86		
+42	artificial intelligence	-1.2358	-2.1522	5	83	345	5	2024.8		
+43	digitalization	-1.6455	-2.2915	5	4	8	2	2023.5		
+44	case-studies	1.2696	-2.0696	6	32	102	9	2024.33		
+45	e-learning	1.2414	-2.1316	6	210	981	54	2023.78		
+46	mathematics education	-1.3152	2.2896	3	33	148	1	2025.0		
+47	educational innovations	2.3862	0.0298	1	17	46	4	2024.5		
+48	technological innovation	1.0756	2.1535	2	21	66	6	2023.5		
+49	civil engineering students	-1.3751	2.4375	3	7	14	2	2021.0		
+50	photogrammetry	2.2943	-0.0621	1	7	14	1	2024.0		
+51	teachers'	-1.2446	-2.0555	5	19	52	5	2024.2		
+52	mathematics	2.2366	-0.0386	1	8	19	0			
+53	antennas	-1.4286	2.0528	3	5	10	2	2021.0		
+54	mechanical engineering	1.2106	2.1264	2	39	143	2	2025.0		
+55	manufacturing engineering	-1.2992	2.1858	3	57	213	0			
+56	process (computing)	-2.5384	0.1035	4	58	215	0			
+57	context (archaeology)	1.1517	-2.2608	6	15	41	0			
+58	materials science	-2.5493	-0.3219	4	2	4	0			
+59	virtual model	-2.2545	-0.094	4	2	4	1	2022.0		
+60	cybersecurity	-2.7813	0.0569	4	7	14	2	2023.0		
+61	internet of things	-1.2388	2.0972	3	30	108	9	2023.22		
+62	cyber physical system	-2.6154	0.0435	4	15	36	4	2023.25		
+63	cyber security	-2.6971	0.0624	4	18	42	4	2023.0		
+64	human computer interaction	-2.8172	-0.16	4	1	2	2	2025.5		
+65	network security	-2.6643	0.116	4	7	17	4	2025.0		
+66	cyber-attack	-2.7907	0.1183	4	5	10	0			
+67	cyber threats	-2.7656	0.1529	4	5	10	1	2025.0		
+68	digital skills	-2.6399	-0.1204	4	10	23	3	2024.33		
+69	multimedia	1.303	-2.2034	6	74	347	0			
+70	field (mathematics)	-2.5378	-0.0602	4	23	58	0			
+71	'current	-1.1304	2.2694	3	22	65	6	2022.83		
+72	virtual reality laboratories	-1.3272	-2.3296	5	7	14	2	2024.5		
+73	laboratory experiments	-1.5097	-2.4444	5	6	12	2	2022.5		
+74	laboratory education	1.546	-2.3113	6	7	14	2	2024.0		
+75	educational institutions	2.6262	-0.3918	1	3	6	2	2023.5		
+76	extraction	2.1574	-0.2296	1	4	8	2	2023.5		
+77	virtual laboratory	1.3793	-2.301	6	14	38	0			
+78	data science	-1.0606	-2.0228	5	3	6	0			
+79	teaching method	-1.3721	2.2909	3	7	20	0			
+80	psychology	-1.2661	2.2522	3	32	141	0			
+81	engineering laboratories	-2.4637	-0.0868	4	12	31	4	2023.5		
+82	testing laboratories	-2.4201	-0.0858	4	7	18	3	2024.33		
+83	virtual lab	1.4173	-2.2395	6	16	48	3	2023.0		
+84	iot	1.326	2.3025	2	23	60	5	2022.8		
+85	curriculum	-1.1795	2.2004	3	33	116	1	2024.0		
+86	data visualization	-1.1352	1.9633	3	10	22	3	2023.0		
+87	technology	-1.2602	2.3296	3	17	43	4	2024.0		
+88	domain (mathematical analysis)	-1.1587	2.0243	3	14	37	0			
+89	bridge (graph theory)	-2.4228	0.2793	4	3	6	0			
+90	engineering design	-1.1038	2.0361	3	8	19	3	2024.33		
+91	article	-2.4781	0.1532	4	12	26	3	2025.33		
+92	sensor	-1.1708	2.4112	3	8	16	2	2025.0		
+93	modular design	-2.4073	0.0842	4	10	22	0			
+94	real - time system	-2.4018	0.2191	4	5	10	2	2025.5		
+95	human	-2.4408	0.2237	4	5	10	2	2025.5		
+96	integrated circuit design	-0.9299	2.155	3	5	10	2	2024.0		
+97	engineering services	-2.5567	0.2665	4	3	6	2	2025.5		
+98	digital twin (dt)	-1.6206	1.9858	3	1	2	2	2024.5		
+99	system	-2.5962	-0.3319	4	2	4	2	2024.0		
+100	electronics	-2.2801	0.3565	4	1	2	0			
+101	sustainability	1.048	-1.9374	6	10	26	1	2023.0		
+102	sociology	-1.1361	2.3203	3	8	22	0			
+103	fourth industrial revolution	1.0064	2.2101	2	10	20	2	2023.5		
+104	knowledge engineering	1.1258	2.1879	2	19	49	4	2023.0		
+105	training	1.1364	2.2343	2	35	102	8	2023.38		
+106	solid modeling	1.0732	2.2677	2	18	49	4	2022.75		
+107	robot	-1.0491	-2.1689	5	27	84	0			
+108	robotics	-1.1001	-2.2086	5	28	87	6	2024.0		
+109	mechatronics	-1.1882	-2.0823	5	31	82	3	2023.67		
+110	industrial research	-2.4607	0.0288	4	38	134	12	2023.92		
+111	augmented reality	1.2307	1.9794	2	35	104	7	2024.0		
+112	virtual commissioning	-2.499	0.0868	4	14	36	3	2021.33		
+113	automation	-2.4922	0.0107	4	34	101	6	2022.67		
+114	multidisciplinary approach	2.55	0.2108	1	10	24	0			
+115	machine-learning	1.1906	1.7066	2	4	8	2	2024.0		
+116	production	-1.3578	2.0115	3	10	20	2	2023.0		
+117	practical teachings	-1.2752	2.0339	3	18	46	4	2023.5		
+118	intelligent manufacturing	-2.4326	0.1332	4	17	42	5	2024.2		
+119	operating system	-1.2986	2.1277	3	32	99	0			
+120	quality (philosophy)	-1.3094	2.0811	3	21	59	0			
+121	manufacturing	-2.5783	0.0213	4	16	37	2	2023.5		
+122	production (economics)	-2.4426	0.1031	4	23	69	0			
+123	training (meteorology)	2.5185	-0.0663	1	25	71	0			
+124	teaching model	-2.3305	0.1048	4	8	18	3	2025.0		
+125	digital manufacturing	2.58	0.0026	1	36	111	2	2020.0		
+126	practical training	-1.4619	2.2135	3	7	14	2	2022.5		
+127	costs	1.4382	-2.3639	6	4	8	2	2024.5		
+128	virtual spaces	-2.8531	0.07	4	3	6	2	2024.0		
+129	internet of things (iot)	-1.0283	1.8139	3	1	2	2	2021.0		
+130	life cycle	-1.1024	2.1957	3	22	55	5	2020.6		
+131	political science	-1.1817	2.3519	3	12	27	0			
+132	construction industry	2.4586	-0.2575	1	3	6	2	2021.5		
+133	graphical user interfaces	2.5699	-0.2579	1	4	8	2	2021.5		
+134	smart manufacturing	2.5911	0.0398	1	24	67	8	2024.5		
+135	line (geometry)	-2.3584	0.1937	4	6	12	0			
+136	production line	-2.3913	0.1217	4	14	35	3	2024.0		
+137	control (management)	2.4977	0.1597	1	19	59	0			
+138	course teachings	-2.642	-0.3237	4	1	2	2	2024.0		
+139	programmable logic controller	-2.0558	-0.209	4	1	2	0			
+140	scalability	-2.3411	-0.0939	4	17	39	1	2026.0		
+141	industrial automation	-2.4329	-0.0345	4	6	15	3	2024.0		
+142	protocols	-2.2525	0.129	4	2	4	2	2023.5		
+143	http	-0.8487	-2.2229	5	2	4	2	2025.0		
+144	industrial robot	-0.8455	-2.1257	5	2	4	1	2026.0		
+145	plc	-1.1893	1.9039	3	8	18	3	2024.67		
+146	computer architecture	-2.6187	0.1845	4	4	9	3	2025.0		
+147	situated	-2.8381	-0.1062	4	2	4	0			
+148	situated learning	-2.85	-0.0597	4	2	4	0			
+149	learning experiences	-2.6074	-0.0537	4	11	27	4	2023.5		
+150	project based learning	1.359	-1.8601	6	9	21	3	2024.0		
+151	building information modelling	2.8737	-0.1004	1	5	10	2	2024.5		
+152	educational experiences	1.2889	-1.9468	6	12	26	3	2025.0		
+153	architectural design	2.7557	-0.0367	1	8	18	3	2024.67		
+154	workflow	2.6186	0.1967	1	6	12	0			
+155	building information modeling	2.8454	-0.1649	1	5	10	1	2024.0		
+156	variety (cybernetics)	2.4688	0.2273	1	9	18	0			
+157	technical presentations	1.4749	-1.8506	6	4	8	2	2025.5		
+158	predictive maintenance	0.9248	-1.9457	6	3	6	2	2025.0		
+159	product design	-1.112	2.0912	3	19	44	4	2020.0		
+160	innovative technology	-2.7895	-0.2152	4	3	6	2	2023.0		
+161	risk perception	-2.7383	-0.2676	4	3	6	2	2023.0		
+162	emerging technologies	-2.7555	-0.2282	4	3	6	0			
+163	industrial revolutions	-1.2026	-2.3666	5	8	16	2	2022.5		
+164	educational innovation	2.3699	0.0772	1	18	52	5	2023.8		
+165	engineering research	2.5127	0.0719	1	24	66	7	2023.86		
+166	knowledge management	-1.2022	2.1462	3	19	53	0			
+167	programmable logic controllers	-1.5159	2.2239	3	9	20	3	2023.33		
+168	manufacture	-1.3456	2.0958	3	10	24	3	2021.33		
+169	learning algorithms	2.3286	-0.1227	1	10	22	3	2023.67		
+170	machine learning	1.0212	-2.1011	6	5	10	2	2025.0		
+171	asset administration shell	-2.4752	-0.2612	4	5	11	3	2024.67		
+172	asset (computer security)	-2.435	-0.3215	4	2	4	0			
+173	intelligent agents	-2.5125	0.2786	4	2	4	2	2025.5		
+174	surveys	-1.3891	2.3491	3	5	10	2	2023.0		
+175	personnel training	2.4716	0.0196	1	52	199	15	2023.87		
+176	factory (object-oriented programming)	-2.5383	0.0465	4	26	90	0			
+177	data analytics	-1.0908	2.3776	3	7	14	2	2021.0		
+178	learning outcome	2.7812	-0.2995	1	2	4	2	2022.0		
+179	predictive analytics	-1.047	2.3316	3	7	14	2	2021.0		
+180	programming language	-1.4306	1.9778	3	5	13	0			
+181	manufacturing concepts	2.6455	0.0994	1	12	26	3	2024.0		
+182	computer aided instruction	1.1936	-2.2036	6	42	178	14	2024.79		
+183	learning factory	-2.538	0.0694	4	22	74	8	2024.5		
+184	industrial plants	-2.5829	0.1307	4	7	14	2	2025.5		
+185	cloud computing	-2.5917	0.0596	4	34	90	1	2021.0		
+186	remote control	-2.5625	-0.0981	4	4	8	2	2025.5		
+187	innovative approaches	-2.5282	-0.1098	4	9	23	4	2025.25		
+188	bridging (networking)	1.4704	-2.0471	6	9	19	0			
+189	design and implementations	-2.2216	-0.0249	4	2	4	2	2025.0		
+190	flexibility (engineering)	-2.4976	0.2182	4	5	11	0			
+191	distance learning	-1.4506	-2.2154	5	17	39	3	2023.0		
+192	the internet	-1.3979	-2.1796	5	33	108	0			
+193	distance-learning	-1.5682	-2.2858	5	8	16	2	2024.0		
+194	remote laboratory	-1.3845	-2.1517	5	22	68	2	2022.5		
+195	remote learning	-1.5049	-2.1823	5	12	24	2	2021.5		
+196	pedagogy	-1.1798	2.2816	3	12	42	0			
+197	laboratory class	-1.2382	1.8542	3	6	12	2	2022.0		
+198	thermodynamics	-1.1661	1.8603	3	6	12	1	2022.0		
+199	mechanical	-2.3057	-0.0648	4	4	9	3	2024.67		
+200	3d-printing	1.3873	2.0164	2	14	44	5	2023.6		
+201	3-d printing	1.3532	1.9945	2	14	44	5	2023.6		
+202	3d printing	1.3297	1.9624	2	17	53	5	2023.4		
+203	architecture engineering	2.8848	0.0292	1	5	10	2	2023.5		
+204	information management	2.7526	0.0577	1	8	18	3	2024.0		
+205	construction engineering	-1.4863	2.08	3	7	16	1	2024.0		
+206	extended reality	-2.4763	-0.3443	4	3	6	2	2024.0		
+207	high educations	2.4266	0.1268	1	21	67	6	2024.0		
+208	testing	-1.2575	2.4122	3	7	14	2	2023.5		
+209	embedded system	-1.2955	2.224	3	25	84	0			
+210	teaching module	-2.4897	-0.1499	4	4	8	2	2025.0		
+211	sustainable development	1.1282	-2.0313	6	20	55	6	2024.17		
+212	open-source	1.1326	-1.9193	6	8	18	3	2024.33		
+213	computer aided design	2.5894	0.1057	1	12	39	5	2023.6		
+214	computer aided manufacturing	2.6622	0.0552	1	11	22	2	2025.5		
+215	interface (matter)	2.5246	0.385	1	5	10	0			
+216	sustainable manufacturing	-2.3504	0.0131	4	3	6	2	2025.0		
+217	pace	-2.6855	-0.2994	4	1	2	0			
+218	educational robotics	-1.0377	-2.2238	5	6	13	0			
+219	key (lock)	1.3072	2.1337	2	15	36	0			
+220	coding (social sciences)	2.7025	-0.0882	1	4	8	0			
+221	project management	2.704	-0.3561	1	3	6	2	2024.0		
+222	information technology	2.7247	0.2905	1	3	6	0			
+223	computer systems programming	2.7119	0.0346	1	7	14	2	2025.0		
+224	big data	2.3534	-0.0431	1	12	29	3	2022.33		
+225	problem solving	2.569	-0.0877	1	14	36	4	2023.5		
+226	traditional engineerings	2.2051	0.1757	1	6	12	2	2024.0		
+227	computer technology	2.7777	0.1597	1	6	12	1	2025.0		
+228	talent trainings	0.9923	2.07	2	5	10	2	2023.5		
+229	embedded systems	1.4506	-2.1212	6	15	40	5	2023.6		
+230	computer security	-2.7012	0.0141	4	11	25	1	2021.0		
+231	cloud-computing	-2.6476	0.0436	4	14	33	3	2022.67		
+232	industrial production	-2.4163	0.1796	4	8	18	1	2021.0		
+233	cybe-physical systems	2.3207	0.2898	1	6	12	2	2022.5		
+234	cyber-physical system	2.2635	0.2349	1	6	12	2	2022.5		
+235	cyber-physical systems	2.3672	0.1836	1	11	25	3	2023.67		
+236	technologies	-2.5814	0.179	4	4	8	2	2023.0		
+237	human–computer interaction	1.2936	-2.2528	6	74	343	0			
+238	immersive environment	-2.2084	0.303	4	2	4	2	2025.0		
+239	open systems	1.2162	-1.9032	6	9	20	3	2024.33		
+240	robots	1.1831	-1.7892	6	4	8	2	2025.0		
+241	robotic arms	-2.2865	-0.1257	4	2	4	2	2025.0		
+242	open source software	1.351	-2.0373	6	11	25	3	2023.67		
+243	arduino	1.4954	1.8343	2	8	16	1	2025.0		
+244	stem education	1.4567	-2.2481	6	14	32	5	2025.4		
+245	three dimensional computer graphics	1.3825	-2.1493	6	16	40	4	2024.0		
+246	visualization	1.3774	-2.2362	6	21	66	3	2023.67		
+247	stem (science, technology, engineering and mathematics)	1.5056	-2.1687	6	9	20	3	2025.67		
+248	technology education	-1.5038	2.6139	3	3	6	1	2025.0		
+249	robotic arm	-0.9434	-2.3549	5	5	10	0			
+250	real- time	1.2136	2.34	2	29	74	6	2025.0		
+251	computer circuits	-2.2884	0.1935	4	3	6	2	2025.5		
+252	timing circuits	-2.2715	0.1613	4	3	6	2	2025.5		
+253	software	-1.4596	2.1272	3	6	13	2	2023.5		
+254	task (project management)	1.051	-2.0327	6	15	37	0			
+255	debugging	-2.3512	0.067	4	11	26	0			
+256	realtime simulation (rts)	-2.226	0.1003	4	2	4	2	2023.5		
+257	resource (disambiguation)	-2.673	-0.2165	4	4	9	0			
+258	work (physics)	1.1756	2.0918	2	21	59	0			
+259	controllers	2.5019	-0.1647	1	10	23	3	2022.33		
+260	control engineering	-1.2968	-2.1939	5	15	35	2	2022.0		
+261	remote laboratories	-1.3104	-2.0986	5	27	79	6	2023.17		
+262	mechatronic engineering	-1.0975	-1.8703	5	4	8	2	2023.5		
+263	university of california	2.3975	-0.3961	1	6	12	2	2020.0		
+264	mechatronics education	-1.1486	-2.267	5	3	6	2	2022.5		
+265	capstone	2.6483	-0.1227	1	5	10	0			
+266	model-based opc	-2.2479	-0.2334	4	2	4	2	2024.0		
+267	research and development in the  physical, engineering and life sciences	-2.3582	-0.1413	4	6	12	2	2025.0		
+268	learning environment	1.1162	-2.1581	6	23	52	3	2024.0		
+269	learning environments	1.2025	-2.0867	6	14	39	5	2024.2		
+270	immersive	1.2449	-2.3075	6	20	58	6	2024.67		
+271	cost effectiveness	1.4055	-2.0011	6	6	15	3	2021.33		
+272	learning in engineering	1.1248	2.4497	2	5	10	2	2024.0		
+273	interdisciplinarity	-1.0018	2.2871	3	5	10	2	2024.0		
+274	product (mathematics)	-1.0968	2.1549	3	21	56	0			
+275	product development	-1.06	2.1121	3	16	36	3	2020.0		
+276	new product development	-1.0697	2.2149	3	15	35	1	2023.0		
+277	management	-1.5079	2.0048	3	4	8	1	2025.0		
+278	creativity	1.0457	-1.8685	6	7	14	1	2025.0		
+279	blending	1.4116	-2.0893	6	9	18	2	2024.5		
+280	low-costs	0.8722	-2.1465	6	2	4	2	2024.0		
+281	computation theory	2.7228	-0.1866	1	3	6	2	2023.5		
+282	physics	2.5964	0.2527	1	6	14	1	2026.0		
+283	chemistry	2.4008	-0.1147	1	10	27	1	2025.0		
+284	hands-on learning	2.6651	0.3647	1	3	6	2	2023.5		
+285	chemical engineering	-2.6673	0.2238	4	6	13	2	2025.0		
+286	computational fluid dynamics	-2.6452	0.2642	4	5	10	2	2023.0		
+287	software deployment	1.298	-1.7734	6	3	6	0			
+288	deep learning	1.1389	-2.2179	6	15	37	4	2024.0		
+289	professional aspects	2.7812	0.2377	1	5	10	2	2025.5		
+290	lean manufacturing	-2.6237	-0.1684	4	7	14	0			
+291	lean production	-2.5793	-0.1913	4	7	14	2	2026.0		
+292	digital technologies	1.1056	-2.2959	6	16	37	5	2024.0		
+293	laboratory	-1.5869	-2.3947	5	4	8	2	2024.5		
+294	production process	-2.6241	-0.2104	4	3	6	2	2025.5		
+295	usability	1.26	-2.278	6	17	45	0			
+296	metaverse	1.2534	-2.3776	6	13	35	3	2025.33		
+297	virtualizations	1.3454	-2.5734	6	6	12	2	2023.5		
+298	virtualization	1.3384	-2.4132	6	18	47	4	2024.25		
+299	implementation	1.5166	-2.5131	6	6	12	1	2025.0		
+300	virtual simulations	-0.9198	2.0169	3	5	10	2	2022.5		
+301	synchronization (alternating current)	-2.0939	-0.2776	4	1	2	0			
+302	software testing	-2.7062	-0.143	4	4	8	2	2022.0		
+303	microcontroller	1.6558	1.6497	2	2	4	0			
+304	training equipments	-1.2892	1.9307	3	7	14	2	2023.0		
+305	downtime	1.1159	1.8844	2	6	12	0			
+306	teaching methods	2.4211	0.2624	1	7	18	3	2024.67		
+307	production engineering	-2.2949	0.0489	4	3	6	0			
+308	new approaches	-2.5271	-0.3581	4	3	6	2	2024.5		
+309	physical systems	-2.6137	0.1162	4	8	16	2	2024.0		
+310	engineering disciplines	-2.2425	-0.0563	4	3	6	2	2024.5		
+311	industrial robots	-2.4048	-0.1203	4	12	27	4	2024.75		
+312	computer software	-1.0232	2.0396	3	5	13	3	2023.67		
+313	technical competencies	-2.3707	0.2607	4	2	4	2	2025.5		
+314	workforce	-2.527	0.1549	4	4	9	0			
+315	skills development	-2.3795	-0.3322	4	1	2	2	2025.5		
+316	process engineering	2.425	-0.066	1	11	28	3	2024.67		
+317	program debugging	-2.3527	0.1419	4	12	26	3	2024.0		
+318	machine design	-2.3223	0.2204	4	8	16	2	2023.5		
+319	human-centric	2.6338	-0.2131	1	7	14	2	2025.5		
+320	engineers	-2.5488	-0.2247	4	3	6	2	2024.0		
+321	fifth industrial revolution	-2.6895	-0.0715	4	6	14	3	2024.67		
+322	collaborative engineering	-2.7334	-0.1027	4	4	8	0			
+323	sociotechnical system	-2.7483	-0.0605	4	3	6	0			
+324	economic and social effects	2.2069	-0.2911	1	4	8	2	2021.5		
+325	computer graphics (images)	-2.357	-0.0261	4	11	29	0			
+326	metaverses	1.2513	-2.4888	6	7	14	2	2025.5		
+327	virtual learning environment	1.1911	-2.2781	6	21	65	3	2023.33		
+328	virtual environments	1.2706	2.3098	2	26	75	6	2024.83		
+329	course (navigation)	-1.2852	1.9692	3	8	17	0			
+330	engineering ethics	-1.2122	2.3065	3	11	36	0			
+331	digital shadow	-2.4703	0.2817	4	3	6	2	2022.0		
+332	virtual-reality	1.4471	-2.4442	6	5	10	2	2025.0		
+333	internet	-2.7618	-0.0124	4	2	4	2	2025.5		
+334	aerospace engineering	-1.5605	2.1399	3	4	8	0			
+335	federated learning	1.2455	-2.0415	6	17	36	3	2025.0		
+336	process control	-1.4551	2.3535	3	6	13	2	2024.5		
+337	replica	1.0576	2.342	2	10	20	0			
+338	laboratory facilities	-1.0312	-2.0879	5	6	12	2	2022.5		
+339	industrial engineering	-1.3945	2.235	3	11	26	2	2023.5		
+340	skills acquisition	-1.1165	-1.9652	5	6	12	2	2024.5		
+341	students' interests	2.1781	-0.0147	1	5	10	2	2024.0		
+342	control groups	2.5145	0.2611	1	6	12	2	2025.0		
+343	mechatronics laboratory	-1.2172	-2.0158	5	12	24	2	2024.5		
+344	mechatronic laboratories	-1.283	-2.0297	5	12	24	2	2024.5		
+345	distant learning experiment	-1.236	-1.9836	5	12	24	2	2024.5		
+346	distant learning	-1.3082	-2.0028	5	12	24	2	2024.5		
+347	distant learning experiments	-1.2732	-1.9815	5	12	24	2	2024.5		
+348	behavioral research	2.1106	-0.1487	1	5	10	2	2024.5		
+349	engineering fundamentals	2.3259	-0.3778	1	4	8	2	2019.0		
+350	hands-on training programs	-2.7167	0.1028	4	5	10	2	2024.0		
+351	engineering drawing	-1.319	1.8618	3	5	10	1	2023.0		
+352	product life cycle management	-1.0578	2.1662	3	17	39	3	2020.0		
+353	product lifecycle	-1.0056	2.2153	3	10	20	0			
+354	business	-1.178	2.2297	3	24	66	0			
+355	project-based	-1.0032	2.1444	3	7	14	2	2020.5		
+356	safety engineering	1.071	-2.3239	6	7	15	3	2023.33		
+357	personalized learning	0.9142	-2.4137	6	4	8	1	2025.0		
+358	digital twin technology	-1.5363	2.2982	3	5	10	2	2023.5		
+359	real time sensing	1.3354	2.3755	2	14	28	2	2025.0		
+360	real-time sensing	1.2557	2.4178	2	14	28	2	2025.0		
+361	combustion-less engine	1.2979	2.4235	2	14	28	2	2025.0		
+362	virtual-reality environment	1.3789	2.3525	2	14	28	2	2025.0		
+363	multiusers	1.3477	2.4208	2	14	28	2	2025.0		
+364	synchronization	-2.4387	-0.1293	4	8	16	2	2025.5		
+365	collaboration	1.5613	2.238	2	2	4	2	2025.0		
+366	vocational education	2.2674	-0.3353	1	4	8	1	2023.0		
+367	teaching tools	2.4355	0.3826	1	6	12	2	2024.5		
+368	robot learning	-1.0803	-2.2762	5	5	10	1	2025.0		
+369	industrial robotics	-2.3293	-0.2571	4	5	10	2	2024.0		
+370	intelligent robots	-2.39	-0.2193	4	6	13	3	2023.33		
+371	robotics education	-2.3109	-0.2224	4	5	10	2	2024.0		
+372	process management	-1.3051	2.3992	3	10	24	1	2026.0		
+373	cognitive load	-2.3606	-0.2574	4	3	6	1	2026.0		
+374	accident prevention	-2.2155	0.0446	4	4	8	2	2025.5		
+375	ethernet	-2.2931	-0.016	4	5	10	0			
+376	chemical engineering education	-1.4522	2.2986	3	8	16	2	2022.5		
+377	hands-on activities	2.4687	-0.415	1	2	4	2	2022.0		
+378	metadata	2.4164	-0.1714	1	5	10	2	2023.5		
+379	experimental teaching	2.2992	0.0751	1	12	32	4	2023.25		
+380	experimental teachings	2.3134	0.1302	1	12	31	3	2022.67		
+381	remote lab	-1.4216	-2.0951	5	7	14	2	2022.5		
+382	immersive learning	2.3399	0.2436	1	9	20	3	2025.67		
+383	advanced technology	-1.2071	2.4827	3	4	8	2	2024.0		
+384	learn+	2.1756	0.0571	1	3	6	2	2023.5		
+385	gamification	1.3101	-2.3184	6	14	32	3	2024.67		
+386	virtual laboratories	1.4598	-2.1926	6	8	16	2	2024.5		
+387	collaborative learning	1.1531	-2.3885	6	5	10	2	2025.5		
+388	educational platforms	-2.818	0.2294	4	1	2	2	2023.5		
+389	optimisations	1.0076	-2.259	6	4	8	2	2025.5		
+390	teaching reforms	2.2135	0.1111	1	8	16	2	2023.0		
+391	simulation platform	-1.4412	1.9206	3	5	10	2	2022.0		
+392	test (biology)	-1.3792	1.8918	3	3	6	0			
+393	virtual design	-1.4772	2.1715	3	7	14	2	2024.0		
+394	instructional simulation	-2.6523	0.4112	4	2	4	0			

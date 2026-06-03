@@ -1,0 +1,127 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 750px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#9c755f", "font": {"color": "#333333"}, "id": "US", "label": "US", "shape": "dot", "size": 50, "title": "US"}, {"color": "#f28e2b", "font": {"color": "#333333"}, "id": "SG", "label": "SG", "shape": "dot", "size": 50, "title": "SG"}, {"color": "#f28e2b", "font": {"color": "#333333"}, "id": "KR", "label": "KR", "shape": "dot", "size": 50, "title": "KR"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "MX", "label": "MX", "shape": "dot", "size": 50, "title": "MX"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "RU", "label": "RU", "shape": "dot", "size": 10, "title": "RU"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "IT", "label": "IT", "shape": "dot", "size": 50, "title": "IT"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "DE", "label": "DE", "shape": "dot", "size": 50, "title": "DE"}, {"color": "#9c755f", "font": {"color": "#333333"}, "id": "GR", "label": "GR", "shape": "dot", "size": 50, "title": "GR"}, {"color": "#59a14f", "font": {"color": "#333333"}, "id": "CZ", "label": "CZ", "shape": "dot", "size": 10, "title": "CZ"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "CN", "label": "CN", "shape": "dot", "size": 50, "title": "CN"}, {"color": "#edc948", "font": {"color": "#333333"}, "id": "BG", "label": "BG", "shape": "dot", "size": 10, "title": "BG"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "CA", "label": "CA", "shape": "dot", "size": 50, "title": "CA"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "SE", "label": "SE", "shape": "dot", "size": 50, "title": "SE"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "ES", "label": "ES", "shape": "dot", "size": 50, "title": "ES"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "FR", "label": "FR", "shape": "dot", "size": 10, "title": "FR"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "PL", "label": "PL", "shape": "dot", "size": 50, "title": "PL"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "SK", "label": "SK", "shape": "dot", "size": 50, "title": "SK"}, {"color": "#9c755f", "font": {"color": "#333333"}, "id": "IE", "label": "IE", "shape": "dot", "size": 50, "title": "IE"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "LK", "label": "LK", "shape": "dot", "size": 50, "title": "LK"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "GB", "label": "GB", "shape": "dot", "size": 50, "title": "GB"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "MY", "label": "MY", "shape": "dot", "size": 37, "title": "MY"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "HK", "label": "HK", "shape": "dot", "size": 10, "title": "HK"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "FI", "label": "FI", "shape": "dot", "size": 50, "title": "FI"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "TW", "label": "TW", "shape": "dot", "size": 50, "title": "TW"}, {"color": "#9c755f", "font": {"color": "#333333"}, "id": "BR", "label": "BR", "shape": "dot", "size": 50, "title": "BR"}, {"color": "#9c755f", "font": {"color": "#333333"}, "id": "GH", "label": "GH", "shape": "dot", "size": 27, "title": "GH"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "HR", "label": "HR", "shape": "dot", "size": 50, "title": "HR"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "CL", "label": "CL", "shape": "dot", "size": 50, "title": "CL"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "NI", "label": "NI", "shape": "dot", "size": 50, "title": "NI"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "AT", "label": "AT", "shape": "dot", "size": 50, "title": "AT"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "PT", "label": "PT", "shape": "dot", "size": 50, "title": "PT"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "EC", "label": "EC", "shape": "dot", "size": 50, "title": "EC"}, {"color": "#ff9da7", "font": {"color": "#333333"}, "id": "JO", "label": "JO", "shape": "dot", "size": 10, "title": "JO"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "DK", "label": "DK", "shape": "dot", "size": 50, "title": "DK"}, {"color": "#76b7b2", "font": {"color": "#333333"}, "id": "EE", "label": "EE", "shape": "dot", "size": 50, "title": "EE"}, {"color": "#b07aa1", "font": {"color": "#333333"}, "id": "ID", "label": "ID", "shape": "dot", "size": 43, "title": "ID"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "KZ", "label": "KZ", "shape": "dot", "size": 21, "title": "KZ"}, {"color": "#4e79a7", "font": {"color": "#333333"}, "id": "RS", "label": "RS", "shape": "dot", "size": 31, "title": "RS"}, {"color": "#4e79a7", "font": {"color": "#333333"}, "id": "RO", "label": "RO", "shape": "dot", "size": 31, "title": "RO"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "AL", "label": "AL", "shape": "dot", "size": 17, "title": "AL"}, {"color": "#f28e2b", "font": {"color": "#333333"}, "id": "AU", "label": "AU", "shape": "dot", "size": 50, "title": "AU"}, {"color": "#e15759", "font": {"color": "#333333"}, "id": "BA", "label": "BA", "shape": "dot", "size": 47, "title": "BA"}]);
+                  edges = new vis.DataSet([{"from": "US", "title": "Weight: 2", "to": "SG", "value": 2}, {"from": "US", "title": "Weight: 2", "to": "KR", "value": 2}, {"from": "US", "title": "Weight: 4", "to": "MX", "value": 4}, {"from": "US", "title": "Weight: 1", "to": "RU", "value": 1}, {"from": "US", "title": "Weight: 8", "to": "IT", "value": 8}, {"from": "US", "title": "Weight: 6", "to": "DE", "value": 6}, {"from": "US", "title": "Weight: 297", "to": "GR", "value": 297}, {"from": "US", "title": "Weight: 23", "to": "CN", "value": 23}, {"from": "US", "title": "Weight: 13", "to": "CA", "value": 13}, {"from": "US", "title": "Weight: 3", "to": "SE", "value": 3}, {"from": "US", "title": "Weight: 40", "to": "ES", "value": 40}, {"from": "US", "title": "Weight: 4", "to": "SK", "value": 4}, {"from": "US", "title": "Weight: 2", "to": "MY", "value": 2}, {"from": "US", "title": "Weight: 8", "to": "FI", "value": 8}, {"from": "US", "title": "Weight: 5", "to": "TW", "value": 5}, {"from": "US", "title": "Weight: 22", "to": "BR", "value": 22}, {"from": "US", "title": "Weight: 10", "to": "GH", "value": 10}, {"from": "US", "title": "Weight: 2", "to": "HR", "value": 2}, {"from": "US", "title": "Weight: 2", "to": "CL", "value": 2}, {"from": "US", "title": "Weight: 1", "to": "NI", "value": 1}, {"from": "US", "title": "Weight: 3", "to": "AT", "value": 3}, {"from": "US", "title": "Weight: 2", "to": "PT", "value": 2}, {"from": "US", "title": "Weight: 4", "to": "EC", "value": 4}, {"from": "US", "title": "Weight: 3", "to": "DK", "value": 3}, {"from": "US", "title": "Weight: 3", "to": "EE", "value": 3}, {"from": "US", "title": "Weight: 5", "to": "ID", "value": 5}, {"from": "US", "title": "Weight: 2", "to": "BA", "value": 2}, {"from": "SG", "title": "Weight: 47", "to": "KR", "value": 47}, {"from": "SG", "title": "Weight: 4", "to": "CN", "value": 4}, {"from": "SG", "title": "Weight: 1", "to": "EC", "value": 1}, {"from": "SG", "title": "Weight: 24", "to": "AU", "value": 24}, {"from": "KR", "title": "Weight: 4", "to": "CN", "value": 4}, {"from": "KR", "title": "Weight: 1", "to": "SK", "value": 1}, {"from": "KR", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "MX", "title": "Weight: 2", "to": "IT", "value": 2}, {"from": "MX", "title": "Weight: 4", "to": "GR", "value": 4}, {"from": "MX", "title": "Weight: 25", "to": "CA", "value": 25}, {"from": "MX", "title": "Weight: 1", "to": "SE", "value": 1}, {"from": "MX", "title": "Weight: 1", "to": "ES", "value": 1}, {"from": "MX", "title": "Weight: 4", "to": "FI", "value": 4}, {"from": "MX", "title": "Weight: 2", "to": "AT", "value": 2}, {"from": "MX", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "RU", "title": "Weight: 1", "to": "CA", "value": 1}, {"from": "IT", "title": "Weight: 42", "to": "DE", "value": 42}, {"from": "IT", "title": "Weight: 6", "to": "GR", "value": 6}, {"from": "IT", "title": "Weight: 4", "to": "CN", "value": 4}, {"from": "IT", "title": "Weight: 1", "to": "CA", "value": 1}, {"from": "IT", "title": "Weight: 2", "to": "SE", "value": 2}, {"from": "IT", "title": "Weight: 4", "to": "ES", "value": 4}, {"from": "IT", "title": "Weight: 1", "to": "FR", "value": 1}, {"from": "IT", "title": "Weight: 1", "to": "SK", "value": 1}, {"from": "IT", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "IT", "title": "Weight: 14", "to": "FI", "value": 14}, {"from": "IT", "title": "Weight: 2", "to": "TW", "value": 2}, {"from": "IT", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "IT", "title": "Weight: 86", "to": "CL", "value": 86}, {"from": "IT", "title": "Weight: 41", "to": "NI", "value": 41}, {"from": "IT", "title": "Weight: 2", "to": "AT", "value": 2}, {"from": "IT", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "IT", "title": "Weight: 38", "to": "DK", "value": 38}, {"from": "IT", "title": "Weight: 38", "to": "EE", "value": 38}, {"from": "IT", "title": "Weight: 1", "to": "AL", "value": 1}, {"from": "IT", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "IT", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "DE", "title": "Weight: 5", "to": "GR", "value": 5}, {"from": "DE", "title": "Weight: 2", "to": "CN", "value": 2}, {"from": "DE", "title": "Weight: 1", "to": "CA", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "ES", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "SK", "value": 1}, {"from": "DE", "title": "Weight: 4", "to": "FI", "value": 4}, {"from": "DE", "title": "Weight: 1", "to": "TW", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "DE", "title": "Weight: 43", "to": "CL", "value": 43}, {"from": "DE", "title": "Weight: 43", "to": "NI", "value": 43}, {"from": "DE", "title": "Weight: 15", "to": "AT", "value": 15}, {"from": "DE", "title": "Weight: 15", "to": "PT", "value": 15}, {"from": "DE", "title": "Weight: 1", "to": "DK", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "EE", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "DE", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "GR", "title": "Weight: 13", "to": "CN", "value": 13}, {"from": "GR", "title": "Weight: 6", "to": "CA", "value": 6}, {"from": "GR", "title": "Weight: 1", "to": "SE", "value": 1}, {"from": "GR", "title": "Weight: 2", "to": "ES", "value": 2}, {"from": "GR", "title": "Weight: 1", "to": "SK", "value": 1}, {"from": "GR", "title": "Weight: 45", "to": "IE", "value": 45}, {"from": "GR", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "GR", "title": "Weight: 9", "to": "FI", "value": 9}, {"from": "GR", "title": "Weight: 7", "to": "TW", "value": 7}, {"from": "GR", "title": "Weight: 20", "to": "BR", "value": 20}, {"from": "GR", "title": "Weight: 2", "to": "CL", "value": 2}, {"from": "GR", "title": "Weight: 1", "to": "NI", "value": 1}, {"from": "GR", "title": "Weight: 2", "to": "AT", "value": 2}, {"from": "GR", "title": "Weight: 2", "to": "PT", "value": 2}, {"from": "GR", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "GR", "title": "Weight: 2", "to": "DK", "value": 2}, {"from": "GR", "title": "Weight: 2", "to": "EE", "value": 2}, {"from": "GR", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "CN", "title": "Weight: 33", "to": "CA", "value": 33}, {"from": "CN", "title": "Weight: 2", "to": "SE", "value": 2}, {"from": "CN", "title": "Weight: 4", "to": "ES", "value": 4}, {"from": "CN", "title": "Weight: 4", "to": "SK", "value": 4}, {"from": "CN", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "CN", "title": "Weight: 2", "to": "HK", "value": 2}, {"from": "CN", "title": "Weight: 7", "to": "FI", "value": 7}, {"from": "CN", "title": "Weight: 3", "to": "BR", "value": 3}, {"from": "CN", "title": "Weight: 2", "to": "HR", "value": 2}, {"from": "CN", "title": "Weight: 3", "to": "CL", "value": 3}, {"from": "CN", "title": "Weight: 1", "to": "NI", "value": 1}, {"from": "CN", "title": "Weight: 12", "to": "EC", "value": 12}, {"from": "CN", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "CN", "title": "Weight: 2", "to": "KZ", "value": 2}, {"from": "CN", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "CN", "title": "Weight: 2", "to": "BA", "value": 2}, {"from": "CA", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "CA", "title": "Weight: 5", "to": "FI", "value": 5}, {"from": "CA", "title": "Weight: 2", "to": "TW", "value": 2}, {"from": "CA", "title": "Weight: 2", "to": "BR", "value": 2}, {"from": "CA", "title": "Weight: 1", "to": "CL", "value": 1}, {"from": "CA", "title": "Weight: 1", "to": "NI", "value": 1}, {"from": "CA", "title": "Weight: 1", "to": "EC", "value": 1}, {"from": "CA", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "CA", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "SE", "title": "Weight: 2", "to": "ES", "value": 2}, {"from": "SE", "title": "Weight: 2", "to": "SK", "value": 2}, {"from": "SE", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "SE", "title": "Weight: 3", "to": "FI", "value": 3}, {"from": "SE", "title": "Weight: 1", "to": "AT", "value": 1}, {"from": "SE", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "SE", "title": "Weight: 2", "to": "ID", "value": 2}, {"from": "SE", "title": "Weight: 1", "to": "KZ", "value": 1}, {"from": "ES", "title": "Weight: 1", "to": "FR", "value": 1}, {"from": "ES", "title": "Weight: 26", "to": "PL", "value": 26}, {"from": "ES", "title": "Weight: 26", "to": "SK", "value": 26}, {"from": "ES", "title": "Weight: 14", "to": "LK", "value": 14}, {"from": "ES", "title": "Weight: 14", "to": "GB", "value": 14}, {"from": "ES", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "ES", "title": "Weight: 6", "to": "FI", "value": 6}, {"from": "ES", "title": "Weight: 5", "to": "TW", "value": 5}, {"from": "ES", "title": "Weight: 1", "to": "BR", "value": 1}, {"from": "ES", "title": "Weight: 1", "to": "GH", "value": 1}, {"from": "ES", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "ES", "title": "Weight: 2", "to": "AT", "value": 2}, {"from": "ES", "title": "Weight: 1", "to": "EC", "value": 1}, {"from": "ES", "title": "Weight: 4", "to": "ID", "value": 4}, {"from": "ES", "title": "Weight: 1", "to": "AL", "value": 1}, {"from": "ES", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "ES", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "PL", "title": "Weight: 26", "to": "SK", "value": 26}, {"from": "PL", "title": "Weight: 1", "to": "TW", "value": 1}, {"from": "SK", "title": "Weight: 1", "to": "MY", "value": 1}, {"from": "SK", "title": "Weight: 2", "to": "FI", "value": 2}, {"from": "SK", "title": "Weight: 1", "to": "TW", "value": 1}, {"from": "SK", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "SK", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "SK", "title": "Weight: 1", "to": "DK", "value": 1}, {"from": "SK", "title": "Weight: 1", "to": "EE", "value": 1}, {"from": "SK", "title": "Weight: 1", "to": "KZ", "value": 1}, {"from": "SK", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "IE", "title": "Weight: 2", "to": "TW", "value": 2}, {"from": "LK", "title": "Weight: 14", "to": "GB", "value": 14}, {"from": "MY", "title": "Weight: 1", "to": "FI", "value": 1}, {"from": "MY", "title": "Weight: 3", "to": "TW", "value": 3}, {"from": "MY", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "MY", "title": "Weight: 1", "to": "ID", "value": 1}, {"from": "MY", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "FI", "title": "Weight: 2", "to": "TW", "value": 2}, {"from": "FI", "title": "Weight: 1", "to": "HR", "value": 1}, {"from": "FI", "title": "Weight: 4", "to": "CL", "value": 4}, {"from": "FI", "title": "Weight: 2", "to": "NI", "value": 2}, {"from": "FI", "title": "Weight: 4", "to": "AT", "value": 4}, {"from": "FI", "title": "Weight: 4", "to": "EC", "value": 4}, {"from": "FI", "title": "Weight: 4", "to": "DK", "value": 4}, {"from": "FI", "title": "Weight: 4", "to": "EE", "value": 4}, {"from": "FI", "title": "Weight: 2", "to": "KZ", "value": 2}, {"from": "FI", "title": "Weight: 2", "to": "AL", "value": 2}, {"from": "FI", "title": "Weight: 4", "to": "AU", "value": 4}, {"from": "FI", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "TW", "title": "Weight: 2", "to": "CL", "value": 2}, {"from": "TW", "title": "Weight: 1", "to": "NI", "value": 1}, {"from": "TW", "title": "Weight: 2", "to": "ID", "value": 2}, {"from": "HR", "title": "Weight: 2", "to": "EC", "value": 2}, {"from": "HR", "title": "Weight: 1", "to": "DK", "value": 1}, {"from": "HR", "title": "Weight: 1", "to": "EE", "value": 1}, {"from": "HR", "title": "Weight: 9", "to": "BA", "value": 9}, {"from": "CL", "title": "Weight: 43", "to": "NI", "value": 43}, {"from": "AT", "title": "Weight: 15", "to": "PT", "value": 15}, {"from": "AT", "title": "Weight: 1", "to": "RS", "value": 1}, {"from": "AT", "title": "Weight: 1", "to": "RO", "value": 1}, {"from": "AT", "title": "Weight: 1", "to": "AL", "value": 1}, {"from": "AT", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "EC", "title": "Weight: 2", "to": "KZ", "value": 2}, {"from": "DK", "title": "Weight: 44", "to": "EE", "value": 44}, {"from": "DK", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "DK", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "EE", "title": "Weight: 2", "to": "AU", "value": 2}, {"from": "EE", "title": "Weight: 1", "to": "BA", "value": 1}, {"from": "RS", "title": "Weight: 12", "to": "RO", "value": 12}, {"from": "AL", "title": "Weight: 1", "to": "AU", "value": 1}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"nodes": {"font": {"size": 14, "face": "arial"}}, "edges": {"color": {"inherit": "both"}, "smooth": false}, "physics": {"forceAtlas2Based": {"gravitationalConstant": -80, "centralGravity": 0.01, "springLength": 120, "springConstant": 0.02}, "solver": "forceAtlas2Based", "stabilization": {"iterations": 200}}, "interaction": {"hover": true, "tooltipDelay": 100}};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>

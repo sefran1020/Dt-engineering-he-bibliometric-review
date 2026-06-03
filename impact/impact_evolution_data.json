@@ -1,0 +1,1003 @@
+{
+  "fwci": {
+    "n_articles_with_fwci": 114,
+    "n_articles_with_percentile": 119,
+    "fwci_mean": 3.093,
+    "fwci_median": 0.492,
+    "fwci_std": 11.573,
+    "pct_above_1": 42.1,
+    "pct_top_10": 10.5,
+    "pct_top_1": 1.8,
+    "fwci_by_topic": [
+      {
+        "topic": "Educational Leadership and Innovation",
+        "median": 116.3145,
+        "mean": 116.3145,
+        "n": 1
+      },
+      {
+        "topic": "Network Time Synchronization Technologies",
+        "median": 27.689,
+        "mean": 27.689,
+        "n": 1
+      },
+      {
+        "topic": "Engineering Education and Technology",
+        "median": 10.16785,
+        "mean": 11.338824999999998,
+        "n": 4
+      },
+      {
+        "topic": "E-commerce and Technology Innovations",
+        "median": 3.2279,
+        "mean": 3.2279,
+        "n": 1
+      },
+      {
+        "topic": "Technology Assessment and Management",
+        "median": 2.9696,
+        "mean": 2.9696,
+        "n": 2
+      },
+      {
+        "topic": "Biomedical and Engineering Education",
+        "median": 2.2973,
+        "mean": 2.2973,
+        "n": 1
+      },
+      {
+        "topic": "Semiotics and Representation Studies",
+        "median": 2.1696,
+        "mean": 2.1696,
+        "n": 1
+      },
+      {
+        "topic": "Augmented Reality Applications",
+        "median": 1.2489,
+        "mean": 2.432166666666667,
+        "n": 3
+      },
+      {
+        "topic": "E-Learning and Knowledge Management",
+        "median": 1.2087,
+        "mean": 1.2087,
+        "n": 1
+      },
+      {
+        "topic": "Spreadsheets and End-User Computing",
+        "median": 1.1228,
+        "mean": 1.1228,
+        "n": 1
+      },
+      {
+        "topic": "Engineering and Environmental Studies",
+        "median": 1.0267,
+        "mean": 1.0267,
+        "n": 1
+      },
+      {
+        "topic": "Digital Transformation in Industry",
+        "median": 0.9906,
+        "mean": 2.090291836734694,
+        "n": 49
+      },
+      {
+        "topic": "Experimental Learning in Engineering",
+        "median": 0.9049,
+        "mean": 1.4064266666666667,
+        "n": 15
+      },
+      {
+        "topic": "Education and Learning Interventions",
+        "median": 0.7546,
+        "mean": 0.7546,
+        "n": 1
+      },
+      {
+        "topic": "Smart Grid Security and Resilience",
+        "median": 0.7483,
+        "mean": 0.7483,
+        "n": 1
+      },
+      {
+        "topic": "Real-time simulation and control systems",
+        "median": 0.6938,
+        "mean": 0.6938,
+        "n": 1
+      },
+      {
+        "topic": "Mechatronics Education and Applications",
+        "median": 0.6342,
+        "mean": 0.6342,
+        "n": 1
+      },
+      {
+        "topic": "Telecommunications and Broadcasting Technologies",
+        "median": 0.3493,
+        "mean": 0.3493,
+        "n": 1
+      },
+      {
+        "topic": "Structural Engineering and Materials Analysis",
+        "median": 0.2734,
+        "mean": 0.2734,
+        "n": 1
+      },
+      {
+        "topic": "BIM and Construction Integration",
+        "median": 0.0,
+        "mean": 2.1038,
+        "n": 3
+      }
+    ],
+    "fwci_temporal": [
+      {
+        "year": 2018,
+        "median": 5.445,
+        "mean": 5.445,
+        "n": 2
+      },
+      {
+        "year": 2019,
+        "median": 4.86,
+        "mean": 4.86,
+        "n": 1
+      },
+      {
+        "year": 2020,
+        "median": 5.948,
+        "mean": 5.948,
+        "n": 2
+      },
+      {
+        "year": 2021,
+        "median": 1.249,
+        "mean": 3.084,
+        "n": 5
+      },
+      {
+        "year": 2022,
+        "median": 1.067,
+        "mean": 3.363,
+        "n": 9
+      },
+      {
+        "year": 2023,
+        "median": 1.822,
+        "mean": 1.697,
+        "n": 10
+      },
+      {
+        "year": 2024,
+        "median": 1.057,
+        "mean": 1.566,
+        "n": 22
+      },
+      {
+        "year": 2025,
+        "median": 0.0,
+        "mean": 2.151,
+        "n": 39
+      },
+      {
+        "year": 2026,
+        "median": 0.0,
+        "mean": 6.0,
+        "n": 24
+      }
+    ]
+  },
+  "price_index": {
+    "n_articles": 95,
+    "price_index_mean": 68.3,
+    "price_index_median": 73.3,
+    "median_ref_age_mean": 4.7,
+    "median_ref_age_median": 4.0,
+    "total_refs": 2648,
+    "median_ref_age_overall": 4.0,
+    "price_index_temporal": [
+      {
+        "year": 2018,
+        "median_pi": 81.8,
+        "n": 3
+      },
+      {
+        "year": 2019,
+        "median_pi": 80.5,
+        "n": 2
+      },
+      {
+        "year": 2020,
+        "median_pi": 62.2,
+        "n": 2
+      },
+      {
+        "year": 2021,
+        "median_pi": 77.5,
+        "n": 5
+      },
+      {
+        "year": 2022,
+        "median_pi": 91.7,
+        "n": 7
+      },
+      {
+        "year": 2023,
+        "median_pi": 75.0,
+        "n": 9
+      },
+      {
+        "year": 2024,
+        "median_pi": 75.0,
+        "n": 20
+      },
+      {
+        "year": 2025,
+        "median_pi": 70.0,
+        "n": 29
+      },
+      {
+        "year": 2026,
+        "median_pi": 63.8,
+        "n": 18
+      }
+    ]
+  },
+  "concept_evolution": {
+    "n_concepts_total": 585,
+    "n_top_concepts": 25,
+    "top_concepts": [
+      "Computer science",
+      "Engineering",
+      "Engineering management",
+      "Human–computer interaction",
+      "Multimedia",
+      "Industrial and Manufacturing Engineering",
+      "Virtual reality",
+      "Artificial intelligence",
+      "Engineering education",
+      "Manufacturing engineering",
+      "Process (computing)",
+      "Systems engineering",
+      "Psychology",
+      "Software engineering",
+      "Knowledge management",
+      "Mathematics education",
+      "Operating system",
+      "Embedded system",
+      "Mechanical engineering",
+      "Industry 4.0",
+      "Curriculum",
+      "Digital learning",
+      "Simulation",
+      "The Internet",
+      "Automation"
+    ],
+    "lifecycles": [
+      {
+        "concept": "Computer science",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 191,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Engineering",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 141,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Engineering management",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 82,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 69,
+        "phase": "active"
+      },
+      {
+        "concept": "Multimedia",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 68,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Industrial and Manufacturing Engineering",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 54,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Virtual reality",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 52,
+        "phase": "active"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "first_year": 2020,
+        "last_year": 2025,
+        "peak_year": 2025,
+        "total": 47,
+        "phase": "active"
+      },
+      {
+        "concept": "Engineering education",
+        "first_year": 2020,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 43,
+        "phase": "active"
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "first_year": 2019,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 41,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Process (computing)",
+        "first_year": 2020,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 39,
+        "phase": "active"
+      },
+      {
+        "concept": "Systems engineering",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 37,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Psychology",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2023,
+        "total": 33,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Software engineering",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 29,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Knowledge management",
+        "first_year": 2020,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 29,
+        "phase": "active"
+      },
+      {
+        "concept": "Mathematics education",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2023,
+        "total": 29,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Operating system",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2022,
+        "total": 28,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Embedded system",
+        "first_year": 2021,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 28,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Mechanical engineering",
+        "first_year": 2019,
+        "last_year": 2025,
+        "peak_year": 2024,
+        "total": 26,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Industry 4.0",
+        "first_year": 2022,
+        "last_year": 2026,
+        "peak_year": 2026,
+        "total": 26,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Curriculum",
+        "first_year": 2020,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 24,
+        "phase": "active"
+      },
+      {
+        "concept": "Digital learning",
+        "first_year": 2019,
+        "last_year": 2026,
+        "peak_year": 2026,
+        "total": 23,
+        "phase": "active"
+      },
+      {
+        "concept": "Simulation",
+        "first_year": 2018,
+        "last_year": 2026,
+        "peak_year": 2026,
+        "total": 22,
+        "phase": "active"
+      },
+      {
+        "concept": "The Internet",
+        "first_year": 2021,
+        "last_year": 2026,
+        "peak_year": 2026,
+        "total": 22,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Automation",
+        "first_year": 2020,
+        "last_year": 2026,
+        "peak_year": 2026,
+        "total": 22,
+        "phase": "active"
+      }
+    ],
+    "diversity": [
+      {
+        "year": 2018,
+        "shannon": 3.2966,
+        "n_concepts": 31
+      },
+      {
+        "year": 2019,
+        "shannon": 3.2069,
+        "n_concepts": 26
+      },
+      {
+        "year": 2020,
+        "shannon": 3.1496,
+        "n_concepts": 25
+      },
+      {
+        "year": 2021,
+        "shannon": 3.585,
+        "n_concepts": 44
+      },
+      {
+        "year": 2022,
+        "shannon": 4.2382,
+        "n_concepts": 94
+      },
+      {
+        "year": 2023,
+        "shannon": 4.3721,
+        "n_concepts": 116
+      },
+      {
+        "year": 2024,
+        "shannon": 4.2005,
+        "n_concepts": 116
+      },
+      {
+        "year": 2025,
+        "shannon": 5.1971,
+        "n_concepts": 309
+      },
+      {
+        "year": 2026,
+        "shannon": 5.2855,
+        "n_concepts": 284
+      }
+    ]
+  },
+  "topic_flow": {
+    "status": "no_data"
+  },
+  "beauty_coefficient": {
+    "n_articles": 24,
+    "top_sleeping_beauties": [
+      {
+        "key": "Cortes2020",
+        "title": "Digital Pyramid: An approach to relate industrial automation and digital twin co",
+        "year": 2020,
+        "beauty_coefficient": 3.44,
+        "peak_year": 2023,
+        "peak_citations": 8,
+        "cited_by_count": 19,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Brazina2022",
+        "title": "Application of Industry 4.0 trends in the teaching process",
+        "year": 2022,
+        "beauty_coefficient": 2.5,
+        "peak_year": 2024,
+        "peak_citations": 4,
+        "cited_by_count": 8,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Nikolaev2018",
+        "title": "Implementation of “digital twin” concept for modern project-based engineering ed",
+        "year": 2018,
+        "beauty_coefficient": 2.07,
+        "peak_year": 2023,
+        "peak_citations": 7,
+        "cited_by_count": 30,
+        "sleeping_years": 5
+      },
+      {
+        "key": "Guc2021",
+        "title": "Digital twins enabled remote laboratory learning experience for mechatronics edu",
+        "year": 2021,
+        "beauty_coefficient": 0.67,
+        "peak_year": 2024,
+        "peak_citations": 12,
+        "cited_by_count": 33,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Liljaniemi2020",
+        "title": "Using Digital Twin Technology in Engineering Education – Course Concept to Explo",
+        "year": 2020,
+        "beauty_coefficient": 0.57,
+        "peak_year": 2023,
+        "peak_citations": 29,
+        "cited_by_count": 102,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Manbachi2022",
+        "title": "Virtualized Experiential Learning Platform (VELP) for Smart Grids and Operationa",
+        "year": 2022,
+        "beauty_coefficient": 0.5,
+        "peak_year": 2024,
+        "peak_citations": 2,
+        "cited_by_count": 6,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Eriksson2022",
+        "title": "Applying Digital Twin Technology in Higher Education: An Automation Line Case St",
+        "year": 2022,
+        "beauty_coefficient": 0.4,
+        "peak_year": 2024,
+        "peak_citations": 14,
+        "cited_by_count": 29,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Mourtzis2022",
+        "title": "A hybrid teaching factory model towards personalized education 4.0",
+        "year": 2022,
+        "beauty_coefficient": 0.28,
+        "peak_year": 2024,
+        "peak_citations": 22,
+        "cited_by_count": 51,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Baranov2022",
+        "title": "Digital Twin Application in Teaching Students Majoring in Metallurgical Engineer",
+        "year": 2022,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2023,
+        "peak_citations": 4,
+        "cited_by_count": 7,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Deniz2022",
+        "title": "Online (Remote) Teaching for Laboratory Based Courses Using \"Digital Twins\" of t",
+        "year": 2022,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2023,
+        "peak_citations": 5,
+        "cited_by_count": 24,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Herrmann2022",
+        "title": "Hands-on kinetic measurements and simulation for chemical process engineering st",
+        "year": 2022,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2023,
+        "peak_citations": 3,
+        "cited_by_count": 11,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Hussein2023",
+        "title": "Digital Twinning and Remote Engineering for Immersive Embedded Systems Education",
+        "year": 2023,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2024,
+        "peak_citations": 10,
+        "cited_by_count": 16,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Keaveney2021",
+        "title": "Development and Implementation of a Digital Manufacturing Demonstrator for Engin",
+        "year": 2021,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2022,
+        "peak_citations": 6,
+        "cited_by_count": 18,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Kuleshov2024",
+        "title": "Cyber Attacks on Avionics Networks in Digital Twin Environment: Detection and De",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 4,
+        "cited_by_count": 9,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Liyanawaduge2023",
+        "title": "Digital Twin & Virtual Reality Enabled Conveyor System to Promote Learning Facto",
+        "year": 2023,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2024,
+        "peak_citations": 3,
+        "cited_by_count": 8,
+        "sleeping_years": 1
+      }
+    ],
+    "b_mean": 0.32,
+    "b_median": 0.0,
+    "b_max": 3.44
+  },
+  "css_classification": {
+    "n_articles": 126,
+    "beta_1": 6.36,
+    "beta_2": 22.16,
+    "beta_3": 40.0,
+    "all_betas": [
+      6.36,
+      22.16,
+      40.0,
+      57.8
+    ],
+    "class_distribution": {
+      "Poorly cited": 94,
+      "Fairly cited": 20,
+      "Remarkably cited": 7,
+      "Outstandingly cited": 5
+    },
+    "outstanding_articles": [
+      {
+        "key": "Liljaniemi2020",
+        "title": "Using Digital Twin Technology in Engineering Education – Course Concept to Explo",
+        "year": 2020,
+        "cited_by_count": 102,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Mourtzis2022",
+        "title": "A hybrid teaching factory model towards personalized education 4.0",
+        "year": 2022,
+        "cited_by_count": 51,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Promyoo2019",
+        "title": "Innovative digital manufacturing curriculum for industry 4.0",
+        "year": 2019,
+        "cited_by_count": 46,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Fuertes2021",
+        "title": "Environment for Education on Industry 4.0",
+        "year": 2021,
+        "cited_by_count": 45,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Toivonen2018",
+        "title": "The FMS Training Center - A versatile learning environment for engineering educa",
+        "year": 2018,
+        "cited_by_count": 45,
+        "css_class": "Outstandingly cited"
+      }
+    ]
+  },
+  "outgrow_index": {
+    "n_articles": 90,
+    "cr_mean": 0.0925,
+    "cr_median": 0.0,
+    "top_outgrowers": [
+      {
+        "key": "Promyoo2019",
+        "title": "Innovative digital manufacturing curriculum for industry 4.0",
+        "year": 2019,
+        "cited_by_count": 46,
+        "n_refs": 9,
+        "rank_in_refs": 4,
+        "outgrow_index": 0.6
+      },
+      {
+        "key": "Nikolaev2018",
+        "title": "Implementation of “digital twin” concept for modern project-based engineering ed",
+        "year": 2018,
+        "cited_by_count": 30,
+        "n_refs": 11,
+        "rank_in_refs": 5,
+        "outgrow_index": 0.5833
+      },
+      {
+        "key": "Guc2021",
+        "title": "Digital twins enabled remote laboratory learning experience for mechatronics edu",
+        "year": 2021,
+        "cited_by_count": 33,
+        "n_refs": 32,
+        "rank_in_refs": 14,
+        "outgrow_index": 0.5758
+      },
+      {
+        "key": "Brazina2022",
+        "title": "Application of Industry 4.0 trends in the teaching process",
+        "year": 2022,
+        "cited_by_count": 8,
+        "n_refs": 8,
+        "rank_in_refs": 5,
+        "outgrow_index": 0.4444
+      },
+      {
+        "key": "Pang2022",
+        "title": "Remote Laboratory as an Educational Tool in Robotics Experimental Course",
+        "year": 2022,
+        "cited_by_count": 16,
+        "n_refs": 31,
+        "rank_in_refs": 18,
+        "outgrow_index": 0.4375
+      },
+      {
+        "key": "Hussein2023",
+        "title": "Digital Twinning and Remote Engineering for Immersive Embedded Systems Education",
+        "year": 2023,
+        "cited_by_count": 16,
+        "n_refs": 28,
+        "rank_in_refs": 19,
+        "outgrow_index": 0.3448
+      },
+      {
+        "key": "Mourtzis2022",
+        "title": "A hybrid teaching factory model towards personalized education 4.0",
+        "year": 2022,
+        "cited_by_count": 51,
+        "n_refs": 71,
+        "rank_in_refs": 48,
+        "outgrow_index": 0.3333
+      },
+      {
+        "key": "Norambuena2025a",
+        "title": "Integrating Digital Twins of Engineering Labs into Multi-User Virtual Reality En",
+        "year": 2025,
+        "cited_by_count": 9,
+        "n_refs": 56,
+        "rank_in_refs": 39,
+        "outgrow_index": 0.3158
+      },
+      {
+        "key": "Boettcher2023",
+        "title": "Developing a real-world scenario to foster learning and working 4.0 – on using a",
+        "year": 2023,
+        "cited_by_count": 25,
+        "n_refs": 31,
+        "rank_in_refs": 23,
+        "outgrow_index": 0.2812
+      },
+      {
+        "key": "Eriksson2022",
+        "title": "Applying Digital Twin Technology in Higher Education: An Automation Line Case St",
+        "year": 2022,
+        "cited_by_count": 29,
+        "n_refs": 31,
+        "rank_in_refs": 24,
+        "outgrow_index": 0.25
+      },
+      {
+        "key": "Manbachi2022",
+        "title": "Virtualized Experiential Learning Platform (VELP) for Smart Grids and Operationa",
+        "year": 2022,
+        "cited_by_count": 6,
+        "n_refs": 24,
+        "rank_in_refs": 19,
+        "outgrow_index": 0.24
+      },
+      {
+        "key": "Toivonen2018",
+        "title": "The FMS Training Center - A versatile learning environment for engineering educa",
+        "year": 2018,
+        "cited_by_count": 45,
+        "n_refs": 24,
+        "rank_in_refs": 19,
+        "outgrow_index": 0.24
+      },
+      {
+        "key": "Hagedorn2023",
+        "title": "PROJECT-BASED LEARNING IN ENGINEERING EDUCATION – DEVELOPING DIGITAL TWINS IN A ",
+        "year": 2023,
+        "cited_by_count": 24,
+        "n_refs": 16,
+        "rank_in_refs": 13,
+        "outgrow_index": 0.2353
+      },
+      {
+        "key": "Zhou2024",
+        "title": "Applications of augmented reality (AR) in chemical engineering education: Virtua",
+        "year": 2024,
+        "cited_by_count": 26,
+        "n_refs": 46,
+        "rank_in_refs": 36,
+        "outgrow_index": 0.234
+      },
+      {
+        "key": "Cortes2020",
+        "title": "Digital Pyramid: An approach to relate industrial automation and digital twin co",
+        "year": 2020,
+        "cited_by_count": 19,
+        "n_refs": 30,
+        "rank_in_refs": 24,
+        "outgrow_index": 0.2258
+      }
+    ]
+  },
+  "citation_genealogy_h1": {
+    "n_refs_total": 2650,
+    "n_unique_concepts": 2311,
+    "n_unique_topics": 143,
+    "top_concepts": [
+      {
+        "concept": "Computer science",
+        "freq": 2450
+      },
+      {
+        "concept": "Engineering",
+        "freq": 1575
+      },
+      {
+        "concept": "Operating system",
+        "freq": 908
+      },
+      {
+        "concept": "Artificial intelligence",
+        "freq": 803
+      },
+      {
+        "concept": "Psychology",
+        "freq": 724
+      },
+      {
+        "concept": "Human–computer interaction",
+        "freq": 633
+      },
+      {
+        "concept": "Mathematics",
+        "freq": 597
+      },
+      {
+        "concept": "Engineering management",
+        "freq": 596
+      },
+      {
+        "concept": "Multimedia",
+        "freq": 507
+      },
+      {
+        "concept": "World Wide Web",
+        "freq": 491
+      },
+      {
+        "concept": "Programming language",
+        "freq": 473
+      },
+      {
+        "concept": "Process (computing)",
+        "freq": 448
+      },
+      {
+        "concept": "Mathematics education",
+        "freq": 447
+      },
+      {
+        "concept": "Political science",
+        "freq": 446
+      },
+      {
+        "concept": "Systems engineering",
+        "freq": 441
+      },
+      {
+        "concept": "Mechanical engineering",
+        "freq": 420
+      },
+      {
+        "concept": "Law",
+        "freq": 418
+      },
+      {
+        "concept": "Business",
+        "freq": 405
+      },
+      {
+        "concept": "Biology",
+        "freq": 378
+      },
+      {
+        "concept": "Knowledge management",
+        "freq": 372
+      },
+      {
+        "concept": "Embedded system",
+        "freq": 366
+      },
+      {
+        "concept": "Virtual reality",
+        "freq": 351
+      },
+      {
+        "concept": "Manufacturing engineering",
+        "freq": 349
+      },
+      {
+        "concept": "Economics",
+        "freq": 342
+      },
+      {
+        "concept": "Physics",
+        "freq": 315
+      }
+    ],
+    "ref_year_range": "1962-2026",
+    "ref_year_median": 2020
+  },
+  "apc_impact": {
+    "n_apc": 22,
+    "n_non_apc": 104,
+    "apc_mean_citations": 11.73,
+    "non_apc_mean_citations": 5.22,
+    "apc_median_citations": 4,
+    "non_apc_median_citations": 1,
+    "apc_mean_usd": 1790.0,
+    "cost_per_citation_usd": 152.7
+  }
+}

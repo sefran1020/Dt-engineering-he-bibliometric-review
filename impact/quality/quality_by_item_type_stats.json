@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-05-19T10:19:39.414516",
+  "threshold": 50.0,
+  "by_type": {
+    "Book Chapter": {
+      "evaluated": 3,
+      "total_in_group": 3,
+      "above_threshold": 3,
+      "pct_above_threshold": 100.0,
+      "quality_levels": {
+        "high": 0,
+        "medium": 3,
+        "low": 0
+      },
+      "statistics": {
+        "overall": {
+          "mean": 57.87,
+          "median": 58.0,
+          "std": 2.21,
+          "min": 55.1,
+          "max": 60.5,
+          "n": 3
+        },
+        "completeness": {
+          "mean": 22.0,
+          "median": 20.0,
+          "std": 2.83,
+          "min": 20.0,
+          "max": 26.0,
+          "n": 3
+        },
+        "structure": {
+          "mean": 90.0,
+          "median": 90.0,
+          "std": 8.16,
+          "min": 80.0,
+          "max": 100.0,
+          "n": 3
+        },
+        "informativeness": {
+          "mean": 78.33,
+          "median": 80.0,
+          "std": 10.27,
+          "min": 65.0,
+          "max": 90.0,
+          "n": 3
+        },
+        "readability": {
+          "mean": 53.8,
+          "median": 40.0,
+          "std": 19.52,
+          "min": 40,
+          "max": 81.4,
+          "n": 3
+        }
+      },
+      "top_flags": {
+        "missing_conclusion": 3,
+        "no_quantitative_data": 3,
+        "missing_results": 2,
+        "missing_objective": 1,
+        "low_technical_content": 1
+      }
+    },
+    "Conference Paper": {
+      "evaluated": 74,
+      "total_in_group": 74,
+      "above_threshold": 67,
+      "pct_above_threshold": 90.54,
+      "quality_levels": {
+        "high": 7,
+        "medium": 67,
+        "low": 0
+      },
+      "statistics": {
+        "overall": {
+          "mean": 59.99,
+          "median": 60.1,
+          "std": 7.3,
+          "min": 45.9,
+          "max": 77.2,
+          "n": 74
+        },
+        "completeness": {
+          "mean": 21.73,
+          "median": 16.0,
+          "std": 16.4,
+          "min": 0.0,
+          "max": 58.0,
+          "n": 74
+        },
+        "structure": {
+          "mean": 88.04,
+          "median": 90.0,
+          "std": 12.65,
+          "min": 45.0,
+          "max": 100.0,
+          "n": 74
+        },
+        "informativeness": {
+          "mean": 84.59,
+          "median": 90.0,
+          "std": 10.65,
+          "min": 60.0,
+          "max": 100.0,
+          "n": 74
+        },
+        "readability": {
+          "mean": 61.49,
+          "median": 60.0,
+          "std": 17.29,
+          "min": 40,
+          "max": 86.6,
+          "n": 74
+        }
+      },
+      "top_flags": {
+        "no_quantitative_data": 68,
+        "missing_conclusion": 54,
+        "missing_objective": 47,
+        "missing_results": 42,
+        "missing_methods": 39,
+        "low_technical_content": 9,
+        "long_abstract": 4,
+        "short_abstract": 1
+      }
+    },
+    "Journal Article": {
+      "evaluated": 49,
+      "total_in_group": 49,
+      "above_threshold": 42,
+      "pct_above_threshold": 85.71,
+      "quality_levels": {
+        "high": 4,
+        "medium": 45,
+        "low": 0
+      },
+      "statistics": {
+        "overall": {
+          "mean": 60.28,
+          "median": 60.6,
+          "std": 7.79,
+          "min": 46.6,
+          "max": 78.0,
+          "n": 49
+        },
+        "completeness": {
+          "mean": 30.73,
+          "median": 30.0,
+          "std": 15.17,
+          "min": 0.0,
+          "max": 64.0,
+          "n": 49
+        },
+        "structure": {
+          "mean": 86.22,
+          "median": 90.0,
+          "std": 14.76,
+          "min": 35.0,
+          "max": 100.0,
+          "n": 49
+        },
+        "informativeness": {
+          "mean": 79.9,
+          "median": 80.0,
+          "std": 14.2,
+          "min": 40.0,
+          "max": 100.0,
+          "n": 49
+        },
+        "readability": {
+          "mean": 53.34,
+          "median": 40.0,
+          "std": 17.23,
+          "min": 40,
+          "max": 88.0,
+          "n": 49
+        }
+      },
+      "top_flags": {
+        "no_quantitative_data": 37,
+        "missing_conclusion": 31,
+        "missing_objective": 22,
+        "missing_results": 22,
+        "missing_methods": 22,
+        "truncated_ends_abruptly": 3,
+        "long_abstract": 3,
+        "low_technical_content": 3
+      }
+    }
+  }
+}

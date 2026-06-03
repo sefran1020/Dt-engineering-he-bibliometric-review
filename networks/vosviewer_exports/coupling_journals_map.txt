@@ -1,0 +1,72 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	2025 IEEE Systems and Information Engineering Design Symposium, SIEDS 2025	2.4893	-0.1778	1	6	9	1			
+2	Journal of Building Performance Simulation	2.3496	0.4865	2	3	7	0			
+3	2024 IEEE Global Engineering Education Conference (EDUCON)	2.5215	0.4357	1	1	1	1			
+4	Vysshee Obrazovanie v Rossii	1.5836	1.9477	4	0	0	7			
+5	CHItaly 2025 - Proceedings of the 16th Biannual Conference of the Italian SIGCHI Chapter	0.9457	2.4033	5	0	0	0			
+6	Lecture Notes in Networks and Systems	0.2453	2.5211	6	12	23	8			
+7	European Journal of Engineering Education	2.5063	0.0783	1	12	14	25			
+8	Sensors (14248220)	-0.5228	2.4045	7	26	82	21			
+9	Proceedings of the 2022 20th International Conference on Mechatronics - Mechatronika, ME 2022	-1.2617	2.1534	8	0	0	8			
+10	EUCEET 2018 - 4th International Conference on Civil Engineering Education: Challenges for the Third Millennium	-1.7537	1.7388	9	0	0	12			
+11	Proceedings of 2025 International Conference on Artificial Intelligence and Smart Manufacturing, ICAISM 2025	-2.2759	1.1118	10	0	0	0			
+12	2026 25th International Symposium INFOTEH-JAHORINA (INFOTEH)	-2.4952	0.3493	11	0	0	0			
+13	Proceedings - Frontiers in Education Conference, FIE	-0.5887	2.4944	7	8	57	16			
+14	Proceedings - 2020 IEEE International Conference on Engineering, Technology and Innovation, ICE/ITMC 2020	-2.2956	-0.4202	12	8	11	19			
+15	IFAC-PapersOnLine	-0.2965	2.189	7	1	1	3			
+16	ASEE Annual Conference and Exposition, Conference Proceedings	2.498	-0.0856	1	13	16	33			
+17	Lecture Notes in Mechanical Engineering	-2.2403	-1.1804	13	0	0	4			
+18	Advances in Transdisciplinary Engineering	-2.4481	-0.4713	12	18	25	29			
+19	Manufacturing Letters	-2.6494	-0.4814	12	9	11	1			
+20	Computing in Civil Engineering 2025: Resilient, Robotic, and Educational Systems - Selected Papers from the ASCE International Conference on Computing in Civil Engineering 2025	-1.9189	-1.7285	14	0	0	0			
+21	Proceedings of The 2nd International Conference on Intelligent Education and Computer Technology, IECT 2025	-2.6608	-0.5694	12	8	8	0			
+22	IEEE Access	-2.4738	-0.4072	12	25	46	45			
+23	34th European Symposium on Computer Aided Process Engineering / 15th International Symposium on Process Systems Engineering	-2.5797	-0.4524	12	8	14	3			
+24	2025 11th International Conference on Virtual Reality, ICVR 2025	-1.4055	-1.9256	15	4	4	2			
+25	Safe and Sustainable Value Creation by Design	2.5168	0.283	1	4	4	0			
+26	Proceedings 2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence, DTPI 2021	-1.2269	-2.2496	15	12	22	33			
+27	AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2026	-2.5613	-0.5903	12	8	8	1			
+28	Proceedings of the Design Society	-0.6069	-2.4216	16	0	0	24			
+29	Education for Chemical Engineers	-1.3372	-2.4902	15	4	5	11			
+30	11th 2025 International Conference on Control, Decision and Information Technologies, CoDIT 2025	0.5111	2.586	6	2	2	0			
+31	Advances in Lean Manufacturing, Volume 1	-2.2322	-0.7011	12	1	1	0			
+32	2024 9th International Conference on Integrated Circuits and Microsystems, ICICM 2024	2.7096	-0.1136	1	2	2	1			
+33	Procedia CIRP	-0.0125	2.3259	6	2	6	18			
+34	AIAA SciTech Forum and Exposition, 2024	-1.2747	-2.0463	15	6	10	9			
+35	Eurasia Journal of Mathematics, Science and Technology Education	-1.0248	-2.1571	15	12	14	0			
+36	Proceedings of 2024 2nd International Conference on Information Education and Artificial Intelligence, ICIEAI 2024	0.1414	-2.5636	17	0	0	0			
+37	Proceedings of the 2025 IEEE International Conference on Computation, Big-Data and Engineering, ICCBE 2025	-0.6211	2.789	7	1	1	0			
+38	Learning and Analytics in Intelligent Systems	-0.4846	2.2787	7	3	10	1			
+39	Lecture Notes in Computer Science	2.6253	0.9865	2	5	12	0			
+40	Open Engineering	2.4266	-0.0162	1	14	16	102			
+41	Cogent Education	-2.5085	-0.3452	12	29	65	1			
+42	JOURNAL OF CHEMICAL EDUCATION	0.9866	-2.3385	18	0	0	0			
+43	Computers	2.4317	-0.1897	1	8	15	7			
+44	Applied Sciences (Switzerland)	-0.6303	2.4434	7	13	111	11			
+45	Proceedings - 2022 IEEE 2nd International Conference on Intelligent Reality, ICIR 2022	-0.8658	2.4373	7	1	2	6			
+46	International Journal of Computer Integrated Manufacturing	0.0967	2.4468	6	5	15	51			
+47	IFIP Advances in Information and Communication Technology	2.5825	-0.2516	1	1	1	30			
+48	Sustainability (Switzerland)	2.4093	0.7649	2	11	31	5			
+49	Proceedings - 2025 51st Latin American Computer Conference, CLEI 2025	-0.683	2.4184	7	6	47	0			
+50	Proceedings - 2024 IEEE International Symposium on Mixed and Augmented Reality Adjunct, ISMAR-Adjunct 2024	-2.3697	-0.2551	12	11	19	1			
+51	Sensors	-2.6734	-0.3874	12	16	22	1			
+52	International Journal of Emerging Technologies in Learning	2.5702	0.2186	1	5	5	16			
+53	Computers and Education: X Reality	-2.4373	-0.1497	12	6	8	0			
+54	2024 World Engineering Education Forum - Global Engineering Deans Council (WEEF-GEDC)	1.5621	-2.0258	19	0	0	1			
+55	Machines	2.541	-0.0727	1	17	19	0			
+56	2025 IEEE Global Engineering Education Conference (EDUCON)	2.1716	0.7097	2	6	15	1			
+57	IEEE Andescon, ANDESCON 2024 - Proceedings	-0.3139	2.4814	7	1	2	0			
+58	Electronics (Switzerland)	-1.1507	-2.0679	15	15	28	15			
+59	Array	2.0384	-1.4028	20	0	0	0			
+60	Industry and Higher Education	-2.2752	-0.3506	12	12	13	0			
+61	Lecture Notes on Data Engineering and Communications Technologies	2.2973	-0.0486	1	3	3	2			
+62	Proceedings of the Estonian Academy of Sciences	2.4754	0.0138	1	9	23	5			
+63	AIP Conference Proceedings	2.5019	-0.0024	1	9	27	4			
+64	International Journal of Information and Education Technology	-1.3302	-2.2187	15	12	18	13			
+65	Procedia Manufacturing	0.0934	2.5853	6	2	6	45			
+66	Interaction Design and Architecture(s)	2.3314	-0.7181	21	0	0	1			
+67	Advances in Manufacturing V	-2.1258	-0.0011	12	1	1	0			
+68	International Journal of Mechanical Engineering Education	-2.7171	-0.1656	12	7	9	0			
+69	Communications in Computer and Information Science	2.4318	-0.0711	1	16	18	0			
+70	Proceedings of 2021 31st Australasian Universities Power Engineering Conference, AUPEC 2021	2.0356	1.3937	3	0	0	7			
+71	Computers and Chemical Engineering	-2.5453	-0.2137	12	8	15	26			

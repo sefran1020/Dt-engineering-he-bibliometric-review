@@ -1,0 +1,321 @@
+{
+  "top_n": 20,
+  "bridge_articles": [
+    {
+      "key": "Ortiz2026",
+      "title": "Real-Time Digital Twin Architecture for Immersive Industrial Automation Training",
+      "year": 2026,
+      "citations": 1,
+      "betweenness": 0.194989,
+      "community": 12,
+      "connected_communities": [
+        0,
+        1,
+        2,
+        18
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.5556,
+      "burt_constraint": 0.1378
+    },
+    {
+      "key": "Rigó2026",
+      "title": "Digital Twin of a Material Handling System Based on a Physical Construction-Kit Model for Educational Applications",
+      "year": 2026,
+      "citations": 0,
+      "betweenness": 0.132304,
+      "community": 0,
+      "connected_communities": [
+        1,
+        2,
+        12,
+        15
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.6316,
+      "burt_constraint": 0.1333
+    },
+    {
+      "key": "Boettcher2023",
+      "title": "Developing a real-world scenario to foster learning and working 4.0 – on using a digital twin of a jet pump experiment i",
+      "year": 2023,
+      "citations": 25,
+      "betweenness": 0.131488,
+      "community": 0,
+      "connected_communities": [
+        2,
+        15
+      ],
+      "n_communities_bridged": 2,
+      "interdisciplinarity_score": 0.4167,
+      "burt_constraint": 0.1556
+    },
+    {
+      "key": "Fuertes2021",
+      "title": "Environment for Education on Industry 4.0",
+      "year": 2021,
+      "citations": 45,
+      "betweenness": 0.128594,
+      "community": 12,
+      "connected_communities": [
+        0,
+        1,
+        2,
+        15
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.4815,
+      "burt_constraint": 0.0985
+    },
+    {
+      "key": "Boltsi2025",
+      "title": "Towards a Novel Digital Twin Framework Proposal Within the Engineering Design Process for Future Engineers: An IoT Smart",
+      "year": 2025,
+      "citations": 4,
+      "betweenness": 0.123417,
+      "community": 2,
+      "connected_communities": [
+        0,
+        1,
+        12,
+        15,
+        23
+      ],
+      "n_communities_bridged": 5,
+      "interdisciplinarity_score": 0.76,
+      "burt_constraint": 0.092
+    },
+    {
+      "key": "Tjahyadi2023",
+      "title": "Digital Twin Based Laboratory for Control Engineering Education",
+      "year": 2023,
+      "citations": 13,
+      "betweenness": 0.116356,
+      "community": 15,
+      "connected_communities": [
+        0,
+        2,
+        12,
+        17
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.5385,
+      "burt_constraint": 0.141
+    },
+    {
+      "key": "Eriksson2022",
+      "title": "Applying Digital Twin Technology in Higher Education: An Automation Line Case Study",
+      "year": 2022,
+      "citations": 29,
+      "betweenness": 0.116212,
+      "community": 12,
+      "connected_communities": [
+        0,
+        1,
+        2,
+        15
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.4211,
+      "burt_constraint": 0.1409
+    },
+    {
+      "key": "Kwateng2026",
+      "title": "Enhancing engineering learning through digital twin and IoT applications: Student engagement and industry alignment in t",
+      "year": 2026,
+      "citations": 0,
+      "betweenness": 0.107148,
+      "community": 15,
+      "connected_communities": [
+        0,
+        1,
+        12
+      ],
+      "n_communities_bridged": 3,
+      "interdisciplinarity_score": 0.5714,
+      "burt_constraint": 0.1461
+    },
+    {
+      "key": "Liljaniemi2020",
+      "title": "Using Digital Twin Technology in Engineering Education – Course Concept to Explore Benefits and Barriers",
+      "year": 2020,
+      "citations": 102,
+      "betweenness": 0.088534,
+      "community": 0,
+      "connected_communities": [
+        12,
+        15
+      ],
+      "n_communities_bridged": 2,
+      "interdisciplinarity_score": 0.4667,
+      "burt_constraint": 0.1432
+    },
+    {
+      "key": "Mourtzis2022",
+      "title": "A hybrid teaching factory model towards personalized education 4.0",
+      "year": 2022,
+      "citations": 51,
+      "betweenness": 0.080364,
+      "community": 18,
+      "connected_communities": [
+        12,
+        15
+      ],
+      "n_communities_bridged": 2,
+      "interdisciplinarity_score": 0.3333,
+      "burt_constraint": 0.2747
+    },
+    {
+      "key": "Speicher2026",
+      "title": "Digital twin technology for engineering education: An experiential learning case study",
+      "year": 2026,
+      "citations": 0,
+      "betweenness": 0.059726,
+      "community": 12,
+      "connected_communities": [
+        0,
+        2,
+        15,
+        23
+      ],
+      "n_communities_bridged": 4,
+      "interdisciplinarity_score": 0.5,
+      "burt_constraint": 0.1726
+    },
+    {
+      "key": "Cortes2020",
+      "title": "Digital Pyramid: An approach to relate industrial automation and digital twin concepts",
+      "year": 2020,
+      "citations": 19,
+      "betweenness": 0.05879,
+      "community": 12,
+      "connected_communities": [
+        0,
+        15
+      ],
+      "n_communities_bridged": 2,
+      "interdisciplinarity_score": 0.25,
+      "burt_constraint": 0.2139
+    },
+    {
+      "key": "Pang2022",
+      "title": "Remote Laboratory as an Educational Tool in Robotics Experimental Course",
+      "year": 2022,
+      "citations": 16,
+      "betweenness": 0.058164,
+      "community": 2,
+      "connected_communities": [
+        0,
+        12
+      ],
+      "n_communities_bridged": 2,
+      "interdisciplinarity_score": 0.4,
+      "burt_constraint": 0.3049
+    },
+    {
+      "key": "Zeneli2026",
+      "title": "The Impact and Diversity of Digital Twin Technology and Immersive Learning in Education: A Case Study of the University ",
+      "year": 2026,
+      "citations": 0,
+      "betweenness": 0.057201,
+      "community": 12,
+      "connected_communities": [],
+      "n_communities_bridged": 0,
+      "interdisciplinarity_score": 0.0,
+      "burt_constraint": 0.2856
+    },
+    {
+      "key": "Hussein2023",
+      "title": "Digital Twinning and Remote Engineering for Immersive Embedded Systems Education",
+      "year": 2023,
+      "citations": 16,
+      "betweenness": 0.053499,
+      "community": 17,
+      "connected_communities": [
+        15
+      ],
+      "n_communities_bridged": 1,
+      "interdisciplinarity_score": 0.3333,
+      "burt_constraint": 0.6111
+    },
+    {
+      "key": "Liljaniemi2025",
+      "title": "Enhancing engineering education through immersive environments-a study of the Holodeck VR system in hydraulics and pneum",
+      "year": 2025,
+      "citations": 1,
+      "betweenness": 0.048569,
+      "community": 12,
+      "connected_communities": [
+        0,
+        1,
+        2,
+        15,
+        23
+      ],
+      "n_communities_bridged": 5,
+      "interdisciplinarity_score": 0.5161,
+      "burt_constraint": 0.0947
+    },
+    {
+      "key": "Orsolits2024",
+      "title": "XR Integration into higher education using digital shadows and digital twins",
+      "year": 2024,
+      "citations": 1,
+      "betweenness": 0.046127,
+      "community": 12,
+      "connected_communities": [
+        0
+      ],
+      "n_communities_bridged": 1,
+      "interdisciplinarity_score": 0.0909,
+      "burt_constraint": 0.1948
+    },
+    {
+      "key": "Fatima2025",
+      "title": "Integrating feminist pedagogy into manufacturing education: a digital twin-based teaching module ☆",
+      "year": 2025,
+      "citations": 1,
+      "betweenness": 0.043891,
+      "community": 12,
+      "connected_communities": [
+        2
+      ],
+      "n_communities_bridged": 1,
+      "interdisciplinarity_score": 0.2222,
+      "burt_constraint": 0.2402
+    },
+    {
+      "key": "Ning2024",
+      "title": "Exploration of the Application and Practice of Digital Twin Technology in Teaching Driven by Smart City Construction.",
+      "year": 2024,
+      "citations": 5,
+      "betweenness": 0.038084,
+      "community": 1,
+      "connected_communities": [
+        0,
+        2,
+        12
+      ],
+      "n_communities_bridged": 3,
+      "interdisciplinarity_score": 0.4286,
+      "burt_constraint": 0.1513
+    },
+    {
+      "key": "Ii2026",
+      "title": "Hands-On Training for Human-Centric Digital Twin in a Learning Factory Environment",
+      "year": 2026,
+      "citations": 0,
+      "betweenness": 0.037275,
+      "community": 0,
+      "connected_communities": [
+        1,
+        12,
+        15
+      ],
+      "n_communities_bridged": 3,
+      "interdisciplinarity_score": 0.3636,
+      "burt_constraint": 0.1999
+    }
+  ],
+  "n_total_nodes": 95
+}

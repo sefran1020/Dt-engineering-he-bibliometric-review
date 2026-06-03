@@ -1,0 +1,2440 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="cocitation_count" type="long" />
+      <attribute id="1" title="community" type="long" />
+      <attribute id="2" title="degree_centrality" type="double" />
+      <attribute id="3" title="betweenness_centrality" type="double" />
+      <attribute id="4" title="pagerank" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Journal of Manufacturing Systems" label="Journal of Manufacturing Systems">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.3157894736842105" />
+          <attvalue for="3" value="0.029974656238681865" />
+          <attvalue for="4" value="0.028401474428524445" />
+        </attvalues>
+      </node>
+      <node id="International Journal on Interactive Design and Manufacturing (IJIDeM)" label="International Journal on Interactive Design and Manufacturing (IJIDeM)">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.0029269215375398463" />
+          <attvalue for="4" value="0.004990684508857984" />
+        </attvalues>
+      </node>
+      <node id="Lecture notes in networks and systems" label="Lecture notes in networks and systems">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.10526315789473684" />
+          <attvalue for="3" value="0.005181620706585858" />
+          <attvalue for="4" value="0.007884425129695987" />
+        </attvalues>
+      </node>
+      <node id="Education for Chemical Engineers" label="Education for Chemical Engineers">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.017333607904410114" />
+          <attvalue for="4" value="0.0070493781852313826" />
+        </attvalues>
+      </node>
+      <node id="Safety Science" label="Safety Science">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="Journal of Engineering Education" label="Journal of Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0011516745134730493" />
+          <attvalue for="4" value="0.0030943774064564585" />
+        </attvalues>
+      </node>
+      <node id="CIRP journal of manufacturing science and technology" label="CIRP journal of manufacturing science and technology">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.15789473684210525" />
+          <attvalue for="3" value="0.022070169654738212" />
+          <attvalue for="4" value="0.01252618747597648" />
+        </attvalues>
+      </node>
+      <node id="ACM Computing Surveys" label="ACM Computing Surveys">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0022306839995888195" />
+        </attvalues>
+      </node>
+      <node id="IEEE Latin America Transactions" label="IEEE Latin America Transactions">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.08552631578947367" />
+          <attvalue for="3" value="0.0036346394941840915" />
+          <attvalue for="4" value="0.00641345539362992" />
+        </attvalues>
+      </node>
+      <node id="IEEE Internet of Things Journal" label="IEEE Internet of Things Journal">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0006151613019163586" />
+          <attvalue for="4" value="0.0027912699934638965" />
+        </attvalues>
+      </node>
+      <node id="European Journal of Education" label="European Journal of Education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.003007930302119293" />
+        </attvalues>
+      </node>
+      <node id="Journal of Network and Computer Applications" label="Journal of Network and Computer Applications">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0005422634953830492" />
+          <attvalue for="4" value="0.002057407743560653" />
+        </attvalues>
+      </node>
+      <node id="Eurasia Journal of Mathematics Science and Technology Education" label="Eurasia Journal of Mathematics Science and Technology Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Production Economics" label="International Journal of Production Economics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0005648779786109867" />
+          <attvalue for="4" value="0.0016893534487675958" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the ... ISARC" label="Proceedings of the ... ISARC">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="9" />
+        </attvalues>
+      </node>
+      <node id="Journal of Educational Computing Research" label="Journal of Educational Computing Research">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0006637404750858916" />
+          <attvalue for="4" value="0.0023516564342454032" />
+        </attvalues>
+      </node>
+      <node id="IFAC-PapersOnLine" label="IFAC-PapersOnLine">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1381578947368421" />
+          <attvalue for="3" value="0.01426004036889691" />
+          <attvalue for="4" value="0.01048520311800519" />
+        </attvalues>
+      </node>
+      <node id="Systems" label="Systems">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.024353147463815467" />
+          <attvalue for="4" value="0.006382620815703704" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Product Development" label="International Journal of Product Development">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013388286687128215" />
+        </attvalues>
+      </node>
+      <node id="Applied Sciences" label="Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.5921052631578947" />
+          <attvalue for="3" value="0.1725159898484793" />
+          <attvalue for="4" value="0.057290250429163546" />
+        </attvalues>
+      </node>
+      <node id="Developments in the Built Environment" label="Developments in the Built Environment">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.00015448407319020992" />
+          <attvalue for="4" value="0.002096595871800919" />
+        </attvalues>
+      </node>
+      <node id="IEEE Access" label="IEEE Access">
+        <attvalues>
+          <attvalue for="0" value="19" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.42105263157894735" />
+          <attvalue for="3" value="0.09930855935173072" />
+          <attvalue for="4" value="0.03722034262816698" />
+        </attvalues>
+      </node>
+      <node id="Symmetry" label="Symmetry">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.00010810624260573102" />
+          <attvalue for="4" value="0.002010648453875459" />
+        </attvalues>
+      </node>
+      <node id="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" label="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005124222289431283" />
+        </attvalues>
+      </node>
+      <node id="Journal of Physics Conference Series" label="Journal of Physics Conference Series">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.046052631578947366" />
+          <attvalue for="3" value="0.0024125332914996488" />
+          <attvalue for="4" value="0.003571796835744147" />
+        </attvalues>
+      </node>
+      <node id="Frontiers in Psychology" label="Frontiers in Psychology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.00018376571123268788" />
+          <attvalue for="4" value="0.0023849102628800576" />
+        </attvalues>
+      </node>
+      <node id="Measurement Sensors" label="Measurement Sensors">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013269581732437365" />
+        </attvalues>
+      </node>
+      <node id="Procedia Computer Science" label="Procedia Computer Science">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1513157894736842" />
+          <attvalue for="3" value="0.01803305639581816" />
+          <attvalue for="4" value="0.011765438233473622" />
+        </attvalues>
+      </node>
+      <node id="Journal of Professional Issues in Engineering Education and Practice" label="Journal of Professional Issues in Engineering Education and Practice">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="13" />
+        </attvalues>
+      </node>
+      <node id="Multimodal Technologies and Interaction" label="Multimodal Technologies and Interaction">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.046052631578947366" />
+          <attvalue for="3" value="0.002674732611398728" />
+          <attvalue for="4" value="0.004213018954749947" />
+        </attvalues>
+      </node>
+      <node id="Journal of Engineering for Gas Turbines and Power" label="Journal of Engineering for Gas Turbines and Power">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.001890379257652437" />
+          <attvalue for="4" value="0.004827960205326841" />
+        </attvalues>
+      </node>
+      <node id="Results in Engineering" label="Results in Engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0005126468212473789" />
+          <attvalue for="4" value="0.002616155906583029" />
+        </attvalues>
+      </node>
+      <node id="Robotics and Computer-Integrated Manufacturing" label="Robotics and Computer-Integrated Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.125" />
+          <attvalue for="3" value="0.007579147677216795" />
+          <attvalue for="4" value="0.009837987479122796" />
+        </attvalues>
+      </node>
+      <node id="European Journal of Engineering Education" label="European Journal of Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.02168087863842681" />
+          <attvalue for="4" value="0.0076946804131908094" />
+        </attvalues>
+      </node>
+      <node id="2021 XXX International Scientific Conference Electronics (ET)" label="2021 XXX International Scientific Conference Electronics (ET)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.002138520497918561" />
+        </attvalues>
+      </node>
+      <node id="Computers &amp; Education" label="Computers &amp; Education">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.3157894736842105" />
+          <attvalue for="3" value="0.050832163826403175" />
+          <attvalue for="4" value="0.026872465539000256" />
+        </attvalues>
+      </node>
+      <node id="ISPRS International Journal of Geo-Information" label="ISPRS International Journal of Geo-Information">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="15" />
+        </attvalues>
+      </node>
+      <node id="Higher Education" label="Higher Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="16" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Technology and Design Education" label="International Journal of Technology and Design Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.002037825598063994" />
+        </attvalues>
+      </node>
+      <node id="Systems Engineering" label="Systems Engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0014736713999618219" />
+        </attvalues>
+      </node>
+      <node id="IEEE Transactions on Industrial Electronics" label="IEEE Transactions on Industrial Electronics">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="8.642425556267092e-05" />
+          <attvalue for="4" value="0.0022157261881317588" />
+        </attvalues>
+      </node>
+      <node id="Production Engineering" label="Production Engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="17" />
+        </attvalues>
+      </node>
+      <node id="Educational Psychology Review" label="Educational Psychology Review">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.017455870008153036" />
+          <attvalue for="4" value="0.007817640117204318" />
+        </attvalues>
+      </node>
+      <node id="PLoS ONE" label="PLoS ONE">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.046052631578947366" />
+          <attvalue for="3" value="0.0008626973666998709" />
+          <attvalue for="4" value="0.00338820023870708" />
+        </attvalues>
+      </node>
+      <node id="Computers in Human Behavior" label="Computers in Human Behavior">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.002459122293995073" />
+          <attvalue for="4" value="0.005796545251589063" />
+        </attvalues>
+      </node>
+      <node id="Expert Systems with Applications" label="Expert Systems with Applications">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.05263157894736842" />
+          <attvalue for="3" value="0.0015963816326900273" />
+          <attvalue for="4" value="0.003789550870483738" />
+        </attvalues>
+      </node>
+      <node id="Buildings" label="Buildings">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.11842105263157894" />
+          <attvalue for="3" value="0.00907424082437013" />
+          <attvalue for="4" value="0.008551712620761858" />
+        </attvalues>
+      </node>
+      <node id="Computer Networks" label="Computer Networks">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0014998347457944497" />
+          <attvalue for="4" value="0.002728034316286612" />
+        </attvalues>
+      </node>
+      <node id="Renewable and Sustainable Energy Reviews" label="Renewable and Sustainable Energy Reviews">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.012002672337701024" />
+          <attvalue for="4" value="0.0061085797915477425" />
+        </attvalues>
+      </node>
+      <node id="Engineering" label="Engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="20" />
+        </attvalues>
+      </node>
+      <node id="Smart Learning Environments" label="Smart Learning Environments">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005301636786987274" />
+        </attvalues>
+      </node>
+      <node id="IEEE Transactions on Consumer Electronics" label="IEEE Transactions on Consumer Electronics">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.05263157894736842" />
+          <attvalue for="3" value="0.00012989083654090005" />
+          <attvalue for="4" value="0.004263516852136691" />
+        </attvalues>
+      </node>
+      <node id="IEEE/ASME Transactions on Mechatronics" label="IEEE/ASME Transactions on Mechatronics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="21" />
+        </attvalues>
+      </node>
+      <node id="International journal of engineering education" label="International journal of engineering education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="22" />
+        </attvalues>
+      </node>
+      <node id="Procedia Technology" label="Procedia Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="23" />
+        </attvalues>
+      </node>
+      <node id="Cambridge University Press eBooks" label="Cambridge University Press eBooks">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="24" />
+        </attvalues>
+      </node>
+      <node id="Information" label="Information">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.0003575738864061348" />
+          <attvalue for="4" value="0.005649185098294161" />
+        </attvalues>
+      </node>
+      <node id="Advances in intelligent systems and computing" label="Advances in intelligent systems and computing">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.11184210526315788" />
+          <attvalue for="3" value="0.005425218859536615" />
+          <attvalue for="4" value="0.00811120862527941" />
+        </attvalues>
+      </node>
+      <node id="Software Practice and Experience" label="Software Practice and Experience">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="5.7999552212538905e-05" />
+          <attvalue for="4" value="0.0016676967242271602" />
+        </attvalues>
+      </node>
+      <node id="Robotics" label="Robotics">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.1513157894736842" />
+          <attvalue for="3" value="0.008159733771665168" />
+          <attvalue for="4" value="0.010252353197622223" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Educational Technology in Higher Education" label="International Journal of Educational Technology in Higher Education">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.05921052631578947" />
+          <attvalue for="3" value="0.007059336435187471" />
+          <attvalue for="4" value="0.004562677219414992" />
+        </attvalues>
+      </node>
+      <node id="Science" label="Science">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0004670309138559803" />
+          <attvalue for="4" value="0.003077638937636409" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Human-Computer Studies" label="International Journal of Human-Computer Studies">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.002407382004289731" />
+          <attvalue for="4" value="0.004418382254024313" />
+        </attvalues>
+      </node>
+      <node id="Advanced Engineering Informatics" label="Advanced Engineering Informatics">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.01062705072595278" />
+          <attvalue for="4" value="0.007446593522041992" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Production Research" label="International Journal of Production Research">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1513157894736842" />
+          <attvalue for="3" value="0.006908915618214684" />
+          <attvalue for="4" value="0.012178606522638408" />
+        </attvalues>
+      </node>
+      <node id="Computers &amp; Industrial Engineering" label="Computers &amp; Industrial Engineering">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0006270624826236639" />
+          <attvalue for="4" value="0.005306896906641495" />
+        </attvalues>
+      </node>
+      <node id="Engineering Construction &amp; Architectural Management" label="Engineering Construction &amp; Architectural Management">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.00029530636201172383" />
+          <attvalue for="4" value="0.0026109325513189907" />
+        </attvalues>
+      </node>
+      <node id="Communications in computer and information science" label="Communications in computer and information science">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0016732689533336988" />
+        </attvalues>
+      </node>
+      <node id="The International Journal of Advanced Manufacturing Technology" label="The International Journal of Advanced Manufacturing Technology">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.14473684210526316" />
+          <attvalue for="3" value="0.02343216860563576" />
+          <attvalue for="4" value="0.011079424522417738" />
+        </attvalues>
+      </node>
+      <node id="IEEE Transactions on Education" label="IEEE Transactions on Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005124222289431283" />
+        </attvalues>
+      </node>
+      <node id="Zenodo (CERN European Organization for Nuclear Research)" label="Zenodo (CERN European Organization for Nuclear Research)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="26" />
+        </attvalues>
+      </node>
+      <node id="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" label="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005124222289431283" />
+        </attvalues>
+      </node>
+      <node id="IFAC Proceedings Volumes" label="IFAC Proceedings Volumes">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0009224955092275991" />
+          <attvalue for="4" value="0.002555629079113376" />
+        </attvalues>
+      </node>
+      <node id="Journal of Intelligent Manufacturing" label="Journal of Intelligent Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1907894736842105" />
+          <attvalue for="3" value="0.011519688300263887" />
+          <attvalue for="4" value="0.014394214207801388" />
+        </attvalues>
+      </node>
+      <node id="Journal of Ambient Intelligence and Humanized Computing" label="Journal of Ambient Intelligence and Humanized Computing">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.00037395735894835196" />
+          <attvalue for="4" value="0.0025836253167428884" />
+        </attvalues>
+      </node>
+      <node id="Automation in Construction" label="Automation in Construction">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.09868421052631579" />
+          <attvalue for="3" value="0.013320065252950923" />
+          <attvalue for="4" value="0.008340974808307469" />
+        </attvalues>
+      </node>
+      <node id="Journal of Computer Assisted Learning" label="Journal of Computer Assisted Learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0018572724874627144" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the Estonian Academy of Sciences" label="Proceedings of the Estonian Academy of Sciences">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.001890379257652437" />
+          <attvalue for="4" value="0.0048279602053268415" />
+        </attvalues>
+      </node>
+      <node id="Coatings" label="Coatings">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.001627123569984945" />
+          <attvalue for="4" value="0.005129564780175649" />
+        </attvalues>
+      </node>
+      <node id="AIP conference proceedings" label="AIP conference proceedings">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.039473684210526314" />
+          <attvalue for="3" value="0.0010844946386369756" />
+          <attvalue for="4" value="0.003361106046111279" />
+        </attvalues>
+      </node>
+      <node id="Nurse Education in Practice" label="Nurse Education in Practice">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0014798044761470857" />
+        </attvalues>
+      </node>
+      <node id="IoT" label="IoT">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.001627123569984945" />
+          <attvalue for="4" value="0.005129564780175649" />
+        </attvalues>
+      </node>
+      <node id="SSRN Electronic Journal" label="SSRN Electronic Journal">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.007231418984490694" />
+          <attvalue for="4" value="0.0067420249601597435" />
+        </attvalues>
+      </node>
+      <node id="Computers in Industry" label="Computers in Industry">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.0033155469290323237" />
+          <attvalue for="4" value="0.00500407589383247" />
+        </attvalues>
+      </node>
+      <node id="Lecture notes in computer science" label="Lecture notes in computer science">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.19736842105263158" />
+          <attvalue for="3" value="0.029332271628195898" />
+          <attvalue for="4" value="0.015746739438964034" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Computer Integrated Manufacturing" label="International Journal of Computer Integrated Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10526315789473684" />
+          <attvalue for="3" value="0.006309947666752553" />
+          <attvalue for="4" value="0.007530587663014181" />
+        </attvalues>
+      </node>
+      <node id="Journal of Science Education and Technology" label="Journal of Science Education and Technology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.00027147181997201473" />
+          <attvalue for="4" value="0.00552689420211013" />
+        </attvalues>
+      </node>
+      <node id="Electronics" label="Electronics">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.19736842105263158" />
+          <attvalue for="3" value="0.02833563603465222" />
+          <attvalue for="4" value="0.014827236250402843" />
+        </attvalues>
+      </node>
+      <node id="IFIP advances in information and communication technology" label="IFIP advances in information and communication technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="28" />
+        </attvalues>
+      </node>
+      <node id="Springer series in advanced manufacturing" label="Springer series in advanced manufacturing">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.001868571704692634" />
+        </attvalues>
+      </node>
+      <node id="IEEE Communications Surveys &amp; Tutorials" label="IEEE Communications Surveys &amp; Tutorials">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.13157894736842105" />
+          <attvalue for="3" value="0.043448716351443824" />
+          <attvalue for="4" value="0.009481501377967695" />
+        </attvalues>
+      </node>
+      <node id="Journal of Management in Engineering" label="Journal of Management in Engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="29" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the Canadian Engineering Education Association (CEEA)" label="Proceedings of the Canadian Engineering Education Association (CEEA)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013388286687128215" />
+        </attvalues>
+      </node>
+      <node id="Interactive Learning Environments" label="Interactive Learning Environments">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="6.086510274278098e-05" />
+          <attvalue for="4" value="0.0016509796774056762" />
+        </attvalues>
+      </node>
+      <node id="2021 ASEE Virtual Annual Conference Content Access Proceedings" label="2021 ASEE Virtual Annual Conference Content Access Proceedings">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="30" />
+        </attvalues>
+      </node>
+      <node id="Creative Education" label="Creative Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0020749666043369365" />
+        </attvalues>
+      </node>
+      <node id="Computers" label="Computers">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.14473684210526316" />
+          <attvalue for="3" value="0.0053753130194627175" />
+          <attvalue for="4" value="0.01148302846596367" />
+        </attvalues>
+      </node>
+      <node id="Virtual Worlds" label="Virtual Worlds">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.0009220167430719304" />
+          <attvalue for="4" value="0.006528340640330576" />
+        </attvalues>
+      </node>
+      <node id="IEEE Transactions on Learning Technologies" label="IEEE Transactions on Learning Technologies">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.09868421052631579" />
+          <attvalue for="3" value="0.0196319746502828" />
+          <attvalue for="4" value="0.007091914634104291" />
+        </attvalues>
+      </node>
+      <node id="IntechOpen eBooks" label="IntechOpen eBooks">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.00016211700635019875" />
+          <attvalue for="4" value="0.001677276906436221" />
+        </attvalues>
+      </node>
+      <node id="Applied System Innovation" label="Applied System Innovation">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.039473684210526314" />
+          <attvalue for="3" value="0.00014450536279608816" />
+          <attvalue for="4" value="0.0032851613263354526" />
+        </attvalues>
+      </node>
+      <node id="2022 VI International Conference on Information Technologies in Engineering Education (Inforino)" label="2022 VI International Conference on Information Technologies in Engineering Education (Inforino)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013269581732437365" />
+        </attvalues>
+      </node>
+      <node id="Cogent Education" label="Cogent Education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0010842880832424224" />
+          <attvalue for="4" value="0.0026548994763243546" />
+        </attvalues>
+      </node>
+      <node id="Education Sciences" label="Education Sciences">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.22368421052631576" />
+          <attvalue for="3" value="0.03108122960132269" />
+          <attvalue for="4" value="0.01732798862095368" />
+        </attvalues>
+      </node>
+      <node id="Elsevier eBooks" label="Elsevier eBooks">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.09210526315789473" />
+          <attvalue for="3" value="0.003003133102906543" />
+          <attvalue for="4" value="0.006713235666496403" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Information Management" label="International Journal of Information Management">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="Multimedia Tools and Applications" label="Multimedia Tools and Applications">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0014907813825527111" />
+          <attvalue for="4" value="0.004765739722723845" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Mechanical Engineering Education" label="International Journal of Mechanical Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013309169369175196" />
+        </attvalues>
+      </node>
+      <node id="Construction Robotics" label="Construction Robotics">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.08552631578947367" />
+          <attvalue for="3" value="0.0036234929293682784" />
+          <attvalue for="4" value="0.006053971699274643" />
+        </attvalues>
+      </node>
+      <node id="Quality and Reliability Engineering International" label="Quality and Reliability Engineering International">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.046052631578947366" />
+          <attvalue for="3" value="0.0013031649387325918" />
+          <attvalue for="4" value="0.0035522507019588364" />
+        </attvalues>
+      </node>
+      <node id="Advances in transdisciplinary engineering" label="Advances in transdisciplinary engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013496801912718612" />
+        </attvalues>
+      </node>
+      <node id="Energies" label="Energies">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.09868421052631579" />
+          <attvalue for="3" value="0.005470716558557484" />
+          <attvalue for="4" value="0.007042483891028829" />
+        </attvalues>
+      </node>
+      <node id="2022 IEEE Global Engineering Education Conference (EDUCON)" label="2022 IEEE Global Engineering Education Conference (EDUCON)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.00033946497302515013" />
+          <attvalue for="4" value="0.0016774829532985105" />
+        </attvalues>
+      </node>
+      <node id="Machines" label="Machines">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.0023754225675585573" />
+          <attvalue for="4" value="0.005282136618964971" />
+        </attvalues>
+      </node>
+      <node id="Proceedings of the Design Society" label="Proceedings of the Design Society">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="6" />
+        </attvalues>
+      </node>
+      <node id="Scientific Reports" label="Scientific Reports">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013138918096829173" />
+        </attvalues>
+      </node>
+      <node id="Open Engineering" label="Open Engineering">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1513157894736842" />
+          <attvalue for="3" value="0.00441124096225043" />
+          <attvalue for="4" value="0.011515792402622963" />
+        </attvalues>
+      </node>
+      <node id="Manufacturing Letters" label="Manufacturing Letters">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.0039354161059951594" />
+          <attvalue for="4" value="0.00577414033205011" />
+        </attvalues>
+      </node>
+      <node id="Journal of Chemical Education" label="Journal of Chemical Education">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0037137456303394214" />
+        </attvalues>
+      </node>
+      <node id="Procedia Manufacturing" label="Procedia Manufacturing">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.256578947368421" />
+          <attvalue for="3" value="0.05919059668301273" />
+          <attvalue for="4" value="0.026990508843522606" />
+        </attvalues>
+      </node>
+      <node id="PRESENCE Virtual and Augmented Reality" label="PRESENCE Virtual and Augmented Reality">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013956853303115253" />
+        </attvalues>
+      </node>
+      <node id="Educational Psychology" label="Educational Psychology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="3.0353200883002204e-05" />
+          <attvalue for="4" value="0.002855666545488347" />
+        </attvalues>
+      </node>
+      <node id="Fluids" label="Fluids">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.001627123569984945" />
+          <attvalue for="4" value="0.005129564780175649" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Interactive Mobile Technologies (iJIM)" label="International Journal of Interactive Mobile Technologies (iJIM)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013269581732437365" />
+        </attvalues>
+      </node>
+      <node id="Computers &amp; Chemical Engineering" label="Computers &amp; Chemical Engineering">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.11842105263157894" />
+          <attvalue for="3" value="0.028924383137023703" />
+          <attvalue for="4" value="0.00795202691774596" />
+        </attvalues>
+      </node>
+      <node id="Sustainability" label="Sustainability">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.40789473684210525" />
+          <attvalue for="3" value="0.1145014349289825" />
+          <attvalue for="4" value="0.03527819239513259" />
+        </attvalues>
+      </node>
+      <node id="Behavior Research Methods" label="Behavior Research Methods">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.00011652654014975381" />
+          <attvalue for="4" value="0.002052466302161487" />
+        </attvalues>
+      </node>
+      <node id="Lecture notes in mechanical engineering" label="Lecture notes in mechanical engineering">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.0026663825353677026" />
+          <attvalue for="4" value="0.005999982285220677" />
+        </attvalues>
+      </node>
+      <node id="IEEE Transactions on Industrial Informatics" label="IEEE Transactions on Industrial Informatics">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.26973684210526316" />
+          <attvalue for="3" value="0.07904035684927675" />
+          <attvalue for="4" value="0.02131816995704281" />
+        </attvalues>
+      </node>
+      <node id="Journal of Building Engineering" label="Journal of Building Engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013352274190417334" />
+        </attvalues>
+      </node>
+      <node id="Future Generation Computer Systems" label="Future Generation Computer Systems">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013464603176565819" />
+        </attvalues>
+      </node>
+      <node id="Frontiers in Education" label="Frontiers in Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="7" />
+        </attvalues>
+      </node>
+      <node id="British Journal of Educational Technology" label="British Journal of Educational Technology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.039473684210526314" />
+          <attvalue for="3" value="0.0008548864482658205" />
+          <attvalue for="4" value="0.0031723559423957404" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Electrical Engineering Education" label="International Journal of Electrical Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.00150785540511926" />
+          <attvalue for="4" value="0.005480042608100496" />
+        </attvalues>
+      </node>
+      <node id="Frontiers in Built Environment" label="Frontiers in Built Environment">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.039473684210526314" />
+          <attvalue for="3" value="0.00014450536279608816" />
+          <attvalue for="4" value="0.0032851613263354526" />
+        </attvalues>
+      </node>
+      <node id="Annual Reviews in Control" label="Annual Reviews in Control">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.00037395735894835196" />
+          <attvalue for="4" value="0.0025836253167428884" />
+        </attvalues>
+      </node>
+      <node id="IEEE Robotics &amp; Automation Magazine" label="IEEE Robotics &amp; Automation Magazine">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="10" />
+        </attvalues>
+      </node>
+      <node id="Virtual Reality" label="Virtual Reality">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.07894736842105263" />
+          <attvalue for="3" value="0.0006225552844583866" />
+          <attvalue for="4" value="0.006382917795001892" />
+        </attvalues>
+      </node>
+      <node id="Education and Information Technologies" label="Education and Information Technologies">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.11842105263157894" />
+          <attvalue for="3" value="0.011518972557304266" />
+          <attvalue for="4" value="0.009429263669830743" />
+        </attvalues>
+      </node>
+      <node id="Preprints.org" label="Preprints.org">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0002484286155158061" />
+          <attvalue for="4" value="0.0020030203852288027" />
+        </attvalues>
+      </node>
+      <node id="Technologies" label="Technologies">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.003073273964962453" />
+          <attvalue for="4" value="0.004938337965239428" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Online and Biomedical Engineering (iJOE)" label="International Journal of Online and Biomedical Engineering (iJOE)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0014052100449799994" />
+          <attvalue for="4" value="0.003617079287431912" />
+        </attvalues>
+      </node>
+      <node id="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)" label="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.00015560424239406461" />
+          <attvalue for="4" value="0.001675737897152443" />
+        </attvalues>
+      </node>
+      <node id="Frontiers in Virtual Reality" label="Frontiers in Virtual Reality">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0001248983385616359" />
+          <attvalue for="4" value="0.002282145680473369" />
+        </attvalues>
+      </node>
+      <node id="2022 IEEE Frontiers in Education Conference (FIE)" label="2022 IEEE Frontiers in Education Conference (FIE)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013224416442572328" />
+        </attvalues>
+      </node>
+      <node id="Review of Educational Research" label="Review of Educational Research">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="3.0353200883002204e-05" />
+          <attvalue for="4" value="0.002855666545488347" />
+        </attvalues>
+      </node>
+      <node id="arXiv (Cornell University)" label="arXiv (Cornell University)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="11" />
+        </attvalues>
+      </node>
+      <node id="Interdisciplinary Journal of Problem-based Learning" label="Interdisciplinary Journal of Problem-based Learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013352274190417334" />
+        </attvalues>
+      </node>
+      <node id="VBN Forskningsportal (Aalborg Universitet)" label="VBN Forskningsportal (Aalborg Universitet)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013309169369175196" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Human-Computer Interaction" label="International Journal of Human-Computer Interaction">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013280138733637713" />
+        </attvalues>
+      </node>
+      <node id="EAI/Springer Innovations in Communication and Computing" label="EAI/Springer Innovations in Communication and Computing">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013388286687128215" />
+        </attvalues>
+      </node>
+      <node id="Journal of Computers in Education" label="Journal of Computers in Education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0001394214011850819" />
+          <attvalue for="4" value="0.0018760238493275364" />
+        </attvalues>
+      </node>
+      <node id="Digital Twin" label="Digital Twin">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0024958866642716907" />
+        </attvalues>
+      </node>
+      <node id="Science &amp; Education" label="Science &amp; Education">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.019736842105263157" />
+          <attvalue for="3" value="0.000315984832479847" />
+          <attvalue for="4" value="0.00202531708399751" />
+        </attvalues>
+      </node>
+      <node id="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" label="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.07236842105263158" />
+          <attvalue for="3" value="0.00029806857098596377" />
+          <attvalue for="4" value="0.006097020020942077" />
+        </attvalues>
+      </node>
+      <node id="Technological Forecasting and Social Change" label="Technological Forecasting and Social Change">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="14" />
+        </attvalues>
+      </node>
+      <node id="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" label="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005124222289431282" />
+        </attvalues>
+      </node>
+      <node id="Cognitive Robotics" label="Cognitive Robotics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.05921052631578947" />
+          <attvalue for="3" value="0.0027643458061143962" />
+          <attvalue for="4" value="0.004107877587441862" />
+        </attvalues>
+      </node>
+      <node id="Procedia CIRP" label="Procedia CIRP">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.43421052631578944" />
+          <attvalue for="3" value="0.11612453977564699" />
+          <attvalue for="4" value="0.04536314945251867" />
+        </attvalues>
+      </node>
+      <node id="Journal of Environmental Management" label="Journal of Environmental Management">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.00173431241748861" />
+        </attvalues>
+      </node>
+      <node id="Technology in Society" label="Technology in Society">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.03289473684210526" />
+          <attvalue for="3" value="0.0005634293115620778" />
+          <attvalue for="4" value="0.002912879926049894" />
+        </attvalues>
+      </node>
+      <node id="Decision Analytics Journal" label="Decision Analytics Journal">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.05921052631578947" />
+          <attvalue for="3" value="0.0027643458061143962" />
+          <attvalue for="4" value="0.004107877587441862" />
+        </attvalues>
+      </node>
+      <node id="Educational Research Review" label="Educational Research Review">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.001803959052978612" />
+        </attvalues>
+      </node>
+      <node id="Heliyon" label="Heliyon">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0017001107483410843" />
+          <attvalue for="4" value="0.005225133397307436" />
+        </attvalues>
+      </node>
+      <node id="Procedia - Social and Behavioral Sciences" label="Procedia - Social and Behavioral Sciences">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+        </attvalues>
+      </node>
+      <node id="TechTrends" label="TechTrends">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.039473684210526314" />
+          <attvalue for="3" value="0.004622216768714764" />
+          <attvalue for="4" value="0.004034416081345029" />
+        </attvalues>
+      </node>
+      <node id="CIRP Annals" label="CIRP Annals">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.05921052631578947" />
+          <attvalue for="3" value="0.001088222561296803" />
+          <attvalue for="4" value="0.005613193351630191" />
+        </attvalues>
+      </node>
+      <node id="Technology Knowledge and Learning" label="Technology Knowledge and Learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="25" />
+        </attvalues>
+      </node>
+      <node id="Remote Sensing" label="Remote Sensing">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.05263157894736842" />
+          <attvalue for="3" value="0.0021881892876172756" />
+          <attvalue for="4" value="0.0040304254933563955" />
+        </attvalues>
+      </node>
+      <node id="Journal of Industrial Information Integration" label="Journal of Industrial Information Integration">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.15789473684210525" />
+          <attvalue for="3" value="0.00957345010993616" />
+          <attvalue for="4" value="0.011667530350282614" />
+        </attvalues>
+      </node>
+      <node id="Sensors" label="Sensors">
+        <attvalues>
+          <attvalue for="0" value="14" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.35526315789473684" />
+          <attvalue for="3" value="0.06089412368140944" />
+          <attvalue for="4" value="0.02982242245876813" />
+        </attvalues>
+      </node>
+      <node id="Sustainable Operations and Computers" label="Sustainable Operations and Computers">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.013157894736842105" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0017290713460635708" />
+        </attvalues>
+      </node>
+      <node id="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" label="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0.06578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.005124222289431282" />
+        </attvalues>
+      </node>
+      <node id="Computers and Education Artificial Intelligence" label="Computers and Education Artificial Intelligence">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.006578947368421052" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.0013309169369175196" />
+        </attvalues>
+      </node>
+      <node id="Computer Applications in Engineering Education" label="Computer Applications in Engineering Education">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.2763157894736842" />
+          <attvalue for="3" value="0.04337660766998964" />
+          <attvalue for="4" value="0.022658603657072864" />
+        </attvalues>
+      </node>
+      <node id="International Journal on Engineering Science and Technology" label="International Journal on Engineering Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="27" />
+        </attvalues>
+      </node>
+      <node id="International Journal of Engineering Pedagogy (iJEP)" label="International Journal of Engineering Pedagogy (iJEP)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.003007930302119293" />
+        </attvalues>
+      </node>
+      <node id="2021 IEEE Frontiers in Education Conference (FIE)" label="2021 IEEE Frontiers in Education Conference (FIE)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="0.02631578947368421" />
+          <attvalue for="3" value="0.0002491396814331634" />
+          <attvalue for="4" value="0.0024099178742438996" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Journal of Manufacturing Systems" target="Applied Sciences" id="0" weight="9" />
+      <edge source="Journal of Manufacturing Systems" target="Cognitive Robotics" id="1" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Computer Applications in Engineering Education" id="2" weight="5" />
+      <edge source="Journal of Manufacturing Systems" target="Computers" id="3" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Computers &amp; Industrial Engineering" id="4" weight="4" />
+      <edge source="Journal of Manufacturing Systems" target="Construction Robotics" id="5" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Decision Analytics Journal" id="6" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Elsevier eBooks" id="7" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="IEEE Access" id="8" weight="7" />
+      <edge source="Journal of Manufacturing Systems" target="IEEE Latin America Transactions" id="9" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="IEEE Transactions on Consumer Electronics" id="10" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="International Journal of Computer Integrated Manufacturing" id="11" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Lecture notes in computer science" id="12" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Open Engineering" id="13" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="PLoS ONE" id="14" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Procedia CIRP" id="15" weight="8" />
+      <edge source="Journal of Manufacturing Systems" target="Sensors" id="16" weight="5" />
+      <edge source="Journal of Manufacturing Systems" target="Sustainability" id="17" weight="5" />
+      <edge source="Journal of Manufacturing Systems" target="Robotics and Computer-Integrated Manufacturing" id="18" weight="5" />
+      <edge source="Journal of Manufacturing Systems" target="The International Journal of Advanced Manufacturing Technology" id="19" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Computers &amp; Education" id="20" weight="4" />
+      <edge source="Journal of Manufacturing Systems" target="European Journal of Engineering Education" id="21" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="IEEE Transactions on Industrial Informatics" id="22" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="International Journal of Production Research" id="23" weight="5" />
+      <edge source="Journal of Manufacturing Systems" target="Journal of Computers in Education" id="24" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Lecture notes in mechanical engineering" id="25" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Lecture notes in networks and systems" id="26" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Procedia Manufacturing" id="27" weight="4" />
+      <edge source="Journal of Manufacturing Systems" target="Advanced Engineering Informatics" id="28" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="CIRP journal of manufacturing science and technology" id="29" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Heliyon" id="30" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Journal of Intelligent Manufacturing" id="31" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="SSRN Electronic Journal" id="32" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Buildings" id="33" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Interactive Learning Environments" id="34" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Science &amp; Education" id="35" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Virtual Reality" id="36" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="AIP conference proceedings" id="37" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Education and Information Technologies" id="38" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Journal of Engineering for Gas Turbines and Power" id="39" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Journal of Science Education and Technology" id="40" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Proceedings of the Estonian Academy of Sciences" id="41" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Robotics" id="42" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Electronics" id="43" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Journal of Industrial Information Integration" id="44" weight="3" />
+      <edge source="Journal of Manufacturing Systems" target="Computers &amp; Chemical Engineering" id="45" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="Education Sciences" id="46" weight="2" />
+      <edge source="Journal of Manufacturing Systems" target="International Journal of Human-Computer Studies" id="47" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IEEE Access" id="48" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IEEE Transactions on Industrial Informatics" id="49" weight="3" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Journal of Industrial Information Integration" id="50" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Lecture notes in networks and systems" id="51" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Sustainability" id="52" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Computers &amp; Education" id="53" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Open Engineering" id="54" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Procedia Computer Science" id="55" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Procedia Manufacturing" id="56" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Technologies" id="57" weight="2" />
+      <edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IFAC-PapersOnLine" id="58" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Advances in intelligent systems and computing" id="59" weight="3" />
+      <edge source="Lecture notes in networks and systems" target="International Journal of Production Research" id="60" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Lecture notes in computer science" id="61" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Procedia CIRP" id="62" weight="4" />
+      <edge source="Lecture notes in networks and systems" target="Procedia Manufacturing" id="63" weight="4" />
+      <edge source="Lecture notes in networks and systems" target="European Journal of Engineering Education" id="64" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="IEEE Access" id="65" weight="4" />
+      <edge source="Lecture notes in networks and systems" target="IEEE Transactions on Industrial Informatics" id="66" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Journal of Industrial Information Integration" id="67" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Computers &amp; Education" id="68" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="Journal of Intelligent Manufacturing" id="69" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="The International Journal of Advanced Manufacturing Technology" id="70" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="IFAC-PapersOnLine" id="71" weight="2" />
+      <edge source="Lecture notes in networks and systems" target="International Journal of Electrical Engineering Education" id="72" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Computers &amp; Chemical Engineering" id="73" weight="2" />
+      <edge source="Education for Chemical Engineers" target="SSRN Electronic Journal" id="74" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Sensors" id="75" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Computer Applications in Engineering Education" id="76" weight="4" />
+      <edge source="Education for Chemical Engineers" target="Journal of Educational Computing Research" id="77" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Systems" id="78" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Journal of Chemical Education" id="79" weight="4" />
+      <edge source="Education for Chemical Engineers" target="European Journal of Engineering Education" id="80" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Journal of Engineering Education" id="81" weight="2" />
+      <edge source="Education for Chemical Engineers" target="Nurse Education in Practice" id="82" weight="2" />
+      <edge source="Journal of Engineering Education" target="European Journal of Engineering Education" id="83" weight="3" />
+      <edge source="Journal of Engineering Education" target="IEEE Transactions on Industrial Informatics" id="84" weight="2" />
+      <edge source="Journal of Engineering Education" target="International Journal of Online and Biomedical Engineering (iJOE)" id="85" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Advanced Engineering Informatics" id="86" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Applied Sciences" id="87" weight="5" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Digital Twin" id="88" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Frontiers in Virtual Reality" id="89" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="IEEE Access" id="90" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="International Journal of Computer Integrated Manufacturing" id="91" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Journal of Intelligent Manufacturing" id="92" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Lecture notes in mechanical engineering" id="93" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Computer Applications in Engineering Education" id="94" weight="3" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Computers &amp; Education" id="95" weight="4" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Education and Information Technologies" id="96" weight="3" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Journal of Engineering for Gas Turbines and Power" id="97" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Journal of Science Education and Technology" id="98" weight="3" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Procedia CIRP" id="99" weight="4" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Proceedings of the Estonian Academy of Sciences" id="100" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Robotics" id="101" weight="3" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Virtual Reality" id="102" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Procedia Computer Science" id="103" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Procedia Manufacturing" id="104" weight="3" />
+      <edge source="CIRP journal of manufacturing science and technology" target="IEEE Transactions on Industrial Informatics" id="105" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Educational Psychology Review" id="106" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="International Journal of Educational Technology in Higher Education" id="107" weight="2" />
+      <edge source="CIRP journal of manufacturing science and technology" target="Science" id="108" weight="2" />
+      <edge source="ACM Computing Surveys" target="IEEE Transactions on Industrial Informatics" id="109" weight="2" />
+      <edge source="ACM Computing Surveys" target="Procedia CIRP" id="110" weight="3" />
+      <edge source="ACM Computing Surveys" target="Procedia Manufacturing" id="111" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Applied Sciences" id="112" weight="3" />
+      <edge source="IEEE Latin America Transactions" target="Cognitive Robotics" id="113" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Computer Applications in Engineering Education" id="114" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Computers" id="115" weight="3" />
+      <edge source="IEEE Latin America Transactions" target="Decision Analytics Journal" id="116" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="IEEE Access" id="117" weight="4" />
+      <edge source="IEEE Latin America Transactions" target="Lecture notes in computer science" id="118" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Procedia CIRP" id="119" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Sensors" id="120" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Sustainability" id="121" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="Electronics" id="122" weight="2" />
+      <edge source="IEEE Latin America Transactions" target="IEEE Transactions on Learning Technologies" id="123" weight="2" />
+      <edge source="IEEE Internet of Things Journal" target="Applied Sciences" id="124" weight="2" />
+      <edge source="IEEE Internet of Things Journal" target="The International Journal of Advanced Manufacturing Technology" id="125" weight="2" />
+      <edge source="IEEE Internet of Things Journal" target="IEEE Transactions on Industrial Informatics" id="126" weight="2" />
+      <edge source="IEEE Internet of Things Journal" target="Machines" id="127" weight="2" />
+      <edge source="IEEE Internet of Things Journal" target="Sustainability" id="128" weight="2" />
+      <edge source="European Journal of Education" target="European Journal of Engineering Education" id="129" weight="2" />
+      <edge source="European Journal of Education" target="International Journal of Engineering Pedagogy (iJEP)" id="130" weight="2" />
+      <edge source="European Journal of Education" target="International Journal of Online and Biomedical Engineering (iJOE)" id="131" weight="2" />
+      <edge source="European Journal of Education" target="Procedia CIRP" id="132" weight="2" />
+      <edge source="Journal of Network and Computer Applications" target="CIRP Annals" id="133" weight="2" />
+      <edge source="Journal of Network and Computer Applications" target="Procedia CIRP" id="134" weight="2" />
+      <edge source="Journal of Network and Computer Applications" target="Procedia Computer Science" id="135" weight="2" />
+      <edge source="International Journal of Production Economics" target="Procedia CIRP" id="136" weight="2" />
+      <edge source="International Journal of Production Economics" target="Procedia Manufacturing" id="137" weight="2" />
+      <edge source="Journal of Educational Computing Research" target="Applied Sciences" id="138" weight="2" />
+      <edge source="Journal of Educational Computing Research" target="Computer Applications in Engineering Education" id="139" weight="3" />
+      <edge source="IFAC-PapersOnLine" target="Applied Sciences" id="140" weight="4" />
+      <edge source="IFAC-PapersOnLine" target="IEEE Access" id="141" weight="3" />
+      <edge source="IFAC-PapersOnLine" target="IFAC Proceedings Volumes" id="142" weight="3" />
+      <edge source="IFAC-PapersOnLine" target="Journal of Industrial Information Integration" id="143" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Journal of Intelligent Manufacturing" id="144" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Open Engineering" id="145" weight="3" />
+      <edge source="IFAC-PapersOnLine" target="Procedia CIRP" id="146" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Procedia Manufacturing" id="147" weight="5" />
+      <edge source="IFAC-PapersOnLine" target="Robotics and Computer-Integrated Manufacturing" id="148" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Education Sciences" id="149" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="IEEE Transactions on Industrial Informatics" id="150" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Computer Applications in Engineering Education" id="151" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Computers &amp; Education" id="152" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Computers in Human Behavior" id="153" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Multimedia Tools and Applications" id="154" weight="3" />
+      <edge source="IFAC-PapersOnLine" target="Virtual Worlds" id="155" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Manufacturing Letters" id="156" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Results in Engineering" id="157" weight="2" />
+      <edge source="IFAC-PapersOnLine" target="Systems" id="158" weight="2" />
+      <edge source="Systems" target="Advanced Engineering Informatics" id="159" weight="2" />
+      <edge source="Systems" target="Applied Sciences" id="160" weight="2" />
+      <edge source="Systems" target="Computer Applications in Engineering Education" id="161" weight="2" />
+      <edge source="Systems" target="Journal of Computer Assisted Learning" id="162" weight="2" />
+      <edge source="Systems" target="Manufacturing Letters" id="163" weight="2" />
+      <edge source="Systems" target="Computers &amp; Education" id="164" weight="2" />
+      <edge source="Systems" target="IEEE Transactions on Industrial Informatics" id="165" weight="2" />
+      <edge source="Systems" target="Journal of Intelligent Manufacturing" id="166" weight="2" />
+      <edge source="Systems" target="Systems Engineering" id="167" weight="2" />
+      <edge source="International Journal of Product Development" target="Procedia Manufacturing" id="168" weight="2" />
+      <edge source="Applied Sciences" target="Cognitive Robotics" id="169" weight="2" />
+      <edge source="Applied Sciences" target="Computer Applications in Engineering Education" id="170" weight="7" />
+      <edge source="Applied Sciences" target="Computers" id="171" weight="6" />
+      <edge source="Applied Sciences" target="Computers &amp; Industrial Engineering" id="172" weight="3" />
+      <edge source="Applied Sciences" target="Construction Robotics" id="173" weight="3" />
+      <edge source="Applied Sciences" target="Decision Analytics Journal" id="174" weight="2" />
+      <edge source="Applied Sciences" target="Elsevier eBooks" id="175" weight="3" />
+      <edge source="Applied Sciences" target="IEEE Access" id="176" weight="7" />
+      <edge source="Applied Sciences" target="IEEE Transactions on Consumer Electronics" id="177" weight="2" />
+      <edge source="Applied Sciences" target="International Journal of Computer Integrated Manufacturing" id="178" weight="3" />
+      <edge source="Applied Sciences" target="Lecture notes in computer science" id="179" weight="5" />
+      <edge source="Applied Sciences" target="Measurement Sensors" id="180" weight="2" />
+      <edge source="Applied Sciences" target="Multimedia Tools and Applications" id="181" weight="2" />
+      <edge source="Applied Sciences" target="Open Engineering" id="182" weight="4" />
+      <edge source="Applied Sciences" target="PLoS ONE" id="183" weight="2" />
+      <edge source="Applied Sciences" target="Procedia CIRP" id="184" weight="9" />
+      <edge source="Applied Sciences" target="Procedia Computer Science" id="185" weight="3" />
+      <edge source="Applied Sciences" target="Sensors" id="186" weight="9" />
+      <edge source="Applied Sciences" target="Sustainability" id="187" weight="8" />
+      <edge source="Applied Sciences" target="Symmetry" id="188" weight="2" />
+      <edge source="Applied Sciences" target="Advanced Engineering Informatics" id="189" weight="3" />
+      <edge source="Applied Sciences" target="Digital Twin" id="190" weight="3" />
+      <edge source="Applied Sciences" target="Frontiers in Virtual Reality" id="191" weight="2" />
+      <edge source="Applied Sciences" target="Heliyon" id="192" weight="3" />
+      <edge source="Applied Sciences" target="Journal of Intelligent Manufacturing" id="193" weight="3" />
+      <edge source="Applied Sciences" target="Lecture notes in mechanical engineering" id="194" weight="4" />
+      <edge source="Applied Sciences" target="Machines" id="195" weight="2" />
+      <edge source="Applied Sciences" target="SSRN Electronic Journal" id="196" weight="3" />
+      <edge source="Applied Sciences" target="Buildings" id="197" weight="3" />
+      <edge source="Applied Sciences" target="Educational Psychology Review" id="198" weight="3" />
+      <edge source="Applied Sciences" target="Frontiers in Psychology" id="199" weight="2" />
+      <edge source="Applied Sciences" target="IEEE Communications Surveys &amp; Tutorials" id="200" weight="2" />
+      <edge source="Applied Sciences" target="IEEE Transactions on Industrial Informatics" id="201" weight="2" />
+      <edge source="Applied Sciences" target="Interactive Learning Environments" id="202" weight="2" />
+      <edge source="Applied Sciences" target="International Journal of Production Research" id="203" weight="4" />
+      <edge source="Applied Sciences" target="Quality and Reliability Engineering International" id="204" weight="2" />
+      <edge source="Applied Sciences" target="Renewable and Sustainable Energy Reviews" id="205" weight="3" />
+      <edge source="Applied Sciences" target="Robotics and Computer-Integrated Manufacturing" id="206" weight="3" />
+      <edge source="Applied Sciences" target="Virtual Reality" id="207" weight="3" />
+      <edge source="Applied Sciences" target="2022 IEEE Global Engineering Education Conference (EDUCON)" id="208" weight="2" />
+      <edge source="Applied Sciences" target="AIP conference proceedings" id="209" weight="3" />
+      <edge source="Applied Sciences" target="Computers &amp; Education" id="210" weight="5" />
+      <edge source="Applied Sciences" target="Education and Information Technologies" id="211" weight="5" />
+      <edge source="Applied Sciences" target="Journal of Engineering for Gas Turbines and Power" id="212" weight="2" />
+      <edge source="Applied Sciences" target="Journal of Science Education and Technology" id="213" weight="2" />
+      <edge source="Applied Sciences" target="Proceedings of the Estonian Academy of Sciences" id="214" weight="2" />
+      <edge source="Applied Sciences" target="Robotics" id="215" weight="4" />
+      <edge source="Applied Sciences" target="Behavior Research Methods" id="216" weight="2" />
+      <edge source="Applied Sciences" target="British Journal of Educational Technology" id="217" weight="2" />
+      <edge source="Applied Sciences" target="Educational Psychology" id="218" weight="2" />
+      <edge source="Applied Sciences" target="Electronics" id="219" weight="5" />
+      <edge source="Applied Sciences" target="IEEE Transactions on Learning Technologies" id="220" weight="2" />
+      <edge source="Applied Sciences" target="Preprints.org" id="221" weight="2" />
+      <edge source="Applied Sciences" target="Review of Educational Research" id="222" weight="2" />
+      <edge source="Applied Sciences" target="TechTrends" id="223" weight="2" />
+      <edge source="Applied Sciences" target="The International Journal of Advanced Manufacturing Technology" id="224" weight="3" />
+      <edge source="Applied Sciences" target="Journal of Industrial Information Integration" id="225" weight="3" />
+      <edge source="Applied Sciences" target="Journal of Physics Conference Series" id="226" weight="2" />
+      <edge source="Applied Sciences" target="Procedia Manufacturing" id="227" weight="5" />
+      <edge source="Applied Sciences" target="Automation in Construction" id="228" weight="3" />
+      <edge source="Applied Sciences" target="Computers &amp; Chemical Engineering" id="229" weight="2" />
+      <edge source="Applied Sciences" target="Computers in Human Behavior" id="230" weight="3" />
+      <edge source="Applied Sciences" target="Education Sciences" id="231" weight="6" />
+      <edge source="Applied Sciences" target="Expert Systems with Applications" id="232" weight="2" />
+      <edge source="Applied Sciences" target="International Journal of Human-Computer Studies" id="233" weight="2" />
+      <edge source="Applied Sciences" target="Energies" id="234" weight="3" />
+      <edge source="Applied Sciences" target="Technologies" id="235" weight="2" />
+      <edge source="Applied Sciences" target="Virtual Worlds" id="236" weight="4" />
+      <edge source="Applied Sciences" target="CIRP Annals" id="237" weight="3" />
+      <edge source="Applied Sciences" target="Applied System Innovation" id="238" weight="2" />
+      <edge source="Applied Sciences" target="Frontiers in Built Environment" id="239" weight="2" />
+      <edge source="Applied Sciences" target="Manufacturing Letters" id="240" weight="3" />
+      <edge source="Applied Sciences" target="Remote Sensing" id="241" weight="2" />
+      <edge source="Applied Sciences" target="Information" id="242" weight="4" />
+      <edge source="Applied Sciences" target="International Journal of Educational Technology in Higher Education" id="243" weight="2" />
+      <edge source="Applied Sciences" target="2022 VI International Conference on Information Technologies in Engineering Education (Inforino)" id="244" weight="2" />
+      <edge source="Applied Sciences" target="Advances in intelligent systems and computing" id="245" weight="2" />
+      <edge source="Applied Sciences" target="Computers in Industry" id="246" weight="2" />
+      <edge source="Applied Sciences" target="European Journal of Engineering Education" id="247" weight="2" />
+      <edge source="Applied Sciences" target="International Journal of Interactive Mobile Technologies (iJIM)" id="248" weight="2" />
+      <edge source="Applied Sciences" target="Coatings" id="249" weight="2" />
+      <edge source="Applied Sciences" target="Fluids" id="250" weight="2" />
+      <edge source="Applied Sciences" target="IoT" id="251" weight="2" />
+      <edge source="Developments in the Built Environment" target="Sustainability" id="252" weight="2" />
+      <edge source="Developments in the Built Environment" target="Computers &amp; Education" id="253" weight="2" />
+      <edge source="Developments in the Built Environment" target="Educational Psychology Review" id="254" weight="2" />
+      <edge source="IEEE Access" target="Computer Applications in Engineering Education" id="255" weight="3" />
+      <edge source="IEEE Access" target="Computers" id="256" weight="3" />
+      <edge source="IEEE Access" target="Computers &amp; Industrial Engineering" id="257" weight="2" />
+      <edge source="IEEE Access" target="Construction Robotics" id="258" weight="3" />
+      <edge source="IEEE Access" target="Elsevier eBooks" id="259" weight="2" />
+      <edge source="IEEE Access" target="IEEE Transactions on Consumer Electronics" id="260" weight="3" />
+      <edge source="IEEE Access" target="International Journal of Computer Integrated Manufacturing" id="261" weight="3" />
+      <edge source="IEEE Access" target="Lecture notes in computer science" id="262" weight="3" />
+      <edge source="IEEE Access" target="Open Engineering" id="263" weight="4" />
+      <edge source="IEEE Access" target="PLoS ONE" id="264" weight="2" />
+      <edge source="IEEE Access" target="Procedia CIRP" id="265" weight="5" />
+      <edge source="IEEE Access" target="Procedia Computer Science" id="266" weight="3" />
+      <edge source="IEEE Access" target="Sensors" id="267" weight="4" />
+      <edge source="IEEE Access" target="Sustainability" id="268" weight="5" />
+      <edge source="IEEE Access" target="Annual Reviews in Control" id="269" weight="2" />
+      <edge source="IEEE Access" target="Computers &amp; Education" id="270" weight="5" />
+      <edge source="IEEE Access" target="European Journal of Engineering Education" id="271" weight="3" />
+      <edge source="IEEE Access" target="IEEE Transactions on Industrial Informatics" id="272" weight="7" />
+      <edge source="IEEE Access" target="Journal of Ambient Intelligence and Humanized Computing" id="273" weight="2" />
+      <edge source="IEEE Access" target="Remote Sensing" id="274" weight="2" />
+      <edge source="IEEE Access" target="Smart Learning Environments" id="275" weight="3" />
+      <edge source="IEEE Access" target="Advanced Engineering Informatics" id="276" weight="2" />
+      <edge source="IEEE Access" target="Heliyon" id="277" weight="4" />
+      <edge source="IEEE Access" target="Journal of Intelligent Manufacturing" id="278" weight="3" />
+      <edge source="IEEE Access" target="Machines" id="279" weight="2" />
+      <edge source="IEEE Access" target="Electronics" id="280" weight="4" />
+      <edge source="IEEE Access" target="IEEE Transactions on Learning Technologies" id="281" weight="3" />
+      <edge source="IEEE Access" target="The International Journal of Advanced Manufacturing Technology" id="282" weight="2" />
+      <edge source="IEEE Access" target="AIP conference proceedings" id="283" weight="2" />
+      <edge source="IEEE Access" target="IFAC Proceedings Volumes" id="284" weight="2" />
+      <edge source="IEEE Access" target="Journal of Industrial Information Integration" id="285" weight="5" />
+      <edge source="IEEE Access" target="Journal of Physics Conference Series" id="286" weight="2" />
+      <edge source="IEEE Access" target="Procedia Manufacturing" id="287" weight="3" />
+      <edge source="IEEE Access" target="Robotics and Computer-Integrated Manufacturing" id="288" weight="2" />
+      <edge source="IEEE Access" target="Automation in Construction" id="289" weight="2" />
+      <edge source="IEEE Access" target="Buildings" id="290" weight="2" />
+      <edge source="IEEE Access" target="Computers &amp; Chemical Engineering" id="291" weight="2" />
+      <edge source="IEEE Access" target="Education Sciences" id="292" weight="2" />
+      <edge source="IEEE Access" target="Expert Systems with Applications" id="293" weight="2" />
+      <edge source="IEEE Access" target="International Journal of Production Research" id="294" weight="2" />
+      <edge source="IEEE Access" target="Technology in Society" id="295" weight="3" />
+      <edge source="IEEE Access" target="Advances in intelligent systems and computing" id="296" weight="2" />
+      <edge source="IEEE Access" target="Computer Networks" id="297" weight="2" />
+      <edge source="IEEE Access" target="Computers in Industry" id="298" weight="3" />
+      <edge source="IEEE Access" target="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" id="299" weight="2" />
+      <edge source="IEEE Access" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="300" weight="3" />
+      <edge source="IEEE Access" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" id="301" weight="2" />
+      <edge source="IEEE Access" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="302" weight="2" />
+      <edge source="IEEE Access" target="IEEE Communications Surveys &amp; Tutorials" id="303" weight="3" />
+      <edge source="IEEE Access" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="304" weight="2" />
+      <edge source="IEEE Access" target="IEEE Transactions on Education" id="305" weight="2" />
+      <edge source="IEEE Access" target="International Journal of Electrical Engineering Education" id="306" weight="2" />
+      <edge source="IEEE Access" target="2022 IEEE Frontiers in Education Conference (FIE)" id="307" weight="2" />
+      <edge source="IEEE Access" target="Software Practice and Experience" id="308" weight="2" />
+      <edge source="IEEE Access" target="2021 XXX International Scientific Conference Electronics (ET)" id="309" weight="2" />
+      <edge source="IEEE Access" target="IntechOpen eBooks" id="310" weight="2" />
+      <edge source="IEEE Access" target="Manufacturing Letters" id="311" weight="3" />
+      <edge source="Symmetry" target="Computer Applications in Engineering Education" id="312" weight="2" />
+      <edge source="Symmetry" target="Sensors" id="313" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="314" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" id="315" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="316" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Communications Surveys &amp; Tutorials" id="317" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="318" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Transactions on Education" id="319" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Transactions on Learning Technologies" id="320" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="International Journal of Electrical Engineering Education" id="321" weight="2" />
+      <edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="Smart Learning Environments" id="322" weight="2" />
+      <edge source="Journal of Physics Conference Series" target="Journal of Intelligent Manufacturing" id="323" weight="2" />
+      <edge source="Journal of Physics Conference Series" target="Open Engineering" id="324" weight="2" />
+      <edge source="Journal of Physics Conference Series" target="Procedia CIRP" id="325" weight="3" />
+      <edge source="Journal of Physics Conference Series" target="Procedia Manufacturing" id="326" weight="2" />
+      <edge source="Journal of Physics Conference Series" target="IEEE Transactions on Industrial Informatics" id="327" weight="2" />
+      <edge source="Frontiers in Psychology" target="Virtual Reality" id="328" weight="2" />
+      <edge source="Frontiers in Psychology" target="Computer Applications in Engineering Education" id="329" weight="2" />
+      <edge source="Frontiers in Psychology" target="Computers &amp; Education" id="330" weight="2" />
+      <edge source="Procedia Computer Science" target="Computer Applications in Engineering Education" id="331" weight="2" />
+      <edge source="Procedia Computer Science" target="Construction Robotics" id="332" weight="2" />
+      <edge source="Procedia Computer Science" target="Lecture notes in computer science" id="333" weight="3" />
+      <edge source="Procedia Computer Science" target="Multimedia Tools and Applications" id="334" weight="2" />
+      <edge source="Procedia Computer Science" target="Open Engineering" id="335" weight="5" />
+      <edge source="Procedia Computer Science" target="Procedia CIRP" id="336" weight="5" />
+      <edge source="Procedia Computer Science" target="Sensors" id="337" weight="2" />
+      <edge source="Procedia Computer Science" target="Sustainability" id="338" weight="2" />
+      <edge source="Procedia Computer Science" target="Advances in intelligent systems and computing" id="339" weight="2" />
+      <edge source="Procedia Computer Science" target="Computers &amp; Education" id="340" weight="2" />
+      <edge source="Procedia Computer Science" target="Computers in Industry" id="341" weight="2" />
+      <edge source="Procedia Computer Science" target="IEEE Transactions on Industrial Informatics" id="342" weight="2" />
+      <edge source="Procedia Computer Science" target="Journal of Industrial Information Integration" id="343" weight="2" />
+      <edge source="Procedia Computer Science" target="Procedia Manufacturing" id="344" weight="4" />
+      <edge source="Procedia Computer Science" target="Technologies" id="345" weight="3" />
+      <edge source="Procedia Computer Science" target="The International Journal of Advanced Manufacturing Technology" id="346" weight="2" />
+      <edge source="Procedia Computer Science" target="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)" id="347" weight="2" />
+      <edge source="Procedia Computer Science" target="CIRP Annals" id="348" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Computers &amp; Education" id="349" weight="3" />
+      <edge source="Multimodal Technologies and Interaction" target="Computers in Human Behavior" id="350" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Educational Research Review" id="351" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Computer Applications in Engineering Education" id="352" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Computers &amp; Chemical Engineering" id="353" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Education and Information Technologies" id="354" weight="2" />
+      <edge source="Multimodal Technologies and Interaction" target="Journal of Chemical Education" id="355" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Computer Applications in Engineering Education" id="356" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Computers &amp; Education" id="357" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Education and Information Technologies" id="358" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Journal of Science Education and Technology" id="359" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Procedia CIRP" id="360" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Proceedings of the Estonian Academy of Sciences" id="361" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Robotics" id="362" weight="2" />
+      <edge source="Journal of Engineering for Gas Turbines and Power" target="Virtual Reality" id="363" weight="2" />
+      <edge source="Results in Engineering" target="Advanced Engineering Informatics" id="364" weight="2" />
+      <edge source="Results in Engineering" target="Education Sciences" id="365" weight="2" />
+      <edge source="Results in Engineering" target="Cogent Education" id="366" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="The International Journal of Advanced Manufacturing Technology" id="367" weight="3" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="International Journal of Production Research" id="368" weight="3" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Procedia CIRP" id="369" weight="4" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Procedia Manufacturing" id="370" weight="3" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Buildings" id="371" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Cogent Education" id="372" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Sustainability" id="373" weight="3" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Elsevier eBooks" id="374" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Journal of Industrial Information Integration" id="375" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Journal of Intelligent Manufacturing" id="376" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Computers &amp; Chemical Engineering" id="377" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="International Journal of Technology and Design Education" id="378" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Sensors" id="379" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Technology in Society" id="380" weight="2" />
+      <edge source="Robotics and Computer-Integrated Manufacturing" target="Multimedia Tools and Applications" id="381" weight="2" />
+      <edge source="European Journal of Engineering Education" target="IEEE Transactions on Industrial Informatics" id="382" weight="2" />
+      <edge source="European Journal of Engineering Education" target="Journal of Industrial Information Integration" id="383" weight="2" />
+      <edge source="European Journal of Engineering Education" target="Sustainability" id="384" weight="2" />
+      <edge source="European Journal of Engineering Education" target="Education Sciences" id="385" weight="2" />
+      <edge source="European Journal of Engineering Education" target="International Journal of Engineering Pedagogy (iJEP)" id="386" weight="2" />
+      <edge source="European Journal of Engineering Education" target="International Journal of Online and Biomedical Engineering (iJOE)" id="387" weight="2" />
+      <edge source="European Journal of Engineering Education" target="Procedia CIRP" id="388" weight="3" />
+      <edge source="2021 XXX International Scientific Conference Electronics (ET)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="389" weight="2" />
+      <edge source="2021 XXX International Scientific Conference Electronics (ET)" target="IEEE Communications Surveys &amp; Tutorials" id="390" weight="2" />
+      <edge source="Computers &amp; Education" target="Annual Reviews in Control" id="391" weight="2" />
+      <edge source="Computers &amp; Education" target="IEEE Transactions on Industrial Electronics" id="392" weight="2" />
+      <edge source="Computers &amp; Education" target="IEEE Transactions on Industrial Informatics" id="393" weight="4" />
+      <edge source="Computers &amp; Education" target="Journal of Ambient Intelligence and Humanized Computing" id="394" weight="2" />
+      <edge source="Computers &amp; Education" target="Science" id="395" weight="2" />
+      <edge source="Computers &amp; Education" target="Computer Applications in Engineering Education" id="396" weight="6" />
+      <edge source="Computers &amp; Education" target="Education and Information Technologies" id="397" weight="3" />
+      <edge source="Computers &amp; Education" target="Journal of Science Education and Technology" id="398" weight="3" />
+      <edge source="Computers &amp; Education" target="Lecture notes in mechanical engineering" id="399" weight="2" />
+      <edge source="Computers &amp; Education" target="Procedia CIRP" id="400" weight="5" />
+      <edge source="Computers &amp; Education" target="Proceedings of the Estonian Academy of Sciences" id="401" weight="2" />
+      <edge source="Computers &amp; Education" target="Robotics" id="402" weight="3" />
+      <edge source="Computers &amp; Education" target="Virtual Reality" id="403" weight="3" />
+      <edge source="Computers &amp; Education" target="Advanced Engineering Informatics" id="404" weight="3" />
+      <edge source="Computers &amp; Education" target="Automation in Construction" id="405" weight="2" />
+      <edge source="Computers &amp; Education" target="Computers &amp; Chemical Engineering" id="406" weight="2" />
+      <edge source="Computers &amp; Education" target="Computers in Human Behavior" id="407" weight="5" />
+      <edge source="Computers &amp; Education" target="Electronics" id="408" weight="2" />
+      <edge source="Computers &amp; Education" target="Heliyon" id="409" weight="2" />
+      <edge source="Computers &amp; Education" target="International Journal of Computer Integrated Manufacturing" id="410" weight="2" />
+      <edge source="Computers &amp; Education" target="International Journal of Human-Computer Studies" id="411" weight="2" />
+      <edge source="Computers &amp; Education" target="International Journal of Production Research" id="412" weight="3" />
+      <edge source="Computers &amp; Education" target="Sustainability" id="413" weight="4" />
+      <edge source="Computers &amp; Education" target="Technology in Society" id="414" weight="2" />
+      <edge source="Computers &amp; Education" target="Advances in intelligent systems and computing" id="415" weight="2" />
+      <edge source="Computers &amp; Education" target="Journal of Intelligent Manufacturing" id="416" weight="3" />
+      <edge source="Computers &amp; Education" target="Open Engineering" id="417" weight="2" />
+      <edge source="Computers &amp; Education" target="Procedia Manufacturing" id="418" weight="4" />
+      <edge source="Computers &amp; Education" target="Technologies" id="419" weight="2" />
+      <edge source="Computers &amp; Education" target="TechTrends" id="420" weight="2" />
+      <edge source="Computers &amp; Education" target="Educational Research Review" id="421" weight="2" />
+      <edge source="Computers &amp; Education" target="SSRN Electronic Journal" id="422" weight="2" />
+      <edge source="Computers &amp; Education" target="Educational Psychology Review" id="423" weight="3" />
+      <edge source="Computers &amp; Education" target="International Journal of Educational Technology in Higher Education" id="424" weight="3" />
+      <edge source="Computers &amp; Education" target="British Journal of Educational Technology" id="425" weight="2" />
+      <edge source="International Journal of Technology and Design Education" target="Computers &amp; Chemical Engineering" id="426" weight="2" />
+      <edge source="International Journal of Technology and Design Education" target="Sensors" id="427" weight="2" />
+      <edge source="IEEE Transactions on Industrial Electronics" target="IEEE Transactions on Industrial Informatics" id="428" weight="2" />
+      <edge source="IEEE Transactions on Industrial Electronics" target="Science" id="429" weight="2" />
+      <edge source="Educational Psychology Review" target="IEEE Transactions on Industrial Informatics" id="430" weight="2" />
+      <edge source="Educational Psychology Review" target="International Journal of Production Research" id="431" weight="2" />
+      <edge source="Educational Psychology Review" target="Procedia CIRP" id="432" weight="3" />
+      <edge source="Educational Psychology Review" target="Sustainability" id="433" weight="3" />
+      <edge source="Educational Psychology Review" target="International Journal of Educational Technology in Higher Education" id="434" weight="2" />
+      <edge source="Educational Psychology Review" target="Journal of Intelligent Manufacturing" id="435" weight="2" />
+      <edge source="Educational Psychology Review" target="PRESENCE Virtual and Augmented Reality" id="436" weight="2" />
+      <edge source="Educational Psychology Review" target="Procedia Manufacturing" id="437" weight="2" />
+      <edge source="Educational Psychology Review" target="British Journal of Educational Technology" id="438" weight="2" />
+      <edge source="Educational Psychology Review" target="Computers in Human Behavior" id="439" weight="2" />
+      <edge source="PLoS ONE" target="Computers &amp; Industrial Engineering" id="440" weight="2" />
+      <edge source="PLoS ONE" target="Construction Robotics" id="441" weight="2" />
+      <edge source="PLoS ONE" target="International Journal of Computer Integrated Manufacturing" id="442" weight="2" />
+      <edge source="PLoS ONE" target="Sensors" id="443" weight="2" />
+      <edge source="Computers in Human Behavior" target="Computer Applications in Engineering Education" id="444" weight="3" />
+      <edge source="Computers in Human Behavior" target="International Journal of Production Research" id="445" weight="2" />
+      <edge source="Computers in Human Behavior" target="Sustainability" id="446" weight="3" />
+      <edge source="Computers in Human Behavior" target="Procedia Manufacturing" id="447" weight="2" />
+      <edge source="Computers in Human Behavior" target="British Journal of Educational Technology" id="448" weight="2" />
+      <edge source="Expert Systems with Applications" target="Automation in Construction" id="449" weight="2" />
+      <edge source="Expert Systems with Applications" target="Buildings" id="450" weight="2" />
+      <edge source="Expert Systems with Applications" target="Education Sciences" id="451" weight="2" />
+      <edge source="Expert Systems with Applications" target="Electronics" id="452" weight="2" />
+      <edge source="Expert Systems with Applications" target="Sensors" id="453" weight="2" />
+      <edge source="Expert Systems with Applications" target="Sustainability" id="454" weight="2" />
+      <edge source="Buildings" target="IEEE Communications Surveys &amp; Tutorials" id="455" weight="2" />
+      <edge source="Buildings" target="IEEE Transactions on Industrial Informatics" id="456" weight="2" />
+      <edge source="Buildings" target="International Journal of Production Research" id="457" weight="2" />
+      <edge source="Buildings" target="Procedia CIRP" id="458" weight="2" />
+      <edge source="Buildings" target="Quality and Reliability Engineering International" id="459" weight="2" />
+      <edge source="Buildings" target="Renewable and Sustainable Energy Reviews" id="460" weight="2" />
+      <edge source="Buildings" target="Sustainability" id="461" weight="3" />
+      <edge source="Buildings" target="Automation in Construction" id="462" weight="4" />
+      <edge source="Buildings" target="Education Sciences" id="463" weight="2" />
+      <edge source="Buildings" target="Electronics" id="464" weight="2" />
+      <edge source="Buildings" target="Sensors" id="465" weight="3" />
+      <edge source="Buildings" target="2021 IEEE Frontiers in Education Conference (FIE)" id="466" weight="2" />
+      <edge source="Buildings" target="Lecture notes in computer science" id="467" weight="2" />
+      <edge source="Computer Networks" target="IEEE Transactions on Industrial Informatics" id="468" weight="2" />
+      <edge source="Computer Networks" target="Journal of Industrial Information Integration" id="469" weight="2" />
+      <edge source="Computer Networks" target="Procedia CIRP" id="470" weight="2" />
+      <edge source="Computer Networks" target="Procedia Manufacturing" id="471" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Cogent Education" id="472" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="IEEE Communications Surveys &amp; Tutorials" id="473" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="IEEE Transactions on Industrial Informatics" id="474" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Procedia CIRP" id="475" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Quality and Reliability Engineering International" id="476" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Sustainability" id="477" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Education Sciences" id="478" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Journal of Environmental Management" id="479" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Automation in Construction" id="480" weight="2" />
+      <edge source="Renewable and Sustainable Energy Reviews" target="Sensors" id="481" weight="2" />
+      <edge source="Smart Learning Environments" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="482" weight="2" />
+      <edge source="Smart Learning Environments" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" id="483" weight="2" />
+      <edge source="Smart Learning Environments" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="484" weight="2" />
+      <edge source="Smart Learning Environments" target="IEEE Communications Surveys &amp; Tutorials" id="485" weight="2" />
+      <edge source="Smart Learning Environments" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="486" weight="2" />
+      <edge source="Smart Learning Environments" target="IEEE Transactions on Education" id="487" weight="2" />
+      <edge source="Smart Learning Environments" target="IEEE Transactions on Learning Technologies" id="488" weight="2" />
+      <edge source="Smart Learning Environments" target="International Journal of Electrical Engineering Education" id="489" weight="2" />
+      <edge source="IEEE Transactions on Consumer Electronics" target="Computer Applications in Engineering Education" id="490" weight="2" />
+      <edge source="IEEE Transactions on Consumer Electronics" target="International Journal of Computer Integrated Manufacturing" id="491" weight="2" />
+      <edge source="IEEE Transactions on Consumer Electronics" target="Sensors" id="492" weight="2" />
+      <edge source="IEEE Transactions on Consumer Electronics" target="Sustainability" id="493" weight="3" />
+      <edge source="IEEE Transactions on Consumer Electronics" target="Computers &amp; Chemical Engineering" id="494" weight="2" />
+      <edge source="Information" target="Computers" id="495" weight="3" />
+      <edge source="Information" target="Coatings" id="496" weight="2" />
+      <edge source="Information" target="Education Sciences" id="497" weight="2" />
+      <edge source="Information" target="Electronics" id="498" weight="2" />
+      <edge source="Information" target="Energies" id="499" weight="2" />
+      <edge source="Information" target="Fluids" id="500" weight="2" />
+      <edge source="Information" target="IoT" id="501" weight="2" />
+      <edge source="Information" target="Robotics" id="502" weight="2" />
+      <edge source="Information" target="Sensors" id="503" weight="2" />
+      <edge source="Information" target="Sustainability" id="504" weight="2" />
+      <edge source="Information" target="Virtual Worlds" id="505" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="International Journal of Production Research" id="506" weight="3" />
+      <edge source="Advances in intelligent systems and computing" target="Lecture notes in computer science" id="507" weight="3" />
+      <edge source="Advances in intelligent systems and computing" target="Lecture notes in mechanical engineering" id="508" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="Procedia CIRP" id="509" weight="5" />
+      <edge source="Advances in intelligent systems and computing" target="Procedia Manufacturing" id="510" weight="3" />
+      <edge source="Advances in intelligent systems and computing" target="Computers in Industry" id="511" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="IEEE Transactions on Industrial Informatics" id="512" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="Journal of Intelligent Manufacturing" id="513" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="Open Engineering" id="514" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="Education Sciences" id="515" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="CIRP Annals" id="516" weight="2" />
+      <edge source="Advances in intelligent systems and computing" target="Sustainability" id="517" weight="2" />
+      <edge source="Software Practice and Experience" target="Electronics" id="518" weight="2" />
+      <edge source="Robotics" target="Computer Applications in Engineering Education" id="519" weight="2" />
+      <edge source="Robotics" target="Education and Information Technologies" id="520" weight="2" />
+      <edge source="Robotics" target="Journal of Science Education and Technology" id="521" weight="3" />
+      <edge source="Robotics" target="Procedia CIRP" id="522" weight="3" />
+      <edge source="Robotics" target="Proceedings of the Estonian Academy of Sciences" id="523" weight="2" />
+      <edge source="Robotics" target="Virtual Reality" id="524" weight="2" />
+      <edge source="Robotics" target="Journal of Intelligent Manufacturing" id="525" weight="2" />
+      <edge source="Robotics" target="Sensors" id="526" weight="3" />
+      <edge source="Robotics" target="Coatings" id="527" weight="2" />
+      <edge source="Robotics" target="Computers" id="528" weight="2" />
+      <edge source="Robotics" target="Education Sciences" id="529" weight="2" />
+      <edge source="Robotics" target="Electronics" id="530" weight="2" />
+      <edge source="Robotics" target="Energies" id="531" weight="2" />
+      <edge source="Robotics" target="Fluids" id="532" weight="2" />
+      <edge source="Robotics" target="IoT" id="533" weight="2" />
+      <edge source="Robotics" target="Sustainability" id="534" weight="2" />
+      <edge source="Robotics" target="Virtual Worlds" id="535" weight="2" />
+      <edge source="International Journal of Educational Technology in Higher Education" target="Automation in Construction" id="536" weight="2" />
+      <edge source="International Journal of Educational Technology in Higher Education" target="Science" id="537" weight="2" />
+      <edge source="International Journal of Educational Technology in Higher Education" target="Journal of Intelligent Manufacturing" id="538" weight="2" />
+      <edge source="International Journal of Educational Technology in Higher Education" target="Procedia CIRP" id="539" weight="2" />
+      <edge source="International Journal of Educational Technology in Higher Education" target="Procedia Manufacturing" id="540" weight="2" />
+      <edge source="Science" target="IEEE Transactions on Industrial Informatics" id="541" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Computer Applications in Engineering Education" id="542" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Computers &amp; Chemical Engineering" id="543" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Education Sciences" id="544" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Electronics" id="545" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="International Journal of Production Research" id="546" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Sensors" id="547" weight="2" />
+      <edge source="International Journal of Human-Computer Studies" target="Sustainability" id="548" weight="2" />
+      <edge source="Advanced Engineering Informatics" target="Heliyon" id="549" weight="2" />
+      <edge source="Advanced Engineering Informatics" target="International Journal of Computer Integrated Manufacturing" id="550" weight="3" />
+      <edge source="Advanced Engineering Informatics" target="Journal of Intelligent Manufacturing" id="551" weight="2" />
+      <edge source="Advanced Engineering Informatics" target="Sensors" id="552" weight="3" />
+      <edge source="Advanced Engineering Informatics" target="Computer Applications in Engineering Education" id="553" weight="2" />
+      <edge source="Advanced Engineering Informatics" target="Education Sciences" id="554" weight="3" />
+      <edge source="Advanced Engineering Informatics" target="Journal of Computer Assisted Learning" id="555" weight="2" />
+      <edge source="International Journal of Production Research" target="Lecture notes in computer science" id="556" weight="3" />
+      <edge source="International Journal of Production Research" target="Lecture notes in mechanical engineering" id="557" weight="2" />
+      <edge source="International Journal of Production Research" target="Procedia CIRP" id="558" weight="6" />
+      <edge source="International Journal of Production Research" target="Procedia Manufacturing" id="559" weight="4" />
+      <edge source="International Journal of Production Research" target="Computers &amp; Industrial Engineering" id="560" weight="2" />
+      <edge source="International Journal of Production Research" target="IEEE Transactions on Industrial Informatics" id="561" weight="2" />
+      <edge source="International Journal of Production Research" target="Sustainability" id="562" weight="4" />
+      <edge source="International Journal of Production Research" target="Education Sciences" id="563" weight="2" />
+      <edge source="International Journal of Production Research" target="Sensors" id="564" weight="3" />
+      <edge source="International Journal of Production Research" target="Journal of Industrial Information Integration" id="565" weight="2" />
+      <edge source="International Journal of Production Research" target="Technologies" id="566" weight="2" />
+      <edge source="International Journal of Production Research" target="Journal of Intelligent Manufacturing" id="567" weight="2" />
+      <edge source="Computers &amp; Industrial Engineering" target="Construction Robotics" id="568" weight="2" />
+      <edge source="Computers &amp; Industrial Engineering" target="International Journal of Computer Integrated Manufacturing" id="569" weight="2" />
+      <edge source="Computers &amp; Industrial Engineering" target="Procedia CIRP" id="570" weight="3" />
+      <edge source="Computers &amp; Industrial Engineering" target="Sensors" id="571" weight="3" />
+      <edge source="Computers &amp; Industrial Engineering" target="Sustainability" id="572" weight="2" />
+      <edge source="Engineering Construction &amp; Architectural Management" target="Automation in Construction" id="573" weight="2" />
+      <edge source="Engineering Construction &amp; Architectural Management" target="Creative Education" id="574" weight="2" />
+      <edge source="Engineering Construction &amp; Architectural Management" target="Sustainability" id="575" weight="2" />
+      <edge source="Communications in computer and information science" target="Lecture notes in computer science" id="576" weight="2" />
+      <edge source="Communications in computer and information science" target="Electronics" id="577" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Computers in Industry" id="578" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Behavior Research Methods" id="579" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Education and Information Technologies" id="580" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="IEEE Transactions on Industrial Informatics" id="581" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Journal of Industrial Information Integration" id="582" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Journal of Intelligent Manufacturing" id="583" weight="3" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Procedia CIRP" id="584" weight="4" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Procedia Manufacturing" id="585" weight="4" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="CIRP Annals" id="586" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="SSRN Electronic Journal" id="587" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Computers &amp; Chemical Engineering" id="588" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Elsevier eBooks" id="589" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Machines" id="590" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Sensors" id="591" weight="2" />
+      <edge source="The International Journal of Advanced Manufacturing Technology" target="Advances in transdisciplinary engineering" id="592" weight="2" />
+      <edge source="IEEE Transactions on Education" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="593" weight="2" />
+      <edge source="IEEE Transactions on Education" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" id="594" weight="2" />
+      <edge source="IEEE Transactions on Education" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="595" weight="2" />
+      <edge source="IEEE Transactions on Education" target="IEEE Communications Surveys &amp; Tutorials" id="596" weight="2" />
+      <edge source="IEEE Transactions on Education" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="597" weight="2" />
+      <edge source="IEEE Transactions on Education" target="IEEE Transactions on Learning Technologies" id="598" weight="2" />
+      <edge source="IEEE Transactions on Education" target="International Journal of Electrical Engineering Education" id="599" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="600" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="601" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Communications Surveys &amp; Tutorials" id="602" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="603" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Transactions on Learning Technologies" id="604" weight="2" />
+      <edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="International Journal of Electrical Engineering Education" id="605" weight="2" />
+      <edge source="IFAC Proceedings Volumes" target="Procedia CIRP" id="606" weight="2" />
+      <edge source="IFAC Proceedings Volumes" target="Procedia Manufacturing" id="607" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="International Journal of Computer Integrated Manufacturing" id="608" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="Lecture notes in mechanical engineering" id="609" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="Machines" id="610" weight="3" />
+      <edge source="Journal of Intelligent Manufacturing" target="SSRN Electronic Journal" id="611" weight="4" />
+      <edge source="Journal of Intelligent Manufacturing" target="Sensors" id="612" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="Elsevier eBooks" id="613" weight="4" />
+      <edge source="Journal of Intelligent Manufacturing" target="Journal of Industrial Information Integration" id="614" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="Open Engineering" id="615" weight="2" />
+      <edge source="Journal of Intelligent Manufacturing" target="Procedia CIRP" id="616" weight="4" />
+      <edge source="Journal of Intelligent Manufacturing" target="Procedia Manufacturing" id="617" weight="6" />
+      <edge source="Journal of Intelligent Manufacturing" target="IEEE Transactions on Industrial Informatics" id="618" weight="3" />
+      <edge source="Journal of Intelligent Manufacturing" target="Sustainability" id="619" weight="2" />
+      <edge source="Journal of Ambient Intelligence and Humanized Computing" target="Annual Reviews in Control" id="620" weight="2" />
+      <edge source="Journal of Ambient Intelligence and Humanized Computing" target="IEEE Transactions on Industrial Informatics" id="621" weight="2" />
+      <edge source="Automation in Construction" target="Education Sciences" id="622" weight="2" />
+      <edge source="Automation in Construction" target="Electronics" id="623" weight="2" />
+      <edge source="Automation in Construction" target="Sensors" id="624" weight="4" />
+      <edge source="Automation in Construction" target="Sustainability" id="625" weight="3" />
+      <edge source="Automation in Construction" target="Sustainable Operations and Computers" id="626" weight="2" />
+      <edge source="Automation in Construction" target="2021 IEEE Frontiers in Education Conference (FIE)" id="627" weight="2" />
+      <edge source="Automation in Construction" target="Lecture notes in computer science" id="628" weight="2" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Computer Applications in Engineering Education" id="629" weight="2" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Education and Information Technologies" id="630" weight="2" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Journal of Science Education and Technology" id="631" weight="2" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Procedia CIRP" id="632" weight="2" />
+      <edge source="Proceedings of the Estonian Academy of Sciences" target="Virtual Reality" id="633" weight="2" />
+      <edge source="Coatings" target="Computers" id="634" weight="2" />
+      <edge source="Coatings" target="Education Sciences" id="635" weight="2" />
+      <edge source="Coatings" target="Electronics" id="636" weight="2" />
+      <edge source="Coatings" target="Energies" id="637" weight="2" />
+      <edge source="Coatings" target="Fluids" id="638" weight="2" />
+      <edge source="Coatings" target="IoT" id="639" weight="2" />
+      <edge source="Coatings" target="Sensors" id="640" weight="2" />
+      <edge source="Coatings" target="Sustainability" id="641" weight="2" />
+      <edge source="Coatings" target="Virtual Worlds" id="642" weight="2" />
+      <edge source="AIP conference proceedings" target="Lecture notes in mechanical engineering" id="643" weight="2" />
+      <edge source="AIP conference proceedings" target="Procedia CIRP" id="644" weight="2" />
+      <edge source="AIP conference proceedings" target="Journal of Industrial Information Integration" id="645" weight="2" />
+      <edge source="IoT" target="Computers" id="646" weight="2" />
+      <edge source="IoT" target="Education Sciences" id="647" weight="2" />
+      <edge source="IoT" target="Electronics" id="648" weight="2" />
+      <edge source="IoT" target="Energies" id="649" weight="2" />
+      <edge source="IoT" target="Fluids" id="650" weight="2" />
+      <edge source="IoT" target="Sensors" id="651" weight="2" />
+      <edge source="IoT" target="Sustainability" id="652" weight="2" />
+      <edge source="IoT" target="Virtual Worlds" id="653" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Lecture notes in mechanical engineering" id="654" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Machines" id="655" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Sensors" id="656" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Procedia Manufacturing" id="657" weight="3" />
+      <edge source="SSRN Electronic Journal" target="CIRP Annals" id="658" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Procedia CIRP" id="659" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Computers &amp; Chemical Engineering" id="660" weight="2" />
+      <edge source="SSRN Electronic Journal" target="Elsevier eBooks" id="661" weight="2" />
+      <edge source="Computers in Industry" target="IEEE Transactions on Industrial Informatics" id="662" weight="2" />
+      <edge source="Computers in Industry" target="Journal of Industrial Information Integration" id="663" weight="2" />
+      <edge source="Computers in Industry" target="Lecture notes in computer science" id="664" weight="2" />
+      <edge source="Computers in Industry" target="Open Engineering" id="665" weight="2" />
+      <edge source="Computers in Industry" target="Procedia CIRP" id="666" weight="2" />
+      <edge source="Computers in Industry" target="Manufacturing Letters" id="667" weight="2" />
+      <edge source="Lecture notes in computer science" target="Cognitive Robotics" id="668" weight="2" />
+      <edge source="Lecture notes in computer science" target="Computers" id="669" weight="2" />
+      <edge source="Lecture notes in computer science" target="Construction Robotics" id="670" weight="2" />
+      <edge source="Lecture notes in computer science" target="Decision Analytics Journal" id="671" weight="2" />
+      <edge source="Lecture notes in computer science" target="Multimedia Tools and Applications" id="672" weight="2" />
+      <edge source="Lecture notes in computer science" target="Open Engineering" id="673" weight="3" />
+      <edge source="Lecture notes in computer science" target="Procedia CIRP" id="674" weight="5" />
+      <edge source="Lecture notes in computer science" target="Sensors" id="675" weight="5" />
+      <edge source="Lecture notes in computer science" target="Sustainability" id="676" weight="3" />
+      <edge source="Lecture notes in computer science" target="Procedia Manufacturing" id="677" weight="3" />
+      <edge source="Lecture notes in computer science" target="Education Sciences" id="678" weight="2" />
+      <edge source="Lecture notes in computer science" target="Journal of Industrial Information Integration" id="679" weight="2" />
+      <edge source="Lecture notes in computer science" target="Technologies" id="680" weight="2" />
+      <edge source="Lecture notes in computer science" target="IEEE Transactions on Industrial Informatics" id="681" weight="2" />
+      <edge source="Lecture notes in computer science" target="International Journal of Human-Computer Interaction" id="682" weight="2" />
+      <edge source="Lecture notes in computer science" target="2021 IEEE Frontiers in Education Conference (FIE)" id="683" weight="2" />
+      <edge source="Lecture notes in computer science" target="Electronics" id="684" weight="2" />
+      <edge source="Lecture notes in computer science" target="IEEE Communications Surveys &amp; Tutorials" id="685" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Computer Applications in Engineering Education" id="686" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Construction Robotics" id="687" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Procedia CIRP" id="688" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Sensors" id="689" weight="3" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Sustainability" id="690" weight="2" />
+      <edge source="International Journal of Computer Integrated Manufacturing" target="Heliyon" id="691" weight="2" />
+      <edge source="Journal of Science Education and Technology" target="Computer Applications in Engineering Education" id="692" weight="2" />
+      <edge source="Journal of Science Education and Technology" target="Education and Information Technologies" id="693" weight="2" />
+      <edge source="Journal of Science Education and Technology" target="Procedia CIRP" id="694" weight="3" />
+      <edge source="Journal of Science Education and Technology" target="Virtual Reality" id="695" weight="2" />
+      <edge source="Electronics" target="Computer Applications in Engineering Education" id="696" weight="3" />
+      <edge source="Electronics" target="Computers" id="697" weight="3" />
+      <edge source="Electronics" target="Education and Information Technologies" id="698" weight="2" />
+      <edge source="Electronics" target="Heliyon" id="699" weight="2" />
+      <edge source="Electronics" target="IEEE Transactions on Learning Technologies" id="700" weight="2" />
+      <edge source="Electronics" target="Preprints.org" id="701" weight="2" />
+      <edge source="Electronics" target="Computers &amp; Chemical Engineering" id="702" weight="2" />
+      <edge source="Electronics" target="Education Sciences" id="703" weight="4" />
+      <edge source="Electronics" target="Sensors" id="704" weight="4" />
+      <edge source="Electronics" target="Sustainability" id="705" weight="4" />
+      <edge source="Electronics" target="IEEE Communications Surveys &amp; Tutorials" id="706" weight="2" />
+      <edge source="Electronics" target="Energies" id="707" weight="2" />
+      <edge source="Electronics" target="Fluids" id="708" weight="2" />
+      <edge source="Electronics" target="Virtual Worlds" id="709" weight="2" />
+      <edge source="Springer series in advanced manufacturing" target="Procedia CIRP" id="710" weight="2" />
+      <edge source="Springer series in advanced manufacturing" target="Procedia Manufacturing" id="711" weight="3" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Transactions on Industrial Informatics" id="712" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="Procedia CIRP" id="713" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="Quality and Reliability Engineering International" id="714" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="Sustainability" id="715" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="716" weight="3" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="717" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="718" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Transactions on Learning Technologies" id="719" weight="2" />
+      <edge source="IEEE Communications Surveys &amp; Tutorials" target="International Journal of Electrical Engineering Education" id="720" weight="2" />
+      <edge source="Proceedings of the Canadian Engineering Education Association (CEEA)" target="Procedia Manufacturing" id="721" weight="2" />
+      <edge source="Creative Education" target="Sustainability" id="722" weight="2" />
+      <edge source="Computers" target="Cognitive Robotics" id="723" weight="2" />
+      <edge source="Computers" target="Computer Applications in Engineering Education" id="724" weight="2" />
+      <edge source="Computers" target="Decision Analytics Journal" id="725" weight="2" />
+      <edge source="Computers" target="Procedia CIRP" id="726" weight="2" />
+      <edge source="Computers" target="Sensors" id="727" weight="4" />
+      <edge source="Computers" target="Sustainability" id="728" weight="4" />
+      <edge source="Computers" target="Preprints.org" id="729" weight="2" />
+      <edge source="Computers" target="Education Sciences" id="730" weight="3" />
+      <edge source="Computers" target="Energies" id="731" weight="3" />
+      <edge source="Computers" target="Journal of Industrial Information Integration" id="732" weight="2" />
+      <edge source="Computers" target="Fluids" id="733" weight="2" />
+      <edge source="Computers" target="Virtual Worlds" id="734" weight="2" />
+      <edge source="Virtual Worlds" target="Computer Applications in Engineering Education" id="735" weight="2" />
+      <edge source="Virtual Worlds" target="Education Sciences" id="736" weight="3" />
+      <edge source="Virtual Worlds" target="Sensors" id="737" weight="3" />
+      <edge source="Virtual Worlds" target="Energies" id="738" weight="2" />
+      <edge source="Virtual Worlds" target="Fluids" id="739" weight="2" />
+      <edge source="Virtual Worlds" target="Sustainability" id="740" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="Computer Applications in Engineering Education" id="741" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="Education and Information Technologies" id="742" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="743" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="744" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="745" weight="2" />
+      <edge source="IEEE Transactions on Learning Technologies" target="International Journal of Electrical Engineering Education" id="746" weight="2" />
+      <edge source="IntechOpen eBooks" target="Sustainability" id="747" weight="2" />
+      <edge source="Applied System Innovation" target="Education Sciences" id="748" weight="2" />
+      <edge source="Applied System Innovation" target="Frontiers in Built Environment" id="749" weight="2" />
+      <edge source="Applied System Innovation" target="Manufacturing Letters" id="750" weight="2" />
+      <edge source="Applied System Innovation" target="Remote Sensing" id="751" weight="2" />
+      <edge source="Applied System Innovation" target="Sensors" id="752" weight="2" />
+      <edge source="Cogent Education" target="Sustainability" id="753" weight="2" />
+      <edge source="Education Sciences" target="Computer Applications in Engineering Education" id="754" weight="2" />
+      <edge source="Education Sciences" target="Sensors" id="755" weight="6" />
+      <edge source="Education Sciences" target="Sustainability" id="756" weight="6" />
+      <edge source="Education Sciences" target="Energies" id="757" weight="3" />
+      <edge source="Education Sciences" target="Procedia CIRP" id="758" weight="3" />
+      <edge source="Education Sciences" target="IEEE Transactions on Industrial Informatics" id="759" weight="2" />
+      <edge source="Education Sciences" target="Frontiers in Built Environment" id="760" weight="2" />
+      <edge source="Education Sciences" target="Manufacturing Letters" id="761" weight="2" />
+      <edge source="Education Sciences" target="Remote Sensing" id="762" weight="2" />
+      <edge source="Education Sciences" target="Journal of Environmental Management" id="763" weight="2" />
+      <edge source="Education Sciences" target="Fluids" id="764" weight="2" />
+      <edge source="Elsevier eBooks" target="Multimedia Tools and Applications" id="765" weight="2" />
+      <edge source="Elsevier eBooks" target="Open Engineering" id="766" weight="2" />
+      <edge source="Elsevier eBooks" target="Procedia CIRP" id="767" weight="3" />
+      <edge source="Elsevier eBooks" target="Sensors" id="768" weight="2" />
+      <edge source="Elsevier eBooks" target="Sustainability" id="769" weight="3" />
+      <edge source="Elsevier eBooks" target="Procedia Manufacturing" id="770" weight="2" />
+      <edge source="Elsevier eBooks" target="Machines" id="771" weight="2" />
+      <edge source="Multimedia Tools and Applications" target="Computer Applications in Engineering Education" id="772" weight="2" />
+      <edge source="Multimedia Tools and Applications" target="Open Engineering" id="773" weight="3" />
+      <edge source="Multimedia Tools and Applications" target="Sensors" id="774" weight="2" />
+      <edge source="Multimedia Tools and Applications" target="Sustainability" id="775" weight="2" />
+      <edge source="International Journal of Mechanical Engineering Education" target="Procedia CIRP" id="776" weight="2" />
+      <edge source="Construction Robotics" target="Open Engineering" id="777" weight="2" />
+      <edge source="Construction Robotics" target="Procedia CIRP" id="778" weight="2" />
+      <edge source="Construction Robotics" target="Sensors" id="779" weight="3" />
+      <edge source="Construction Robotics" target="Sustainability" id="780" weight="2" />
+      <edge source="Construction Robotics" target="Machines" id="781" weight="2" />
+      <edge source="Quality and Reliability Engineering International" target="IEEE Transactions on Industrial Informatics" id="782" weight="2" />
+      <edge source="Quality and Reliability Engineering International" target="Procedia CIRP" id="783" weight="2" />
+      <edge source="Quality and Reliability Engineering International" target="Sustainability" id="784" weight="2" />
+      <edge source="Energies" target="Journal of Industrial Information Integration" id="785" weight="2" />
+      <edge source="Energies" target="Procedia CIRP" id="786" weight="2" />
+      <edge source="Energies" target="Procedia Manufacturing" id="787" weight="2" />
+      <edge source="Energies" target="Sensors" id="788" weight="3" />
+      <edge source="Energies" target="Sustainability" id="789" weight="3" />
+      <edge source="Energies" target="Fluids" id="790" weight="2" />
+      <edge source="2022 IEEE Global Engineering Education Conference (EDUCON)" target="Procedia CIRP" id="791" weight="2" />
+      <edge source="Machines" target="Sensors" id="792" weight="3" />
+      <edge source="Machines" target="IEEE Transactions on Industrial Informatics" id="793" weight="2" />
+      <edge source="Machines" target="Sustainability" id="794" weight="2" />
+      <edge source="Scientific Reports" target="Sensors" id="795" weight="2" />
+      <edge source="Open Engineering" target="Computer Applications in Engineering Education" id="796" weight="2" />
+      <edge source="Open Engineering" target="Procedia CIRP" id="797" weight="4" />
+      <edge source="Open Engineering" target="Sensors" id="798" weight="2" />
+      <edge source="Open Engineering" target="Sustainability" id="799" weight="2" />
+      <edge source="Open Engineering" target="Journal of Industrial Information Integration" id="800" weight="2" />
+      <edge source="Open Engineering" target="Procedia Manufacturing" id="801" weight="3" />
+      <edge source="Open Engineering" target="IEEE Transactions on Industrial Informatics" id="802" weight="2" />
+      <edge source="Open Engineering" target="Technologies" id="803" weight="3" />
+      <edge source="Manufacturing Letters" target="Frontiers in Built Environment" id="804" weight="2" />
+      <edge source="Manufacturing Letters" target="Remote Sensing" id="805" weight="2" />
+      <edge source="Manufacturing Letters" target="Sensors" id="806" weight="3" />
+      <edge source="Manufacturing Letters" target="Procedia CIRP" id="807" weight="2" />
+      <edge source="Journal of Chemical Education" target="Computer Applications in Engineering Education" id="808" weight="3" />
+      <edge source="Journal of Chemical Education" target="Computers &amp; Chemical Engineering" id="809" weight="2" />
+      <edge source="Journal of Chemical Education" target="Education and Information Technologies" id="810" weight="2" />
+      <edge source="Procedia Manufacturing" target="EAI/Springer Innovations in Communication and Computing" id="811" weight="2" />
+      <edge source="Procedia Manufacturing" target="Lecture notes in mechanical engineering" id="812" weight="2" />
+      <edge source="Procedia Manufacturing" target="Procedia CIRP" id="813" weight="16" />
+      <edge source="Procedia Manufacturing" target="Journal of Industrial Information Integration" id="814" weight="5" />
+      <edge source="Procedia Manufacturing" target="Sensors" id="815" weight="2" />
+      <edge source="Procedia Manufacturing" target="Sustainability" id="816" weight="2" />
+      <edge source="Procedia Manufacturing" target="Technologies" id="817" weight="3" />
+      <edge source="Procedia Manufacturing" target="IEEE Transactions on Industrial Informatics" id="818" weight="3" />
+      <edge source="Procedia Manufacturing" target="CIRP Annals" id="819" weight="3" />
+      <edge source="Educational Psychology" target="Computer Applications in Engineering Education" id="820" weight="2" />
+      <edge source="Educational Psychology" target="Review of Educational Research" id="821" weight="2" />
+      <edge source="Educational Psychology" target="TechTrends" id="822" weight="2" />
+      <edge source="Fluids" target="Sensors" id="823" weight="2" />
+      <edge source="Fluids" target="Sustainability" id="824" weight="2" />
+      <edge source="Computers &amp; Chemical Engineering" target="Computer Applications in Engineering Education" id="825" weight="2" />
+      <edge source="Computers &amp; Chemical Engineering" target="Sensors" id="826" weight="2" />
+      <edge source="Computers &amp; Chemical Engineering" target="Sustainability" id="827" weight="2" />
+      <edge source="Computers &amp; Chemical Engineering" target="Education and Information Technologies" id="828" weight="2" />
+      <edge source="Sustainability" target="Cognitive Robotics" id="829" weight="2" />
+      <edge source="Sustainability" target="Computer Applications in Engineering Education" id="830" weight="3" />
+      <edge source="Sustainability" target="Decision Analytics Journal" id="831" weight="2" />
+      <edge source="Sustainability" target="Procedia CIRP" id="832" weight="6" />
+      <edge source="Sustainability" target="Sensors" id="833" weight="6" />
+      <edge source="Sustainability" target="IEEE Transactions on Industrial Informatics" id="834" weight="4" />
+      <edge source="Sustainability" target="Science &amp; Education" id="835" weight="2" />
+      <edge source="Sustainability" target="Sustainable Operations and Computers" id="836" weight="2" />
+      <edge source="Sustainability" target="Technology in Society" id="837" weight="2" />
+      <edge source="Sustainability" target="Journal of Industrial Information Integration" id="838" weight="2" />
+      <edge source="Sustainability" target="Journal of Building Engineering" id="839" weight="2" />
+      <edge source="Sustainability" target="CIRP Annals" id="840" weight="3" />
+      <edge source="Sustainability" target="Interdisciplinary Journal of Problem-based Learning" id="841" weight="2" />
+      <edge source="Sustainability" target="British Journal of Educational Technology" id="842" weight="2" />
+      <edge source="Behavior Research Methods" target="Education and Information Technologies" id="843" weight="2" />
+      <edge source="Lecture notes in mechanical engineering" target="Procedia CIRP" id="844" weight="4" />
+      <edge source="Lecture notes in mechanical engineering" target="Sensors" id="845" weight="2" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Annual Reviews in Control" id="846" weight="2" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Remote Sensing" id="847" weight="2" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Procedia CIRP" id="848" weight="5" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Science &amp; Education" id="849" weight="2" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Journal of Industrial Information Integration" id="850" weight="3" />
+      <edge source="IEEE Transactions on Industrial Informatics" target="Future Generation Computer Systems" id="851" weight="2" />
+      <edge source="British Journal of Educational Technology" target="Computer Applications in Engineering Education" id="852" weight="2" />
+      <edge source="International Journal of Electrical Engineering Education" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" id="853" weight="2" />
+      <edge source="International Journal of Electrical Engineering Education" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="854" weight="2" />
+      <edge source="International Journal of Electrical Engineering Education" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="855" weight="2" />
+      <edge source="Frontiers in Built Environment" target="Remote Sensing" id="856" weight="2" />
+      <edge source="Frontiers in Built Environment" target="Sensors" id="857" weight="2" />
+      <edge source="Virtual Reality" target="Procedia CIRP" id="858" weight="3" />
+      <edge source="Virtual Reality" target="Computer Applications in Engineering Education" id="859" weight="3" />
+      <edge source="Virtual Reality" target="Education and Information Technologies" id="860" weight="3" />
+      <edge source="Education and Information Technologies" target="Computer Applications in Engineering Education" id="861" weight="4" />
+      <edge source="Education and Information Technologies" target="Procedia CIRP" id="862" weight="2" />
+      <edge source="Technologies" target="Journal of Industrial Information Integration" id="863" weight="2" />
+      <edge source="Technologies" target="Procedia CIRP" id="864" weight="2" />
+      <edge source="International Journal of Online and Biomedical Engineering (iJOE)" target="International Journal of Engineering Pedagogy (iJEP)" id="865" weight="2" />
+      <edge source="International Journal of Online and Biomedical Engineering (iJOE)" target="Procedia CIRP" id="866" weight="2" />
+      <edge source="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)" target="Procedia CIRP" id="867" weight="2" />
+      <edge source="Frontiers in Virtual Reality" target="Digital Twin" id="868" weight="2" />
+      <edge source="Review of Educational Research" target="Computer Applications in Engineering Education" id="869" weight="2" />
+      <edge source="Review of Educational Research" target="TechTrends" id="870" weight="2" />
+      <edge source="VBN Forskningsportal (Aalborg Universitet)" target="Procedia CIRP" id="871" weight="2" />
+      <edge source="Journal of Computers in Education" target="TechTrends" id="872" weight="2" />
+      <edge source="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" id="873" weight="2" />
+      <edge source="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="874" weight="2" />
+      <edge source="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje" id="875" weight="2" />
+      <edge source="Cognitive Robotics" target="Decision Analytics Journal" id="876" weight="2" />
+      <edge source="Cognitive Robotics" target="Procedia CIRP" id="877" weight="2" />
+      <edge source="Cognitive Robotics" target="Sensors" id="878" weight="2" />
+      <edge source="Procedia CIRP" target="Computer Applications in Engineering Education" id="879" weight="3" />
+      <edge source="Procedia CIRP" target="Decision Analytics Journal" id="880" weight="2" />
+      <edge source="Procedia CIRP" target="Sensors" id="881" weight="5" />
+      <edge source="Procedia CIRP" target="Journal of Industrial Information Integration" id="882" weight="5" />
+      <edge source="Procedia CIRP" target="CIRP Annals" id="883" weight="6" />
+      <edge source="Procedia CIRP" target="Computers and Education Artificial Intelligence" id="884" weight="2" />
+      <edge source="Procedia CIRP" target="International Journal of Engineering Pedagogy (iJEP)" id="885" weight="2" />
+      <edge source="Technology in Society" target="Heliyon" id="886" weight="2" />
+      <edge source="Decision Analytics Journal" target="Sensors" id="887" weight="2" />
+      <edge source="Heliyon" target="Sensors" id="888" weight="2" />
+      <edge source="Heliyon" target="Computer Applications in Engineering Education" id="889" weight="2" />
+      <edge source="TechTrends" target="Computer Applications in Engineering Education" id="890" weight="2" />
+      <edge source="Remote Sensing" target="Sensors" id="891" weight="2" />
+      <edge source="Sensors" target="Computer Applications in Engineering Education" id="892" weight="3" />
+      <edge source="Sensors" target="2021 IEEE Frontiers in Education Conference (FIE)" id="893" weight="2" />
+    </edges>
+  </graph>
+</gexf>

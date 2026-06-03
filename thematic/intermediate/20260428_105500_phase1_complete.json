@@ -1,0 +1,457 @@
+{
+  "session_id": "20260428_105500",
+  "phase": "1",
+  "batch": null,
+  "timestamp": "2026-04-28T18:10:33.881294",
+  "data": {
+    "method": "cluster_first",
+    "n_articles": 29,
+    "synthesis": {
+      "taxonomy": [
+        {
+          "theme": "Predicting Student Mental Health from Behavioral Data",
+          "definition": "This cluster focuses on using machine learning and data mining techniques on student behavioral data (e.g., internet logs, mobile sensor data, academic records) to predict or detect mental health issues such as depression, stress, and learned helplessness. The articles emphasize proactive detection, multimodal data fusion, and often incorporate privacy-preserving or explainable AI methods.",
+          "n_studies_approx": 17,
+          "frequency_label": "High",
+          "frequency_share": 0.586,
+          "dominant_pattern": "Most articles demonstrate that machine learning models trained on student behavioral data can effectively predict mental health risks, and they frequently advocate for federated or explainable methods to address data privacy and interpretability concerns.",
+          "robustness": "High",
+          "subthemes": [
+            "Behavioral data sensing and temporal modeling",
+            "Federated learning for privacy-preserving mental health monitoring",
+            "Explainable AI for interpretable predictions"
+          ],
+          "article_keys": [
+            "Alam2024",
+            "Biswas2025",
+            "Chawla2025",
+            "Ghosh2026",
+            "Gulnaz2025",
+            "Guo2022",
+            "Islam2026",
+            "Jia2024",
+            "Miranda2025",
+            "Moon2022",
+            "Murugananthan2017",
+            "Nnadi2026",
+            "Nuankaew2022",
+            "Pallavi2024",
+            "Quan2018",
+            "Saban2025",
+            "Zhang2024"
+          ],
+          "cluster_id": 0,
+          "source": "cluster",
+          "evidence": [
+            {
+              "article_key": "Guo2022",
+              "verbatim": "Proactive detection of mental problems is a critical step in addressing this issue.",
+              "relevance": "Highlights the core goal of the cluster: proactive detection of mental health issues in students."
+            },
+            {
+              "article_key": "Jia2024",
+              "verbatim": "student behavioral temporal modeling sensitive to abnormal behavior for mental health prediction",
+              "relevance": "Directly describes the method of modeling student behavior over time for mental health prediction."
+            },
+            {
+              "article_key": "Miranda2025",
+              "verbatim": "use behavioral data from learning technologies and apply interpretable machine learning to detect",
+              "relevance": "Illustrates the use of behavioral data and interpretable ML, a common theme."
+            },
+            {
+              "article_key": "Gulnaz2025",
+              "verbatim": "Federated Learning (FL) offers a privacypreserving and decentralized paradigm for machine learning",
+              "relevance": "Represents the privacy-conscious approach seen in several articles."
+            }
+          ],
+          "distinguishing_features": "Unlike general educational data mining or clinical mental health studies, this theme specifically targets student mental health prediction using behavioral data and often incorporates privacy or explainability considerations.",
+          "evidence_grounded": true,
+          "cluster_silhouette": 0.1162,
+          "cluster_quality": "low",
+          "canonical_keyphrases": [
+            "students",
+            "data",
+            "behavioral",
+            "mental",
+            "health",
+            "learning",
+            "mental health",
+            "model"
+          ],
+          "protocol_coverage_embedding": {},
+          "protocol_coverage_llm": {},
+          "labeling_stability": {
+            "status": "deterministic",
+            "agreement_score": 1.0,
+            "model_type": "standard",
+            "reproducibility": "high — temperature=0.0"
+          },
+          "maturity": "mature",
+          "merge_candidate": false,
+          "overlap_with": [],
+          "validation_note": "Well-defined focus on prediction from behavioral data, distinct from emotion detection."
+        },
+        {
+          "theme": "Emotion and Stress in Learning Analytics",
+          "definition": "This cluster investigates the intersection of emotions (especially anxiety and stress) with learning analytics, using data-driven methods to detect, monitor, and address emotional states in educational contexts. Studies employ techniques such as sentiment analysis, data mining, and multimodal sensing to understand how emotions affect student and faculty well-being and academic outcomes.",
+          "n_studies_approx": 12,
+          "frequency_label": "High",
+          "frequency_share": 0.414,
+          "dominant_pattern": "Most studies employ data mining, machine learning, or sentiment analysis to detect or analyze emotional states (stress, anxiety) in educational settings, with a common finding that such analytics can identify at-risk individuals and inform targeted interventions.",
+          "robustness": "High",
+          "subthemes": [
+            "Detection of emotions from textual and behavioral data",
+            "Stress factors impacting students and faculty in higher education",
+            "Frameworks and interventions for emotion-aware educational systems"
+          ],
+          "article_keys": [
+            "Alfredo2023",
+            "Alharbi2019",
+            "Alharbi2020",
+            "Asha2025",
+            "Avramova2026",
+            "Bojorque2024",
+            "Bojorque2025",
+            "II2025",
+            "Mayeron2026",
+            "Paulchamy2024",
+            "Yildirim2026",
+            "Yue2024"
+          ],
+          "cluster_id": 1,
+          "source": "cluster",
+          "evidence": [
+            {
+              "article_key": "Yildirim2026",
+              "verbatim": "Accurately identifying these emotional states is critical for supporting emotion regulation",
+              "relevance": "Highlights the goal of emotional detection in educational settings"
+            },
+            {
+              "article_key": "Bojorque2025",
+              "verbatim": "This study investigates stressors in higher education, focusing on their impact on students and faculty",
+              "relevance": "Directly addresses the dual focus on students and faculty stress"
+            },
+            {
+              "article_key": "Paulchamy2024",
+              "verbatim": "The integration of sentiment analysis with learning analytics offers a novel approach to improving student outcomes",
+              "relevance": "Exemplifies the core method of combining emotion analysis with learning analytics"
+            },
+            {
+              "article_key": "Yue2024",
+              "verbatim": "English learning anxiety (ELA) is often observed in the population of Chinese university students from STEM subjects",
+              "relevance": "Shows a specific emotional phenomenon studied within the cluster"
+            }
+          ],
+          "distinguishing_features": "Unlike the adjacent theme 'Predicting Student Mental Health from Behavioral Data', this cluster covers a broader range of emotions (including specific anxieties like programming and English learning anxiety) and includes faculty stress, not solely student mental health prediction.",
+          "evidence_grounded": true,
+          "cluster_silhouette": 0.1547,
+          "cluster_quality": "low",
+          "canonical_keyphrases": [
+            "ela",
+            "faculty",
+            "learning",
+            "students",
+            "emotion",
+            "potential",
+            "study",
+            "student"
+          ],
+          "protocol_coverage_embedding": {},
+          "protocol_coverage_llm": {},
+          "labeling_stability": {
+            "status": "deterministic",
+            "agreement_score": 1.0,
+            "model_type": "standard",
+            "reproducibility": "high — temperature=0.0"
+          },
+          "maturity": "mature",
+          "merge_candidate": false,
+          "overlap_with": [],
+          "validation_note": "Broader emotion focus in learning analytics, distinct from mental health prediction."
+        }
+      ],
+      "statistics": {
+        "total_main_themes": 2,
+        "total_subthemes": 6,
+        "robust_themes": 2
+      },
+      "dominant_pattern": "Predicting Student Mental Health from Behavioral Data: Most articles demonstrate that machine learning models trained on student behavioral data can effectively predict mental health risks, and they frequently advocate for federated or explainable methods to address data privacy and interpretability concerns. | Emotion and Stress in Learning Analytics: Most studies employ data mining, machine learning, or sentiment analysis to detect or analyze emotional states (stress, anxiety) in educational settings, with a common finding that such analytics can identify at-risk individuals and inform targeted interventions.",
+      "_unassigned_articles": []
+    },
+    "clustering": {
+      "algorithm": "hdbscan_umap",
+      "deterministic": true,
+      "n_clusters": 2,
+      "cluster_sizes": {
+        "0": 17,
+        "1": 11
+      },
+      "noise_count": 1,
+      "noise_assigned": 1,
+      "noise_unassigned": 0,
+      "umap_coords": [
+        [
+          6.6864848136901855,
+          2.222626209259033
+        ],
+        [
+          4.893712043762207,
+          3.274712324142456
+        ],
+        [
+          5.293344020843506,
+          4.4239420890808105
+        ],
+        [
+          4.536026954650879,
+          1.0987704992294312
+        ],
+        [
+          6.333871364593506,
+          1.2736889123916626
+        ],
+        [
+          4.375704765319824,
+          2.7894580364227295
+        ],
+        [
+          5.569467544555664,
+          0.42614051699638367
+        ],
+        [
+          6.6269707679748535,
+          3.159458875656128
+        ],
+        [
+          5.31421422958374,
+          4.837136745452881
+        ],
+        [
+          4.808204174041748,
+          2.5341427326202393
+        ],
+        [
+          5.6829423904418945,
+          3.479727268218994
+        ],
+        [
+          5.219283103942871,
+          2.7402806282043457
+        ],
+        [
+          5.151594161987305,
+          1.0292279720306396
+        ],
+        [
+          5.778663635253906,
+          0.9254648685455322
+        ],
+        [
+          5.4666056632995605,
+          2.2921457290649414
+        ],
+        [
+          6.47813606262207,
+          3.791212558746338
+        ],
+        [
+          5.4653401374816895,
+          3.115694284439087
+        ],
+        [
+          5.975529670715332,
+          3.993814468383789
+        ],
+        [
+          4.753110408782959,
+          0.6160994172096252
+        ],
+        [
+          5.900766372680664,
+          4.566750526428223
+        ],
+        [
+          5.0548858642578125,
+          0.26188284158706665
+        ],
+        [
+          5.888637542724609,
+          3.2147104740142822
+        ],
+        [
+          5.661181449890137,
+          5.057046413421631
+        ],
+        [
+          4.46512508392334,
+          2.044891834259033
+        ],
+        [
+          6.580550670623779,
+          1.7138731479644775
+        ],
+        [
+          5.599013805389404,
+          1.5212551355361938
+        ],
+        [
+          6.125871658325195,
+          0.528567373752594
+        ],
+        [
+          4.297778606414795,
+          0.46662062406539917
+        ],
+        [
+          4.748202323913574,
+          4.895281791687012
+        ]
+      ],
+      "labels": [
+        -1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "parameters": {
+        "n_neighbors": 15,
+        "min_cluster_size": 3,
+        "min_samples": 2,
+        "random_state": 42,
+        "embedding_model": "all-MiniLM-L6-v2"
+      }
+    },
+    "cluster_labeling": [
+      {
+        "cluster_id": 0,
+        "n_articles": 17,
+        "article_keys": [
+          "Alam2024",
+          "Biswas2025",
+          "Chawla2025",
+          "Ghosh2026",
+          "Gulnaz2025",
+          "Guo2022",
+          "Islam2026",
+          "Jia2024",
+          "Miranda2025",
+          "Moon2022",
+          "Murugananthan2017",
+          "Nnadi2026",
+          "Nuankaew2022",
+          "Pallavi2024",
+          "Quan2018",
+          "Saban2025",
+          "Zhang2024"
+        ],
+        "llm_proposed_name": "Predicting Student Mental Health from Behavioral Data",
+        "label_embedding_similarity": 0.7736,
+        "protocol_coverage_embedding": {},
+        "stability_status": "deterministic",
+        "reproducibility": "high — temperature=0.0",
+        "accepted": true
+      },
+      {
+        "cluster_id": 1,
+        "n_articles": 12,
+        "article_keys": [
+          "Alfredo2023",
+          "Alharbi2019",
+          "Alharbi2020",
+          "Asha2025",
+          "Avramova2026",
+          "Bojorque2024",
+          "Bojorque2025",
+          "II2025",
+          "Mayeron2026",
+          "Paulchamy2024",
+          "Yildirim2026",
+          "Yue2024"
+        ],
+        "llm_proposed_name": "Emotion and Stress in Learning Analytics",
+        "label_embedding_similarity": 0.8177,
+        "protocol_coverage_embedding": {},
+        "stability_status": "deterministic",
+        "reproducibility": "high — temperature=0.0",
+        "accepted": true
+      }
+    ],
+    "hallucination_control": {
+      "method": "cluster_first_eliminates_hallucination",
+      "n_studies_source": "cluster_count",
+      "article_keys_source": "cluster_membership",
+      "llm_role": "labeling_only"
+    },
+    "reproducibility": {
+      "status": "high",
+      "clustering": "deterministic — UMAP(seed=42) + HDBSCAN",
+      "protocol_coverage": "deterministic — cosine projection",
+      "llm_labeling": "high — temperature=0.0",
+      "llm_model": "deepseek-v4-flash"
+    },
+    "thematic_stabilization": {
+      "enabled": true,
+      "n_iterations": 0,
+      "converged": true,
+      "category_mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "history": [
+        {
+          "iteration": 0,
+          "metrics": {
+            "n_categories": 2,
+            "n_articles_assigned": 29,
+            "n_articles_total": 29,
+            "coverage": 1.0,
+            "intra_coherence_mean": 0.7077,
+            "intra_coherence_min": 0.6958,
+            "inter_separation_mean": 0.2443,
+            "inter_separation_min": 0.2443,
+            "reassignment_ratio": null,
+            "n_reassigned": 0,
+            "n_outliers": 0,
+            "n_redundant_pairs": 0,
+            "has_converged": false
+          },
+          "feedback": {
+            "redundant_pairs": [],
+            "misassigned_articles": [],
+            "outliers": [],
+            "wide_categories": [],
+            "_n_misassigned": 0,
+            "_n_outliers": 0
+          },
+          "merges": {},
+          "n_changes_applied": 0
+        }
+      ]
+    }
+  }
+}

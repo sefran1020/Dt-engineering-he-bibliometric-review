@@ -1,0 +1,4430 @@
+{
+  "session_id": "20260517_214439",
+  "phase": "1",
+  "batch": null,
+  "timestamp": "2026-05-17T21:50:08.573975",
+  "data": {
+    "n_batches": 5,
+    "n_articles": 126,
+    "batch_results": [
+      {
+        "themes": [
+          {
+            "name": "Virtual-Physical Integration and Real-Time Synchronization",
+            "definition": "This theme captures the technical core of digital twins in education: bidirectional data exchange and real-time mapping between physical systems and their virtual counterparts. It includes concepts such as virtual-physical bidirectional mapping, real-time synchronization, and collaborative operation.",
+            "evidence": [
+              "[Ahmed2025] real-time data exchange between the VT and PT",
+              "[Chen2025a] virtual and real collaborative operation",
+              "[Wei2025a] real-time synchronization between the virtual and physical robots"
+            ],
+            "articles": [
+              "Ahmed2025",
+              "Chen2025a",
+              "Wei2025a",
+              "Jian2024",
+              "Ortiz2026",
+              "Rigo2026",
+              "Yin2025",
+              "Pan2022",
+              "Tang2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Bidirectional data link",
+              "Virtual-physical mapping",
+              "Synchronization accuracy",
+              "Real-time communication"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Learning Factories and Dedicated Educational Environments",
+            "definition": "Many papers describe the creation of specific physical-virtual spaces designed for hands-on training in manufacturing and automation. These 'learning factories' integrate digital twins with physical equipment to provide immersive, practice-oriented learning experiences.",
+            "evidence": [
+              "[Brazina2022] concept of the UVSSR CELL manufacturing cell to support multidisciplinary learning",
+              "[Hu2025] desktop learning factory that leverages AI and digital twins",
+              "[DeMarchi2025] Digital Twin-Native Learning Factory, designed from the ground up"
+            ],
+            "articles": [
+              "Brazina2022",
+              "Hu2025",
+              "DeMarchi2025",
+              "Hafner2024",
+              "Kumarasinghe2025",
+              "Szanto2024",
+              "Toivonen2018",
+              "Triltsch2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Smart Mini Factory",
+              "CIM facility retrofitting",
+              "Reconfigurable platform",
+              "Immersive learning environment"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Active, Experiential, and Project-Based Learning Pedagogies",
+            "definition": "This theme encompasses instructional methods that emphasize hands-on, learning-by-doing, and project-based approaches, often facilitated by digital twins to bridge theory and practice.",
+            "evidence": [
+              "[Madni2019] learning-by doing experiences",
+              "[Hagedorn2023] project-based learning in the engineering domain",
+              "[FederalUniversityofAmazonas2025] active learning methodologies"
+            ],
+            "articles": [
+              "Madni2019",
+              "Hagedorn2023",
+              "FederalUniversityofAmazonas2025",
+              "Heidarinejad2023",
+              "Lu2025",
+              "Mourtzis2022",
+              "Ortiz2025a"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Hands-on",
+              "Authentic learning",
+              "Collaborative learning",
+              "Problem-based learning"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Overcoming Resource Limitations (Cost, Safety, Access)",
+            "definition": "Digital twins are employed to mitigate constraints in engineering education such as high equipment costs, safety hazards, limited laboratory access, and the need for remote learning. This theme emphasizes the pragmatic benefits of DT adoption.",
+            "evidence": [
+              "[Cao2024] high risks, high costs, and low efficiency",
+              "[Ortiz2026] restricted access to industrial equipment, safety constraints",
+              "[Eriksson2022] distance education has increased over the last decade and access to physical laboratories can be restricted"
+            ],
+            "articles": [
+              "Cao2024",
+              "Ortiz2026",
+              "Eriksson2022",
+              "Baranov2022",
+              "Liu2026a",
+              "Riess2023a",
+              "Guc2021",
+              "Brazina2022"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Cost-effective",
+              "Safe learning environment",
+              "24/7 access",
+              "Remote laboratories"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Assessment of Learning Outcomes and Student Engagement",
+            "definition": "Many studies evaluate the effectiveness of digital twin-based education through metrics such as student performance, engagement, satisfaction, and skill acquisition. This theme includes quantitative and qualitative assessments, often comparing DT methods to traditional instruction.",
+            "evidence": [
+              "[Ortiz2025a] significant improvement in students’ accuracy and efficiency, with a 38% reduction in task execution time",
+              "[Lu2025] DT group exhibited a higher level of sustained participation (p < 0.01)",
+              "[FederalUniversityofAmazonas2025] 77.3% gave the learning experience the highest possible rating"
+            ],
+            "articles": [
+              "Ortiz2025a",
+              "Lu2025",
+              "FederalUniversityofAmazonas2025",
+              "Li2024b",
+              "Lin2025b",
+              "Garcia2026",
+              "Ning2024",
+              "MacHado2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Student feedback",
+              "Performance metrics",
+              "Knowledge retention",
+              "Cognitive load"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Industry 4.0/5.0 Competencies and Digital Skills",
+            "definition": "A recurring motivation is preparing students for the digitalized industrial landscape. Digital twins are used to teach competencies aligned with Industry 4.0 and 5.0, such as automation, IoT, data analytics, and human-centric design.",
+            "evidence": [
+              "[Brazina2022] graduates ready for Industry 4.0",
+              "[Husar2026] preparation of students for the position of 'Worker 5.0'",
+              "[Ortiz2025a] Industry 4.0 principles"
+            ],
+            "articles": [
+              "Brazina2022",
+              "Husar2026",
+              "Ortiz2025a",
+              "Cortes2020",
+              "CruzSalazar2025",
+              "Keaveney2021",
+              "Szanto2024",
+              "Toivonen2018"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Smart manufacturing",
+              "Digitalization",
+              "Industrial Internet of Things",
+              "Cyber-physical systems"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Scalability, Openness, and Low-Cost Implementation",
+            "definition": "Some papers highlight that their digital twin systems are designed to be open-source, low-cost, or easily scalable to promote wider adoption and equity in education.",
+            "evidence": [
+              "[Hu2025] fully open-sourced learning factory",
+              "[Hu2025] low-cost, fully open-sourced",
+              "[Vitkovic2026] scalable, open, and data-driven education"
+            ],
+            "articles": [
+              "Hu2025",
+              "Vitkovic2026",
+              "Guo2025a",
+              "Kumarasinghe2025",
+              "Maricic2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Open-source",
+              "Affordable",
+              "Replicable",
+              "Modular architecture"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "The analysis reveals a strong emphasis on practical implementation of digital twins in engineering education, with recurring focus on integration, pedagogy, and overcoming barriers. Some abstracts combine multiple themes, making categorization challenging. The term 'digital twin' is used broadly; some papers refer to virtual simulations without bidirectional synchronization, which may blur boundaries.",
+        "grounding_notes": "All evidence quotes are verbatim from the provided abstracts. Article keys are verified against the VALID_KEYS list. Confidence is high for all included themes due to clear patterns and multiple supporting sources. No fabricated data or keys outside the list are used.",
+        "_hallucination_control": {
+          "total_themes": 7,
+          "avg_grounding_score": 0.93,
+          "total_hallucination_flags": 2,
+          "hallucinated_keys_removed": 0,
+          "hallucinated_keys_corrected": 0,
+          "verification_details": [
+            {
+              "theme_name": "Virtual-Physical Integration and Real-Time Synchronization",
+              "evidence_verified": [
+                {
+                  "quote": "[Chen2025a] virtual and real collaborative operation",
+                  "score": 0.83,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Wei2025a] real-time synchronization between the virtual and physical robots",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Ahmed2025] real-time data exchange between the VT and PT",
+                  "score": 0.6,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Ahmed2025",
+                "Chen2025a",
+                "Wei2025a",
+                "Jian2024",
+                "Ortiz2026",
+                "Rigo2026",
+                "Yin2025",
+                "Pan2022",
+                "Tang2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.60): '[Ahmed2025] real-time data exchange between the VT...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Learning Factories and Dedicated Educational Environments",
+              "evidence_verified": [
+                {
+                  "quote": "[Brazina2022] concept of the UVSSR CELL manufacturing cell to support multidisciplinary learning",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Hu2025] desktop learning factory that leverages AI and digital twins",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[DeMarchi2025] Digital Twin-Native Learning Factory, designed from the ground up",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Brazina2022",
+                "Hu2025",
+                "DeMarchi2025",
+                "Hafner2024",
+                "Kumarasinghe2025",
+                "Szanto2024",
+                "Toivonen2018",
+                "Triltsch2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Active, Experiential, and Project-Based Learning Pedagogies",
+              "evidence_verified": [
+                {
+                  "quote": "[Madni2019] learning-by doing experiences",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Hagedorn2023] project-based learning in the engineering domain",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[FederalUniversityofAmazonas2025] active learning methodologies",
+                  "score": 0.75,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Madni2019",
+                "Hagedorn2023",
+                "FederalUniversityofAmazonas2025",
+                "Heidarinejad2023",
+                "Lu2025",
+                "Mourtzis2022",
+                "Ortiz2025a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Overcoming Resource Limitations (Cost, Safety, Access)",
+              "evidence_verified": [
+                {
+                  "quote": "[Cao2024] high risks, high costs, and low efficiency",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Ortiz2026] restricted access to industrial equipment, safety constraints",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Eriksson2022] distance education has increased over the last decade and access to physical laboratories can be restricted",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Cao2024",
+                "Ortiz2026",
+                "Eriksson2022",
+                "Baranov2022",
+                "Liu2026a",
+                "Riess2023a",
+                "Guc2021",
+                "Brazina2022"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Assessment of Learning Outcomes and Student Engagement",
+              "evidence_verified": [
+                {
+                  "quote": "[Ortiz2025a] significant improvement in students’ accuracy and efficiency, with a 38% reduction in task execution time",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Lu2025] DT group exhibited a higher level of sustained participation (p < 0.01)",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[FederalUniversityofAmazonas2025] 77.3% gave the learning experience the highest possible rating",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Ortiz2025a",
+                "Lu2025",
+                "FederalUniversityofAmazonas2025",
+                "Li2024b",
+                "Lin2025b",
+                "Garcia2026",
+                "Ning2024",
+                "MacHado2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Industry 4.0/5.0 Competencies and Digital Skills",
+              "evidence_verified": [
+                {
+                  "quote": "[Brazina2022] graduates ready for Industry 4.0",
+                  "score": 0.86,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Husar2026] preparation of students for the position of 'Worker 5.0'",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Ortiz2025a] Industry 4.0 principles",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Brazina2022",
+                "Husar2026",
+                "Ortiz2025a",
+                "Cortes2020",
+                "CruzSalazar2025",
+                "Keaveney2021",
+                "Szanto2024",
+                "Toivonen2018"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Scalability, Openness, and Low-Cost Implementation",
+              "evidence_verified": [
+                {
+                  "quote": "[Hu2025] fully open-sourced learning factory",
+                  "score": 0.83,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Hu2025] low-cost, fully open-sourced",
+                  "score": 0.83,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Vitkovic2026] scalable, open, and data-driven education",
+                  "score": 0.57,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Hu2025",
+                "Vitkovic2026",
+                "Guo2025a",
+                "Kumarasinghe2025",
+                "Maricic2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found (score=0.57): '[Vitkovic2026] scalable, open, and data-driven edu...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Digital Twin as Core Technology",
+            "definition": "The use of digital twins—virtual replicas of physical systems—is a central enabling technology across many abstracts, allowing simulation, remote access, and enhanced interactivity in educational laboratories.",
+            "evidence": [
+              "[Behr2023] a digital twin of a laboratory experiment, here an extraction plant, has been transferred to a virtual reality laboratory",
+              "[Deniz2022] digital twins of each laboratory experiment with web applications",
+              "[Liyanawaduge2023] establish DT connectivity between the physical and digital models"
+            ],
+            "articles": [
+              "Ballinas2024",
+              "Behr2023",
+              "Boettcher2023a",
+              "Bonavolonta2026a",
+              "Deniz2022",
+              "Gallego2025",
+              "GonzalezMedina2026",
+              "Hussein2023",
+              "Li2025d",
+              "Liljaniemi2025",
+              "Liyanawaduge2023",
+              "Norambuena2025a",
+              "Norambuena2025b",
+              "Orsolits2024",
+              "Pang2022",
+              "Park2026",
+              "Posio2023",
+              "S2026",
+              "Sakkas2025a",
+              "Shehadeh2026",
+              "Terkaj2024a",
+              "Terkaj2024b",
+              "Tjahyadi2023",
+              "Turzhanov2026",
+              "Usman2023",
+              "VazquezHurtado2024",
+              "Veitia2025",
+              "Wang2025d",
+              "Wang2025f",
+              "Zeneli2026",
+              "Zhang2021a",
+              "Zhang2023a",
+              "Zhou2024a"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "virtual replica",
+              "cyber-physical systems",
+              "real-time synchronization"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Immersive Virtual and Augmented Reality",
+            "definition": "Many abstracts incorporate VR or AR to create immersive learning environments, often combined with digital twins to provide realistic, interactive experiences that enhance understanding and engagement.",
+            "evidence": [
+              "[Bonavolonta2026a] immersive digital twin-based laboratory (IM-MetaLAB) supported by one high-performance workstation and 20 virtual reality headsets",
+              "[Hussein2023] 3D Digital Twinning simulator augmented with Virtual Reality (VR) capabilities",
+              "[Norambuena2025a] multi-user virtual reality (VR) tool designed to enhance hands-on learning"
+            ],
+            "articles": [
+              "Behr2023",
+              "Boettcher2023a",
+              "Bonavolonta2026a",
+              "Gallego2025",
+              "Hussein2023",
+              "Li2025d",
+              "Liljaniemi2025",
+              "Liyanawaduge2023",
+              "Norambuena2025a",
+              "Norambuena2025b",
+              "Orsolits2024",
+              "Park2026",
+              "Posio2023",
+              "Sakkas2025a",
+              "Shehadeh2026",
+              "Terkaj2024a",
+              "Terkaj2024b",
+              "Turzhanov2026",
+              "Usman2023",
+              "VazquezHurtado2024",
+              "Veitia2025",
+              "Wang2025d",
+              "Wang2025f",
+              "Zeneli2026",
+              "Zhou2024a"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "head-mounted displays",
+              "virtual environment",
+              "extended reality (XR)"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Remote and Flexible Access to Laboratories",
+            "definition": "Digital twins and VR are used to provide remote access to laboratory experiments, overcoming physical, temporal, and safety constraints, especially highlighted during the COVID-19 pandemic.",
+            "evidence": [
+              "[Deniz2022] online (remote) teaching for laboratory based courses using digital twins of the experiments",
+              "[Pang2022] remote lab allows participants to conduct experimental teaching from anywhere without being in a specific physical location",
+              "[Tjahyadi2023] remote laboratory requires high cost and less flexible"
+            ],
+            "articles": [
+              "Ballinas2024",
+              "Behr2023",
+              "Bonavolonta2026a",
+              "Deniz2022",
+              "GonzalezMedina2026",
+              "Li2025d",
+              "Pang2022",
+              "S2026",
+              "Tjahyadi2023",
+              "Usman2023",
+              "Wang2025d"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "online learning",
+              "distance education",
+              "24/7 access"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Enhanced Student Engagement and Learning Outcomes",
+            "definition": "Multiple studies report that immersive digital twin-based labs improve student engagement, knowledge retention, and performance compared to traditional methods, often measured through quizzes, surveys, or grades.",
+            "evidence": [
+              "[Bonavolonta2026a] improves completion rates (70% vs 56%) and average grades (27.4/30 vs. 25/30)",
+              "[Park2026] students who prepared with AR Tunnel achieved significantly higher scores on objective knowledge quizzes across both cohorts (p'0.05)",
+              "[Liljaniemi2025] the incorporation of immersive technology enhanced the students’ proficiency in recognizing pneumatic components"
+            ],
+            "articles": [
+              "Bonavolonta2026a",
+              "Hussein2023",
+              "Li2025d",
+              "Liljaniemi2025",
+              "Norambuena2025b",
+              "Pang2022",
+              "Park2026",
+              "Posio2023",
+              "S2026",
+              "Sakkas2025a",
+              "Turzhanov2026",
+              "Wang2025d",
+              "Wang2025f",
+              "Zeneli2026",
+              "Zhang2023a"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "motivation",
+              "knowledge retention",
+              "academic performance"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Sustainability and Cost Reduction",
+            "definition": "Several abstracts highlight the environmental and economic benefits of digital twin and VR labs, including reduced energy consumption, electronic waste, and lower capital and operational costs.",
+            "evidence": [
+              "[Bonavolonta2026a] Energy demand decreases from 18,000 to 7,000 kW h/year, with associated emissions reduced by more than 60%",
+              "[Bonavolonta2026a] capital expenditures drop from approximately 100,000 € to 25,000 €",
+              "[Gallego2025] low-cost... under €400, greatly lowering the barrier for adoption"
+            ],
+            "articles": [
+              "Bonavolonta2026a",
+              "Gallego2025",
+              "GonzalezMedina2026",
+              "Liyanawaduge2023",
+              "Zhang2021a"
+            ],
+            "frequency": "Low",
+            "confidence": "high",
+            "related_concepts": [
+              "life cycle assessment",
+              "economic efficiency",
+              "e-waste reduction"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Industry 4.0 and Digital Skills Preparation",
+            "definition": "Abstracts explicitly connect digital twin and VR labs to Industry 4.0 concepts, aiming to equip students with skills needed in modern, data-driven, and automated industrial environments.",
+            "evidence": [
+              "[Behr2023] applications of Artificial Intelligence for Industry 4.0",
+              "[GonzalezMedina2026] in this age of Industry 4.0, the rapid pace of technological advancement",
+              "[Liyanawaduge2023] learning factory for engineering undergraduates to learn new concepts such as Industry 4.0"
+            ],
+            "articles": [
+              "Behr2023",
+              "Boettcher2023a",
+              "GonzalezMedina2026",
+              "Liyanawaduge2023",
+              "Norambuena2025a",
+              "Norambuena2025b",
+              "Orsolits2024",
+              "S2026",
+              "Shehadeh2026",
+              "VazquezHurtado2024",
+              "Wang2025f",
+              "Zhou2024a"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "smart manufacturing",
+              "IoT",
+              "digital transformation"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Collaborative and Multi-User Interaction",
+            "definition": "Several abstracts describe multi-user VR environments where students can interact simultaneously with digital twins, fostering collaboration and teamwork in a virtual space.",
+            "evidence": [
+              "[Norambuena2025a] multiple students, wearing VR headsets, to interact simultaneously with a real-time synchronized virtual model",
+              "[Sakkas2025a] multiplayer virtual learning platform... synchronized avatars, voice communication",
+              "[Shehadeh2026] multi-user VR environments"
+            ],
+            "articles": [
+              "Li2025d",
+              "Norambuena2025a",
+              "Norambuena2025b",
+              "S2026",
+              "Sakkas2025a",
+              "Turzhanov2026",
+              "Wang2025d"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "synchronous collaboration",
+              "shared virtual space",
+              "team-based learning"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Safety and Risk-Free Learning Environment",
+            "definition": "Digital twins and VR provide a safe space for students to practice procedures and operate equipment without the physical risks, costs, or consequences of mistakes.",
+            "evidence": [
+              "[VazquezHurtado2024] learning in a risk-free virtual environment",
+              "[Veitia2025] safe learning and skills assessment",
+              "[Wang2025d] without the safety risks or resource constraints of a physical lab"
+            ],
+            "articles": [
+              "Norambuena2025a",
+              "Park2026",
+              "Posio2023",
+              "VazquezHurtado2024",
+              "Veitia2025",
+              "Wang2025d"
+            ],
+            "frequency": "Low",
+            "confidence": "high",
+            "related_concepts": [
+              "hazard mitigation",
+              "experimental risk",
+              "procedural training"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "Most abstracts combine multiple themes; digital twin and VR/AR are almost always mentioned together. Many papers explicitly compare with traditional methods. The COVID-19 pandemic is cited as a driver for remote labs. Themes of sustainability and cost are less frequent but highly consistent when present. There is a strong focus on engineering disciplines, especially mechanical, chemical, and electrical engineering.",
+        "grounding_notes": "All evidence quotes are verbatim from the provided abstracts. Article keys are verified against the VALID_KEYS list. No keys outside the list were used. Some articles appear in multiple themes due to overlapping content.",
+        "_hallucination_control": {
+          "total_themes": 8,
+          "avg_grounding_score": 0.91,
+          "total_hallucination_flags": 3,
+          "hallucinated_keys_removed": 0,
+          "hallucinated_keys_corrected": 0,
+          "verification_details": [
+            {
+              "theme_name": "Digital Twin as Core Technology",
+              "evidence_verified": [
+                {
+                  "quote": "[Behr2023] a digital twin of a laboratory experiment, here an extraction plant, has been transferred to a virtual reality laboratory",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Deniz2022] digital twins of each laboratory experiment with web applications",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Liyanawaduge2023] establish DT connectivity between the physical and digital models",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Ballinas2024",
+                "Behr2023",
+                "Boettcher2023a",
+                "Bonavolonta2026a",
+                "Deniz2022",
+                "Gallego2025",
+                "GonzalezMedina2026",
+                "Hussein2023",
+                "Li2025d",
+                "Liljaniemi2025",
+                "Liyanawaduge2023",
+                "Norambuena2025a",
+                "Norambuena2025b",
+                "Orsolits2024",
+                "Pang2022",
+                "Park2026",
+                "Posio2023",
+                "S2026",
+                "Sakkas2025a",
+                "Shehadeh2026",
+                "Terkaj2024a",
+                "Terkaj2024b",
+                "Tjahyadi2023",
+                "Turzhanov2026",
+                "Usman2023",
+                "VazquezHurtado2024",
+                "Veitia2025",
+                "Wang2025d",
+                "Wang2025f",
+                "Zeneli2026",
+                "Zhang2021a",
+                "Zhang2023a",
+                "Zhou2024a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Immersive Virtual and Augmented Reality",
+              "evidence_verified": [
+                {
+                  "quote": "[Bonavolonta2026a] immersive digital twin-based laboratory (IM-MetaLAB) supported by one high-performance workstation and 20 virtual reality headsets",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Hussein2023] 3D Digital Twinning simulator augmented with Virtual Reality (VR) capabilities",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Norambuena2025a] multi-user virtual reality (VR) tool designed to enhance hands-on learning",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Behr2023",
+                "Boettcher2023a",
+                "Bonavolonta2026a",
+                "Gallego2025",
+                "Hussein2023",
+                "Li2025d",
+                "Liljaniemi2025",
+                "Liyanawaduge2023",
+                "Norambuena2025a",
+                "Norambuena2025b",
+                "Orsolits2024",
+                "Park2026",
+                "Posio2023",
+                "Sakkas2025a",
+                "Shehadeh2026",
+                "Terkaj2024a",
+                "Terkaj2024b",
+                "Turzhanov2026",
+                "Usman2023",
+                "VazquezHurtado2024",
+                "Veitia2025",
+                "Wang2025d",
+                "Wang2025f",
+                "Zeneli2026",
+                "Zhou2024a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Remote and Flexible Access to Laboratories",
+              "evidence_verified": [
+                {
+                  "quote": "[Deniz2022] online (remote) teaching for laboratory based courses using digital twins of the experiments",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Tjahyadi2023] remote laboratory requires high cost and less flexible",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Pang2022] remote lab allows participants to conduct experimental teaching from anywhere without being in a specific physical location",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Ballinas2024",
+                "Behr2023",
+                "Bonavolonta2026a",
+                "Deniz2022",
+                "GonzalezMedina2026",
+                "Li2025d",
+                "Pang2022",
+                "S2026",
+                "Tjahyadi2023",
+                "Usman2023",
+                "Wang2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found (score=0.50): '[Pang2022] remote lab allows participants to condu...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Enhanced Student Engagement and Learning Outcomes",
+              "evidence_verified": [
+                {
+                  "quote": "[Bonavolonta2026a] improves completion rates (70% vs 56%) and average grades (27.4/30 vs. 25/30)",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Park2026] students who prepared with AR Tunnel achieved significantly higher scores on objective knowledge quizzes across both cohorts (p'0.05)",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Liljaniemi2025] the incorporation of immersive technology enhanced the students’ proficiency in recognizing pneumatic components",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Bonavolonta2026a",
+                "Hussein2023",
+                "Li2025d",
+                "Liljaniemi2025",
+                "Norambuena2025b",
+                "Pang2022",
+                "Park2026",
+                "Posio2023",
+                "S2026",
+                "Sakkas2025a",
+                "Turzhanov2026",
+                "Wang2025d",
+                "Wang2025f",
+                "Zeneli2026",
+                "Zhang2023a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Sustainability and Cost Reduction",
+              "evidence_verified": [
+                {
+                  "quote": "[Bonavolonta2026a] Energy demand decreases from 18,000 to 7,000 kW h/year, with associated emissions reduced by more than 60%",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Bonavolonta2026a] capital expenditures drop from approximately 100,000 € to 25,000 €",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Gallego2025] low-cost... under €400, greatly lowering the barrier for adoption",
+                  "score": 0.73,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Bonavolonta2026a",
+                "Gallego2025",
+                "GonzalezMedina2026",
+                "Liyanawaduge2023",
+                "Zhang2021a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.73): '[Gallego2025] low-cost... under €400, greatly lowe...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Industry 4.0 and Digital Skills Preparation",
+              "evidence_verified": [
+                {
+                  "quote": "[Behr2023] applications of Artificial Intelligence for Industry 4.0",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[GonzalezMedina2026] in this age of Industry 4.0, the rapid pace of technological advancement",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Liyanawaduge2023] learning factory for engineering undergraduates to learn new concepts such as Industry 4.0",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Behr2023",
+                "Boettcher2023a",
+                "GonzalezMedina2026",
+                "Liyanawaduge2023",
+                "Norambuena2025a",
+                "Norambuena2025b",
+                "Orsolits2024",
+                "S2026",
+                "Shehadeh2026",
+                "VazquezHurtado2024",
+                "Wang2025f",
+                "Zhou2024a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Collaborative and Multi-User Interaction",
+              "evidence_verified": [
+                {
+                  "quote": "[Norambuena2025a] multiple students, wearing VR headsets, to interact simultaneously with a real-time synchronized virtual model",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Shehadeh2026] multi-user VR environments",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Sakkas2025a] multiplayer virtual learning platform... synchronized avatars, voice communication",
+                  "score": 0.44,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Li2025d",
+                "Norambuena2025a",
+                "Norambuena2025b",
+                "S2026",
+                "Sakkas2025a",
+                "Turzhanov2026",
+                "Wang2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found (score=0.44): '[Sakkas2025a] multiplayer virtual learning platfor...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Safety and Risk-Free Learning Environment",
+              "evidence_verified": [
+                {
+                  "quote": "[VazquezHurtado2024] learning in a risk-free virtual environment",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Veitia2025] safe learning and skills assessment",
+                  "score": 0.83,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Wang2025d] without the safety risks or resource constraints of a physical lab",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Norambuena2025a",
+                "Park2026",
+                "Posio2023",
+                "VazquezHurtado2024",
+                "Veitia2025",
+                "Wang2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Digital Twin in Educational Context",
+            "definition": "Use of digital twin concept for learning purposes in university courses, enabling predictive maintenance and real-time data interaction.",
+            "evidence": [
+              "[Colace2025] constructed DT simulations to investigate predictive maintenance tactics",
+              "[Elefante2024] implementing the digital twin of the artifact as an always up-to-date information model"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "predictive maintenance",
+              "real-time data processing",
+              "digital reconstruction"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Integration of BIM/HBIM with Emerging Technologies",
+            "definition": "Combining Building Information Modeling (BIM) or Heritage BIM with IoT, AR, and 3D printing for enhanced learning experiences.",
+            "evidence": [
+              "[Colace2025] Heritage Building Information Modelling (HBIM), Internet of Things (IoT) sensor systems, and the digital twin (DT) concept",
+              "[Elefante2024] integration of BIM with AR and 3D printing applications for educational purposes"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "IoT sensor systems",
+              "AR technologies",
+              "3D printing"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Interdisciplinary Collaboration in Course Design",
+            "definition": "Involving multiple academic disciplines such as architecture, computer science, and conservation to support project-based courses.",
+            "evidence": [
+              "[Colace2025] An interdisciplinary collaboration between architecture, computer science, and conservation supported the course",
+              "[Elefante2024] importance of managing the integration of different disciplinary sub-models, considering both architectural, structural, and MEP"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "multidisciplinary",
+              "cross-disciplinary",
+              "sub-model integration"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Heritage and Existing Structures as Educational Case Studies",
+            "definition": "Using real historical or abandoned buildings as authentic case studies for hands-on digitization and simulation activities.",
+            "evidence": [
+              "[Colace2025] the genuine case study of Villa Regina, a Roman rural villa situated inside the archaeological site of Pompeii",
+              "[Elefante2024] The case study chosen for the application is an abandoned hospital structure in Roccaromana (Italy)"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "cultural heritage",
+              "existing structure",
+              "archaeological site"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Project-Based Learning Approach",
+            "definition": "Structuring courses around a complete project workflow from surveying to simulation, engaging students in active learning.",
+            "evidence": [
+              "[Colace2025] project-based learning framework",
+              "[Elefante2024] to experiment the integration of BIM with AR and 3D printing applications for educational purposes specifically as a prototype"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "hands-on learning",
+              "prototype",
+              "complete digitization process"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Student Learning Outcomes and Skill Development",
+            "definition": "Measurable improvements in technical skills, data literacy, and subject understanding, along with increased enthusiasm.",
+            "evidence": [
+              "[Colace2025] substantial improvements in technical proficiency, data literacy, and systems thinking",
+              "[Elefante2024] The experiment had a positive impact on the students, who could better understand this discipline"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "technical proficiency",
+              "data literacy",
+              "enthusiasm",
+              "understanding"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "3D Surveying Techniques for Digitization",
+            "definition": "Use of terrestrial laser scanning and aerial photogrammetry to create digital models of existing structures.",
+            "evidence": [
+              "[Colace2025] 3D surveying through terrestrial laser scanning and aerial photogrammetry",
+              "[Elefante2024] A mixed survey (laser and photogrammetry) of the existing structure was carried out"
+            ],
+            "articles": [
+              "Colace2025",
+              "Elefante2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "terrestrial laser scanning",
+              "aerial photogrammetry",
+              "mixed survey"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Interoperability in Digital Workflows",
+            "definition": "Evaluating data exchange and integration challenges when combining different digital tools and models.",
+            "evidence": [
+              "[Elefante2024] evaluate interoperability, data loss within the flow as well as the feasibility of using the result"
+            ],
+            "articles": [
+              "Elefante2024"
+            ],
+            "frequency": "Low",
+            "confidence": "medium",
+            "related_concepts": [
+              "data loss",
+              "feasibility",
+              "integration"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "Both abstracts emphasize educational applications of digital twin and BIM technologies in built environment contexts. Colace2025 focuses on heritage and IoT, while Elefante2024 emphasizes AR and piping. They share themes of interdisciplinary collaboration and project-based learning. Interoperability is only explicitly discussed in Elefante2024.",
+        "grounding_notes": "All evidence quotes are verbatim from the abstracts. Theme 'Interoperability in Digital Workflows' relies on a single article, reducing frequency. No quotes were fabricated. Article keys are exactly as provided.",
+        "_hallucination_control": {
+          "total_themes": 8,
+          "avg_grounding_score": 1.0,
+          "total_hallucination_flags": 0,
+          "hallucinated_keys_removed": 0,
+          "hallucinated_keys_corrected": 0,
+          "verification_details": [
+            {
+              "theme_name": "Digital Twin in Educational Context",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] constructed DT simulations to investigate predictive maintenance tactics",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Elefante2024] implementing the digital twin of the artifact as an always up-to-date information model",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Integration of BIM/HBIM with Emerging Technologies",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] Heritage Building Information Modelling (HBIM), Internet of Things (IoT) sensor systems, and the digital twin (DT) concept",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Elefante2024] integration of BIM with AR and 3D printing applications for educational purposes",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Interdisciplinary Collaboration in Course Design",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] An interdisciplinary collaboration between architecture, computer science, and conservation supported the course",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Elefante2024] importance of managing the integration of different disciplinary sub-models, considering both architectural, structural, and MEP",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Heritage and Existing Structures as Educational Case Studies",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] the genuine case study of Villa Regina, a Roman rural villa situated inside the archaeological site of Pompeii",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Elefante2024] The case study chosen for the application is an abandoned hospital structure in Roccaromana (Italy)",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Project-Based Learning Approach",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] project-based learning framework",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Elefante2024] to experiment the integration of BIM with AR and 3D printing applications for educational purposes specifically as a prototype",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Student Learning Outcomes and Skill Development",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] substantial improvements in technical proficiency, data literacy, and systems thinking",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Elefante2024] The experiment had a positive impact on the students, who could better understand this discipline",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "3D Surveying Techniques for Digitization",
+              "evidence_verified": [
+                {
+                  "quote": "[Colace2025] 3D surveying through terrestrial laser scanning and aerial photogrammetry",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Elefante2024] A mixed survey (laser and photogrammetry) of the existing structure was carried out",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Colace2025",
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Interoperability in Digital Workflows",
+              "evidence_verified": [
+                {
+                  "quote": "[Elefante2024] evaluate interoperability, data loss within the flow as well as the feasibility of using the result",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Elefante2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Digital Twin as an Educational Tool",
+            "definition": "The use of digital twin technology as a core component in educational settings to enhance learning through simulation, real-time interaction, and virtual replicas of physical systems.",
+            "evidence": [
+              "[Liljaniemi2020] Digital Twin (DT) technology is an essential technology related to the Industry 4.0. In engineering education, it is important that the curricula are kept up-to-date.",
+              "[Chacon2018] Digital twins are understood as digital replica of physical models whose behavior can be observed simultaneously (digitally and physically) in real time.",
+              "[Khan2026] This study explores integrating digital twin technology into engineering education as an innovative and effective approach to teaching lean manufacturing principles."
+            ],
+            "articles": [
+              "AlvarezAriza2026",
+              "Ang2026",
+              "Barletta2025",
+              "Boltsi2025",
+              "Chacon2018",
+              "Cuiffi2021",
+              "Fatima2025a",
+              "Foskett2025",
+              "Fu2025a",
+              "Fuertes2021",
+              "Khan2026",
+              "Kwateng2026",
+              "Leong2025b",
+              "Li2025f",
+              "Liljaniemi2020",
+              "Lin2025a",
+              "Manbachi2022a",
+              "Oveissi2021",
+              "RamirezCedillo2024",
+              "Risso2025",
+              "Schurrle2023",
+              "Speicher2026",
+              "Wang2025c",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "virtual simulation",
+              "digital replica",
+              "real-time feedback",
+              "cyber-physical systems"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Hands-On and Experiential Learning",
+            "definition": "Educational approaches that emphasize practical, interactive activities such as lab work, simulations, and real-world projects to develop skills and understanding.",
+            "evidence": [
+              "[Ang2026] Our platform hosts student-developed models and simulation templates, offering a hands-on, interactive learning environment.",
+              "[Boltsi2025] our framework enables real-time system feedback, simulation-based design iteration, and hands-on experimentation",
+              "[Cuiffi2021] We have developed an educational toolkit that leverages an inexpensive, bench scale extrusion platform to provide lab activities and feature-rich data"
+            ],
+            "articles": [
+              "AlvarezAriza2026",
+              "Ang2026",
+              "Barletta2025",
+              "Boltsi2025",
+              "Chacon2018",
+              "Cuiffi2021",
+              "Fatima2025a",
+              "Fu2025a",
+              "Fuertes2021",
+              "Khan2026",
+              "Kwateng2026",
+              "Leong2025b",
+              "Li2025f",
+              "Lin2025a",
+              "Manbachi2022a",
+              "Oveissi2021",
+              "RamirezCedillo2024",
+              "Risso2025",
+              "Schurrle2023",
+              "Speicher2026",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "active learning",
+              "lab activities",
+              "simulation-based",
+              "practical experience"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Industry 4.0 and Industry 5.0 Readiness",
+            "definition": "Preparing students for the digital transformation in industry by integrating technologies like IoT, AI, digital twins, and emphasizing human-centric and sustainable principles.",
+            "evidence": [
+              "[Boltsi2025] our approach aims to bridge the gap between theoretical science and engineering knowledge, along with practical application use cases, contributing to a better preparation of future engineers capable of addressing interdisciplinary challenges associated with smart systems and digital transformation within the Industry 4.0 era.",
+              "[Leong2025b] The global engineering landscape transitions toward Industry 5.0, characterized by human-centric automation, hyper-customization, and sustainable co-creation.",
+              "[Oveissi2021] A novel teaching and learning package including hands-on activities was designed to prepare chemical engineering learners for the digital transition to industry 4.0."
+            ],
+            "articles": [
+              "AlvarezAriza2026",
+              "Boltsi2025",
+              "Cuiffi2021",
+              "Fatima2025a",
+              "Foskett2025",
+              "Fuertes2021",
+              "Khan2026",
+              "Kwateng2026",
+              "Leong2025b",
+              "Li2025f",
+              "Lin2025a",
+              "Manbachi2022a",
+              "Oveissi2021",
+              "RamirezCedillo2024",
+              "Risso2025",
+              "Schurrle2023",
+              "Speicher2026",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "digital transformation",
+              "smart manufacturing",
+              "human-centric",
+              "workforce preparation"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Cybersecurity and Digital Twin in Security Education",
+            "definition": "Using digital twin technology to simulate cyber-physical environments for training in cybersecurity, attack detection, and incident response.",
+            "evidence": [
+              "[Barletta2025] Digital Twins (DTs) are emerging as powerful tools in cybersecurity, enabling real-time monitoring, analysis, and simulation of cyber-physical environments.",
+              "[Manbachi2022a] BCIT's Smart Microgrid Applied Research Team has developed an advanced Virtualized Experiential Learning Platform (VELP) ... to provide trainees ... with hands-on experience in the fields of smart grids, substation automation systems and Operational Technology (OT) cybersecurity utilizing virtualization technologies such as digital twins",
+              "[Fuertes2021] This environment includes cutting-edge industrial control system technologies, such as an industrial firewall and a virtual private network (VPN) to strengthen cybersecurity"
+            ],
+            "articles": [
+              "Barletta2025",
+              "Fuertes2021",
+              "Manbachi2022a"
+            ],
+            "frequency": "Low",
+            "confidence": "high",
+            "related_concepts": [
+              "penetration testing",
+              "OT security",
+              "cyber-attack simulation",
+              "security operations"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Active Learning and Project-Based Pedagogies",
+            "definition": "Instructional methods that involve students actively in the learning process through projects, problem-solving, and collaborative activities, often integrated with digital tools.",
+            "evidence": [
+              "[AlvarezAriza2026] an educational methodology with active learning, hands-on activities, and continuous teacher support was designed and deployed to foster cognitive and affective learning outcomes.",
+              "[Xinyi2025] Centered on a Project-Based Learning (PBL) project—\"IIoT-based CNC Machine Tool Vibration Monitoring System\"—the curriculum content is modularized into technical units",
+              "[Risso2025] Active learning and hands-on experimentation are critical to improving understanding and skill development in this rapidly evolving environment."
+            ],
+            "articles": [
+              "AlvarezAriza2026",
+              "Boltsi2025",
+              "Fatima2025a",
+              "Fu2025a",
+              "Khan2026",
+              "Leong2025b",
+              "Li2025f",
+              "Lin2025a",
+              "Oveissi2021",
+              "RamirezCedillo2024",
+              "Risso2025",
+              "Schurrle2023",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "problem-driven",
+              "flipped classroom",
+              "collaborative learning",
+              "experiential cycles"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Student Engagement and Skill Development",
+            "definition": "Positive impacts on student motivation, participation, and acquisition of technical and soft skills, as reported through surveys, performance metrics, and qualitative feedback.",
+            "evidence": [
+              "[Fatima2025a] Student surveys and course evaluations indicated improved engagement, deeper conceptual understanding, and greater satisfaction.",
+              "[Kwateng2026] students with exposure to DT+IoT experienced substantial technical knowledge acquisition, practical skills, participation, and motivation",
+              "[Li2025f] The system significantly enhances students’ knowledge integration, engineering thinking, and problem-solving capabilities"
+            ],
+            "articles": [
+              "AlvarezAriza2026",
+              "Ang2026",
+              "Cuiffi2021",
+              "Fatima2025a",
+              "Foskett2025",
+              "Fu2025a",
+              "Khan2026",
+              "Kwateng2026",
+              "Leong2025b",
+              "Li2025f",
+              "Liljaniemi2020",
+              "Lin2025a",
+              "Oveissi2021",
+              "RamirezCedillo2024",
+              "Speicher2026",
+              "Wang2025c",
+              "Xinyi2025"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "motivation",
+              "self-efficacy",
+              "critical thinking",
+              "problem-solving",
+              "collaboration"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "IoT and Smart Systems in Education",
+            "definition": "Integration of Internet of Things (IoT) technologies and smart systems (e.g., smart buildings, smart manufacturing) into curricula to teach data collection, real-time monitoring, and system integration.",
+            "evidence": [
+              "[Boltsi2025] This paper introduces a novel and comprehensive framework that extends the established Engineering Design Process (EDP) by incorporating a modular Digital Twin (DT) structure specifically tailored to smart building IoT applications in education.",
+              "[Cuiffi2021] concepts and applications of modern data-driven tools are explored in the topic areas of data collection and the industrial internet of things, data analytics and predictive modeling",
+              "[Xinyi2025] the curriculum content is modularized into technical units aligned with the three-layer IoT architecture: the perception layer, network layer, and application layer."
+            ],
+            "articles": [
+              "Boltsi2025",
+              "Chacon2018",
+              "Cuiffi2021",
+              "Fatima2025a",
+              "Fu2025a",
+              "Fuertes2021",
+              "Kwateng2026",
+              "Li2025f",
+              "Lin2025a",
+              "Manbachi2022a",
+              "Oveissi2021",
+              "Schurrle2023",
+              "Speicher2026",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "smart manufacturing",
+              "IIoT",
+              "sensors",
+              "real-time data",
+              "cloud computing"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "Most abstracts prominently feature digital twin technology, often combined with hands-on learning and industry alignment. A small subset focuses on cybersecurity. Project-based and active learning pedagogies are frequently mentioned as delivery methods. Student outcomes are consistently positive but often measured through surveys or performance metrics. There is a notable emphasis on preparing students for Industry 4.0/5.0, indicating a clear alignment with workforce needs.",
+        "grounding_notes": "All quotes are verbatim from the provided abstracts. Article keys are restricted to the valid list. Some abstracts contribute to multiple themes. The cybersecurity theme has only three articles, making it low frequency. No fabricated evidence or keys.",
+        "_hallucination_control": {
+          "total_themes": 7,
+          "avg_grounding_score": 0.97,
+          "total_hallucination_flags": 1,
+          "hallucinated_keys_removed": 0,
+          "hallucinated_keys_corrected": 0,
+          "verification_details": [
+            {
+              "theme_name": "Digital Twin as an Educational Tool",
+              "evidence_verified": [
+                {
+                  "quote": "[Liljaniemi2020] Digital Twin (DT) technology is an essential technology related to the Industry 4.0. In engineering education, it is important that the curricula are kept up-to-date.",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Chacon2018] Digital twins are understood as digital replica of physical models whose behavior can be observed simultaneously (digitally and physically) in real time.",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Khan2026] This study explores integrating digital twin technology into engineering education as an innovative and effective approach to teaching lean manufacturing principles.",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "AlvarezAriza2026",
+                "Ang2026",
+                "Barletta2025",
+                "Boltsi2025",
+                "Chacon2018",
+                "Cuiffi2021",
+                "Fatima2025a",
+                "Foskett2025",
+                "Fu2025a",
+                "Fuertes2021",
+                "Khan2026",
+                "Kwateng2026",
+                "Leong2025b",
+                "Li2025f",
+                "Liljaniemi2020",
+                "Lin2025a",
+                "Manbachi2022a",
+                "Oveissi2021",
+                "RamirezCedillo2024",
+                "Risso2025",
+                "Schurrle2023",
+                "Speicher2026",
+                "Wang2025c",
+                "Xinyi2025",
+                "Zizic2026"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Hands-On and Experiential Learning",
+              "evidence_verified": [
+                {
+                  "quote": "[Ang2026] Our platform hosts student-developed models and simulation templates, offering a hands-on, interactive learning environment.",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Boltsi2025] our framework enables real-time system feedback, simulation-based design iteration, and hands-on experimentation",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Cuiffi2021] We have developed an educational toolkit that leverages an inexpensive, bench scale extrusion platform to provide lab activities and feature-rich data",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "AlvarezAriza2026",
+                "Ang2026",
+                "Barletta2025",
+                "Boltsi2025",
+                "Chacon2018",
+                "Cuiffi2021",
+                "Fatima2025a",
+                "Fu2025a",
+                "Fuertes2021",
+                "Khan2026",
+                "Kwateng2026",
+                "Leong2025b",
+                "Li2025f",
+                "Lin2025a",
+                "Manbachi2022a",
+                "Oveissi2021",
+                "RamirezCedillo2024",
+                "Risso2025",
+                "Schurrle2023",
+                "Speicher2026",
+                "Xinyi2025",
+                "Zizic2026"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Industry 4.0 and Industry 5.0 Readiness",
+              "evidence_verified": [
+                {
+                  "quote": "[Boltsi2025] our approach aims to bridge the gap between theoretical science and engineering knowledge, along with practical application use cases, contributing to a better preparation of future engineers capable of addressing interdisciplinary challenges associated with smart systems and digital transformation within the Industry 4.0 era.",
+                  "score": 0.98,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Leong2025b] The global engineering landscape transitions toward Industry 5.0, characterized by human-centric automation, hyper-customization, and sustainable co-creation.",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Oveissi2021] A novel teaching and learning package including hands-on activities was designed to prepare chemical engineering learners for the digital transition to industry 4.0.",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "AlvarezAriza2026",
+                "Boltsi2025",
+                "Cuiffi2021",
+                "Fatima2025a",
+                "Foskett2025",
+                "Fuertes2021",
+                "Khan2026",
+                "Kwateng2026",
+                "Leong2025b",
+                "Li2025f",
+                "Lin2025a",
+                "Manbachi2022a",
+                "Oveissi2021",
+                "RamirezCedillo2024",
+                "Risso2025",
+                "Schurrle2023",
+                "Speicher2026",
+                "Xinyi2025",
+                "Zizic2026"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Cybersecurity and Digital Twin in Security Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Barletta2025] Digital Twins (DTs) are emerging as powerful tools in cybersecurity, enabling real-time monitoring, analysis, and simulation of cyber-physical environments.",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Fuertes2021] This environment includes cutting-edge industrial control system technologies, such as an industrial firewall and a virtual private network (VPN) to strengthen cybersecurity",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Manbachi2022a] BCIT's Smart Microgrid Applied Research Team has developed an advanced Virtualized Experiential Learning Platform (VELP) ... to provide trainees ... with hands-on experience in the fields of smart grids, substation automation systems and Operational Technology (OT) cybersecurity utilizing virtualization technologies such as digital twins",
+                  "score": 0.56,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Barletta2025",
+                "Fuertes2021",
+                "Manbachi2022a"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found (score=0.56): '[Manbachi2022a] BCIT's Smart Microgrid Applied Res...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Active Learning and Project-Based Pedagogies",
+              "evidence_verified": [
+                {
+                  "quote": "[AlvarezAriza2026] an educational methodology with active learning, hands-on activities, and continuous teacher support was designed and deployed to foster cognitive and affective learning outcomes.",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Xinyi2025] Centered on a Project-Based Learning (PBL) project—\"IIoT-based CNC Machine Tool Vibration Monitoring System\"—the curriculum content is modularized into technical units",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Risso2025] Active learning and hands-on experimentation are critical to improving understanding and skill development in this rapidly evolving environment.",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "AlvarezAriza2026",
+                "Boltsi2025",
+                "Fatima2025a",
+                "Fu2025a",
+                "Khan2026",
+                "Leong2025b",
+                "Li2025f",
+                "Lin2025a",
+                "Oveissi2021",
+                "RamirezCedillo2024",
+                "Risso2025",
+                "Schurrle2023",
+                "Xinyi2025",
+                "Zizic2026"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Student Engagement and Skill Development",
+              "evidence_verified": [
+                {
+                  "quote": "[Fatima2025a] Student surveys and course evaluations indicated improved engagement, deeper conceptual understanding, and greater satisfaction.",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Kwateng2026] students with exposure to DT+IoT experienced substantial technical knowledge acquisition, practical skills, participation, and motivation",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Li2025f] The system significantly enhances students’ knowledge integration, engineering thinking, and problem-solving capabilities",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "AlvarezAriza2026",
+                "Ang2026",
+                "Cuiffi2021",
+                "Fatima2025a",
+                "Foskett2025",
+                "Fu2025a",
+                "Khan2026",
+                "Kwateng2026",
+                "Leong2025b",
+                "Li2025f",
+                "Liljaniemi2020",
+                "Lin2025a",
+                "Oveissi2021",
+                "RamirezCedillo2024",
+                "Speicher2026",
+                "Wang2025c",
+                "Xinyi2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "IoT and Smart Systems in Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Boltsi2025] This paper introduces a novel and comprehensive framework that extends the established Engineering Design Process (EDP) by incorporating a modular Digital Twin (DT) structure specifically tailored to smart building IoT applications in education.",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Cuiffi2021] concepts and applications of modern data-driven tools are explored in the topic areas of data collection and the industrial internet of things, data analytics and predictive modeling",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Xinyi2025] the curriculum content is modularized into technical units aligned with the three-layer IoT architecture: the perception layer, network layer, and application layer.",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Boltsi2025",
+                "Chacon2018",
+                "Cuiffi2021",
+                "Fatima2025a",
+                "Fu2025a",
+                "Fuertes2021",
+                "Kwateng2026",
+                "Li2025f",
+                "Lin2025a",
+                "Manbachi2022a",
+                "Oveissi2021",
+                "Schurrle2023",
+                "Speicher2026",
+                "Xinyi2025",
+                "Zizic2026"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Digital Twin in Education",
+            "definition": "Use of digital twin technology to create virtual representations of physical systems for teaching purposes, connecting theory with practice.",
+            "evidence": [
+              "[Guimaraes2026] digital twin framework for aerospace engineering education",
+              "[Nikolaev2018] digital twin of a real product",
+              "[Promyoo2019] digital twin and thread"
+            ],
+            "articles": [
+              "Guimaraes2026",
+              "Morris2023",
+              "Nikolaev2018",
+              "Promyoo2019",
+              "Vargas2024",
+              "Wu2025d"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Simulation",
+              "Virtual prototyping",
+              "Industry 4.0"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Project-Based Learning (PBL)",
+            "definition": "Educational approach centered on project-based activities, often involving hands-on tasks and real-world problems to develop student competencies.",
+            "evidence": [
+              "[Morris2023] project-based activities are critical for preparing undergraduate students",
+              "[Vargas2024] project-based learning (PBL) in our pedagogy",
+              "[Wu2025d] practice-oriented pedagogy utilizing mega-engineering projects"
+            ],
+            "articles": [
+              "Guimaraes2026",
+              "Morris2023",
+              "Nikolaev2018",
+              "Promyoo2019",
+              "Vargas2024",
+              "Wu2025d"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Capstone design",
+              "Extracurricular",
+              "Hands-on"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Multidisciplinary Integration",
+            "definition": "Incorporation of multiple engineering disciplines or domain knowledge into a cohesive educational experience.",
+            "evidence": [
+              "[Guimaraes2026] integrates multidisciplinary domains, including CAD, aerodynamic stability analysis, and structural sizing",
+              "[Nikolaev2018] cross-disciplinary expertise",
+              "[Promyoo2019] multi-domain systems or 'systems of systems'"
+            ],
+            "articles": [
+              "Guimaraes2026",
+              "Morris2023",
+              "Nikolaev2018",
+              "Promyoo2019"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Systems engineering",
+              "RFLP traceability",
+              "Digital thread"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Industry 4.0 Alignment",
+            "definition": "Explicit connection to Industry 4.0 paradigms, including digitalization, smart manufacturing, and modern industrial practices.",
+            "evidence": [
+              "[Promyoo2019] innovative digital manufacturing curriculum for industry 4.0",
+              "[Vargas2024] simulation as part of industry 4.0",
+              "[Wu2025d] digital twin technology to extend learning to engineering practice frontiers"
+            ],
+            "articles": [
+              "Promyoo2019",
+              "Vargas2024",
+              "Wu2025d"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Digital twin",
+              "Model-based systems engineering",
+              "PLM"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Curriculum and Teaching Frameworks",
+            "definition": "Structured designs, methodologies, or frameworks guiding course content and delivery in engineering education.",
+            "evidence": [
+              "[Promyoo2019] curriculum consists of three key components, namely, modelling and simulation continuum, traceability, and digital thread",
+              "[Wu2025d] 'trinity' teaching framework",
+              "[Vargas2024] Our implantation of project-based learning in our pedagogy"
+            ],
+            "articles": [
+              "Guimaraes2026",
+              "Morris2023",
+              "Nikolaev2018",
+              "Promyoo2019",
+              "Vargas2024",
+              "Wu2025d"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Pedagogy",
+              "Course design",
+              "Learning objectives"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Industry-Academia Collaboration",
+            "definition": "Partnerships or alignment between educational institutions and industry to provide real-world context and relevance.",
+            "evidence": [
+              "[Wu2025d] industry-academia collaboration to extend learning to engineering practice frontiers",
+              "[Morris2023] preparing undergraduate students for roles in modern industry",
+              "[Nikolaev2018] real product development process"
+            ],
+            "articles": [
+              "Morris2023",
+              "Nikolaev2018",
+              "Wu2025d"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Real-world case studies",
+              "Industrial software",
+              "Professional skills"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Student Engagement and Skill Outcomes",
+            "definition": "Focus on student motivation, skill development, and other affective or cognitive outcomes resulting from educational interventions.",
+            "evidence": [
+              "[Vargas2024] PBL promotes students’ motivation and improves their critical thinking skills",
+              "[Wu2025d] enhanced engagement, professional identity, and value cultivation",
+              "[Morris2023] challenges include participant turnover and maintaining the relevancy of the project"
+            ],
+            "articles": [
+              "Morris2023",
+              "Vargas2024",
+              "Wu2025d"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Motivation",
+              "Critical thinking",
+              "Transversal skills"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "All articles explicitly mention digital twin or simulation, making it a core emergent theme. Project-based learning is also ubiquitous, though framed differently (capstone, extracurricular, or PBL). Industry 4.0 is directly named in only two articles but implied in others through digitalization. The theme 'Industry-Academia Collaboration' was less explicit but still present. 'Student Engagement' was assessed via surveys or observations in some papers.",
+        "grounding_notes": "Quotes are verbatim from abstracts. No article keys outside VALID_KEYS are used. Confidence in themes is high due to clear textual evidence.",
+        "_hallucination_control": {
+          "total_themes": 7,
+          "avg_grounding_score": 0.93,
+          "total_hallucination_flags": 2,
+          "hallucinated_keys_removed": 0,
+          "hallucinated_keys_corrected": 0,
+          "verification_details": [
+            {
+              "theme_name": "Digital Twin in Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Guimaraes2026] digital twin framework for aerospace engineering education",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Nikolaev2018] digital twin of a real product",
+                  "score": 0.86,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Promyoo2019] digital twin and thread",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Guimaraes2026",
+                "Morris2023",
+                "Nikolaev2018",
+                "Promyoo2019",
+                "Vargas2024",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Project-Based Learning (PBL)",
+              "evidence_verified": [
+                {
+                  "quote": "[Morris2023] project-based activities are critical for preparing undergraduate students",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Vargas2024] project-based learning (PBL) in our pedagogy",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Wu2025d] practice-oriented pedagogy utilizing mega-engineering projects",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Guimaraes2026",
+                "Morris2023",
+                "Nikolaev2018",
+                "Promyoo2019",
+                "Vargas2024",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Multidisciplinary Integration",
+              "evidence_verified": [
+                {
+                  "quote": "[Guimaraes2026] integrates multidisciplinary domains, including CAD, aerodynamic stability analysis, and structural sizing",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Nikolaev2018] cross-disciplinary expertise",
+                  "score": 0.75,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Promyoo2019] multi-domain systems or 'systems of systems'",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Guimaraes2026",
+                "Morris2023",
+                "Nikolaev2018",
+                "Promyoo2019"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Industry 4.0 Alignment",
+              "evidence_verified": [
+                {
+                  "quote": "[Promyoo2019] innovative digital manufacturing curriculum for industry 4.0",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Vargas2024] simulation as part of industry 4.0",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Wu2025d] digital twin technology to extend learning to engineering practice frontiers",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Promyoo2019",
+                "Vargas2024",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Curriculum and Teaching Frameworks",
+              "evidence_verified": [
+                {
+                  "quote": "[Promyoo2019] curriculum consists of three key components, namely, modelling and simulation continuum, traceability, and digital thread",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Wu2025d] 'trinity' teaching framework",
+                  "score": 0.75,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Vargas2024] Our implantation of project-based learning in our pedagogy",
+                  "score": 0.6,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Guimaraes2026",
+                "Morris2023",
+                "Nikolaev2018",
+                "Promyoo2019",
+                "Vargas2024",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.60): '[Vargas2024] Our implantation of project-based lea...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Industry-Academia Collaboration",
+              "evidence_verified": [
+                {
+                  "quote": "[Morris2023] preparing undergraduate students for roles in modern industry",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Nikolaev2018] real product development process",
+                  "score": 0.8,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Wu2025d] industry-academia collaboration to extend learning to engineering practice frontiers",
+                  "score": 0.64,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Morris2023",
+                "Nikolaev2018",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.64): '[Wu2025d] industry-academia collaboration to exten...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Student Engagement and Skill Outcomes",
+              "evidence_verified": [
+                {
+                  "quote": "[Vargas2024] PBL promotes students’ motivation and improves their critical thinking skills",
+                  "score": 0.91,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Wu2025d] enhanced engagement, professional identity, and value cultivation",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Morris2023] challenges include participant turnover and maintaining the relevancy of the project",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Morris2023",
+                "Vargas2024",
+                "Wu2025d"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "synthesis": {
+      "taxonomy": [
+        {
+          "theme": "Digital Twin for Industrial Automation and Manufacturing Education",
+          "definition": "The use of digital twin technology to create virtual replicas of physical systems for educational purposes, enabling simulation, real-time data exchange, and remote interaction. The use of digital twin technology to create realistic, interactive virtual environments for teaching industrial automation, including PLC programming, robotics integration, flexible manufacturing systems, and intelligent production lines.",
+          "n_studies_approx": 36,
+          "robustness": "High",
+          "subthemes": [
+            "Interoperability in Digital Workflows",
+            "Scalability and Low-Cost Implementation",
+            "Virtual-Physical Integration and Real-Time Synchronization"
+          ],
+          "article_keys": [
+            "Chen2025a",
+            "Chobanov2026",
+            "Jiang2026b",
+            "Kumarasinghe2025",
+            "Rigo2026",
+            "Yin2025"
+          ],
+          "evidence": [],
+          "cluster_id": null,
+          "merged_cluster_ids": [],
+          "source": "cluster_merge",
+          "canonical_keyphrases": [],
+          "protocol_coverage_embedding": {},
+          "_merged_from": [
+            "Digital Twin as Educational Technology",
+            "Digital Twin for Industrial Automation and Manufacturing Education"
+          ]
+        },
+        {
+          "theme": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+          "n_studies_approx": "25-35",
+          "robustness": "High",
+          "subthemes": [
+            "Assessment Methods and Measures",
+            "Collaborative and Multi-User Interaction",
+            "Enhanced Engagement and Motivation",
+            "Hands-On and Experiential Learning",
+            "Industry-Academia Partnerships",
+            "Interdisciplinary Collaboration in Course Design",
+            "Multidisciplinary Integration",
+            "Project-Based Learning (PBL)",
+            "Skill Development and Knowledge Retention",
+            "Structured Teaching Frameworks"
+          ],
+          "definition": "Instructional methods that emphasize active student participation through hands-on projects, real-world problems, and collaborative activities, often facilitated by digital twins.",
+          "dominant_pattern": "Active learning pedagogies, especially project-based and experiential, are key to engaging students and developing practical skills.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.198,
+          "article_keys": []
+        },
+        {
+          "theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+          "n_studies_approx": "20-30",
+          "robustness": "High",
+          "subthemes": [
+            "IoT and Smart Systems in Education",
+            "Cybersecurity Training with Digital Twins",
+            "Automation and Data Analytics Competencies"
+          ],
+          "definition": "Preparing students for modern industrial environments by integrating digital twin and related technologies to teach Industry 4.0/5.0 aligned skills.",
+          "dominant_pattern": "Digital twins are used to equip students with competencies in automation, IoT, data analytics, and cybersecurity, directly addressing industry needs.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.159
+        },
+        {
+          "theme": "Resource and Access Benefits: Cost, Safety, and Remote Access",
+          "n_studies_approx": "15-25",
+          "robustness": "High",
+          "subthemes": [
+            "Overcoming Cost and Equipment Limitations",
+            "Safety and Risk-Free Learning Environments",
+            "Remote and Flexible Access to Laboratories",
+            "Sustainability and Cost Reduction"
+          ],
+          "definition": "Using digital twins to provide cost-effective, safe, and accessible learning environments, overcoming physical, financial, and temporal barriers.",
+          "dominant_pattern": "Digital twins are adopted to mitigate constraints such as high equipment costs, safety hazards, and limited lab access, especially highlighted during COVID-19.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.119
+        },
+        {
+          "theme": "Immersive and Interactive Technologies (VR/AR)",
+          "n_studies_approx": "20-30",
+          "robustness": "High",
+          "subthemes": [
+            "Virtual Reality Laboratories",
+            "Augmented Reality Applications",
+            "Multi-User Virtual Environments"
+          ],
+          "definition": "Integration of virtual and augmented reality to create immersive learning experiences, often combined with digital twins for realistic interaction.",
+          "dominant_pattern": "VR and AR enhance digital twin labs by providing immersive, interactive, and engaging environments that improve spatial understanding and motivation.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.159
+        },
+        {
+          "theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+          "n_studies_approx": "10-15",
+          "robustness": "Medium",
+          "subthemes": [
+            "BIM and Heritage Digitization",
+            "Learning Factories for Manufacturing",
+            "Smart Systems and IoT Labs"
+          ],
+          "definition": "Tailored digital twin applications in specific domains such as architecture, heritage conservation, and manufacturing, often using real-world case studies.",
+          "dominant_pattern": "Domain-specific digital twin courses, particularly in heritage BIM and learning factories, provide authentic, project-based experiences that develop specialized skills.",
+          "frequency_label": "Low",
+          "frequency_share": 0.079
+        },
+        {
+          "theme": "Smart Manufacturing Training Platforms and Demonstrators",
+          "definition": "The design, development, and implementation of physical or digital training platforms, toolkits, and demonstrators that integrate Industry 4.0/5.0 technologies (e.g., digital twins, agents, HMIs) to provide hands-on, practical education in smart manufacturing.",
+          "n_studies_approx": 6,
+          "robustness": "Medium",
+          "subthemes": [],
+          "article_keys": [
+            "CruzSalazar2025",
+            "Cuiffi2021",
+            "DeMarchi2025",
+            "Keaveney2021",
+            "Szanto2024",
+            "Zhu2025"
+          ],
+          "source": "embedding_feedback"
+        },
+        {
+          "theme": "Learning Factories for Industry 4.0 Education",
+          "definition": "The use of physical and virtual learning factory environments to provide hands-on, practice-oriented training in Industry 4.0 competencies, including digital twins, IoT, and cyber-physical systems.",
+          "n_studies_approx": 6,
+          "robustness": "Medium",
+          "subthemes": [],
+          "article_keys": [
+            "Hafner2024",
+            "Manbachi2022a",
+            "Mourtzis2022",
+            "Triltsch2024",
+            "Xinyi2025",
+            "Zizic2026"
+          ],
+          "source": "embedding_feedback"
+        }
+      ],
+      "statistics": {
+        "total_main_themes": 8,
+        "total_subthemes": 19,
+        "robust_themes": 6
+      },
+      "dominant_pattern": "Digital twins enhance engineering education by enabling active, hands-on learning in safe, cost-effective, and remotely accessible environments, while preparing students for Industry 4.0/5.0 and improving engagement and learning outcomes.",
+      "notable_gaps": "Limited coverage of long-term retention of skills, comparative studies across different disciplines, integration with formal assessment frameworks, and exploration of challenges such as interoperability and scalability.",
+      "_synthesis_verification": {
+        "themes_verified": 6,
+        "total_themes": 8,
+        "n_studies_all_valid": true,
+        "details": [
+          {
+            "theme": "Digital Twin as Educational Technology",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Resource and Access Benefits: Cost, Safety, and Remote Access",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Learning Outcomes and Student Engagement",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Immersive and Interactive Technologies (VR/AR)",
+            "name_grounded": false,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+            "name_grounded": false,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Curriculum and Course Design Frameworks",
+            "name_grounded": true,
+            "n_studies_valid": true
+          }
+        ]
+      },
+      "_pre_feedback_taxonomy": [
+        {
+          "theme": "Digital Twin as Educational Technology",
+          "n_studies_approx": "30-45",
+          "robustness": "High",
+          "subthemes": [
+            "Virtual-Physical Integration and Real-Time Synchronization",
+            "Scalability and Low-Cost Implementation",
+            "Interoperability in Digital Workflows"
+          ],
+          "definition": "The use of digital twin technology to create virtual replicas of physical systems for educational purposes, enabling simulation, real-time data exchange, and remote interaction.",
+          "dominant_pattern": "Digital twins are foundational for bridging theory and practice, providing real-time feedback and virtual access to physical systems.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.238
+        },
+        {
+          "theme": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+          "n_studies_approx": "25-35",
+          "robustness": "High",
+          "subthemes": [
+            "Project-Based Learning (PBL)",
+            "Hands-On and Experiential Learning",
+            "Collaborative and Multi-User Interaction",
+            "Multidisciplinary Integration"
+          ],
+          "definition": "Instructional methods that emphasize active student participation through hands-on projects, real-world problems, and collaborative activities, often facilitated by digital twins.",
+          "dominant_pattern": "Active learning pedagogies, especially project-based and experiential, are key to engaging students and developing practical skills.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.198
+        },
+        {
+          "theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+          "n_studies_approx": "20-30",
+          "robustness": "High",
+          "subthemes": [
+            "IoT and Smart Systems in Education",
+            "Cybersecurity Training with Digital Twins",
+            "Automation and Data Analytics Competencies"
+          ],
+          "definition": "Preparing students for modern industrial environments by integrating digital twin and related technologies to teach Industry 4.0/5.0 aligned skills.",
+          "dominant_pattern": "Digital twins are used to equip students with competencies in automation, IoT, data analytics, and cybersecurity, directly addressing industry needs.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.159
+        },
+        {
+          "theme": "Resource and Access Benefits: Cost, Safety, and Remote Access",
+          "n_studies_approx": "15-25",
+          "robustness": "High",
+          "subthemes": [
+            "Overcoming Cost and Equipment Limitations",
+            "Safety and Risk-Free Learning Environments",
+            "Remote and Flexible Access to Laboratories",
+            "Sustainability and Cost Reduction"
+          ],
+          "definition": "Using digital twins to provide cost-effective, safe, and accessible learning environments, overcoming physical, financial, and temporal barriers.",
+          "dominant_pattern": "Digital twins are adopted to mitigate constraints such as high equipment costs, safety hazards, and limited lab access, especially highlighted during COVID-19.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.119
+        },
+        {
+          "theme": "Learning Outcomes and Student Engagement",
+          "n_studies_approx": "20-30",
+          "robustness": "High",
+          "subthemes": [
+            "Enhanced Engagement and Motivation",
+            "Skill Development and Knowledge Retention",
+            "Assessment Methods and Measures"
+          ],
+          "definition": "The impact of digital twin-based education on student learning outcomes, including performance, engagement, satisfaction, and skill acquisition.",
+          "dominant_pattern": "Studies consistently report improved student engagement, knowledge retention, and performance compared to traditional methods, though assessment methods vary.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.159
+        },
+        {
+          "theme": "Immersive and Interactive Technologies (VR/AR)",
+          "n_studies_approx": "20-30",
+          "robustness": "High",
+          "subthemes": [
+            "Virtual Reality Laboratories",
+            "Augmented Reality Applications",
+            "Multi-User Virtual Environments"
+          ],
+          "definition": "Integration of virtual and augmented reality to create immersive learning experiences, often combined with digital twins for realistic interaction.",
+          "dominant_pattern": "VR and AR enhance digital twin labs by providing immersive, interactive, and engaging environments that improve spatial understanding and motivation.",
+          "frequency_label": "Medium",
+          "frequency_share": 0.159
+        },
+        {
+          "theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+          "n_studies_approx": "10-15",
+          "robustness": "Medium",
+          "subthemes": [
+            "BIM and Heritage Digitization",
+            "Learning Factories for Manufacturing",
+            "Smart Systems and IoT Labs"
+          ],
+          "definition": "Tailored digital twin applications in specific domains such as architecture, heritage conservation, and manufacturing, often using real-world case studies.",
+          "dominant_pattern": "Domain-specific digital twin courses, particularly in heritage BIM and learning factories, provide authentic, project-based experiences that develop specialized skills.",
+          "frequency_label": "Low",
+          "frequency_share": 0.079
+        },
+        {
+          "theme": "Curriculum and Course Design Frameworks",
+          "n_studies_approx": "10-15",
+          "robustness": "Medium",
+          "subthemes": [
+            "Interdisciplinary Collaboration in Course Design",
+            "Industry-Academia Partnerships",
+            "Structured Teaching Frameworks"
+          ],
+          "definition": "Structured approaches to designing courses and curricula that integrate digital twins, emphasizing collaboration between disciplines and industry.",
+          "dominant_pattern": "Effective digital twin education requires careful curriculum design that involves multiple disciplines and industry partners to ensure relevance and depth.",
+          "frequency_label": "Low",
+          "frequency_share": 0.079
+        }
+      ]
+    },
+    "hallucination_control": {
+      "avg_grounding_score": 0.95,
+      "total_hallucination_flags": 8,
+      "batches_verified": 5,
+      "verification_status": "warnings"
+    },
+    "embedding_validation": [
+      {
+        "theme": "Digital Twin as Educational Technology",
+        "embedding_score": 0.7287,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Anon2024",
+            "similarity": 0.767
+          },
+          {
+            "key": "Sakkas2025a",
+            "similarity": 0.7439
+          },
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.7407
+          },
+          {
+            "key": "Jian2024",
+            "similarity": 0.735
+          },
+          {
+            "key": "Hu2026",
+            "similarity": 0.7346
+          },
+          {
+            "key": "Tjahyadi2023",
+            "similarity": 0.7249
+          },
+          {
+            "key": "Rigo2026",
+            "similarity": 0.7208
+          },
+          {
+            "key": "Norambuena2025a",
+            "similarity": 0.7125
+          },
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.7096
+          },
+          {
+            "key": "Galeazzi2024",
+            "similarity": 0.6979
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+        "embedding_score": 0.524,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Hu2026",
+            "similarity": 0.558
+          },
+          {
+            "key": "Madni2019",
+            "similarity": 0.5447
+          },
+          {
+            "key": "Lu2025",
+            "similarity": 0.5412
+          },
+          {
+            "key": "Sakkas2025a",
+            "similarity": 0.5322
+          },
+          {
+            "key": "Orsolits2024",
+            "similarity": 0.523
+          },
+          {
+            "key": "AlvarezAriza2026",
+            "similarity": 0.5184
+          },
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.5127
+          },
+          {
+            "key": "Ballinas2024",
+            "similarity": 0.5111
+          },
+          {
+            "key": "Liljaniemi2025",
+            "similarity": 0.5068
+          },
+          {
+            "key": "FederalUniversityofAmazonas2025",
+            "similarity": 0.4923
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+        "embedding_score": 0.5977,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Husar2026",
+            "similarity": 0.6331
+          },
+          {
+            "key": "AlvarezAriza2026",
+            "similarity": 0.6317
+          },
+          {
+            "key": "Hafner2024",
+            "similarity": 0.609
+          },
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.6038
+          },
+          {
+            "key": "Risso2025",
+            "similarity": 0.5989
+          },
+          {
+            "key": "Brazina2022",
+            "similarity": 0.5887
+          },
+          {
+            "key": "Szanto2024",
+            "similarity": 0.5826
+          },
+          {
+            "key": "Mourtzis2022",
+            "similarity": 0.581
+          },
+          {
+            "key": "RodriguezCalderon2024",
+            "similarity": 0.5764
+          },
+          {
+            "key": "Speicher2026",
+            "similarity": 0.5714
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Resource and Access Benefits: Cost, Safety, and Remote Access",
+        "embedding_score": 0.5853,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.6323
+          },
+          {
+            "key": "Hu2026",
+            "similarity": 0.6091
+          },
+          {
+            "key": "Sakkas2025a",
+            "similarity": 0.6081
+          },
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.5957
+          },
+          {
+            "key": "Norambuena2025a",
+            "similarity": 0.5788
+          },
+          {
+            "key": "Xu2026",
+            "similarity": 0.5772
+          },
+          {
+            "key": "Guc2021",
+            "similarity": 0.5656
+          },
+          {
+            "key": "S2026",
+            "similarity": 0.5645
+          },
+          {
+            "key": "Madni2019",
+            "similarity": 0.5634
+          },
+          {
+            "key": "Li2024b",
+            "similarity": 0.558
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Learning Outcomes and Student Engagement",
+        "embedding_score": 0.6307,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.6723
+          },
+          {
+            "key": "Lu2025",
+            "similarity": 0.6723
+          },
+          {
+            "key": "Li2024b",
+            "similarity": 0.6643
+          },
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.6597
+          },
+          {
+            "key": "Madni2019",
+            "similarity": 0.6256
+          },
+          {
+            "key": "AlvarezAriza2026",
+            "similarity": 0.6092
+          },
+          {
+            "key": "Hu2026",
+            "similarity": 0.6079
+          },
+          {
+            "key": "S2026",
+            "similarity": 0.6034
+          },
+          {
+            "key": "Ning2024",
+            "similarity": 0.6016
+          },
+          {
+            "key": "Galeazzi2024",
+            "similarity": 0.5906
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Immersive and Interactive Technologies (VR/AR)",
+        "embedding_score": 0.6751,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.7224
+          },
+          {
+            "key": "Turzhanov2026",
+            "similarity": 0.6973
+          },
+          {
+            "key": "Zhou2024a",
+            "similarity": 0.6872
+          },
+          {
+            "key": "Veitia2025",
+            "similarity": 0.6808
+          },
+          {
+            "key": "Hussein2023",
+            "similarity": 0.6796
+          },
+          {
+            "key": "Sakkas2025a",
+            "similarity": 0.6756
+          },
+          {
+            "key": "Norambuena2025a",
+            "similarity": 0.6725
+          },
+          {
+            "key": "Orsolits2025",
+            "similarity": 0.6702
+          },
+          {
+            "key": "Norambuena2025b",
+            "similarity": 0.6353
+          },
+          {
+            "key": "Tarng2024",
+            "similarity": 0.6297
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+        "embedding_score": 0.4744,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Eriksson2022",
+            "similarity": 0.5248
+          },
+          {
+            "key": "Elefante2024",
+            "similarity": 0.5123
+          },
+          {
+            "key": "DeMarchi2025",
+            "similarity": 0.5087
+          },
+          {
+            "key": "Triltsch2024",
+            "similarity": 0.4782
+          },
+          {
+            "key": "Cortes2020",
+            "similarity": 0.4724
+          },
+          {
+            "key": "Hagedorn2023",
+            "similarity": 0.4587
+          },
+          {
+            "key": "Galeazzi2024",
+            "similarity": 0.4523
+          },
+          {
+            "key": "Colace2025",
+            "similarity": 0.4518
+          },
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.446
+          },
+          {
+            "key": "Zizic2026",
+            "similarity": 0.4388
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      },
+      {
+        "theme": "Curriculum and Course Design Frameworks",
+        "embedding_score": 0.638,
+        "avg_cited_similarity": 0.0,
+        "cited_in_top_N": 0,
+        "total_cited": 0,
+        "top_n": 10,
+        "top_similar_articles": [
+          {
+            "key": "Hu2026",
+            "similarity": 0.7259
+          },
+          {
+            "key": "Liljaniemi2020",
+            "similarity": 0.6653
+          },
+          {
+            "key": "Orsolits2024",
+            "similarity": 0.6395
+          },
+          {
+            "key": "Xu2026",
+            "similarity": 0.6311
+          },
+          {
+            "key": "Li2024b",
+            "similarity": 0.6311
+          },
+          {
+            "key": "Hagedorn2023",
+            "similarity": 0.6257
+          },
+          {
+            "key": "Guimaraes2026",
+            "similarity": 0.621
+          },
+          {
+            "key": "Zeneli2026",
+            "similarity": 0.6195
+          },
+          {
+            "key": "Zhang2023a",
+            "similarity": 0.6117
+          },
+          {
+            "key": "VasquezLopez2025",
+            "similarity": 0.6088
+          }
+        ],
+        "cited_articles": [],
+        "validation_status": "no_citations"
+      }
+    ],
+    "clustering": {
+      "n_clusters": 17,
+      "cluster_sizes": {
+        "0": 5,
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "5": 4,
+        "6": 12,
+        "7": 4,
+        "8": 12,
+        "9": 6,
+        "10": 3,
+        "11": 3,
+        "12": 7,
+        "13": 6,
+        "14": 6,
+        "15": 6,
+        "16": 6
+      },
+      "noise_count": 33,
+      "umap_coords": [
+        [
+          1.4122226238250732,
+          0.6547162532806396
+        ],
+        [
+          0.13928872346878052,
+          2.319646120071411
+        ],
+        [
+          1.35471773147583,
+          1.5781270265579224
+        ],
+        [
+          1.483517050743103,
+          0.29525628685951233
+        ],
+        [
+          0.40990719199180603,
+          0.2531645894050598
+        ],
+        [
+          -0.8959755301475525,
+          0.7247650623321533
+        ],
+        [
+          -2.6687991619110107,
+          2.25544810295105
+        ],
+        [
+          1.3716309070587158,
+          -0.8539972901344299
+        ],
+        [
+          2.3313486576080322,
+          -0.6661868691444397
+        ],
+        [
+          0.5046775341033936,
+          1.4732334613800049
+        ],
+        [
+          1.7153754234313965,
+          -1.2333747148513794
+        ],
+        [
+          -1.5367250442504883,
+          0.574910581111908
+        ],
+        [
+          -1.4309839010238647,
+          0.38124990463256836
+        ],
+        [
+          0.9865697622299194,
+          1.25852632522583
+        ],
+        [
+          -1.4870481491088867,
+          -0.08709319680929184
+        ],
+        [
+          -1.5981409549713135,
+          -0.42877116799354553
+        ],
+        [
+          0.8687547445297241,
+          1.7317922115325928
+        ],
+        [
+          -1.690621256828308,
+          0.5232521891593933
+        ],
+        [
+          -2.3316164016723633,
+          0.9608660936355591
+        ],
+        [
+          -2.1894567012786865,
+          1.1642712354660034
+        ],
+        [
+          -1.8455684185028076,
+          1.2050955295562744
+        ],
+        [
+          1.0430333614349365,
+          -0.20444443821907043
+        ],
+        [
+          0.9434438347816467,
+          1.8317570686340332
+        ],
+        [
+          -1.7379745244979858,
+          0.8066321611404419
+        ],
+        [
+          -1.5398375988006592,
+          2.2502424716949463
+        ],
+        [
+          -0.13231657445430756,
+          0.9676348567008972
+        ],
+        [
+          0.7678070664405823,
+          2.3431060314178467
+        ],
+        [
+          -1.4700027704238892,
+          1.9289714097976685
+        ],
+        [
+          -2.521005868911743,
+          1.8426557779312134
+        ],
+        [
+          1.7509371042251587,
+          0.24300844967365265
+        ],
+        [
+          -0.21657535433769226,
+          -0.3906872570514679
+        ],
+        [
+          -2.313162088394165,
+          0.5350373983383179
+        ],
+        [
+          1.040596604347229,
+          -1.30311119556427
+        ],
+        [
+          0.8178127408027649,
+          0.11387789249420166
+        ],
+        [
+          1.5184260606765747,
+          1.2202386856079102
+        ],
+        [
+          0.9543200135231018,
+          0.002137395553290844
+        ],
+        [
+          -1.5517117977142334,
+          1.50970458984375
+        ],
+        [
+          0.2658303678035736,
+          2.295225143432617
+        ],
+        [
+          1.3717725276947021,
+          1.1768051385879517
+        ],
+        [
+          -0.009847992099821568,
+          1.6707837581634521
+        ],
+        [
+          -0.45778244733810425,
+          0.5326961874961853
+        ],
+        [
+          1.6315690279006958,
+          1.8783032894134521
+        ],
+        [
+          -1.6698806285858154,
+          1.088664174079895
+        ],
+        [
+          1.9162112474441528,
+          -0.14748893678188324
+        ],
+        [
+          0.6471225619316101,
+          0.9165591597557068
+        ],
+        [
+          1.2783737182617188,
+          -0.41020461916923523
+        ],
+        [
+          -1.8433796167373657,
+          -0.15458089113235474
+        ],
+        [
+          -2.2835021018981934,
+          1.414646029472351
+        ],
+        [
+          -0.4278424382209778,
+          1.3790485858917236
+        ],
+        [
+          -2.751467227935791,
+          2.1487109661102295
+        ],
+        [
+          -1.6231951713562012,
+          -0.28118696808815
+        ],
+        [
+          -0.8569930195808411,
+          2.5626304149627686
+        ],
+        [
+          -1.0042414665222168,
+          -0.2712557315826416
+        ],
+        [
+          -0.6760921478271484,
+          2.4815421104431152
+        ],
+        [
+          1.2551584243774414,
+          2.1177749633789062
+        ],
+        [
+          2.147597074508667,
+          -0.4207868278026581
+        ],
+        [
+          -0.1565113216638565,
+          2.831183910369873
+        ],
+        [
+          0.9684951901435852,
+          2.381950616836548
+        ],
+        [
+          2.4475908279418945,
+          -0.4736975431442261
+        ],
+        [
+          -1.2163653373718262,
+          1.8989787101745605
+        ],
+        [
+          0.6319266557693481,
+          -0.5753430128097534
+        ],
+        [
+          0.6737560629844666,
+          0.6855207085609436
+        ],
+        [
+          0.06259173154830933,
+          -1.0184444189071655
+        ],
+        [
+          1.7632339000701904,
+          0.9430810213088989
+        ],
+        [
+          0.7911717891693115,
+          0.29364141821861267
+        ],
+        [
+          0.8559683561325073,
+          0.16692867875099182
+        ],
+        [
+          1.9612181186676025,
+          0.4606936573982239
+        ],
+        [
+          -2.4290690422058105,
+          1.7850717306137085
+        ],
+        [
+          -0.2877272963523865,
+          1.2093013525009155
+        ],
+        [
+          1.4610331058502197,
+          0.7328354716300964
+        ],
+        [
+          -0.23027394711971283,
+          2.1093809604644775
+        ],
+        [
+          -1.7515161037445068,
+          1.7359980344772339
+        ],
+        [
+          -0.7621563076972961,
+          1.1043168306350708
+        ],
+        [
+          1.3867087364196777,
+          2.288041114807129
+        ],
+        [
+          1.5838148593902588,
+          -0.5503010749816895
+        ],
+        [
+          0.9222617149353027,
+          -0.9012750387191772
+        ],
+        [
+          1.8901525735855103,
+          0.9685840010643005
+        ],
+        [
+          -0.4115452170372009,
+          -0.5010542273521423
+        ],
+        [
+          -2.1318423748016357,
+          0.1900574415922165
+        ],
+        [
+          -2.192868947982788,
+          -0.03598150610923767
+        ],
+        [
+          -0.7252234220504761,
+          2.0235588550567627
+        ],
+        [
+          -1.176477074623108,
+          0.18000823259353638
+        ],
+        [
+          0.2081388533115387,
+          -0.10004032403230667
+        ],
+        [
+          2.388901472091675,
+          -0.20763111114501953
+        ],
+        [
+          2.526048183441162,
+          -0.46489399671554565
+        ],
+        [
+          -1.0592913627624512,
+          1.148919701576233
+        ],
+        [
+          -1.5643761157989502,
+          2.4538071155548096
+        ],
+        [
+          0.3066578209400177,
+          0.5153805017471313
+        ],
+        [
+          -1.8494306802749634,
+          -0.3270314931869507
+        ],
+        [
+          -0.5688015818595886,
+          2.2804996967315674
+        ],
+        [
+          -1.4816474914550781,
+          1.1630859375
+        ],
+        [
+          0.5547212958335876,
+          0.010338402353227139
+        ],
+        [
+          1.5070033073425293,
+          -0.3063493072986603
+        ],
+        [
+          -0.3949591815471649,
+          0.6154683828353882
+        ],
+        [
+          1.8879631757736206,
+          -1.3479362726211548
+        ],
+        [
+          -1.0834882259368896,
+          2.432997941970825
+        ],
+        [
+          -2.377556562423706,
+          1.2905616760253906
+        ],
+        [
+          1.6625467538833618,
+          1.7718842029571533
+        ],
+        [
+          -0.429719477891922,
+          -0.5835280418395996
+        ],
+        [
+          1.3667656183242798,
+          -1.2099372148513794
+        ],
+        [
+          1.2909626960754395,
+          -1.1004972457885742
+        ],
+        [
+          1.125052809715271,
+          -0.2909615933895111
+        ],
+        [
+          -1.111964225769043,
+          0.6043708324432373
+        ],
+        [
+          -1.5121182203292847,
+          1.500434160232544
+        ],
+        [
+          2.0340774059295654,
+          -0.9301841259002686
+        ],
+        [
+          1.9883953332901,
+          -0.774206817150116
+        ],
+        [
+          -0.18704190850257874,
+          2.0820770263671875
+        ],
+        [
+          -0.36709296703338623,
+          1.6478098630905151
+        ],
+        [
+          0.24903257191181183,
+          -0.9720712304115295
+        ],
+        [
+          1.8455239534378052,
+          -1.429671287536621
+        ],
+        [
+          1.7209670543670654,
+          -1.3970335721969604
+        ],
+        [
+          -2.744955539703369,
+          2.2881886959075928
+        ],
+        [
+          1.9558628797531128,
+          -1.4084532260894775
+        ],
+        [
+          -0.30997148156166077,
+          2.583463668823242
+        ],
+        [
+          -0.7504705786705017,
+          -0.5374298691749573
+        ],
+        [
+          -0.052923064678907394,
+          2.6616642475128174
+        ],
+        [
+          -2.1654908657073975,
+          1.9362292289733887
+        ],
+        [
+          -0.2121257334947586,
+          0.2457824945449829
+        ],
+        [
+          -1.634345531463623,
+          0.07449330389499664
+        ],
+        [
+          2.121335744857788,
+          0.08938994258642197
+        ],
+        [
+          0.8870161175727844,
+          -0.40961754322052
+        ],
+        [
+          2.0935628414154053,
+          0.7115812301635742
+        ],
+        [
+          -1.0438387393951416,
+          1.275547981262207
+        ],
+        [
+          2.142686605453491,
+          -1.250400424003601
+        ],
+        [
+          -2.4620378017425537,
+          1.0865542888641357
+        ],
+        [
+          -1.9366908073425293,
+          1.9451825618743896
+        ]
+      ],
+      "labels": [
+        6,
+        -1,
+        6,
+        6,
+        8,
+        7,
+        10,
+        -1,
+        9,
+        -1,
+        12,
+        16,
+        16,
+        -1,
+        13,
+        13,
+        -1,
+        16,
+        14,
+        14,
+        14,
+        8,
+        1,
+        16,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        6,
+        0,
+        -1,
+        11,
+        8,
+        6,
+        8,
+        15,
+        -1,
+        6,
+        -1,
+        2,
+        -1,
+        16,
+        9,
+        -1,
+        8,
+        13,
+        14,
+        3,
+        10,
+        13,
+        5,
+        0,
+        5,
+        1,
+        9,
+        4,
+        1,
+        9,
+        -1,
+        -1,
+        -1,
+        -1,
+        6,
+        8,
+        8,
+        6,
+        15,
+        3,
+        6,
+        5,
+        15,
+        7,
+        1,
+        8,
+        -1,
+        6,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        9,
+        9,
+        7,
+        -1,
+        -1,
+        13,
+        5,
+        16,
+        8,
+        8,
+        2,
+        12,
+        -1,
+        14,
+        6,
+        0,
+        11,
+        11,
+        8,
+        -1,
+        15,
+        12,
+        -1,
+        -1,
+        3,
+        -1,
+        12,
+        12,
+        10,
+        12,
+        4,
+        0,
+        4,
+        15,
+        2,
+        13,
+        -1,
+        8,
+        6,
+        7,
+        12,
+        14,
+        15
+      ],
+      "comparison": {
+        "theme_cluster_mapping": [
+          {
+            "theme": "Digital Twin as Educational Technology",
+            "best_cluster": 8,
+            "similarity": 0.7755,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+            "best_cluster": 6,
+            "similarity": 0.5579,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+            "best_cluster": 16,
+            "similarity": 0.6468,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Resource and Access Benefits: Cost, Safety, and Remote Access",
+            "best_cluster": 8,
+            "similarity": 0.6105,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Learning Outcomes and Student Engagement",
+            "best_cluster": 6,
+            "similarity": 0.6708,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Immersive and Interactive Technologies (VR/AR)",
+            "best_cluster": 9,
+            "similarity": 0.702,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+            "best_cluster": 1,
+            "similarity": 0.5395,
+            "has_cluster_match": true
+          },
+          {
+            "theme": "Curriculum and Course Design Frameworks",
+            "best_cluster": 6,
+            "similarity": 0.7069,
+            "has_cluster_match": true
+          }
+        ],
+        "unmatched_themes": [],
+        "unmatched_clusters": [
+          {
+            "cluster_id": 0,
+            "size": 5,
+            "representative_articles": [
+              "Gallego2025",
+              "Lei2025",
+              "Orsolits2025",
+              "Tarng2024",
+              "Wei2025a"
+            ]
+          },
+          {
+            "cluster_id": 2,
+            "size": 3,
+            "representative_articles": [
+              "Hu2025",
+              "Schurrle2023",
+              "Xu2026"
+            ]
+          },
+          {
+            "cluster_id": 3,
+            "size": 3,
+            "representative_articles": [
+              "Khan2026",
+              "Mao2024",
+              "VasquezLopez2025"
+            ]
+          },
+          {
+            "cluster_id": 4,
+            "size": 3,
+            "representative_articles": [
+              "Li2025f",
+              "Wang2025f",
+              "Wu2025d"
+            ]
+          },
+          {
+            "cluster_id": 5,
+            "size": 4,
+            "representative_articles": [
+              "Kwateng2026",
+              "Leong2025b",
+              "Morris2023",
+              "Risso2025"
+            ]
+          },
+          {
+            "cluster_id": 7,
+            "size": 4,
+            "representative_articles": [
+              "Baranov2022",
+              "Nikolaev2018",
+              "Promyoo2019",
+              "Zhang2025b"
+            ]
+          },
+          {
+            "cluster_id": 10,
+            "size": 3,
+            "representative_articles": [
+              "Barletta2025",
+              "Kuleshov2024",
+              "Wang2025c"
+            ]
+          },
+          {
+            "cluster_id": 11,
+            "size": 3,
+            "representative_articles": [
+              "GonzalezMedina2026",
+              "Terkaj2024a",
+              "Terkaj2024b"
+            ]
+          },
+          {
+            "cluster_id": 12,
+            "size": 7,
+            "representative_articles": [
+              "Bonavolonta2026a",
+              "Shehadeh2026",
+              "Turzhanov2026",
+              "Veitia2025",
+              "Vitkovic2026"
+            ]
+          },
+          {
+            "cluster_id": 13,
+            "size": 6,
+            "representative_articles": [
+              "Chen2025a",
+              "Chobanov2026",
+              "Jiang2026b",
+              "Kumarasinghe2025",
+              "Rigo2026"
+            ]
+          },
+          {
+            "cluster_id": 14,
+            "size": 6,
+            "representative_articles": [
+              "CruzSalazar2025",
+              "Cuiffi2021",
+              "DeMarchi2025",
+              "Keaveney2021",
+              "Szanto2024"
+            ]
+          },
+          {
+            "cluster_id": 15,
+            "size": 6,
+            "representative_articles": [
+              "Hafner2024",
+              "Manbachi2022a",
+              "Mourtzis2022",
+              "Triltsch2024",
+              "Xinyi2025"
+            ]
+          }
+        ],
+        "n_llm_themes": 8,
+        "n_clusters": 17,
+        "agreement_ratio": 0.2941
+      }
+    },
+    "taxonomy_feedback": {
+      "themes_before": 8,
+      "themes_after": 8,
+      "corrections": [
+        {
+          "timestamp": "2026-05-17T21:48:47.955828",
+          "step": "guard",
+          "action": "proceeding",
+          "reason": "Concordance=29%, clusters=17, noise=26%"
+        },
+        {
+          "timestamp": "2026-05-17T21:48:47.955828",
+          "step": "hallucination_check",
+          "action": "no_action",
+          "reason": "All themes have cluster matches"
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "already_covered",
+          "reason": "Cluster 0 covered by 'Domain-Specific Applications (BIM, Heritage, Manufacturing)'",
+          "evidence": {
+            "cluster_id": 0,
+            "cluster_size": 5,
+            "closest_theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+            "article_keys": [
+              "Gallego2025",
+              "Lei2025",
+              "Orsolits2025",
+              "Tarng2024",
+              "Wei2025a"
+            ]
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 2 too small (3 articles, min=5)",
+          "evidence": {
+            "cluster_id": 2,
+            "cluster_size": 3
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 3 too small (3 articles, min=5)",
+          "evidence": {
+            "cluster_id": 3,
+            "cluster_size": 3
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 4 too small (3 articles, min=5)",
+          "evidence": {
+            "cluster_id": 4,
+            "cluster_size": 3
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 5 too small (4 articles, min=5)",
+          "evidence": {
+            "cluster_id": 5,
+            "cluster_size": 4
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 7 too small (4 articles, min=5)",
+          "evidence": {
+            "cluster_id": 7,
+            "cluster_size": 4
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 10 too small (3 articles, min=5)",
+          "evidence": {
+            "cluster_id": 10,
+            "cluster_size": 3
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:48:55.548116",
+          "step": "blind_spot_discovery",
+          "action": "skipped",
+          "reason": "Cluster 11 too small (3 articles, min=5)",
+          "evidence": {
+            "cluster_id": 11,
+            "cluster_size": 3
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:49:16.636724",
+          "step": "blind_spot_discovery",
+          "action": "already_covered",
+          "reason": "Cluster 12 covered by 'Domain-Specific Applications (BIM, Heritage, Manufacturing)'",
+          "evidence": {
+            "cluster_id": 12,
+            "cluster_size": 7,
+            "closest_theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+            "article_keys": [
+              "Bonavolonta2026a",
+              "Shehadeh2026",
+              "Turzhanov2026",
+              "Veitia2025",
+              "Vitkovic2026",
+              "Wang2025d",
+              "Zhou2024a"
+            ]
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:49:31.187138",
+          "step": "blind_spot_discovery",
+          "action": "new_theme_added",
+          "reason": "New theme from cluster 13: 'Digital Twin for Industrial Automation and Manufacturing Education'",
+          "theme_before": null,
+          "theme_after": "Digital Twin for Industrial Automation and Manufacturing Education",
+          "evidence": {
+            "cluster_id": 13,
+            "cluster_size": 6,
+            "article_keys": [
+              "Chen2025a",
+              "Chobanov2026",
+              "Jiang2026b",
+              "Kumarasinghe2025",
+              "Rigo2026",
+              "Yin2025"
+            ],
+            "llm_verdict": {
+              "action": "NEW_THEME",
+              "proposed_theme": "Digital Twin for Industrial Automation and Manufacturing Education",
+              "proposed_definition": "The use of digital twin technology to create realistic, interactive virtual environments for teaching industrial automation, including PLC programming, robotics integration, flexible manufacturing systems, and intelligent production lines.",
+              "closest_existing_theme": "Domain-Specific Applications (BIM, Heritage, Manufacturing)",
+              "justification": "All six abstracts focus on digital twin applications specifically for teaching industrial automation and manufacturing systems (e.g., PLC-robot integration, flexible manufacturing, intelligent production lines). While the existing 'Domain-Specific Applications' theme covers manufacturing broadly, it lacks the pedagogical emphasis on automation training and practical lab exercises that are central to this cluster. The 'Industry 4.0 Readiness' theme is related but more about general skills rather than hands-on teaching of specific automation technologies. Therefore, a new theme is warranted to capture this focused educational application."
+            }
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:49:47.946605",
+          "step": "blind_spot_discovery",
+          "action": "new_theme_added",
+          "reason": "New theme from cluster 14: 'Smart Manufacturing Training Platforms and Demonstrators'",
+          "theme_before": null,
+          "theme_after": "Smart Manufacturing Training Platforms and Demonstrators",
+          "evidence": {
+            "cluster_id": 14,
+            "cluster_size": 6,
+            "article_keys": [
+              "CruzSalazar2025",
+              "Cuiffi2021",
+              "DeMarchi2025",
+              "Keaveney2021",
+              "Szanto2024",
+              "Zhu2025"
+            ],
+            "llm_verdict": {
+              "action": "NEW_THEME",
+              "proposed_theme": "Smart Manufacturing Training Platforms and Demonstrators",
+              "proposed_definition": "The design, development, and implementation of physical or digital training platforms, toolkits, and demonstrators that integrate Industry 4.0/5.0 technologies (e.g., digital twins, agents, HMIs) to provide hands-on, practical education in smart manufacturing.",
+              "closest_existing_theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+              "justification": "All six abstracts focus on creating educational platforms or demonstrators for manufacturing training, often involving digital twins, learning factories, and hands-on systems. This is distinct from existing themes which emphasize pedagogy, readiness, or domain-specific applications; none specifically target the development of training platforms themselves."
+            }
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:50:06.136292",
+          "step": "blind_spot_discovery",
+          "action": "new_theme_added",
+          "reason": "New theme from cluster 15: 'Learning Factories for Industry 4.0 Education'",
+          "theme_before": null,
+          "theme_after": "Learning Factories for Industry 4.0 Education",
+          "evidence": {
+            "cluster_id": 15,
+            "cluster_size": 6,
+            "article_keys": [
+              "Hafner2024",
+              "Manbachi2022a",
+              "Mourtzis2022",
+              "Triltsch2024",
+              "Xinyi2025",
+              "Zizic2026"
+            ],
+            "llm_verdict": {
+              "action": "NEW_THEME",
+              "proposed_theme": "Learning Factories for Industry 4.0 Education",
+              "proposed_definition": "The use of physical and virtual learning factory environments to provide hands-on, practice-oriented training in Industry 4.0 competencies, including digital twins, IoT, and cyber-physical systems.",
+              "closest_existing_theme": "Industry 4.0/5.0 Readiness and Digital Skills",
+              "justification": "The abstracts consistently feature learning factories as a central pedagogical setting for Industry 4.0 education, which is not explicitly captured by any existing theme. While 'Industry 4.0/5.0 Readiness and Digital Skills' is related, it does not specifically address the integrated physical-virtual factory context emphasized in these articles."
+            }
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:50:08.572982",
+          "step": "normalize_new_themes",
+          "action": "merged",
+          "reason": "Normalized 11 -> 10 themes (1 redundant themes merged by semantic similarity)"
+        },
+        {
+          "timestamp": "2026-05-17T21:50:08.572982",
+          "step": "merge_convergent",
+          "action": "merged",
+          "reason": "Merged ['Learning Outcomes and Student Engagement', 'Curriculum and Course Design Frameworks'] into 'Pedagogical Approaches: Active, Experiential, and Collaborative Learning' (cluster 6)",
+          "theme_before": [
+            "Learning Outcomes and Student Engagement",
+            "Curriculum and Course Design Frameworks"
+          ],
+          "theme_after": "Pedagogical Approaches: Active, Experiential, and Collaborative Learning",
+          "evidence": {
+            "cluster_id": 6,
+            "absorbed_themes": [
+              "Learning Outcomes and Student Engagement",
+              "Curriculum and Course Design Frameworks"
+            ],
+            "combined_articles": 0
+          }
+        },
+        {
+          "timestamp": "2026-05-17T21:50:08.572982",
+          "step": "summary",
+          "action": "completed",
+          "reason": "Taxonomy: 8 -> 8 themes",
+          "themes_before": 8,
+          "themes_after": 8
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estructura de la Revision Sistematica</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 100%; height: 100%; overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #fafbfc; }
+  #graph-container { position: relative; width: 100%; height: 100%; background: #fff; }
+  svg { display: block; width: 100%; height: 100%; }
+
+  .layer-label { fill: #aaa; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+
+  .tooltip { position: fixed; background: rgba(33,33,33,0.94); color: #fff; padding: 10px 14px;
+    border-radius: 6px; font-size: 12px; pointer-events: none; max-width: 340px; line-height: 1.5;
+    display: none; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+  .tooltip b { color: #FFD54F; }
+  .tooltip .tt-type { color: #90CAF9; font-size: 11px; }
+
+  .legend { position: absolute; bottom: 10px; left: 10px; background: rgba(255,255,255,0.95);
+    border: 1px solid #e0e0e0; border-radius: 6px; padding: 8px 12px; font-size: 11px; display: flex; gap: 14px; }
+  .legend-item { display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+  .controls { position: absolute; top: 8px; right: 8px; background: rgba(255,255,255,0.95);
+    border: 1px solid #e0e0e0; border-radius: 6px; padding: 6px 10px; font-size: 11px; }
+  .controls label { display: inline-block; margin: 0 8px 0 0; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="graph-container">
+  <div class="controls">
+    <label><input type="checkbox" id="showArticles" checked> Articulos</label>
+    <label><input type="checkbox" id="showLabels" checked> Etiquetas</label>
+    <label><input type="checkbox" id="showRelations" checked> Relaciones tema-tema</label>
+  </div>
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#1565C0"></div>Tema</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FF8F00"></div>Objetivo</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#90A4AE"></div>Articulo</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#EF5350"></div>Sin asignar</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#FFD54F"></div>Zona gris</div>
+    <div class="legend-item" style="border-left:1px solid #ccc;padding-left:10px">
+      <svg width="30" height="10"><line x1="0" y1="5" x2="30" y2="5" stroke="#66BB6A" stroke-width="2"/></svg>Cobertura</div>
+    <div class="legend-item">
+      <svg width="30" height="10"><line x1="0" y1="5" x2="30" y2="5" stroke="#B0BEC5" stroke-width="1.5" stroke-dasharray="4,2"/></svg>Relacion</div>
+  </div>
+  <div class="tooltip" id="tooltip"></div>
+</div>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+(function() {
+  const rawNodes = [{"id": "theme_0", "label": "Learning Factory & Physical-scale Training Cells", "type": "theme", "color": "#1565C0", "robustness": "High", "n_studies": "7-9", "definition": "Purpose-built physical or desktop production cells, FMS lines or CIM facilities used for hands-on Industry 4.0-oriented engineering education, usually retro-fitted with IoT sensors and coupled to thei", "subthemes": ["Cybersecurity & safety training", "Desktop-scale cyber-physical cells", "FMS/CIM lines retro-fitted with sensors", "Human-centric / Worker 5.0 mind-sets", "Smart-factory skills (IoT, data analytics, predictive maintenance)"]}, {"id": "theme_1", "label": "Remote & Virtual Laboratory Access", "type": "theme", "color": "#2E7D32", "robustness": "High", "n_studies": "12-15", "definition": "Deployment of digital twins to replace or augment physical labs, enabling off-campus experimentation, remote PLC/robot control and automatic assessment of practical assignments.", "subthemes": ["24/7 cloud-hosted twins", "Automatic assessment of remote experiments", "E-waste reduction", "Energy & space savings", "Scenario-based missions & levels", "Shared avatar spaces", "Virtualized PLC/robot control", "Voice communication"]}, {"id": "theme_2", "label": "Immersive VR/AR Twin Experiences", "type": "theme", "color": "#E65100", "robustness": "High", "n_studies": "18-20", "definition": "Use of virtual or augmented reality merged with digital twins to create immersive, interactive learning spaces for robotics, hydraulic, process or building systems, emphasising real-time synchronisati", "subthemes": ["Headset-based immersive labs", "Multimodal interaction & reduced cognitive load", "Spatial learning for hidden systems"]}, {"id": "theme_3", "label": "Low-Cost & Open-Source Educational Twins", "type": "theme", "color": "#6A1B9A", "robustness": "High", "n_studies": "7-9", "definition": "Development of inexpensive, scalable or open-source digital-twin platforms using commodity hardware, 3D-printed parts and free software to democratise access to advanced manufacturing/robotics educati", "subthemes": ["Under-€400 desktop rigs", "3D-printed parts & commodity hardware", "Open software stacks"]}, {"id": "theme_4", "label": "Real-Time Synchronisation & IoT Integration", "type": "theme", "color": "#00838F", "robustness": "High", "n_studies": "21-25", "definition": "Technical emphasis on achieving low-latency, bidirectional data exchange between physical assets and their digital twins via standard industrial protocols to support virtual commissioning, live monito", "subthemes": ["OPC UA, MQTT, EtherCAT protocols", "Live sensor/actuator data feeds", "Validation against physical test data"]}, {"id": "theme_5", "label": "AI-Enhanced Automatic Assessment & Personalisation", "type": "theme", "color": "#C62828", "robustness": "Medium", "n_studies": "6-9", "definition": "Incorporation of AI, machine learning or generative models into digital twins to auto-evaluate student experiments, provide instant feedback, adapt content difficulty and monitor learner emotions in r", "subthemes": ["CNN image analysis for procedure checking", "Collaboration & reflexivity", "Curricular misalignment", "Faculty readiness & training models", "Generative AI feedback", "Inclusion & diversity goals", "Infrastructure deficits", "Personalised learning paths & emotion monitoring"]}, {"id": "theme_6", "label": "Process-Oriented & Program-Specific Twins", "type": "theme", "color": "#283593", "robustness": "Medium", "n_studies": "8-10", "definition": "Creation of digital twins tailored to teach domain-specific processes such as chemical reactors, additive manufacturing, robotics kinematics or PLC-robot integration, often embedding dynamic simulatio", "subthemes": ["Chemical reactors & additive manufacturing", "Robotics kinematics & PLC integration", "Dynamic simulation & DCS interfaces"]}, {"id": "theme_7", "label": "HBIM/BIM-driven Heritage & Built-Environment Education", "type": "theme", "color": "#AD1457", "robustness": "Medium", "n_studies": "4-5", "definition": "A complete data-driven pipeline that begins with 3D surveying (laser scanning, photogrammetry) and ends with semantically-rich HBIM models used for cross-disciplinary, project-based learning on real c", "subthemes": ["3D surveying-to-model workflow", "Heritage site as living laboratory", "AR spatial overlays for hidden systems"]}, {"id": "theme_8", "label": "Project-Based Learning with Real Products & CAx/PLM Integration", "type": "theme", "color": "#4E342E", "robustness": "Medium", "n_studies": "9-11", "definition": "Curricula structured around student teams designing, simulating and building an actual physical artifact while experiencing an integrated CAx/PLM tool chain and systems-engineering requirement-flow ap", "subthemes": ["Student teams design/build real artifacts", "Seamless digital workflow across CAD-CAE-CAM-PLM", "Systems-driven RFLP pedagogy"]}, {"id": "theme_9", "label": "Ideological-Political Integration in Engineering Courses", "type": "theme", "color": "#1B5E20", "robustness": "Low", "n_studies": "1", "definition": "Embedding values, ethics, and national strategic perspectives within technical engineering curricula.", "subthemes": ["Ethics & national strategic perspectives"]}, {"id": "theme_10", "label": "Robotics-focused Digital Twins for Conceptual & Kinematic Learning", "type": "theme", "color": "#1565C0", "robustness": "Medium", "n_studies": 5, "definition": "Educational digital twins purpose-built to make robot kinematics, path-planning and teleoperation concepts visible and interactive, typically pairing low-cost physical robots with VR/AR visualisation ", "subthemes": []}, {"id": "theme_11", "label": "Immersive Virtual Laboratory for Process-scale Unit Operations", "type": "theme", "color": "#2E7D32", "robustness": "Medium", "n_studies": 7, "definition": "Use of VR/AR-driven digital twins to replicate full-scale chemical, pharma, food or physics unit-operation rigs, enabling students to perform procedural, safety and measurement training that tradition", "subthemes": []}, {"id": "theme_12", "label": "Reconfigurable & Modular Training Demonstrators", "type": "theme", "color": "#E65100", "robustness": "Medium", "n_studies": 6, "definition": "Design of plug-and-play, modular or reconfigurable physical/digital demonstrators that can be rapidly re-tasked to teach multiple Industry 4.0/IM processes within the same lab footprint.", "subthemes": []}];
+  const rawEdges = [];
+
+  // --- Classify nodes ---
+  const themes     = rawNodes.filter(n => n.type === "theme");
+  const objectives = rawNodes.filter(n => n.type === "objective");
+  const articles   = rawNodes.filter(n => n.type === "article" || n.type === "unassigned");
+
+  // --- Layout parameters (responsive) ---
+  const container = document.getElementById("graph-container");
+  let W, H, PADDING;
+
+  function calcLayout() {
+    W = container.clientWidth;
+    H = container.clientHeight;
+    PADDING = Math.max(40, W * 0.04);
+  }
+  calcLayout();
+
+  // Y positions for each layer (% of height)
+  const Y_THEME = 0.12;
+  const Y_OBJ   = 0.42;
+  const Y_ART_START = 0.68;
+  const Y_ART_END   = 0.95;
+
+  // --- Position nodes ---
+  function positionNodes() {
+    const usableW = W - PADDING * 2;
+
+    // Themes: evenly spaced on top row
+    themes.forEach((n, i) => {
+      n.x = PADDING + (usableW / Math.max(themes.length - 1, 1)) * i;
+      n.y = H * Y_THEME;
+      if (themes.length === 1) n.x = W / 2;
+    });
+
+    // Objectives: evenly spaced on middle row
+    objectives.forEach((n, i) => {
+      n.x = PADDING + (usableW / Math.max(objectives.length - 1, 1)) * i;
+      n.y = H * Y_OBJ;
+      if (objectives.length === 1) n.x = W / 2;
+    });
+
+    // Articles: distributed in rows at bottom
+    if (articles.length > 0) {
+      const artH = H * (Y_ART_END - Y_ART_START);
+      const cols = Math.max(1, Math.floor(usableW / 28));
+      const rows = Math.ceil(articles.length / cols);
+      const rowH = Math.min(24, artH / Math.max(rows, 1));
+
+      articles.forEach((n, i) => {
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        n.x = PADDING + (usableW / Math.max(cols - 1, 1)) * col;
+        n.y = H * Y_ART_START + row * rowH;
+        if (cols === 1) n.x = W / 2;
+      });
+    }
+  }
+  positionNodes();
+
+  // --- Build edge index ---
+  const nodeById = {};
+  rawNodes.forEach(n => nodeById[n.id] = n);
+
+  const edgesResolved = rawEdges.map(e => ({
+    ...e,
+    sourceNode: nodeById[e.source],
+    targetNode: nodeById[e.target],
+  })).filter(e => e.sourceNode && e.targetNode);
+
+  // --- SVG setup ---
+  const svg = d3.select("#graph-container").append("svg");
+  const g = svg.append("g");
+  const tooltip = d3.select("#tooltip");
+
+  // Zoom
+  svg.call(d3.zoom().scaleExtent([0.2, 5]).on("zoom", e => g.attr("transform", e.transform)));
+
+  // --- Layer labels ---
+  const layerLabels = g.append("g").attr("class", "layer-labels");
+
+  // --- Draw edges as curved paths ---
+  const linkG = g.append("g");
+  const links = linkG.selectAll("path").data(edgesResolved).join("path")
+    .attr("fill", "none")
+    .attr("stroke", d => {
+      if (d.type === "coverage") return "#66BB6A";
+      if (d.type === "theme_relation") return "#B0BEC5";
+      return "#E0E0E0";
+    })
+    .attr("stroke-width", d => {
+      if (d.type === "coverage") return 2;
+      if (d.type === "theme_relation") return 1.5;
+      return 0.7;
+    })
+    .attr("stroke-dasharray", d => d.type === "theme_relation" ? "5,3" : null)
+    .attr("stroke-opacity", d => d.type === "assignment" ? 0.35 : 0.7);
+
+  // --- Draw nodes ---
+  const nodeG = g.append("g");
+
+  // Theme nodes (rectangles with rounded corners)
+  const themeNodes = nodeG.selectAll(".theme-node").data(themes).join("g")
+    .attr("class", "theme-node").attr("cursor", "pointer");
+  themeNodes.append("rect")
+    .attr("rx", 8).attr("ry", 8)
+    .attr("fill", d => d.color)
+    .attr("stroke", "#fff").attr("stroke-width", 2);
+  themeNodes.append("text")
+    .attr("fill", "#fff").attr("text-anchor", "middle").attr("dominant-baseline", "central")
+    .attr("font-size", 10).attr("font-weight", 600)
+    .attr("pointer-events", "none");
+
+  // Objective nodes (rounded rects)
+  const objNodes = nodeG.selectAll(".obj-node").data(objectives).join("g")
+    .attr("class", "obj-node").attr("cursor", "pointer");
+  objNodes.append("rect")
+    .attr("rx", 6).attr("ry", 6)
+    .attr("fill", d => d.color)
+    .attr("stroke", "#fff").attr("stroke-width", 1.5);
+  objNodes.append("text")
+    .attr("fill", "#fff").attr("text-anchor", "middle").attr("dominant-baseline", "central")
+    .attr("font-size", 10).attr("font-weight", 600)
+    .attr("pointer-events", "none");
+
+  // Article nodes (small circles)
+  const artNodes = nodeG.selectAll(".art-node").data(articles).join("circle")
+    .attr("class", "art-node")
+    .attr("r", 5)
+    .attr("fill", d => d.color)
+    .attr("stroke", "#fff").attr("stroke-width", 0.5)
+    .attr("cursor", "pointer");
+
+  // Article labels (only on hover via tooltip, too many for static)
+  // Theme/Obj labels handled inside their groups
+
+  // --- Edge path generator ---
+  function edgePath(d) {
+    const s = d.sourceNode, t = d.targetNode;
+    if (d.type === "theme_relation") {
+      // Arc above themes
+      const mx = (s.x + t.x) / 2;
+      const dy = -Math.abs(s.x - t.x) * 0.3 - 30;
+      return "M" + s.x + "," + s.y + " Q" + mx + "," + (s.y + dy) + " " + t.x + "," + t.y;
+    }
+    // Vertical bezier for cross-layer links
+    const my = (s.y + t.y) / 2;
+    return "M" + s.x + "," + s.y + " C" + s.x + "," + my + " " + t.x + "," + my + " " + t.x + "," + t.y;
+  }
+
+  // --- Render function (called on init + resize) ---
+  function render() {
+    calcLayout();
+    positionNodes();
+
+    // Layer labels
+    layerLabels.selectAll("*").remove();
+    layerLabels.append("text").attr("class", "layer-label")
+      .attr("x", 12).attr("y", H * Y_THEME - 18).text("TEMAS");
+    layerLabels.append("text").attr("class", "layer-label")
+      .attr("x", 12).attr("y", H * Y_OBJ - 18).text("OBJETIVOS");
+    if (articles.length > 0)
+      layerLabels.append("text").attr("class", "layer-label")
+        .attr("x", 12).attr("y", H * Y_ART_START - 14).text("ARTICULOS (" + articles.length + ")");
+
+    // Layer divider lines
+    layerLabels.append("line")
+      .attr("x1", 0).attr("x2", W).attr("y1", H * 0.28).attr("y2", H * 0.28)
+      .attr("stroke", "#eee").attr("stroke-width", 1);
+    layerLabels.append("line")
+      .attr("x1", 0).attr("x2", W).attr("y1", H * 0.57).attr("y2", H * 0.57)
+      .attr("stroke", "#eee").attr("stroke-width", 1);
+
+    // Theme sizing
+    const themeW = Math.min(160, Math.max(80, (W - PADDING * 2) / themes.length - 16));
+    const themeH = 36;
+
+    themeNodes.attr("transform", d => "translate(" + d.x + "," + d.y + ")");
+    themeNodes.select("rect")
+      .attr("x", -themeW/2).attr("y", -themeH/2).attr("width", themeW).attr("height", themeH);
+    themeNodes.select("text")
+      .text(d => {
+        const max = Math.floor(themeW / 7);
+        return d.label.length > max ? d.label.slice(0, max - 1) + "…" : d.label;
+      });
+
+    // Objective sizing
+    const objW = Math.min(120, Math.max(60, (W - PADDING * 2) / objectives.length - 12));
+    const objH = 30;
+
+    objNodes.attr("transform", d => "translate(" + d.x + "," + d.y + ")");
+    objNodes.select("rect")
+      .attr("x", -objW/2).attr("y", -objH/2).attr("width", objW).attr("height", objH);
+    objNodes.select("text").text(d => d.label);
+
+    // Article positions
+    artNodes.attr("cx", d => d.x).attr("cy", d => d.y);
+
+    // Edge paths
+    links.attr("d", edgePath);
+  }
+  render();
+
+  // --- Interactivity ---
+
+  // Tooltip helper
+  function showTooltip(e, html) {
+    tooltip.html(html).style("display", "block")
+      .style("left", (e.clientX + 14) + "px").style("top", (e.clientY - 10) + "px");
+  }
+
+  // Theme events
+  themeNodes.on("mouseover", (e, d) => {
+    let h = "<b>" + d.label + "</b><br><span class='tt-type'>Tema</span>";
+    if (d.definition) h += "<br>" + d.definition;
+    h += "<br>Robustez: " + d.robustness + " | Estudios: ~" + d.n_studies;
+    if (d.subthemes && d.subthemes.length) h += "<br>Subtemas: " + d.subthemes.slice(0,5).join(", ");
+    showTooltip(e, h);
+  }).on("mousemove", e => {
+    tooltip.style("left", (e.clientX + 14) + "px").style("top", (e.clientY - 10) + "px");
+  }).on("mouseout", () => tooltip.style("display", "none"));
+
+  // Objective events
+  objNodes.on("mouseover", (e, d) => {
+    let h = "<b>" + d.label + "</b><br><span class='tt-type'>Objetivo</span>";
+    if (d.text) h += "<br>" + d.text;
+    h += "<br>Analisis: " + (d.analysis_type || "?") + " | Articulos: " + (d.n_articles || 0);
+    showTooltip(e, h);
+  }).on("mousemove", e => {
+    tooltip.style("left", (e.clientX + 14) + "px").style("top", (e.clientY - 10) + "px");
+  }).on("mouseout", () => tooltip.style("display", "none"));
+
+  // Article events
+  artNodes.on("mouseover", (e, d) => {
+    let h = "<b>" + d.label + "</b><br><span class='tt-type'>" + d.type + "</span>";
+    if (d.objectives && d.objectives.length) h += "<br>Objetivos: " + d.objectives.join(", ");
+    showTooltip(e, h);
+  }).on("mousemove", e => {
+    tooltip.style("left", (e.clientX + 14) + "px").style("top", (e.clientY - 10) + "px");
+  }).on("mouseout", () => tooltip.style("display", "none"));
+
+  // Click: highlight connections
+  function highlight(d) {
+    const connected = new Set([d.id]);
+    edgesResolved.forEach(e => {
+      if (e.sourceNode.id === d.id) connected.add(e.targetNode.id);
+      if (e.targetNode.id === d.id) connected.add(e.sourceNode.id);
+    });
+    themeNodes.attr("opacity", n => connected.has(n.id) ? 1 : 0.15);
+    objNodes.attr("opacity", n => connected.has(n.id) ? 1 : 0.15);
+    artNodes.attr("opacity", n => connected.has(n.id) ? 1 : 0.08);
+    links.attr("stroke-opacity", e =>
+      connected.has(e.sourceNode.id) && connected.has(e.targetNode.id) ? 0.85 : 0.03
+    );
+  }
+  function resetHighlight() {
+    themeNodes.attr("opacity", 1);
+    objNodes.attr("opacity", 1);
+    artNodes.attr("opacity", 1);
+    links.attr("stroke-opacity", d => d.type === "assignment" ? 0.35 : 0.7);
+  }
+
+  themeNodes.on("click", (e, d) => { e.stopPropagation(); highlight(d); });
+  objNodes.on("click", (e, d) => { e.stopPropagation(); highlight(d); });
+  artNodes.on("click", (e, d) => { e.stopPropagation(); highlight(d); });
+  svg.on("click", resetHighlight);
+
+  // --- Controls ---
+  d3.select("#showArticles").on("change", function() {
+    const show = this.checked;
+    artNodes.attr("display", show ? null : "none");
+    links.filter(d => d.type === "assignment").attr("display", show ? null : "none");
+  });
+  d3.select("#showLabels").on("change", function() {
+    const show = this.checked;
+    themeNodes.selectAll("text").attr("display", show ? null : "none");
+    objNodes.selectAll("text").attr("display", show ? null : "none");
+  });
+  d3.select("#showRelations").on("change", function() {
+    links.filter(d => d.type === "theme_relation").attr("display", this.checked ? null : "none");
+  });
+
+  // --- Responsive ---
+  window.addEventListener("resize", render);
+})();
+</script>
+</body>
+</html>

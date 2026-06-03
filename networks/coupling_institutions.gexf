@@ -1,0 +1,1841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="total_cites" type="long" />
+      <attribute id="1" title="num_refs" type="long" />
+      <attribute id="2" title="community" type="long" />
+      <attribute id="3" title="degree_centrality" type="double" />
+      <attribute id="4" title="betweenness_centrality" type="double" />
+      <attribute id="5" title="pagerank" type="double" />
+    </attributes>
+    <nodes>
+      <node id="George Mason University" label="George Mason University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.00895600760551669" />
+          <attvalue for="5" value="0.004513124616469549" />
+        </attvalues>
+      </node>
+      <node id="Yonsei University" label="Yonsei University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="47" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="4.9203703331793627e-05" />
+          <attvalue for="5" value="0.010174295349751863" />
+        </attvalues>
+      </node>
+      <node id="National University of Singapore" label="National University of Singapore">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="47" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="4.9203703331793627e-05" />
+          <attvalue for="5" value="0.010174295349751863" />
+        </attvalues>
+      </node>
+      <node id="Tecnológico de Monterrey" label="Tecnológico de Monterrey">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="108" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.07621755099876722" />
+          <attvalue for="5" value="0.010885169286630596" />
+        </attvalues>
+      </node>
+      <node id="Siberian Federal University" label="Siberian Federal University">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="University of Bari Aldo Moro" label="University of Bari Aldo Moro">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="TU Dortmund University" label="TU Dortmund University">
+        <attvalues>
+          <attvalue for="0" value="28" />
+          <attvalue for="1" value="53" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.18627450980392157" />
+          <attvalue for="4" value="0.06340795391854959" />
+          <attvalue for="5" value="0.00506641485963069" />
+        </attvalues>
+      </node>
+      <node id="University of New Mexico" label="University of New Mexico">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="295" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.3627450980392157" />
+          <attvalue for="4" value="0.03368957377209684" />
+          <attvalue for="5" value="0.04614575195690178" />
+        </attvalues>
+      </node>
+      <node id="University of Thessaly" label="University of Thessaly">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="295" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.3627450980392157" />
+          <attvalue for="4" value="0.03368957377209684" />
+          <attvalue for="5" value="0.04614575195690178" />
+        </attvalues>
+      </node>
+      <node id="International Hellenic University" label="International Hellenic University">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="295" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.3627450980392157" />
+          <attvalue for="4" value="0.03368957377209684" />
+          <attvalue for="5" value="0.04614575195690178" />
+        </attvalues>
+      </node>
+      <node id="Brno University of Technology" label="Brno University of Technology">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Chongqing Vocational Institute of Engineering" label="Chongqing Vocational Institute of Engineering">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="Angel Kanchev University of Ruse" label="Angel Kanchev University of Ruse">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="University of Salerno" label="University of Salerno">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0011831354641406667" />
+          <attvalue for="5" value="0.00212394648714882" />
+        </attvalues>
+      </node>
+      <node id="Massachusetts Institute of Technology" label="Massachusetts Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="0.0008710114708949888" />
+          <attvalue for="5" value="0.007537214956833373" />
+        </attvalues>
+      </node>
+      <node id="Kensington Health" label="Kensington Health">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="0.0008710114708949888" />
+          <attvalue for="5" value="0.007537214956833373" />
+        </attvalues>
+      </node>
+      <node id="Pennsylvania State University" label="Pennsylvania State University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.18627450980392157" />
+          <attvalue for="4" value="0.07140457555004581" />
+          <attvalue for="5" value="0.010489533462713783" />
+        </attvalues>
+      </node>
+      <node id="Free University of Bozen-Bolzano" label="Free University of Bozen-Bolzano">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.08823529411764705" />
+          <attvalue for="4" value="0.0077736847667300895" />
+          <attvalue for="5" value="0.004413146017357114" />
+        </attvalues>
+      </node>
+      <node id="University of Naples Federico II" label="University of Naples Federico II">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="University West" label="University West">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.21568627450980393" />
+          <attvalue for="4" value="0.047917069139456946" />
+          <attvalue for="5" value="0.011176494245167801" />
+        </attvalues>
+      </node>
+      <node id="Northvolt (Sweden)" label="Northvolt (Sweden)">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.21568627450980393" />
+          <attvalue for="4" value="0.047917069139456946" />
+          <attvalue for="5" value="0.011176494245167801" />
+        </attvalues>
+      </node>
+      <node id="Michigan Technological University" label="Michigan Technological University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.14705882352941177" />
+          <attvalue for="4" value="0.03728650131632309" />
+          <attvalue for="5" value="0.00400201626237374" />
+        </attvalues>
+      </node>
+      <node id="University of Florida" label="University of Florida">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Harbin University of Science and Technology" label="Harbin University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.007915839962235762" />
+          <attvalue for="5" value="0.0032218282474158633" />
+        </attvalues>
+      </node>
+      <node id="Heilongjiang University of Science and Technology" label="Heilongjiang University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.007915839962235762" />
+          <attvalue for="5" value="0.0032218282474158633" />
+        </attvalues>
+      </node>
+      <node id="Universidad de León" label="Universidad de León">
+        <attvalues>
+          <attvalue for="0" value="45" />
+          <attvalue for="1" value="101" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.38235294117647056" />
+          <attvalue for="4" value="0.1108493644063815" />
+          <attvalue for="5" value="0.013247843884488079" />
+        </attvalues>
+      </node>
+      <node id="Politecnico di Milano" label="Politecnico di Milano">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="95" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.22549019607843138" />
+          <attvalue for="4" value="0.005144651317727061" />
+          <attvalue for="5" value="0.01970791782984233" />
+        </attvalues>
+      </node>
+      <node id="Universitat Politècnica de Catalunya" label="Universitat Politècnica de Catalunya">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.012396294519827196" />
+          <attvalue for="5" value="0.002432097441907922" />
+        </attvalues>
+      </node>
+      <node id="Universidad de Las Palmas de Gran Canaria" label="Universidad de Las Palmas de Gran Canaria">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="0.014981531951975907" />
+          <attvalue for="5" value="0.002436829352262036" />
+        </attvalues>
+      </node>
+      <node id="University of California, Merced" label="University of California, Merced">
+        <attvalues>
+          <attvalue for="0" value="33" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.0036640679693077916" />
+          <attvalue for="5" value="0.005789976479407378" />
+        </attvalues>
+      </node>
+      <node id="Purdue University West Lafayette" label="Purdue University West Lafayette">
+        <attvalues>
+          <attvalue for="0" value="15" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.28431372549019607" />
+          <attvalue for="4" value="0.11804128817694096" />
+          <attvalue for="5" value="0.01572352000705156" />
+        </attvalues>
+      </node>
+      <node id="Technische Universität Berlin" label="Technische Universität Berlin">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Fraunhofer Institute for Production Systems and Design Technology" label="Fraunhofer Institute for Production Systems and Design Technology">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Illinois Institute of Technology" label="Illinois Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.00011648223645894002" />
+          <attvalue for="5" value="0.0032225554739824178" />
+        </attvalues>
+      </node>
+      <node id="DWI – Leibniz Institute for Interactive Materials" label="DWI – Leibniz Institute for Interactive Materials">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="9.341933751092933e-05" />
+          <attvalue for="5" value="0.009131158478944506" />
+        </attvalues>
+      </node>
+      <node id="RWTH Aachen University" label="RWTH Aachen University">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="37" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="9.341933751092933e-05" />
+          <attvalue for="5" value="0.009131158478944506" />
+        </attvalues>
+      </node>
+      <node id="Université Paris 1 Panthéon-Sorbonne" label="Université Paris 1 Panthéon-Sorbonne">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.029411764705882353" />
+          <attvalue for="4" value="0.000387711405411641" />
+          <attvalue for="5" value="0.004845366762904816" />
+        </attvalues>
+      </node>
+      <node id="CentraleSupélec" label="CentraleSupélec">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.029411764705882353" />
+          <attvalue for="4" value="0.000387711405411641" />
+          <attvalue for="5" value="0.004845366762904816" />
+        </attvalues>
+      </node>
+      <node id="Poznań University of Technology" label="Poznań University of Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0003704782242930175" />
+          <attvalue for="5" value="0.012212436107553567" />
+        </attvalues>
+      </node>
+      <node id="Seat (Spain)" label="Seat (Spain)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0003704782242930175" />
+          <attvalue for="5" value="0.012212436107553567" />
+        </attvalues>
+      </node>
+      <node id="Maritime University of Szczecin" label="Maritime University of Szczecin">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0003704782242930175" />
+          <attvalue for="5" value="0.012212436107553567" />
+        </attvalues>
+      </node>
+      <node id="West Pomeranian University of Technology in Szczecin" label="West Pomeranian University of Technology in Szczecin">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0003704782242930175" />
+          <attvalue for="5" value="0.012212436107553567" />
+        </attvalues>
+      </node>
+      <node id="Technical University of Košice" label="Technical University of Košice">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="55" />
+          <attvalue for="2" value="21" />
+          <attvalue for="3" value="0.3529411764705882" />
+          <attvalue for="4" value="0.10724382460561857" />
+          <attvalue for="5" value="0.018245671549930332" />
+        </attvalues>
+      </node>
+      <node id="Seattle University" label="Seattle University">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.018119022978951956" />
+          <attvalue for="5" value="0.01194633124111292" />
+        </attvalues>
+      </node>
+      <node id="Saint Louis University" label="Saint Louis University">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.018119022978951956" />
+          <attvalue for="5" value="0.01194633124111292" />
+        </attvalues>
+      </node>
+      <node id="University of Washington" label="University of Washington">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.018119022978951956" />
+          <attvalue for="5" value="0.01194633124111292" />
+        </attvalues>
+      </node>
+      <node id="Hoseo University" label="Hoseo University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.029411764705882353" />
+          <attvalue for="4" value="0.0005592508488525458" />
+          <attvalue for="5" value="0.0018701887363461068" />
+        </attvalues>
+      </node>
+      <node id="Hongzhiwei Technology (China)" label="Hongzhiwei Technology (China)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.0043440625005162015" />
+          <attvalue for="5" value="0.009597885006843008" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang Lab" label="Zhejiang Lab">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.0043440625005162015" />
+          <attvalue for="5" value="0.009597885006843008" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang Medicine (China)" label="Zhejiang Medicine (China)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.0043440625005162015" />
+          <attvalue for="5" value="0.009597885006843008" />
+        </attvalues>
+      </node>
+      <node id="University of Patras" label="University of Patras">
+        <attvalues>
+          <attvalue for="0" value="69" />
+          <attvalue for="1" value="112" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.03844360034371806" />
+          <attvalue for="5" value="0.01457874826672669" />
+        </attvalues>
+      </node>
+      <node id="University College Dublin" label="University College Dublin">
+        <attvalues>
+          <attvalue for="0" value="18" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.029411764705882353" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.010559179830243383" />
+        </attvalues>
+      </node>
+      <node id="University of Exeter" label="University of Exeter">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="University of Peradeniya" label="University of Peradeniya">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Tecnalia" label="Tecnalia">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="INTI International University" label="INTI International University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.19607843137254902" />
+          <attvalue for="4" value="0.09247784334286753" />
+          <attvalue for="5" value="0.0063645267128806995" />
+        </attvalues>
+      </node>
+      <node id="Guangdong Polytechnic of Science and Technology" label="Guangdong Polytechnic of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Chongqing University of Arts and Sciences" label="Chongqing University of Arts and Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0053161942124843806" />
+        </attvalues>
+      </node>
+      <node id="Yunnan University of Finance And Economics" label="Yunnan University of Finance And Economics">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.06862745098039216" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0053161942124843806" />
+        </attvalues>
+      </node>
+      <node id="City University of Hong Kong" label="City University of Hong Kong">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.00980392156862745" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0017957072762728016" />
+        </attvalues>
+      </node>
+      <node id="Helsinki Metropolia University of Applied Sciences" label="Helsinki Metropolia University of Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="103" />
+          <attvalue for="1" value="112" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.5098039215686274" />
+          <attvalue for="4" value="0.10671565119253733" />
+          <attvalue for="5" value="0.01845355305649938" />
+        </attvalues>
+      </node>
+      <node id="University of Arizona" label="University of Arizona">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.00831502639848582" />
+          <attvalue for="5" value="0.010437559492783842" />
+        </attvalues>
+      </node>
+      <node id="Lunghwa University of Science and Technology" label="Lunghwa University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="76" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.016085705434561264" />
+          <attvalue for="5" value="0.01300541797665927" />
+        </attvalues>
+      </node>
+      <node id="Yuan Ze University" label="Yuan Ze University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="76" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.016085705434561264" />
+          <attvalue for="5" value="0.01300541797665927" />
+        </attvalues>
+      </node>
+      <node id="Nanjing University of Science and Technology" label="Nanjing University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Wenzhou University" label="Wenzhou University">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="95" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.0008599981673876434" />
+          <attvalue for="5" value="0.004204814082079215" />
+        </attvalues>
+      </node>
+      <node id="Universidade Federal do Amazonas" label="Universidade Federal do Amazonas">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="153" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.08823529411764705" />
+          <attvalue for="4" value="0.019936489447264054" />
+          <attvalue for="5" value="0.008170657223188112" />
+        </attvalues>
+      </node>
+      <node id="California Southern University" label="California Southern University">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.0016016910416309755" />
+          <attvalue for="5" value="0.007731783065941049" />
+        </attvalues>
+      </node>
+      <node id="University of Southern California" label="University of Southern California">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.0016016910416309755" />
+          <attvalue for="5" value="0.007731783065941049" />
+        </attvalues>
+      </node>
+      <node id="Intelligent Systems Technology (United States)" label="Intelligent Systems Technology (United States)">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.0016016910416309755" />
+          <attvalue for="5" value="0.007731783065941049" />
+        </attvalues>
+      </node>
+      <node id="Southern States University" label="Southern States University">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.0016016910416309755" />
+          <attvalue for="5" value="0.007731783065941049" />
+        </attvalues>
+      </node>
+      <node id="Viterbo University" label="Viterbo University">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.0016016910416309755" />
+          <attvalue for="5" value="0.007731783065941049" />
+        </attvalues>
+      </node>
+      <node id="British Columbia Institute of Technology" label="British Columbia Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="5" />
+          <attvalue for="3" value="0.00980392156862745" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0016519250653359093" />
+        </attvalues>
+      </node>
+      <node id="Dominion University College" label="Dominion University College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.00011648223645894002" />
+          <attvalue for="5" value="0.006732256092200152" />
+        </attvalues>
+      </node>
+      <node id="Old Dominion University" label="Old Dominion University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.00011648223645894002" />
+          <attvalue for="5" value="0.006732256092200152" />
+        </attvalues>
+      </node>
+      <node id="University of Rijeka" label="University of Rijeka">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.007233187053235194" />
+        </attvalues>
+      </node>
+      <node id="Juraj Dobrila University of Pula" label="Juraj Dobrila University of Pula">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.007233187053235194" />
+        </attvalues>
+      </node>
+      <node id="Clemson University" label="Clemson University">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0051893891429321435" />
+        </attvalues>
+      </node>
+      <node id="University at Buffalo, State University of New York" label="University at Buffalo, State University of New York">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="17" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0051893891429321435" />
+        </attvalues>
+      </node>
+      <node id="Skolkovo Institute of Science and Technology" label="Skolkovo Institute of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.029411764705882353" />
+          <attvalue for="4" value="0.00902604589267373" />
+          <attvalue for="5" value="0.002202519553249021" />
+        </attvalues>
+      </node>
+      <node id="Southwest Minzu University" label="Southwest Minzu University">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="108" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.20588235294117646" />
+          <attvalue for="4" value="0.02854414232729414" />
+          <attvalue for="5" value="0.009981966400503804" />
+        </attvalues>
+      </node>
+      <node id="Pontificia Universidad Católica de Valparaíso" label="Pontificia Universidad Católica de Valparaíso">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="88" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.000572349200486763" />
+          <attvalue for="5" value="0.01732723870337992" />
+        </attvalues>
+      </node>
+      <node id="Universidad del Valle" label="Universidad del Valle">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="43" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.010659172977500936" />
+          <attvalue for="5" value="0.012589403690012725" />
+        </attvalues>
+      </node>
+      <node id="X-Fab (Germany)" label="X-Fab (Germany)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="43" />
+          <attvalue for="2" value="14" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.010659172977500936" />
+          <attvalue for="5" value="0.012589403690012725" />
+        </attvalues>
+      </node>
+      <node id="University of Applied Sciences Technikum Wien" label="University of Applied Sciences Technikum Wien">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="43" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.044283833537900365" />
+          <attvalue for="5" value="0.011928246213984157" />
+        </attvalues>
+      </node>
+      <node id="Dyckerhoff (Germany)" label="Dyckerhoff (Germany)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0080148990344063" />
+        </attvalues>
+      </node>
+      <node id="University of Trás-os-Montes and Alto Douro" label="University of Trás-os-Montes and Alto Douro">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0080148990344063" />
+        </attvalues>
+      </node>
+      <node id="INESC TEC" label="INESC TEC">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="15" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0080148990344063" />
+        </attvalues>
+      </node>
+      <node id="Universidad de las Fuerzas Armadas ESPE" label="Universidad de las Fuerzas Armadas ESPE">
+        <attvalues>
+          <attvalue for="0" value="18" />
+          <attvalue for="1" value="91" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.3137254901960784" />
+          <attvalue for="4" value="0.10067627734698902" />
+          <attvalue for="5" value="0.01609583669701389" />
+        </attvalues>
+      </node>
+      <node id="Universidad Indoamérica" label="Universidad Indoamérica">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="39" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.27450980392156865" />
+          <attvalue for="4" value="0.11910968693897211" />
+          <attvalue for="5" value="0.011995119046352165" />
+        </attvalues>
+      </node>
+      <node id="Tianjin University of Technology and Education" label="Tianjin University of Technology and Education">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="31" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="0.013424550402017787" />
+          <attvalue for="5" value="0.009695376969646239" />
+        </attvalues>
+      </node>
+      <node id="TianjinSino-German University of Applied Sciences" label="TianjinSino-German University of Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="31" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="0.013424550402017787" />
+          <attvalue for="5" value="0.009695376969646239" />
+        </attvalues>
+      </node>
+      <node id="Indiana University – Purdue University Indianapolis" label="Indiana University – Purdue University Indianapolis">
+        <attvalues>
+          <attvalue for="0" value="46" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Center for Innovation" label="Center for Innovation">
+        <attvalues>
+          <attvalue for="0" value="46" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="University of Indianapolis" label="University of Indianapolis">
+        <attvalues>
+          <attvalue for="0" value="46" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Arizona Geological Survey" label="Arizona Geological Survey">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.12745098039215685" />
+          <attvalue for="4" value="0.004843061671330704" />
+          <attvalue for="5" value="0.01028501198811655" />
+        </attvalues>
+      </node>
+      <node id="University of Ioannina" label="University of Ioannina">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="24" />
+          <attvalue for="3" value="0.11764705882352941" />
+          <attvalue for="4" value="0.005557492071305885" />
+          <attvalue for="5" value="0.00479339223921244" />
+        </attvalues>
+      </node>
+      <node id="Yarmouk University" label="Yarmouk University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Hashemite University" label="Hashemite University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Guangxi University" label="Guangxi University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="1.2133566297806251e-05" />
+          <attvalue for="5" value="0.0022691060895604453" />
+        </attvalues>
+      </node>
+      <node id="National Tsing Hua University" label="National Tsing Hua University">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.18627450980392157" />
+          <attvalue for="4" value="0.011049730059062844" />
+          <attvalue for="5" value="0.01679073930869198" />
+        </attvalues>
+      </node>
+      <node id="National Yang Ming Chiao Tung University" label="National Yang Ming Chiao Tung University">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.18627450980392157" />
+          <attvalue for="4" value="0.011049730059062844" />
+          <attvalue for="5" value="0.01679073930869198" />
+        </attvalues>
+      </node>
+      <node id="University of Southern Denmark" label="University of Southern Denmark">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="44" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.1568627450980392" />
+          <attvalue for="4" value="0.001338081853132192" />
+          <attvalue for="5" value="0.014000512181417428" />
+        </attvalues>
+      </node>
+      <node id="Tallinn University of Technology" label="Tallinn University of Technology">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="44" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.1568627450980392" />
+          <attvalue for="4" value="0.001338081853132192" />
+          <attvalue for="5" value="0.014000512181417428" />
+        </attvalues>
+      </node>
+      <node id="University of Siena" label="University of Siena">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.1568627450980392" />
+          <attvalue for="4" value="0.001338081853132192" />
+          <attvalue for="5" value="0.013276711134754895" />
+        </attvalues>
+      </node>
+      <node id="Pelita Harapan University" label="Pelita Harapan University">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.22549019607843138" />
+          <attvalue for="4" value="0.09351666394385227" />
+          <attvalue for="5" value="0.005920683038479198" />
+        </attvalues>
+      </node>
+      <node id="Ministry of Economic Affairs and Employment" label="Ministry of Economic Affairs and Employment">
+        <attvalues>
+          <attvalue for="0" value="45" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="0.0003587360633596566" />
+          <attvalue for="5" value="0.008555120659853331" />
+        </attvalues>
+      </node>
+      <node id="Tampere University" label="Tampere University">
+        <attvalues>
+          <attvalue for="0" value="45" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="0.0003587360633596566" />
+          <attvalue for="5" value="0.008555120659853331" />
+        </attvalues>
+      </node>
+      <node id="Ostfalia University of Applied Sciences" label="Ostfalia University of Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.00980392156862745" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0018376036618779658" />
+        </attvalues>
+      </node>
+      <node id="International Information Technologies University" label="International Information Technologies University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="22" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="0.00038917921353443213" />
+          <attvalue for="5" value="0.0028016789813885092" />
+        </attvalues>
+      </node>
+      <node id="École de Biologie Industrielle" label="École de Biologie Industrielle">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="University of Alberta" label="University of Alberta">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="10" />
+          <attvalue for="3" value="0.0392156862745098" />
+          <attvalue for="4" value="0.0003975187434709857" />
+          <attvalue for="5" value="0.007134772677470174" />
+        </attvalues>
+      </node>
+      <node id="Technical University of Cluj-Napoca" label="Technical University of Cluj-Napoca">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0074496726998680134" />
+        </attvalues>
+      </node>
+      <node id="University of Nis" label="University of Nis">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="9" />
+          <attvalue for="3" value="0.0196078431372549" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.0074496726998680134" />
+        </attvalues>
+      </node>
+      <node id="University of British Columbia" label="University of British Columbia">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="6.1476735908885e-05" />
+          <attvalue for="5" value="0.005994872822488108" />
+        </attvalues>
+      </node>
+      <node id="University of Toronto" label="University of Toronto">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="15" />
+          <attvalue for="3" value="0.058823529411764705" />
+          <attvalue for="4" value="6.1476735908885e-05" />
+          <attvalue for="5" value="0.005994872822488108" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang University of Technology" label="Zhejiang University of Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="23" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.01083986541812159" />
+          <attvalue for="5" value="0.009738371374783828" />
+        </attvalues>
+      </node>
+      <node id="Sanming University" label="Sanming University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="23" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.01083986541812159" />
+          <attvalue for="5" value="0.009738371374783828" />
+        </attvalues>
+      </node>
+      <node id="Artificial Intelligence in Medicine (Canada)" label="Artificial Intelligence in Medicine (Canada)">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="23" />
+          <attvalue for="3" value="0.13725490196078433" />
+          <attvalue for="4" value="0.01083986541812159" />
+          <attvalue for="5" value="0.009738371374783828" />
+        </attvalues>
+      </node>
+      <node id="Aleksandër Moisiu University" label="Aleksandër Moisiu University">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.049019607843137254" />
+          <attvalue for="4" value="0.008045068608763688" />
+          <attvalue for="5" value="0.0031215338441023988" />
+        </attvalues>
+      </node>
+      <node id="Nanyang Technological University" label="Nanyang Technological University">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="University of Western Australia" label="University of Western Australia">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Beijing University of Chemical Technology" label="Beijing University of Chemical Technology">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="The University of Sydney" label="The University of Sydney">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="12" />
+          <attvalue for="3" value="0.09803921568627451" />
+          <attvalue for="4" value="0.00029120559114735004" />
+          <attvalue for="5" value="0.004370307203882056" />
+        </attvalues>
+      </node>
+      <node id="University of Split" label="University of Split">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.015603609898337182" />
+          <attvalue for="5" value="0.006578136235021186" />
+        </attvalues>
+      </node>
+      <node id="University of Mostar" label="University of Mostar">
+        <attvalues>
+          <attvalue for="0" value="0" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="2" />
+          <attvalue for="3" value="0.16666666666666666" />
+          <attvalue for="4" value="0.015603609898337182" />
+          <attvalue for="5" value="0.006578136235021186" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="George Mason University" target="Universidad de León" id="0" weight="2" />
+      <edge source="George Mason University" target="Technical University of Košice" id="1" weight="1" />
+      <edge source="George Mason University" target="Hongzhiwei Technology (China)" id="2" weight="1" />
+      <edge source="George Mason University" target="Zhejiang Lab" id="3" weight="1" />
+      <edge source="George Mason University" target="Zhejiang Medicine (China)" id="4" weight="1" />
+      <edge source="George Mason University" target="Wenzhou University" id="5" weight="2" />
+      <edge source="George Mason University" target="California Southern University" id="6" weight="1" />
+      <edge source="George Mason University" target="University of Southern California" id="7" weight="1" />
+      <edge source="George Mason University" target="Intelligent Systems Technology (United States)" id="8" weight="1" />
+      <edge source="George Mason University" target="Southern States University" id="9" weight="1" />
+      <edge source="George Mason University" target="Viterbo University" id="10" weight="1" />
+      <edge source="George Mason University" target="Universidad de las Fuerzas Armadas ESPE" id="11" weight="2" />
+      <edge source="George Mason University" target="University of Split" id="12" weight="1" />
+      <edge source="George Mason University" target="University of Mostar" id="13" weight="1" />
+      <edge source="Yonsei University" target="National University of Singapore" id="14" weight="47" />
+      <edge source="Yonsei University" target="University of Arizona" id="15" weight="2" />
+      <edge source="Yonsei University" target="Southwest Minzu University" id="16" weight="4" />
+      <edge source="Yonsei University" target="Universidad de las Fuerzas Armadas ESPE" id="17" weight="1" />
+      <edge source="Yonsei University" target="Universidad Indoamérica" id="18" weight="1" />
+      <edge source="Yonsei University" target="Arizona Geological Survey" id="19" weight="2" />
+      <edge source="National University of Singapore" target="University of Arizona" id="20" weight="2" />
+      <edge source="National University of Singapore" target="Southwest Minzu University" id="21" weight="4" />
+      <edge source="National University of Singapore" target="Universidad de las Fuerzas Armadas ESPE" id="22" weight="1" />
+      <edge source="National University of Singapore" target="Universidad Indoamérica" id="23" weight="1" />
+      <edge source="National University of Singapore" target="Arizona Geological Survey" id="24" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="University of New Mexico" id="25" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="University of Thessaly" id="26" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="International Hellenic University" id="27" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="Massachusetts Institute of Technology" id="28" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Kensington Health" id="29" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Pennsylvania State University" id="30" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="Free University of Bozen-Bolzano" id="31" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="University West" id="32" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Northvolt (Sweden)" id="33" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Universidad de Las Palmas de Gran Canaria" id="34" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="University of Patras" id="35" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="Helsinki Metropolia University of Applied Sciences" id="36" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="University of Applied Sciences Technikum Wien" id="37" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="Pelita Harapan University" id="38" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Ministry of Economic Affairs and Employment" id="39" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="Tampere University" id="40" weight="2" />
+      <edge source="Tecnológico de Monterrey" target="University of Alberta" id="41" weight="24" />
+      <edge source="TU Dortmund University" target="Universidad de Las Palmas de Gran Canaria" id="42" weight="1" />
+      <edge source="TU Dortmund University" target="University of California, Merced" id="43" weight="1" />
+      <edge source="TU Dortmund University" target="DWI – Leibniz Institute for Interactive Materials" id="44" weight="1" />
+      <edge source="TU Dortmund University" target="RWTH Aachen University" id="45" weight="1" />
+      <edge source="TU Dortmund University" target="Technical University of Košice" id="46" weight="1" />
+      <edge source="TU Dortmund University" target="Helsinki Metropolia University of Applied Sciences" id="47" weight="1" />
+      <edge source="TU Dortmund University" target="California Southern University" id="48" weight="1" />
+      <edge source="TU Dortmund University" target="University of Southern California" id="49" weight="1" />
+      <edge source="TU Dortmund University" target="Intelligent Systems Technology (United States)" id="50" weight="1" />
+      <edge source="TU Dortmund University" target="Southern States University" id="51" weight="1" />
+      <edge source="TU Dortmund University" target="Viterbo University" id="52" weight="1" />
+      <edge source="TU Dortmund University" target="Tianjin University of Technology and Education" id="53" weight="1" />
+      <edge source="TU Dortmund University" target="TianjinSino-German University of Applied Sciences" id="54" weight="1" />
+      <edge source="TU Dortmund University" target="University of Southern Denmark" id="55" weight="1" />
+      <edge source="TU Dortmund University" target="Tallinn University of Technology" id="56" weight="1" />
+      <edge source="TU Dortmund University" target="University of Siena" id="57" weight="1" />
+      <edge source="TU Dortmund University" target="Pelita Harapan University" id="58" weight="1" />
+      <edge source="TU Dortmund University" target="University of Split" id="59" weight="1" />
+      <edge source="TU Dortmund University" target="University of Mostar" id="60" weight="1" />
+      <edge source="University of New Mexico" target="University of Thessaly" id="61" weight="295" />
+      <edge source="University of New Mexico" target="International Hellenic University" id="62" weight="295" />
+      <edge source="University of New Mexico" target="Pennsylvania State University" id="63" weight="1" />
+      <edge source="University of New Mexico" target="University West" id="64" weight="1" />
+      <edge source="University of New Mexico" target="Northvolt (Sweden)" id="65" weight="1" />
+      <edge source="University of New Mexico" target="Michigan Technological University" id="66" weight="1" />
+      <edge source="University of New Mexico" target="Harbin University of Science and Technology" id="67" weight="1" />
+      <edge source="University of New Mexico" target="Heilongjiang University of Science and Technology" id="68" weight="1" />
+      <edge source="University of New Mexico" target="Universidad de León" id="69" weight="2" />
+      <edge source="University of New Mexico" target="Politecnico di Milano" id="70" weight="4" />
+      <edge source="University of New Mexico" target="University of California, Merced" id="71" weight="2" />
+      <edge source="University of New Mexico" target="Purdue University West Lafayette" id="72" weight="1" />
+      <edge source="University of New Mexico" target="Technical University of Košice" id="73" weight="1" />
+      <edge source="University of New Mexico" target="Chongqing University of Arts and Sciences" id="74" weight="6" />
+      <edge source="University of New Mexico" target="Yunnan University of Finance And Economics" id="75" weight="6" />
+      <edge source="University of New Mexico" target="Helsinki Metropolia University of Applied Sciences" id="76" weight="3" />
+      <edge source="University of New Mexico" target="Lunghwa University of Science and Technology" id="77" weight="3" />
+      <edge source="University of New Mexico" target="Yuan Ze University" id="78" weight="3" />
+      <edge source="University of New Mexico" target="Universidade Federal do Amazonas" id="79" weight="20" />
+      <edge source="University of New Mexico" target="Southwest Minzu University" id="80" weight="2" />
+      <edge source="University of New Mexico" target="Pontificia Universidad Católica de Valparaíso" id="81" weight="2" />
+      <edge source="University of New Mexico" target="Universidad del Valle" id="82" weight="1" />
+      <edge source="University of New Mexico" target="X-Fab (Germany)" id="83" weight="1" />
+      <edge source="University of New Mexico" target="University of Applied Sciences Technikum Wien" id="84" weight="2" />
+      <edge source="University of New Mexico" target="Dyckerhoff (Germany)" id="85" weight="2" />
+      <edge source="University of New Mexico" target="University of Trás-os-Montes and Alto Douro" id="86" weight="2" />
+      <edge source="University of New Mexico" target="INESC TEC" id="87" weight="2" />
+      <edge source="University of New Mexico" target="Universidad de las Fuerzas Armadas ESPE" id="88" weight="1" />
+      <edge source="University of New Mexico" target="Universidad Indoamérica" id="89" weight="1" />
+      <edge source="University of New Mexico" target="University of Southern Denmark" id="90" weight="2" />
+      <edge source="University of New Mexico" target="Tallinn University of Technology" id="91" weight="2" />
+      <edge source="University of New Mexico" target="University of Siena" id="92" weight="2" />
+      <edge source="University of New Mexico" target="Pelita Harapan University" id="93" weight="1" />
+      <edge source="University of New Mexico" target="Zhejiang University of Technology" id="94" weight="2" />
+      <edge source="University of New Mexico" target="Sanming University" id="95" weight="2" />
+      <edge source="University of New Mexico" target="Artificial Intelligence in Medicine (Canada)" id="96" weight="2" />
+      <edge source="University of Thessaly" target="International Hellenic University" id="97" weight="295" />
+      <edge source="University of Thessaly" target="Pennsylvania State University" id="98" weight="1" />
+      <edge source="University of Thessaly" target="University West" id="99" weight="1" />
+      <edge source="University of Thessaly" target="Northvolt (Sweden)" id="100" weight="1" />
+      <edge source="University of Thessaly" target="Michigan Technological University" id="101" weight="1" />
+      <edge source="University of Thessaly" target="Harbin University of Science and Technology" id="102" weight="1" />
+      <edge source="University of Thessaly" target="Heilongjiang University of Science and Technology" id="103" weight="1" />
+      <edge source="University of Thessaly" target="Universidad de León" id="104" weight="2" />
+      <edge source="University of Thessaly" target="Politecnico di Milano" id="105" weight="4" />
+      <edge source="University of Thessaly" target="University of California, Merced" id="106" weight="2" />
+      <edge source="University of Thessaly" target="Purdue University West Lafayette" id="107" weight="1" />
+      <edge source="University of Thessaly" target="Technical University of Košice" id="108" weight="1" />
+      <edge source="University of Thessaly" target="Chongqing University of Arts and Sciences" id="109" weight="6" />
+      <edge source="University of Thessaly" target="Yunnan University of Finance And Economics" id="110" weight="6" />
+      <edge source="University of Thessaly" target="Helsinki Metropolia University of Applied Sciences" id="111" weight="3" />
+      <edge source="University of Thessaly" target="Lunghwa University of Science and Technology" id="112" weight="3" />
+      <edge source="University of Thessaly" target="Yuan Ze University" id="113" weight="3" />
+      <edge source="University of Thessaly" target="Universidade Federal do Amazonas" id="114" weight="20" />
+      <edge source="University of Thessaly" target="Southwest Minzu University" id="115" weight="2" />
+      <edge source="University of Thessaly" target="Pontificia Universidad Católica de Valparaíso" id="116" weight="2" />
+      <edge source="University of Thessaly" target="Universidad del Valle" id="117" weight="1" />
+      <edge source="University of Thessaly" target="X-Fab (Germany)" id="118" weight="1" />
+      <edge source="University of Thessaly" target="University of Applied Sciences Technikum Wien" id="119" weight="2" />
+      <edge source="University of Thessaly" target="Dyckerhoff (Germany)" id="120" weight="2" />
+      <edge source="University of Thessaly" target="University of Trás-os-Montes and Alto Douro" id="121" weight="2" />
+      <edge source="University of Thessaly" target="INESC TEC" id="122" weight="2" />
+      <edge source="University of Thessaly" target="Universidad de las Fuerzas Armadas ESPE" id="123" weight="1" />
+      <edge source="University of Thessaly" target="Universidad Indoamérica" id="124" weight="1" />
+      <edge source="University of Thessaly" target="University of Southern Denmark" id="125" weight="2" />
+      <edge source="University of Thessaly" target="Tallinn University of Technology" id="126" weight="2" />
+      <edge source="University of Thessaly" target="University of Siena" id="127" weight="2" />
+      <edge source="University of Thessaly" target="Pelita Harapan University" id="128" weight="1" />
+      <edge source="University of Thessaly" target="Zhejiang University of Technology" id="129" weight="2" />
+      <edge source="University of Thessaly" target="Sanming University" id="130" weight="2" />
+      <edge source="University of Thessaly" target="Artificial Intelligence in Medicine (Canada)" id="131" weight="2" />
+      <edge source="International Hellenic University" target="Pennsylvania State University" id="132" weight="1" />
+      <edge source="International Hellenic University" target="University West" id="133" weight="1" />
+      <edge source="International Hellenic University" target="Northvolt (Sweden)" id="134" weight="1" />
+      <edge source="International Hellenic University" target="Michigan Technological University" id="135" weight="1" />
+      <edge source="International Hellenic University" target="Harbin University of Science and Technology" id="136" weight="1" />
+      <edge source="International Hellenic University" target="Heilongjiang University of Science and Technology" id="137" weight="1" />
+      <edge source="International Hellenic University" target="Universidad de León" id="138" weight="2" />
+      <edge source="International Hellenic University" target="Politecnico di Milano" id="139" weight="4" />
+      <edge source="International Hellenic University" target="University of California, Merced" id="140" weight="2" />
+      <edge source="International Hellenic University" target="Purdue University West Lafayette" id="141" weight="1" />
+      <edge source="International Hellenic University" target="Technical University of Košice" id="142" weight="1" />
+      <edge source="International Hellenic University" target="Chongqing University of Arts and Sciences" id="143" weight="6" />
+      <edge source="International Hellenic University" target="Yunnan University of Finance And Economics" id="144" weight="6" />
+      <edge source="International Hellenic University" target="Helsinki Metropolia University of Applied Sciences" id="145" weight="3" />
+      <edge source="International Hellenic University" target="Lunghwa University of Science and Technology" id="146" weight="3" />
+      <edge source="International Hellenic University" target="Yuan Ze University" id="147" weight="3" />
+      <edge source="International Hellenic University" target="Universidade Federal do Amazonas" id="148" weight="20" />
+      <edge source="International Hellenic University" target="Southwest Minzu University" id="149" weight="2" />
+      <edge source="International Hellenic University" target="Pontificia Universidad Católica de Valparaíso" id="150" weight="2" />
+      <edge source="International Hellenic University" target="Universidad del Valle" id="151" weight="1" />
+      <edge source="International Hellenic University" target="X-Fab (Germany)" id="152" weight="1" />
+      <edge source="International Hellenic University" target="University of Applied Sciences Technikum Wien" id="153" weight="2" />
+      <edge source="International Hellenic University" target="Dyckerhoff (Germany)" id="154" weight="2" />
+      <edge source="International Hellenic University" target="University of Trás-os-Montes and Alto Douro" id="155" weight="2" />
+      <edge source="International Hellenic University" target="INESC TEC" id="156" weight="2" />
+      <edge source="International Hellenic University" target="Universidad de las Fuerzas Armadas ESPE" id="157" weight="1" />
+      <edge source="International Hellenic University" target="Universidad Indoamérica" id="158" weight="1" />
+      <edge source="International Hellenic University" target="University of Southern Denmark" id="159" weight="2" />
+      <edge source="International Hellenic University" target="Tallinn University of Technology" id="160" weight="2" />
+      <edge source="International Hellenic University" target="University of Siena" id="161" weight="2" />
+      <edge source="International Hellenic University" target="Pelita Harapan University" id="162" weight="1" />
+      <edge source="International Hellenic University" target="Zhejiang University of Technology" id="163" weight="2" />
+      <edge source="International Hellenic University" target="Sanming University" id="164" weight="2" />
+      <edge source="International Hellenic University" target="Artificial Intelligence in Medicine (Canada)" id="165" weight="2" />
+      <edge source="University of Salerno" target="INTI International University" id="166" weight="1" />
+      <edge source="University of Salerno" target="Aleksandër Moisiu University" id="167" weight="1" />
+      <edge source="Massachusetts Institute of Technology" target="Kensington Health" id="168" weight="11" />
+      <edge source="Massachusetts Institute of Technology" target="Pennsylvania State University" id="169" weight="11" />
+      <edge source="Massachusetts Institute of Technology" target="Skolkovo Institute of Science and Technology" id="170" weight="1" />
+      <edge source="Kensington Health" target="Pennsylvania State University" id="171" weight="11" />
+      <edge source="Kensington Health" target="Skolkovo Institute of Science and Technology" id="172" weight="1" />
+      <edge source="Pennsylvania State University" target="Free University of Bozen-Bolzano" id="173" weight="1" />
+      <edge source="Pennsylvania State University" target="University West" id="174" weight="2" />
+      <edge source="Pennsylvania State University" target="Northvolt (Sweden)" id="175" weight="2" />
+      <edge source="Pennsylvania State University" target="Universidad de León" id="176" weight="1" />
+      <edge source="Pennsylvania State University" target="Politecnico di Milano" id="177" weight="1" />
+      <edge source="Pennsylvania State University" target="Technical University of Košice" id="178" weight="1" />
+      <edge source="Pennsylvania State University" target="INTI International University" id="179" weight="1" />
+      <edge source="Pennsylvania State University" target="Helsinki Metropolia University of Applied Sciences" id="180" weight="1" />
+      <edge source="Pennsylvania State University" target="Skolkovo Institute of Science and Technology" id="181" weight="1" />
+      <edge source="Pennsylvania State University" target="Pontificia Universidad Católica de Valparaíso" id="182" weight="1" />
+      <edge source="Pennsylvania State University" target="Universidad del Valle" id="183" weight="1" />
+      <edge source="Pennsylvania State University" target="X-Fab (Germany)" id="184" weight="1" />
+      <edge source="Pennsylvania State University" target="University of Applied Sciences Technikum Wien" id="185" weight="1" />
+      <edge source="Free University of Bozen-Bolzano" target="University West" id="186" weight="1" />
+      <edge source="Free University of Bozen-Bolzano" target="Northvolt (Sweden)" id="187" weight="1" />
+      <edge source="Free University of Bozen-Bolzano" target="Universidad de León" id="188" weight="2" />
+      <edge source="Free University of Bozen-Bolzano" target="Université Paris 1 Panthéon-Sorbonne" id="189" weight="1" />
+      <edge source="Free University of Bozen-Bolzano" target="CentraleSupélec" id="190" weight="1" />
+      <edge source="Free University of Bozen-Bolzano" target="Helsinki Metropolia University of Applied Sciences" id="191" weight="2" />
+      <edge source="Free University of Bozen-Bolzano" target="University of Applied Sciences Technikum Wien" id="192" weight="2" />
+      <edge source="University West" target="Northvolt (Sweden)" id="193" weight="34" />
+      <edge source="University West" target="Michigan Technological University" id="194" weight="1" />
+      <edge source="University West" target="Harbin University of Science and Technology" id="195" weight="1" />
+      <edge source="University West" target="Heilongjiang University of Science and Technology" id="196" weight="1" />
+      <edge source="University West" target="Universidad de León" id="197" weight="2" />
+      <edge source="University West" target="Politecnico di Milano" id="198" weight="1" />
+      <edge source="University West" target="Purdue University West Lafayette" id="199" weight="1" />
+      <edge source="University West" target="Technical University of Košice" id="200" weight="2" />
+      <edge source="University West" target="INTI International University" id="201" weight="1" />
+      <edge source="University West" target="Helsinki Metropolia University of Applied Sciences" id="202" weight="3" />
+      <edge source="University West" target="Southwest Minzu University" id="203" weight="1" />
+      <edge source="University West" target="University of Applied Sciences Technikum Wien" id="204" weight="1" />
+      <edge source="University West" target="Universidad de las Fuerzas Armadas ESPE" id="205" weight="2" />
+      <edge source="University West" target="Universidad Indoamérica" id="206" weight="1" />
+      <edge source="University West" target="Pelita Harapan University" id="207" weight="2" />
+      <edge source="University West" target="International Information Technologies University" id="208" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Michigan Technological University" id="209" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Harbin University of Science and Technology" id="210" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Heilongjiang University of Science and Technology" id="211" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Universidad de León" id="212" weight="2" />
+      <edge source="Northvolt (Sweden)" target="Politecnico di Milano" id="213" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Purdue University West Lafayette" id="214" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Technical University of Košice" id="215" weight="2" />
+      <edge source="Northvolt (Sweden)" target="INTI International University" id="216" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Helsinki Metropolia University of Applied Sciences" id="217" weight="3" />
+      <edge source="Northvolt (Sweden)" target="Southwest Minzu University" id="218" weight="1" />
+      <edge source="Northvolt (Sweden)" target="University of Applied Sciences Technikum Wien" id="219" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Universidad de las Fuerzas Armadas ESPE" id="220" weight="2" />
+      <edge source="Northvolt (Sweden)" target="Universidad Indoamérica" id="221" weight="1" />
+      <edge source="Northvolt (Sweden)" target="Pelita Harapan University" id="222" weight="2" />
+      <edge source="Northvolt (Sweden)" target="International Information Technologies University" id="223" weight="1" />
+      <edge source="Michigan Technological University" target="Harbin University of Science and Technology" id="224" weight="1" />
+      <edge source="Michigan Technological University" target="Heilongjiang University of Science and Technology" id="225" weight="1" />
+      <edge source="Michigan Technological University" target="Universidad de León" id="226" weight="2" />
+      <edge source="Michigan Technological University" target="Politecnico di Milano" id="227" weight="1" />
+      <edge source="Michigan Technological University" target="Purdue University West Lafayette" id="228" weight="1" />
+      <edge source="Michigan Technological University" target="Helsinki Metropolia University of Applied Sciences" id="229" weight="2" />
+      <edge source="Michigan Technological University" target="Universidad de las Fuerzas Armadas ESPE" id="230" weight="1" />
+      <edge source="Michigan Technological University" target="Universidad Indoamérica" id="231" weight="1" />
+      <edge source="Michigan Technological University" target="Tianjin University of Technology and Education" id="232" weight="1" />
+      <edge source="Michigan Technological University" target="TianjinSino-German University of Applied Sciences" id="233" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Heilongjiang University of Science and Technology" id="234" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Universidad de León" id="235" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Politecnico di Milano" id="236" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Purdue University West Lafayette" id="237" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Helsinki Metropolia University of Applied Sciences" id="238" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Universidad de las Fuerzas Armadas ESPE" id="239" weight="1" />
+      <edge source="Harbin University of Science and Technology" target="Universidad Indoamérica" id="240" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Universidad de León" id="241" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Politecnico di Milano" id="242" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Purdue University West Lafayette" id="243" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Helsinki Metropolia University of Applied Sciences" id="244" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Universidad de las Fuerzas Armadas ESPE" id="245" weight="1" />
+      <edge source="Heilongjiang University of Science and Technology" target="Universidad Indoamérica" id="246" weight="1" />
+      <edge source="Universidad de León" target="Politecnico di Milano" id="247" weight="2" />
+      <edge source="Universidad de León" target="Universitat Politècnica de Catalunya" id="248" weight="1" />
+      <edge source="Universidad de León" target="University of California, Merced" id="249" weight="2" />
+      <edge source="Universidad de León" target="Purdue University West Lafayette" id="250" weight="3" />
+      <edge source="Universidad de León" target="Université Paris 1 Panthéon-Sorbonne" id="251" weight="1" />
+      <edge source="Universidad de León" target="CentraleSupélec" id="252" weight="1" />
+      <edge source="Universidad de León" target="Poznań University of Technology" id="253" weight="1" />
+      <edge source="Universidad de León" target="Seat (Spain)" id="254" weight="1" />
+      <edge source="Universidad de León" target="Maritime University of Szczecin" id="255" weight="1" />
+      <edge source="Universidad de León" target="West Pomeranian University of Technology in Szczecin" id="256" weight="1" />
+      <edge source="Universidad de León" target="Technical University of Košice" id="257" weight="1" />
+      <edge source="Universidad de León" target="INTI International University" id="258" weight="1" />
+      <edge source="Universidad de León" target="Helsinki Metropolia University of Applied Sciences" id="259" weight="6" />
+      <edge source="Universidad de León" target="University of Arizona" id="260" weight="2" />
+      <edge source="Universidad de León" target="Lunghwa University of Science and Technology" id="261" weight="4" />
+      <edge source="Universidad de León" target="Yuan Ze University" id="262" weight="4" />
+      <edge source="Universidad de León" target="Wenzhou University" id="263" weight="2" />
+      <edge source="Universidad de León" target="University of Applied Sciences Technikum Wien" id="264" weight="2" />
+      <edge source="Universidad de León" target="Universidad de las Fuerzas Armadas ESPE" id="265" weight="1" />
+      <edge source="Universidad de León" target="Universidad Indoamérica" id="266" weight="1" />
+      <edge source="Universidad de León" target="Arizona Geological Survey" id="267" weight="2" />
+      <edge source="Universidad de León" target="National Tsing Hua University" id="268" weight="2" />
+      <edge source="Universidad de León" target="National Yang Ming Chiao Tung University" id="269" weight="2" />
+      <edge source="Universidad de León" target="Pelita Harapan University" id="270" weight="3" />
+      <edge source="Universidad de León" target="Aleksandër Moisiu University" id="271" weight="1" />
+      <edge source="Universidad de León" target="The University of Sydney" id="272" weight="2" />
+      <edge source="Universidad de León" target="University of Split" id="273" weight="1" />
+      <edge source="Universidad de León" target="University of Mostar" id="274" weight="1" />
+      <edge source="Politecnico di Milano" target="Purdue University West Lafayette" id="275" weight="1" />
+      <edge source="Politecnico di Milano" target="Helsinki Metropolia University of Applied Sciences" id="276" weight="8" />
+      <edge source="Politecnico di Milano" target="Wenzhou University" id="277" weight="2" />
+      <edge source="Politecnico di Milano" target="Pontificia Universidad Católica de Valparaíso" id="278" weight="86" />
+      <edge source="Politecnico di Milano" target="Universidad del Valle" id="279" weight="41" />
+      <edge source="Politecnico di Milano" target="X-Fab (Germany)" id="280" weight="41" />
+      <edge source="Politecnico di Milano" target="Universidad de las Fuerzas Armadas ESPE" id="281" weight="2" />
+      <edge source="Politecnico di Milano" target="Universidad Indoamérica" id="282" weight="2" />
+      <edge source="Politecnico di Milano" target="National Tsing Hua University" id="283" weight="2" />
+      <edge source="Politecnico di Milano" target="National Yang Ming Chiao Tung University" id="284" weight="2" />
+      <edge source="Politecnico di Milano" target="Zhejiang University of Technology" id="285" weight="1" />
+      <edge source="Politecnico di Milano" target="Sanming University" id="286" weight="1" />
+      <edge source="Politecnico di Milano" target="Artificial Intelligence in Medicine (Canada)" id="287" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="University of California, Merced" id="288" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="Purdue University West Lafayette" id="289" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="Lunghwa University of Science and Technology" id="290" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="Yuan Ze University" id="291" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="National Tsing Hua University" id="292" weight="1" />
+      <edge source="Universitat Politècnica de Catalunya" target="National Yang Ming Chiao Tung University" id="293" weight="1" />
+      <edge source="Universidad de Las Palmas de Gran Canaria" target="Universidade Federal do Amazonas" id="294" weight="1" />
+      <edge source="Universidad de Las Palmas de Gran Canaria" target="Tianjin University of Technology and Education" id="295" weight="1" />
+      <edge source="Universidad de Las Palmas de Gran Canaria" target="TianjinSino-German University of Applied Sciences" id="296" weight="1" />
+      <edge source="University of California, Merced" target="Purdue University West Lafayette" id="297" weight="2" />
+      <edge source="University of California, Merced" target="DWI – Leibniz Institute for Interactive Materials" id="298" weight="2" />
+      <edge source="University of California, Merced" target="RWTH Aachen University" id="299" weight="2" />
+      <edge source="University of California, Merced" target="INTI International University" id="300" weight="1" />
+      <edge source="University of California, Merced" target="Helsinki Metropolia University of Applied Sciences" id="301" weight="1" />
+      <edge source="University of California, Merced" target="Lunghwa University of Science and Technology" id="302" weight="2" />
+      <edge source="University of California, Merced" target="Yuan Ze University" id="303" weight="2" />
+      <edge source="University of California, Merced" target="Universidade Federal do Amazonas" id="304" weight="4" />
+      <edge source="University of California, Merced" target="National Tsing Hua University" id="305" weight="2" />
+      <edge source="University of California, Merced" target="National Yang Ming Chiao Tung University" id="306" weight="2" />
+      <edge source="University of California, Merced" target="Pelita Harapan University" id="307" weight="2" />
+      <edge source="Purdue University West Lafayette" target="Illinois Institute of Technology" id="308" weight="2" />
+      <edge source="Purdue University West Lafayette" target="Seattle University" id="309" weight="1" />
+      <edge source="Purdue University West Lafayette" target="Saint Louis University" id="310" weight="1" />
+      <edge source="Purdue University West Lafayette" target="University of Washington" id="311" weight="1" />
+      <edge source="Purdue University West Lafayette" target="INTI International University" id="312" weight="1" />
+      <edge source="Purdue University West Lafayette" target="Helsinki Metropolia University of Applied Sciences" id="313" weight="1" />
+      <edge source="Purdue University West Lafayette" target="Lunghwa University of Science and Technology" id="314" weight="2" />
+      <edge source="Purdue University West Lafayette" target="Yuan Ze University" id="315" weight="2" />
+      <edge source="Purdue University West Lafayette" target="Dominion University College" id="316" weight="10" />
+      <edge source="Purdue University West Lafayette" target="Old Dominion University" id="317" weight="10" />
+      <edge source="Purdue University West Lafayette" target="Clemson University" id="318" weight="8" />
+      <edge source="Purdue University West Lafayette" target="University at Buffalo, State University of New York" id="319" weight="8" />
+      <edge source="Purdue University West Lafayette" target="Universidad de las Fuerzas Armadas ESPE" id="320" weight="1" />
+      <edge source="Purdue University West Lafayette" target="Universidad Indoamérica" id="321" weight="1" />
+      <edge source="Purdue University West Lafayette" target="National Tsing Hua University" id="322" weight="2" />
+      <edge source="Purdue University West Lafayette" target="National Yang Ming Chiao Tung University" id="323" weight="2" />
+      <edge source="Purdue University West Lafayette" target="Pelita Harapan University" id="324" weight="2" />
+      <edge source="Technische Universität Berlin" target="Fraunhofer Institute for Production Systems and Design Technology" id="325" weight="17" />
+      <edge source="Illinois Institute of Technology" target="Seattle University" id="326" weight="1" />
+      <edge source="Illinois Institute of Technology" target="Saint Louis University" id="327" weight="1" />
+      <edge source="Illinois Institute of Technology" target="University of Washington" id="328" weight="1" />
+      <edge source="Illinois Institute of Technology" target="Dominion University College" id="329" weight="2" />
+      <edge source="Illinois Institute of Technology" target="Old Dominion University" id="330" weight="2" />
+      <edge source="DWI – Leibniz Institute for Interactive Materials" target="RWTH Aachen University" id="331" weight="37" />
+      <edge source="DWI – Leibniz Institute for Interactive Materials" target="Helsinki Metropolia University of Applied Sciences" id="332" weight="1" />
+      <edge source="DWI – Leibniz Institute for Interactive Materials" target="Pelita Harapan University" id="333" weight="1" />
+      <edge source="RWTH Aachen University" target="Helsinki Metropolia University of Applied Sciences" id="334" weight="1" />
+      <edge source="RWTH Aachen University" target="Pelita Harapan University" id="335" weight="1" />
+      <edge source="Université Paris 1 Panthéon-Sorbonne" target="CentraleSupélec" id="336" weight="5" />
+      <edge source="Poznań University of Technology" target="Seat (Spain)" id="337" weight="26" />
+      <edge source="Poznań University of Technology" target="Maritime University of Szczecin" id="338" weight="26" />
+      <edge source="Poznań University of Technology" target="West Pomeranian University of Technology in Szczecin" id="339" weight="26" />
+      <edge source="Poznań University of Technology" target="Technical University of Košice" id="340" weight="26" />
+      <edge source="Poznań University of Technology" target="Lunghwa University of Science and Technology" id="341" weight="1" />
+      <edge source="Poznań University of Technology" target="Yuan Ze University" id="342" weight="1" />
+      <edge source="Seat (Spain)" target="Maritime University of Szczecin" id="343" weight="26" />
+      <edge source="Seat (Spain)" target="West Pomeranian University of Technology in Szczecin" id="344" weight="26" />
+      <edge source="Seat (Spain)" target="Technical University of Košice" id="345" weight="26" />
+      <edge source="Seat (Spain)" target="Lunghwa University of Science and Technology" id="346" weight="1" />
+      <edge source="Seat (Spain)" target="Yuan Ze University" id="347" weight="1" />
+      <edge source="Maritime University of Szczecin" target="West Pomeranian University of Technology in Szczecin" id="348" weight="26" />
+      <edge source="Maritime University of Szczecin" target="Technical University of Košice" id="349" weight="26" />
+      <edge source="Maritime University of Szczecin" target="Lunghwa University of Science and Technology" id="350" weight="1" />
+      <edge source="Maritime University of Szczecin" target="Yuan Ze University" id="351" weight="1" />
+      <edge source="West Pomeranian University of Technology in Szczecin" target="Technical University of Košice" id="352" weight="26" />
+      <edge source="West Pomeranian University of Technology in Szczecin" target="Lunghwa University of Science and Technology" id="353" weight="1" />
+      <edge source="West Pomeranian University of Technology in Szczecin" target="Yuan Ze University" id="354" weight="1" />
+      <edge source="Technical University of Košice" target="Hoseo University" id="355" weight="1" />
+      <edge source="Technical University of Košice" target="Hongzhiwei Technology (China)" id="356" weight="2" />
+      <edge source="Technical University of Košice" target="Zhejiang Lab" id="357" weight="2" />
+      <edge source="Technical University of Košice" target="Zhejiang Medicine (China)" id="358" weight="2" />
+      <edge source="Technical University of Košice" target="INTI International University" id="359" weight="1" />
+      <edge source="Technical University of Košice" target="Helsinki Metropolia University of Applied Sciences" id="360" weight="2" />
+      <edge source="Technical University of Košice" target="Lunghwa University of Science and Technology" id="361" weight="1" />
+      <edge source="Technical University of Košice" target="Yuan Ze University" id="362" weight="1" />
+      <edge source="Technical University of Košice" target="Wenzhou University" id="363" weight="1" />
+      <edge source="Technical University of Košice" target="California Southern University" id="364" weight="1" />
+      <edge source="Technical University of Košice" target="University of Southern California" id="365" weight="1" />
+      <edge source="Technical University of Košice" target="Intelligent Systems Technology (United States)" id="366" weight="1" />
+      <edge source="Technical University of Košice" target="Southern States University" id="367" weight="1" />
+      <edge source="Technical University of Košice" target="Viterbo University" id="368" weight="1" />
+      <edge source="Technical University of Košice" target="Southwest Minzu University" id="369" weight="1" />
+      <edge source="Technical University of Košice" target="Universidad de las Fuerzas Armadas ESPE" id="370" weight="2" />
+      <edge source="Technical University of Košice" target="Universidad Indoamérica" id="371" weight="1" />
+      <edge source="Technical University of Košice" target="University of Southern Denmark" id="372" weight="1" />
+      <edge source="Technical University of Košice" target="Tallinn University of Technology" id="373" weight="1" />
+      <edge source="Technical University of Košice" target="University of Siena" id="374" weight="1" />
+      <edge source="Technical University of Košice" target="International Information Technologies University" id="375" weight="1" />
+      <edge source="Technical University of Košice" target="University of Split" id="376" weight="1" />
+      <edge source="Technical University of Košice" target="University of Mostar" id="377" weight="1" />
+      <edge source="Seattle University" target="Saint Louis University" id="378" weight="30" />
+      <edge source="Seattle University" target="University of Washington" id="379" weight="30" />
+      <edge source="Seattle University" target="Dominion University College" id="380" weight="1" />
+      <edge source="Seattle University" target="Old Dominion University" id="381" weight="1" />
+      <edge source="Seattle University" target="Pelita Harapan University" id="382" weight="1" />
+      <edge source="Saint Louis University" target="University of Washington" id="383" weight="30" />
+      <edge source="Saint Louis University" target="Dominion University College" id="384" weight="1" />
+      <edge source="Saint Louis University" target="Old Dominion University" id="385" weight="1" />
+      <edge source="Saint Louis University" target="Pelita Harapan University" id="386" weight="1" />
+      <edge source="University of Washington" target="Dominion University College" id="387" weight="1" />
+      <edge source="University of Washington" target="Old Dominion University" id="388" weight="1" />
+      <edge source="University of Washington" target="Pelita Harapan University" id="389" weight="1" />
+      <edge source="Hoseo University" target="Universidad de las Fuerzas Armadas ESPE" id="390" weight="1" />
+      <edge source="Hoseo University" target="Universidad Indoamérica" id="391" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="Zhejiang Lab" id="392" weight="21" />
+      <edge source="Hongzhiwei Technology (China)" target="Zhejiang Medicine (China)" id="393" weight="21" />
+      <edge source="Hongzhiwei Technology (China)" target="University of Arizona" id="394" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="Southwest Minzu University" id="395" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="Universidad de las Fuerzas Armadas ESPE" id="396" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="Universidad Indoamérica" id="397" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="Arizona Geological Survey" id="398" weight="1" />
+      <edge source="Hongzhiwei Technology (China)" target="University of Ioannina" id="399" weight="1" />
+      <edge source="Zhejiang Lab" target="Zhejiang Medicine (China)" id="400" weight="21" />
+      <edge source="Zhejiang Lab" target="University of Arizona" id="401" weight="1" />
+      <edge source="Zhejiang Lab" target="Southwest Minzu University" id="402" weight="1" />
+      <edge source="Zhejiang Lab" target="Universidad de las Fuerzas Armadas ESPE" id="403" weight="1" />
+      <edge source="Zhejiang Lab" target="Universidad Indoamérica" id="404" weight="1" />
+      <edge source="Zhejiang Lab" target="Arizona Geological Survey" id="405" weight="1" />
+      <edge source="Zhejiang Lab" target="University of Ioannina" id="406" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="University of Arizona" id="407" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="Southwest Minzu University" id="408" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="Universidad de las Fuerzas Armadas ESPE" id="409" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="Universidad Indoamérica" id="410" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="Arizona Geological Survey" id="411" weight="1" />
+      <edge source="Zhejiang Medicine (China)" target="University of Ioannina" id="412" weight="1" />
+      <edge source="University of Patras" target="University College Dublin" id="413" weight="45" />
+      <edge source="University of Patras" target="Universidad de las Fuerzas Armadas ESPE" id="414" weight="1" />
+      <edge source="University of Patras" target="Universidad Indoamérica" id="415" weight="1" />
+      <edge source="University of Patras" target="National Tsing Hua University" id="416" weight="2" />
+      <edge source="University of Patras" target="National Yang Ming Chiao Tung University" id="417" weight="2" />
+      <edge source="University of Patras" target="Ministry of Economic Affairs and Employment" id="418" weight="4" />
+      <edge source="University of Patras" target="Tampere University" id="419" weight="4" />
+      <edge source="University of Patras" target="Ostfalia University of Applied Sciences" id="420" weight="2" />
+      <edge source="University of Patras" target="University of Alberta" id="421" weight="2" />
+      <edge source="University College Dublin" target="National Tsing Hua University" id="422" weight="2" />
+      <edge source="University College Dublin" target="National Yang Ming Chiao Tung University" id="423" weight="2" />
+      <edge source="University of Exeter" target="University of Peradeniya" id="424" weight="14" />
+      <edge source="University of Exeter" target="Tecnalia" id="425" weight="14" />
+      <edge source="University of Peradeniya" target="Tecnalia" id="426" weight="14" />
+      <edge source="INTI International University" target="Helsinki Metropolia University of Applied Sciences" id="427" weight="1" />
+      <edge source="INTI International University" target="Lunghwa University of Science and Technology" id="428" weight="1" />
+      <edge source="INTI International University" target="Yuan Ze University" id="429" weight="1" />
+      <edge source="INTI International University" target="University of Ioannina" id="430" weight="1" />
+      <edge source="INTI International University" target="Guangxi University" id="431" weight="1" />
+      <edge source="INTI International University" target="National Tsing Hua University" id="432" weight="3" />
+      <edge source="INTI International University" target="National Yang Ming Chiao Tung University" id="433" weight="3" />
+      <edge source="INTI International University" target="Pelita Harapan University" id="434" weight="1" />
+      <edge source="INTI International University" target="University of British Columbia" id="435" weight="1" />
+      <edge source="INTI International University" target="University of Toronto" id="436" weight="1" />
+      <edge source="INTI International University" target="University of Split" id="437" weight="1" />
+      <edge source="INTI International University" target="University of Mostar" id="438" weight="1" />
+      <edge source="Chongqing University of Arts and Sciences" target="Yunnan University of Finance And Economics" id="439" weight="18" />
+      <edge source="Chongqing University of Arts and Sciences" target="Helsinki Metropolia University of Applied Sciences" id="440" weight="2" />
+      <edge source="Chongqing University of Arts and Sciences" target="University of Arizona" id="441" weight="2" />
+      <edge source="Chongqing University of Arts and Sciences" target="Arizona Geological Survey" id="442" weight="2" />
+      <edge source="Yunnan University of Finance And Economics" target="Helsinki Metropolia University of Applied Sciences" id="443" weight="2" />
+      <edge source="Yunnan University of Finance And Economics" target="University of Arizona" id="444" weight="2" />
+      <edge source="Yunnan University of Finance And Economics" target="Arizona Geological Survey" id="445" weight="2" />
+      <edge source="City University of Hong Kong" target="Southwest Minzu University" id="446" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Arizona" id="447" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="California Southern University" id="448" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Southern California" id="449" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Intelligent Systems Technology (United States)" id="450" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Southern States University" id="451" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Viterbo University" id="452" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Southwest Minzu University" id="453" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Pontificia Universidad Católica de Valparaíso" id="454" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad del Valle" id="455" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="X-Fab (Germany)" id="456" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Applied Sciences Technikum Wien" id="457" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad de las Fuerzas Armadas ESPE" id="458" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Universidad Indoamérica" id="459" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Ioannina" id="460" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Guangxi University" id="461" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="National Tsing Hua University" id="462" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="National Yang Ming Chiao Tung University" id="463" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Southern Denmark" id="464" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Tallinn University of Technology" id="465" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Siena" id="466" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="International Information Technologies University" id="467" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of British Columbia" id="468" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Toronto" id="469" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Zhejiang University of Technology" id="470" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Sanming University" id="471" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Artificial Intelligence in Medicine (Canada)" id="472" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="Aleksandër Moisiu University" id="473" weight="2" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="The University of Sydney" id="474" weight="4" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Split" id="475" weight="1" />
+      <edge source="Helsinki Metropolia University of Applied Sciences" target="University of Mostar" id="476" weight="1" />
+      <edge source="University of Arizona" target="Southwest Minzu University" id="477" weight="6" />
+      <edge source="University of Arizona" target="Universidad de las Fuerzas Armadas ESPE" id="478" weight="1" />
+      <edge source="University of Arizona" target="Universidad Indoamérica" id="479" weight="1" />
+      <edge source="University of Arizona" target="Arizona Geological Survey" id="480" weight="35" />
+      <edge source="University of Arizona" target="University of Ioannina" id="481" weight="2" />
+      <edge source="Lunghwa University of Science and Technology" target="Yuan Ze University" id="482" weight="76" />
+      <edge source="Lunghwa University of Science and Technology" target="National Tsing Hua University" id="483" weight="2" />
+      <edge source="Lunghwa University of Science and Technology" target="National Yang Ming Chiao Tung University" id="484" weight="2" />
+      <edge source="Lunghwa University of Science and Technology" target="Pelita Harapan University" id="485" weight="1" />
+      <edge source="Yuan Ze University" target="National Tsing Hua University" id="486" weight="2" />
+      <edge source="Yuan Ze University" target="National Yang Ming Chiao Tung University" id="487" weight="2" />
+      <edge source="Yuan Ze University" target="Pelita Harapan University" id="488" weight="1" />
+      <edge source="Wenzhou University" target="Southwest Minzu University" id="489" weight="2" />
+      <edge source="Wenzhou University" target="Pontificia Universidad Católica de Valparaíso" id="490" weight="2" />
+      <edge source="Wenzhou University" target="Universidad de las Fuerzas Armadas ESPE" id="491" weight="4" />
+      <edge source="Wenzhou University" target="Universidad Indoamérica" id="492" weight="1" />
+      <edge source="Wenzhou University" target="University of Split" id="493" weight="1" />
+      <edge source="Wenzhou University" target="University of Mostar" id="494" weight="1" />
+      <edge source="Universidade Federal do Amazonas" target="British Columbia Institute of Technology" id="495" weight="2" />
+      <edge source="Universidade Federal do Amazonas" target="Southwest Minzu University" id="496" weight="2" />
+      <edge source="Universidade Federal do Amazonas" target="Tianjin University of Technology and Education" id="497" weight="1" />
+      <edge source="Universidade Federal do Amazonas" target="TianjinSino-German University of Applied Sciences" id="498" weight="1" />
+      <edge source="California Southern University" target="University of Southern California" id="499" weight="6" />
+      <edge source="California Southern University" target="Intelligent Systems Technology (United States)" id="500" weight="6" />
+      <edge source="California Southern University" target="Southern States University" id="501" weight="6" />
+      <edge source="California Southern University" target="Viterbo University" id="502" weight="6" />
+      <edge source="California Southern University" target="University of Southern Denmark" id="503" weight="1" />
+      <edge source="California Southern University" target="Tallinn University of Technology" id="504" weight="1" />
+      <edge source="California Southern University" target="University of Siena" id="505" weight="1" />
+      <edge source="California Southern University" target="University of Split" id="506" weight="1" />
+      <edge source="California Southern University" target="University of Mostar" id="507" weight="1" />
+      <edge source="University of Southern California" target="Intelligent Systems Technology (United States)" id="508" weight="6" />
+      <edge source="University of Southern California" target="Southern States University" id="509" weight="6" />
+      <edge source="University of Southern California" target="Viterbo University" id="510" weight="6" />
+      <edge source="University of Southern California" target="University of Southern Denmark" id="511" weight="1" />
+      <edge source="University of Southern California" target="Tallinn University of Technology" id="512" weight="1" />
+      <edge source="University of Southern California" target="University of Siena" id="513" weight="1" />
+      <edge source="University of Southern California" target="University of Split" id="514" weight="1" />
+      <edge source="University of Southern California" target="University of Mostar" id="515" weight="1" />
+      <edge source="Intelligent Systems Technology (United States)" target="Southern States University" id="516" weight="6" />
+      <edge source="Intelligent Systems Technology (United States)" target="Viterbo University" id="517" weight="6" />
+      <edge source="Intelligent Systems Technology (United States)" target="University of Southern Denmark" id="518" weight="1" />
+      <edge source="Intelligent Systems Technology (United States)" target="Tallinn University of Technology" id="519" weight="1" />
+      <edge source="Intelligent Systems Technology (United States)" target="University of Siena" id="520" weight="1" />
+      <edge source="Intelligent Systems Technology (United States)" target="University of Split" id="521" weight="1" />
+      <edge source="Intelligent Systems Technology (United States)" target="University of Mostar" id="522" weight="1" />
+      <edge source="Southern States University" target="Viterbo University" id="523" weight="6" />
+      <edge source="Southern States University" target="University of Southern Denmark" id="524" weight="1" />
+      <edge source="Southern States University" target="Tallinn University of Technology" id="525" weight="1" />
+      <edge source="Southern States University" target="University of Siena" id="526" weight="1" />
+      <edge source="Southern States University" target="University of Split" id="527" weight="1" />
+      <edge source="Southern States University" target="University of Mostar" id="528" weight="1" />
+      <edge source="Viterbo University" target="University of Southern Denmark" id="529" weight="1" />
+      <edge source="Viterbo University" target="Tallinn University of Technology" id="530" weight="1" />
+      <edge source="Viterbo University" target="University of Siena" id="531" weight="1" />
+      <edge source="Viterbo University" target="University of Split" id="532" weight="1" />
+      <edge source="Viterbo University" target="University of Mostar" id="533" weight="1" />
+      <edge source="Dominion University College" target="Old Dominion University" id="534" weight="10" />
+      <edge source="University of Rijeka" target="Juraj Dobrila University of Pula" id="535" weight="16" />
+      <edge source="University of Rijeka" target="Universidad de las Fuerzas Armadas ESPE" id="536" weight="2" />
+      <edge source="Juraj Dobrila University of Pula" target="Universidad de las Fuerzas Armadas ESPE" id="537" weight="2" />
+      <edge source="Clemson University" target="University at Buffalo, State University of New York" id="538" weight="8" />
+      <edge source="Southwest Minzu University" target="Universidad de las Fuerzas Armadas ESPE" id="539" weight="5" />
+      <edge source="Southwest Minzu University" target="Universidad Indoamérica" id="540" weight="1" />
+      <edge source="Southwest Minzu University" target="Arizona Geological Survey" id="541" weight="6" />
+      <edge source="Southwest Minzu University" target="University of Ioannina" id="542" weight="2" />
+      <edge source="Southwest Minzu University" target="International Information Technologies University" id="543" weight="2" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="Universidad del Valle" id="544" weight="43" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="X-Fab (Germany)" id="545" weight="43" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="National Tsing Hua University" id="546" weight="2" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="National Yang Ming Chiao Tung University" id="547" weight="2" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="Zhejiang University of Technology" id="548" weight="1" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="Sanming University" id="549" weight="1" />
+      <edge source="Pontificia Universidad Católica de Valparaíso" target="Artificial Intelligence in Medicine (Canada)" id="550" weight="1" />
+      <edge source="Universidad del Valle" target="X-Fab (Germany)" id="551" weight="43" />
+      <edge source="Universidad del Valle" target="National Tsing Hua University" id="552" weight="1" />
+      <edge source="Universidad del Valle" target="National Yang Ming Chiao Tung University" id="553" weight="1" />
+      <edge source="Universidad del Valle" target="Zhejiang University of Technology" id="554" weight="1" />
+      <edge source="Universidad del Valle" target="Sanming University" id="555" weight="1" />
+      <edge source="Universidad del Valle" target="Artificial Intelligence in Medicine (Canada)" id="556" weight="1" />
+      <edge source="X-Fab (Germany)" target="National Tsing Hua University" id="557" weight="1" />
+      <edge source="X-Fab (Germany)" target="National Yang Ming Chiao Tung University" id="558" weight="1" />
+      <edge source="X-Fab (Germany)" target="Zhejiang University of Technology" id="559" weight="1" />
+      <edge source="X-Fab (Germany)" target="Sanming University" id="560" weight="1" />
+      <edge source="X-Fab (Germany)" target="Artificial Intelligence in Medicine (Canada)" id="561" weight="1" />
+      <edge source="University of Applied Sciences Technikum Wien" target="Dyckerhoff (Germany)" id="562" weight="15" />
+      <edge source="University of Applied Sciences Technikum Wien" target="University of Trás-os-Montes and Alto Douro" id="563" weight="15" />
+      <edge source="University of Applied Sciences Technikum Wien" target="INESC TEC" id="564" weight="15" />
+      <edge source="University of Applied Sciences Technikum Wien" target="Technical University of Cluj-Napoca" id="565" weight="1" />
+      <edge source="University of Applied Sciences Technikum Wien" target="University of Nis" id="566" weight="1" />
+      <edge source="University of Applied Sciences Technikum Wien" target="Aleksandër Moisiu University" id="567" weight="1" />
+      <edge source="University of Applied Sciences Technikum Wien" target="The University of Sydney" id="568" weight="2" />
+      <edge source="Dyckerhoff (Germany)" target="University of Trás-os-Montes and Alto Douro" id="569" weight="15" />
+      <edge source="Dyckerhoff (Germany)" target="INESC TEC" id="570" weight="15" />
+      <edge source="University of Trás-os-Montes and Alto Douro" target="INESC TEC" id="571" weight="15" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="Universidad Indoamérica" id="572" weight="39" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="Arizona Geological Survey" id="573" weight="1" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="International Information Technologies University" id="574" weight="2" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="Zhejiang University of Technology" id="575" weight="1" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="Sanming University" id="576" weight="1" />
+      <edge source="Universidad de las Fuerzas Armadas ESPE" target="Artificial Intelligence in Medicine (Canada)" id="577" weight="1" />
+      <edge source="Universidad Indoamérica" target="Arizona Geological Survey" id="578" weight="1" />
+      <edge source="Universidad Indoamérica" target="Zhejiang University of Technology" id="579" weight="1" />
+      <edge source="Universidad Indoamérica" target="Sanming University" id="580" weight="1" />
+      <edge source="Universidad Indoamérica" target="Artificial Intelligence in Medicine (Canada)" id="581" weight="1" />
+      <edge source="Tianjin University of Technology and Education" target="TianjinSino-German University of Applied Sciences" id="582" weight="31" />
+      <edge source="Indiana University – Purdue University Indianapolis" target="Center for Innovation" id="583" weight="12" />
+      <edge source="Indiana University – Purdue University Indianapolis" target="University of Indianapolis" id="584" weight="12" />
+      <edge source="Center for Innovation" target="University of Indianapolis" id="585" weight="12" />
+      <edge source="Arizona Geological Survey" target="University of Ioannina" id="586" weight="2" />
+      <edge source="University of Ioannina" target="National Tsing Hua University" id="587" weight="2" />
+      <edge source="University of Ioannina" target="National Yang Ming Chiao Tung University" id="588" weight="2" />
+      <edge source="University of Ioannina" target="University of British Columbia" id="589" weight="2" />
+      <edge source="University of Ioannina" target="University of Toronto" id="590" weight="2" />
+      <edge source="Yarmouk University" target="Hashemite University" id="591" weight="34" />
+      <edge source="Guangxi University" target="University of Split" id="592" weight="1" />
+      <edge source="Guangxi University" target="University of Mostar" id="593" weight="1" />
+      <edge source="National Tsing Hua University" target="National Yang Ming Chiao Tung University" id="594" weight="75" />
+      <edge source="National Tsing Hua University" target="Pelita Harapan University" id="595" weight="2" />
+      <edge source="National Tsing Hua University" target="University of British Columbia" id="596" weight="2" />
+      <edge source="National Tsing Hua University" target="University of Toronto" id="597" weight="2" />
+      <edge source="National Yang Ming Chiao Tung University" target="Pelita Harapan University" id="598" weight="2" />
+      <edge source="National Yang Ming Chiao Tung University" target="University of British Columbia" id="599" weight="2" />
+      <edge source="National Yang Ming Chiao Tung University" target="University of Toronto" id="600" weight="2" />
+      <edge source="University of Southern Denmark" target="Tallinn University of Technology" id="601" weight="44" />
+      <edge source="University of Southern Denmark" target="University of Siena" id="602" weight="38" />
+      <edge source="University of Southern Denmark" target="The University of Sydney" id="603" weight="2" />
+      <edge source="University of Southern Denmark" target="University of Split" id="604" weight="1" />
+      <edge source="University of Southern Denmark" target="University of Mostar" id="605" weight="1" />
+      <edge source="Tallinn University of Technology" target="University of Siena" id="606" weight="38" />
+      <edge source="Tallinn University of Technology" target="The University of Sydney" id="607" weight="2" />
+      <edge source="Tallinn University of Technology" target="University of Split" id="608" weight="1" />
+      <edge source="Tallinn University of Technology" target="University of Mostar" id="609" weight="1" />
+      <edge source="University of Siena" target="The University of Sydney" id="610" weight="2" />
+      <edge source="University of Siena" target="University of Split" id="611" weight="1" />
+      <edge source="University of Siena" target="University of Mostar" id="612" weight="1" />
+      <edge source="Pelita Harapan University" target="Zhejiang University of Technology" id="613" weight="1" />
+      <edge source="Pelita Harapan University" target="Sanming University" id="614" weight="1" />
+      <edge source="Pelita Harapan University" target="Artificial Intelligence in Medicine (Canada)" id="615" weight="1" />
+      <edge source="Ministry of Economic Affairs and Employment" target="Tampere University" id="616" weight="26" />
+      <edge source="Ministry of Economic Affairs and Employment" target="University of Alberta" id="617" weight="2" />
+      <edge source="Tampere University" target="University of Alberta" id="618" weight="2" />
+      <edge source="Technical University of Cluj-Napoca" target="University of Nis" id="619" weight="12" />
+      <edge source="University of British Columbia" target="University of Toronto" id="620" weight="14" />
+      <edge source="Zhejiang University of Technology" target="Sanming University" id="621" weight="33" />
+      <edge source="Zhejiang University of Technology" target="Artificial Intelligence in Medicine (Canada)" id="622" weight="33" />
+      <edge source="Zhejiang University of Technology" target="The University of Sydney" id="623" weight="2" />
+      <edge source="Sanming University" target="Artificial Intelligence in Medicine (Canada)" id="624" weight="33" />
+      <edge source="Sanming University" target="The University of Sydney" id="625" weight="2" />
+      <edge source="Artificial Intelligence in Medicine (Canada)" target="The University of Sydney" id="626" weight="2" />
+      <edge source="Aleksandër Moisiu University" target="The University of Sydney" id="627" weight="1" />
+      <edge source="Nanyang Technological University" target="University of Western Australia" id="628" weight="24" />
+      <edge source="University of Split" target="University of Mostar" id="629" weight="9" />
+    </edges>
+  </graph>
+</gexf>

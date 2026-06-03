@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d6" for="node" attr.name="pagerank" attr.type="double"/>
+<key id="d5" for="node" attr.name="betweenness_centrality" attr.type="double"/>
+<key id="d4" for="node" attr.name="degree_centrality" attr.type="double"/>
+<key id="d3" for="node" attr.name="community" attr.type="long"/>
+<key id="d2" for="node" attr.name="total_cites" attr.type="long"/>
+<key id="d1" for="node" attr.name="frequency" attr.type="long"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="US">
+  <data key="d0">US</data>
+  <data key="d1">19</data>
+  <data key="d2">147</data>
+  <data key="d3">0</data>
+  <data key="d4">0.2631578947368421</data>
+  <data key="d5">0.4200779727095516</data>
+  <data key="d6">0.10198355013920306</data>
+</node>
+<node id="CO">
+  <data key="d0">CO</data>
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+  <data key="d3">1</data>
+</node>
+<node id="SG">
+  <data key="d0">SG</data>
+  <data key="d1">2</data>
+  <data key="d2">7</data>
+  <data key="d3">2</data>
+</node>
+<node id="KR">
+  <data key="d0">KR</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">2</data>
+</node>
+<node id="MX">
+  <data key="d0">MX</data>
+  <data key="d1">6</data>
+  <data key="d2">23</data>
+  <data key="d3">3</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.08771929824561403</data>
+  <data key="d6">0.039098501692854816</data>
+</node>
+<node id="RU">
+  <data key="d0">RU</data>
+  <data key="d1">2</data>
+  <data key="d2">37</data>
+  <data key="d3">4</data>
+</node>
+<node id="IT">
+  <data key="d0">IT</data>
+  <data key="d1">9</data>
+  <data key="d2">21</data>
+  <data key="d3">5</data>
+  <data key="d4">0.2631578947368421</data>
+  <data key="d5">0.5428849902534113</data>
+  <data key="d6">0.07687272279459191</data>
+</node>
+<node id="DE">
+  <data key="d0">DE</data>
+  <data key="d1">10</data>
+  <data key="d2">72</data>
+  <data key="d3">6</data>
+  <data key="d4">0.2631578947368421</data>
+  <data key="d5">0.246588693957115</data>
+  <data key="d6">0.08721075719529882</data>
+</node>
+<node id="GR">
+  <data key="d0">GR</data>
+  <data key="d1">4</data>
+  <data key="d2">76</data>
+  <data key="d3">7</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.10526315789473684</data>
+  <data key="d6">0.0443395189594133</data>
+</node>
+<node id="CZ">
+  <data key="d0">CZ</data>
+  <data key="d1">1</data>
+  <data key="d2">8</data>
+  <data key="d3">8</data>
+</node>
+<node id="CN">
+  <data key="d0">CN</data>
+  <data key="d1">21</data>
+  <data key="d2">34</data>
+  <data key="d3">3</data>
+  <data key="d4">0.05263157894736842</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.024272454748434195</data>
+</node>
+<node id="BG">
+  <data key="d0">BG</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">9</data>
+</node>
+<node id="CA">
+  <data key="d0">CA</data>
+  <data key="d1">5</data>
+  <data key="d2">10</data>
+  <data key="d3">3</data>
+  <data key="d4">0.15789473684210525</data>
+  <data key="d5">0.19200779727095516</data>
+  <data key="d6">0.0591942392816739</data>
+</node>
+<node id="CH">
+  <data key="d0">CH</data>
+  <data key="d1">1</data>
+  <data key="d2">24</data>
+  <data key="d3">10</data>
+</node>
+<node id="SE">
+  <data key="d0">SE</data>
+  <data key="d1">1</data>
+  <data key="d2">29</data>
+  <data key="d3">11</data>
+</node>
+<node id="ES">
+  <data key="d0">ES</data>
+  <data key="d1">8</data>
+  <data key="d2">63</data>
+  <data key="d3">0</data>
+  <data key="d4">0.3157894736842105</data>
+  <data key="d5">0.3742690058479532</data>
+  <data key="d6">0.11175860051673557</data>
+</node>
+<node id="FR">
+  <data key="d0">FR</data>
+  <data key="d1">2</data>
+  <data key="d2">2</data>
+  <data key="d3">12</data>
+</node>
+<node id="PL">
+  <data key="d0">PL</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">0</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03664485189538211</data>
+</node>
+<node id="SK">
+  <data key="d0">SK</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03664485189538211</data>
+</node>
+<node id="IE">
+  <data key="d0">IE</data>
+  <data key="d1">1</data>
+  <data key="d2">18</data>
+  <data key="d3">7</data>
+  <data key="d4">0.05263157894736842</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.02634520368720348</data>
+</node>
+<node id="LK">
+  <data key="d0">LK</data>
+  <data key="d1">2</data>
+  <data key="d2">8</data>
+  <data key="d3">0</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03664485189538211</data>
+</node>
+<node id="GB">
+  <data key="d0">GB</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">0</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03664485189538211</data>
+</node>
+<node id="MY">
+  <data key="d0">MY</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">14</data>
+</node>
+<node id="HK">
+  <data key="d0">HK</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">15</data>
+</node>
+<node id="FI">
+  <data key="d0">FI</data>
+  <data key="d1">4</data>
+  <data key="d2">148</data>
+  <data key="d3">16</data>
+</node>
+<node id="TW">
+  <data key="d0">TW</data>
+  <data key="d1">2</data>
+  <data key="d2">14</data>
+  <data key="d3">17</data>
+</node>
+<node id="BR">
+  <data key="d0">BR</data>
+  <data key="d1">2</data>
+  <data key="d2">2</data>
+  <data key="d3">18</data>
+</node>
+<node id="GH">
+  <data key="d0">GH</data>
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+  <data key="d3">0</data>
+  <data key="d4">0.05263157894736842</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.02194713194818733</data>
+</node>
+<node id="HR">
+  <data key="d0">HR</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">19</data>
+</node>
+<node id="CL">
+  <data key="d0">CL</data>
+  <data key="d1">2</data>
+  <data key="d2">9</data>
+  <data key="d3">6</data>
+  <data key="d4">0.15789473684210525</data>
+  <data key="d5">0.26413255360623783</data>
+  <data key="d6">0.05102757480913557</data>
+</node>
+<node id="NI">
+  <data key="d0">NI</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">6</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03678377996083745</data>
+</node>
+<node id="AT">
+  <data key="d0">AT</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">6</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03882784648845028</data>
+</node>
+<node id="PT">
+  <data key="d0">PT</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">6</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.03882784648845028</data>
+</node>
+<node id="EC">
+  <data key="d0">EC</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">21</data>
+</node>
+<node id="AU">
+  <data key="d0">AU</data>
+  <data key="d1">3</data>
+  <data key="d2">40</data>
+  <data key="d3">2</data>
+</node>
+<node id="JO">
+  <data key="d0">JO</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">22</data>
+</node>
+<node id="DK">
+  <data key="d0">DK</data>
+  <data key="d1">2</data>
+  <data key="d2">9</data>
+  <data key="d3">5</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.047465431854000754</data>
+</node>
+<node id="EE">
+  <data key="d0">EE</data>
+  <data key="d1">2</data>
+  <data key="d2">9</data>
+  <data key="d3">5</data>
+  <data key="d4">0.10526315789473684</data>
+  <data key="d5">0.0</data>
+  <data key="d6">0.047465431854000754</data>
+</node>
+<node id="ID">
+  <data key="d0">ID</data>
+  <data key="d1">1</data>
+  <data key="d2">13</data>
+  <data key="d3">23</data>
+</node>
+<node id="KZ">
+  <data key="d0">KZ</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">24</data>
+</node>
+<node id="RS">
+  <data key="d0">RS</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">20</data>
+</node>
+<node id="RO">
+  <data key="d0">RO</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">20</data>
+</node>
+<node id="AL">
+  <data key="d0">AL</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">13</data>
+</node>
+<node id="BA">
+  <data key="d0">BA</data>
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+  <data key="d3">19</data>
+</node>
+<edge source="US" target="GR">
+  <data key="d7">1</data>
+</edge>
+<edge source="US" target="CA">
+  <data key="d7">1</data>
+</edge>
+<edge source="US" target="ES">
+  <data key="d7">2</data>
+</edge>
+<edge source="US" target="IT">
+  <data key="d7">1</data>
+</edge>
+<edge source="US" target="GH">
+  <data key="d7">1</data>
+</edge>
+<edge source="SG" target="KR">
+  <data key="d7">1</data>
+</edge>
+<edge source="SG" target="AU">
+  <data key="d7">1</data>
+</edge>
+<edge source="MX" target="DE">
+  <data key="d7">1</data>
+</edge>
+<edge source="MX" target="CA">
+  <data key="d7">1</data>
+</edge>
+<edge source="IT" target="ES">
+  <data key="d7">1</data>
+</edge>
+<edge source="IT" target="CL">
+  <data key="d7">1</data>
+</edge>
+<edge source="IT" target="DK">
+  <data key="d7">1</data>
+</edge>
+<edge source="IT" target="EE">
+  <data key="d7">1</data>
+</edge>
+<edge source="DE" target="NI">
+  <data key="d7">1</data>
+</edge>
+<edge source="DE" target="CL">
+  <data key="d7">1</data>
+</edge>
+<edge source="DE" target="PT">
+  <data key="d7">1</data>
+</edge>
+<edge source="DE" target="AT">
+  <data key="d7">1</data>
+</edge>
+<edge source="GR" target="IE">
+  <data key="d7">1</data>
+</edge>
+<edge source="CN" target="CA">
+  <data key="d7">1</data>
+</edge>
+<edge source="ES" target="PL">
+  <data key="d7">1</data>
+</edge>
+<edge source="ES" target="SK">
+  <data key="d7">1</data>
+</edge>
+<edge source="ES" target="LK">
+  <data key="d7">1</data>
+</edge>
+<edge source="ES" target="GB">
+  <data key="d7">1</data>
+</edge>
+<edge source="PL" target="SK">
+  <data key="d7">1</data>
+</edge>
+<edge source="LK" target="GB">
+  <data key="d7">1</data>
+</edge>
+<edge source="HR" target="BA">
+  <data key="d7">1</data>
+</edge>
+<edge source="CL" target="NI">
+  <data key="d7">1</data>
+</edge>
+<edge source="AT" target="PT">
+  <data key="d7">1</data>
+</edge>
+<edge source="DK" target="EE">
+  <data key="d7">2</data>
+</edge>
+<edge source="RS" target="RO">
+  <data key="d7">1</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,1487 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="frequency" type="long" />
+      <attribute id="1" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="digital transformation" label="digital transformation">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="engineering education" label="engineering education">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="higher education" label="higher education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="digital learning" label="digital learning">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="active learning" label="active learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="active learning (machine learning)" label="active learning (machine learning)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="digital technology" label="digital technology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="educational technology" label="educational technology">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="industry 4.0" label="industry 4.0">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="curricula" label="curricula">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="world wide web" label="world wide web">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="digital twin" label="digital twin">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="students" label="students">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="engineering" label="engineering">
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="computer science" label="computer science">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="simulation" label="simulation">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="architectural engineering" label="architectural engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="computer systems design and related services (except video game design and development)" label="computer systems design and related services (except video game design and development)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="experiential learning" label="experiential learning">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="real-time control" label="real-time control">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="context (archaeology)" label="context (archaeology)">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="process (computing)" label="process (computing)">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="manufacturing engineering" label="manufacturing engineering">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="mechanical engineering" label="mechanical engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="mathematics education" label="mathematics education">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="psychology" label="psychology">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="teaching method" label="teaching method">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="engineering management" label="engineering management">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="multimedia" label="multimedia">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="engineering laboratories" label="engineering laboratories">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="virtual lab" label="virtual lab">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="testing laboratories" label="testing laboratories">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="iot" label="iot">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="education" label="education">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="internet of things" label="internet of things">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="curriculum" label="curriculum">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="teaching" label="teaching">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="technology" label="technology">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="digital twin (dt)" label="digital twin (dt)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="sensor" label="sensor">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="real - time system" label="real - time system">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="system" label="system">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="modular design" label="modular design">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="engineering services" label="engineering services">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="human" label="human">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="article" label="article">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="sustainability" label="sustainability">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="virtual reality" label="virtual reality">
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="thermodynamics" label="thermodynamics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="laboratory class" label="laboratory class">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="education computing" label="education computing">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="remote laboratory" label="remote laboratory">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="pedagogy" label="pedagogy">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="e-learning" label="e-learning">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="the internet" label="the internet">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="laboratories" label="laboratories">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="digital manufacturing" label="digital manufacturing">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="computer aided design" label="computer aided design">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="sustainable development" label="sustainable development">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="manufacturing concepts" label="manufacturing concepts">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="teaching module" label="teaching module">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="interface (matter)" label="interface (matter)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="computer aided manufacturing" label="computer aided manufacturing">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="computer aided instruction" label="computer aided instruction">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="smart manufacturing" label="smart manufacturing">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="educational robotics" label="educational robotics">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="robot" label="robot">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="digital twins" label="digital twins">
+        <attvalues>
+          <attvalue for="0" value="11" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="key (lock)" label="key (lock)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="technologies" label="technologies">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="embedded systems" label="embedded systems">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="learning systems" label="learning systems">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="debugging" label="debugging">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="real- time" label="real- time">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="timing circuits" label="timing circuits">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="stem education" label="stem education">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="computer circuits" label="computer circuits">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="embedded system" label="embedded system">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="scalability" label="scalability">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="research and development in the  physical, engineering and life sciences" label="research and development in the  physical, engineering and life sciences">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="operating system" label="operating system">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="hands-on learning" label="hands-on learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="computational fluid dynamics" label="computational fluid dynamics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="chemical engineering" label="chemical engineering">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="programming language" label="programming language">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="synchronization (alternating current)" label="synchronization (alternating current)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="teaching methods" label="teaching methods">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="workforce" label="workforce">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="course (navigation)" label="course (navigation)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="virtual learning environment" label="virtual learning environment">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="engineering ethics" label="engineering ethics">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="internet" label="internet">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="human–computer interaction" label="human–computer interaction">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="visualization" label="visualization">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="artificial intelligence" label="artificial intelligence">
+        <attvalues>
+          <attvalue for="0" value="8" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="process control" label="process control">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="real time systems" label="real time systems">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="immersive" label="immersive">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="control (management)" label="control (management)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="remote laboratories" label="remote laboratories">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="mechatronics" label="mechatronics">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="field (mathematics)" label="field (mathematics)">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="personnel training" label="personnel training">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="digital technologies" label="digital technologies">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="quality (philosophy)" label="quality (philosophy)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="business" label="business">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="industrial engineering" label="industrial engineering">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="implementation" label="implementation">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="automation" label="automation">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="usability" label="usability">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="cognitive load" label="cognitive load">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="robotics" label="robotics">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="remote lab" label="remote lab">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="experimental teaching" label="experimental teaching">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="augmented reality" label="augmented reality">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="virtual laboratory" label="virtual laboratory">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="gamification" label="gamification">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="collaborative learning" label="collaborative learning">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="virtual laboratories" label="virtual laboratories">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="work (physics)" label="work (physics)">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="political science" label="political science">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="sociology" label="sociology">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="digital transformation" target="engineering education" id="0" weight="4" />
+      <edge source="digital transformation" target="higher education" id="1" weight="2" />
+      <edge source="digital transformation" target="digital twin" id="2" weight="2" />
+      <edge source="digital transformation" target="technology" id="3" weight="2" />
+      <edge source="digital transformation" target="engineering" id="4" weight="3" />
+      <edge source="digital transformation" target="engineering management" id="5" weight="3" />
+      <edge source="digital transformation" target="computer science" id="6" weight="3" />
+      <edge source="digital transformation" target="education computing" id="7" weight="2" />
+      <edge source="digital transformation" target="manufacturing engineering" id="8" weight="2" />
+      <edge source="engineering education" target="digital learning" id="9" weight="4" />
+      <edge source="engineering education" target="active learning" id="10" weight="2" />
+      <edge source="engineering education" target="active learning (machine learning)" id="11" weight="2" />
+      <edge source="engineering education" target="higher education" id="12" weight="3" />
+      <edge source="engineering education" target="digital technology" id="13" weight="3" />
+      <edge source="engineering education" target="educational technology" id="14" weight="6" />
+      <edge source="engineering education" target="industry 4.0" id="15" weight="11" />
+      <edge source="engineering education" target="digital twin" id="16" weight="22" />
+      <edge source="engineering education" target="real-time control" id="17" weight="2" />
+      <edge source="engineering education" target="computer science" id="18" weight="20" />
+      <edge source="engineering education" target="context (archaeology)" id="19" weight="3" />
+      <edge source="engineering education" target="process (computing)" id="20" weight="7" />
+      <edge source="engineering education" target="manufacturing engineering" id="21" weight="4" />
+      <edge source="engineering education" target="engineering" id="22" weight="13" />
+      <edge source="engineering education" target="mechanical engineering" id="23" weight="3" />
+      <edge source="engineering education" target="mathematics education" id="24" weight="4" />
+      <edge source="engineering education" target="simulation" id="25" weight="4" />
+      <edge source="engineering education" target="psychology" id="26" weight="7" />
+      <edge source="engineering education" target="teaching method" id="27" weight="2" />
+      <edge source="engineering education" target="engineering laboratories" id="28" weight="3" />
+      <edge source="engineering education" target="engineering management" id="29" weight="10" />
+      <edge source="engineering education" target="virtual lab" id="30" weight="2" />
+      <edge source="engineering education" target="testing laboratories" id="31" weight="3" />
+      <edge source="engineering education" target="multimedia" id="32" weight="8" />
+      <edge source="engineering education" target="iot" id="33" weight="2" />
+      <edge source="engineering education" target="internet of things" id="34" weight="5" />
+      <edge source="engineering education" target="sensor" id="35" weight="2" />
+      <edge source="engineering education" target="real - time system" id="36" weight="2" />
+      <edge source="engineering education" target="curricula" id="37" weight="9" />
+      <edge source="engineering education" target="curriculum" id="38" weight="5" />
+      <edge source="engineering education" target="system" id="39" weight="2" />
+      <edge source="engineering education" target="technology" id="40" weight="4" />
+      <edge source="engineering education" target="modular design" id="41" weight="2" />
+      <edge source="engineering education" target="education" id="42" weight="7" />
+      <edge source="engineering education" target="engineering services" id="43" weight="2" />
+      <edge source="engineering education" target="human" id="44" weight="2" />
+      <edge source="engineering education" target="article" id="45" weight="3" />
+      <edge source="engineering education" target="teaching" id="46" weight="12" />
+      <edge source="engineering education" target="thermodynamics" id="47" weight="2" />
+      <edge source="engineering education" target="world wide web" id="48" weight="2" />
+      <edge source="engineering education" target="laboratory class" id="49" weight="2" />
+      <edge source="engineering education" target="education computing" id="50" weight="9" />
+      <edge source="engineering education" target="students" id="51" weight="11" />
+      <edge source="engineering education" target="remote laboratory" id="52" weight="2" />
+      <edge source="engineering education" target="pedagogy" id="53" weight="2" />
+      <edge source="engineering education" target="e-learning" id="54" weight="11" />
+      <edge source="engineering education" target="the internet" id="55" weight="2" />
+      <edge source="engineering education" target="laboratories" id="56" weight="4" />
+      <edge source="engineering education" target="digital manufacturing" id="57" weight="2" />
+      <edge source="engineering education" target="computer aided design" id="58" weight="2" />
+      <edge source="engineering education" target="sustainable development" id="59" weight="2" />
+      <edge source="engineering education" target="manufacturing concepts" id="60" weight="2" />
+      <edge source="engineering education" target="teaching module" id="61" weight="2" />
+      <edge source="engineering education" target="interface (matter)" id="62" weight="2" />
+      <edge source="engineering education" target="computer aided manufacturing" id="63" weight="2" />
+      <edge source="engineering education" target="computer aided instruction" id="64" weight="5" />
+      <edge source="engineering education" target="smart manufacturing" id="65" weight="2" />
+      <edge source="engineering education" target="robot" id="66" weight="3" />
+      <edge source="engineering education" target="educational robotics" id="67" weight="2" />
+      <edge source="engineering education" target="key (lock)" id="68" weight="2" />
+      <edge source="engineering education" target="digital twins" id="69" weight="7" />
+      <edge source="engineering education" target="technologies" id="70" weight="2" />
+      <edge source="engineering education" target="learning systems" id="71" weight="4" />
+      <edge source="engineering education" target="embedded systems" id="72" weight="2" />
+      <edge source="engineering education" target="debugging" id="73" weight="3" />
+      <edge source="engineering education" target="real- time" id="74" weight="3" />
+      <edge source="engineering education" target="timing circuits" id="75" weight="2" />
+      <edge source="engineering education" target="stem education" id="76" weight="2" />
+      <edge source="engineering education" target="computer circuits" id="77" weight="2" />
+      <edge source="engineering education" target="embedded system" id="78" weight="2" />
+      <edge source="engineering education" target="scalability" id="79" weight="3" />
+      <edge source="engineering education" target="research and development in the  physical, engineering and life sciences" id="80" weight="2" />
+      <edge source="engineering education" target="operating system" id="81" weight="3" />
+      <edge source="engineering education" target="hands-on learning" id="82" weight="2" />
+      <edge source="engineering education" target="computational fluid dynamics" id="83" weight="2" />
+      <edge source="engineering education" target="chemical engineering" id="84" weight="2" />
+      <edge source="engineering education" target="programming language" id="85" weight="2" />
+      <edge source="engineering education" target="teaching methods" id="86" weight="2" />
+      <edge source="engineering education" target="workforce" id="87" weight="2" />
+      <edge source="engineering education" target="virtual learning environment" id="88" weight="3" />
+      <edge source="engineering education" target="engineering ethics" id="89" weight="2" />
+      <edge source="engineering education" target="course (navigation)" id="90" weight="2" />
+      <edge source="engineering education" target="virtual reality" id="91" weight="8" />
+      <edge source="engineering education" target="internet" id="92" weight="2" />
+      <edge source="engineering education" target="human–computer interaction" id="93" weight="5" />
+      <edge source="engineering education" target="real time systems" id="94" weight="2" />
+      <edge source="engineering education" target="control (management)" id="95" weight="2" />
+      <edge source="engineering education" target="immersive" id="96" weight="2" />
+      <edge source="engineering education" target="artificial intelligence" id="97" weight="4" />
+      <edge source="engineering education" target="remote laboratories" id="98" weight="2" />
+      <edge source="engineering education" target="mechatronics" id="99" weight="2" />
+      <edge source="engineering education" target="field (mathematics)" id="100" weight="2" />
+      <edge source="engineering education" target="personnel training" id="101" weight="3" />
+      <edge source="engineering education" target="digital technologies" id="102" weight="2" />
+      <edge source="engineering education" target="quality (philosophy)" id="103" weight="2" />
+      <edge source="engineering education" target="business" id="104" weight="2" />
+      <edge source="engineering education" target="industrial engineering" id="105" weight="2" />
+      <edge source="engineering education" target="automation" id="106" weight="2" />
+      <edge source="engineering education" target="usability" id="107" weight="4" />
+      <edge source="engineering education" target="cognitive load" id="108" weight="2" />
+      <edge source="engineering education" target="robotics" id="109" weight="2" />
+      <edge source="engineering education" target="augmented reality" id="110" weight="3" />
+      <edge source="engineering education" target="gamification" id="111" weight="2" />
+      <edge source="engineering education" target="collaborative learning" id="112" weight="2" />
+      <edge source="engineering education" target="virtual laboratories" id="113" weight="2" />
+      <edge source="engineering education" target="work (physics)" id="114" weight="3" />
+      <edge source="engineering education" target="experiential learning" id="115" weight="2" />
+      <edge source="higher education" target="industry 4.0" id="116" weight="2" />
+      <edge source="higher education" target="digital twin" id="117" weight="2" />
+      <edge source="higher education" target="technology" id="118" weight="2" />
+      <edge source="higher education" target="engineering" id="119" weight="2" />
+      <edge source="higher education" target="computer science" id="120" weight="2" />
+      <edge source="digital learning" target="digital technology" id="121" weight="2" />
+      <edge source="digital learning" target="educational technology" id="122" weight="2" />
+      <edge source="active learning" target="active learning (machine learning)" id="123" weight="2" />
+      <edge source="active learning" target="industry 4.0" id="124" weight="2" />
+      <edge source="active learning (machine learning)" target="industry 4.0" id="125" weight="2" />
+      <edge source="digital technology" target="digital twin" id="126" weight="2" />
+      <edge source="educational technology" target="industry 4.0" id="127" weight="2" />
+      <edge source="educational technology" target="mathematics education" id="128" weight="2" />
+      <edge source="educational technology" target="computer science" id="129" weight="5" />
+      <edge source="educational technology" target="curriculum" id="130" weight="2" />
+      <edge source="educational technology" target="digital twin" id="131" weight="3" />
+      <edge source="educational technology" target="engineering" id="132" weight="2" />
+      <edge source="educational technology" target="engineering management" id="133" weight="2" />
+      <edge source="educational technology" target="virtual learning environment" id="134" weight="2" />
+      <edge source="educational technology" target="psychology" id="135" weight="2" />
+      <edge source="educational technology" target="learning systems" id="136" weight="2" />
+      <edge source="educational technology" target="education computing" id="137" weight="2" />
+      <edge source="educational technology" target="students" id="138" weight="3" />
+      <edge source="educational technology" target="artificial intelligence" id="139" weight="2" />
+      <edge source="educational technology" target="multimedia" id="140" weight="2" />
+      <edge source="educational technology" target="e-learning" id="141" weight="2" />
+      <edge source="educational technology" target="teaching" id="142" weight="4" />
+      <edge source="educational technology" target="computer aided instruction" id="143" weight="2" />
+      <edge source="educational technology" target="digital twins" id="144" weight="2" />
+      <edge source="industry 4.0" target="mathematics education" id="145" weight="2" />
+      <edge source="industry 4.0" target="simulation" id="146" weight="3" />
+      <edge source="industry 4.0" target="digital twin" id="147" weight="9" />
+      <edge source="industry 4.0" target="psychology" id="148" weight="3" />
+      <edge source="industry 4.0" target="process (computing)" id="149" weight="2" />
+      <edge source="industry 4.0" target="engineering laboratories" id="150" weight="2" />
+      <edge source="industry 4.0" target="engineering" id="151" weight="4" />
+      <edge source="industry 4.0" target="engineering management" id="152" weight="3" />
+      <edge source="industry 4.0" target="testing laboratories" id="153" weight="2" />
+      <edge source="industry 4.0" target="computer science" id="154" weight="7" />
+      <edge source="industry 4.0" target="multimedia" id="155" weight="2" />
+      <edge source="industry 4.0" target="curricula" id="156" weight="2" />
+      <edge source="industry 4.0" target="digital manufacturing" id="157" weight="2" />
+      <edge source="industry 4.0" target="education computing" id="158" weight="3" />
+      <edge source="industry 4.0" target="computer aided design" id="159" weight="2" />
+      <edge source="industry 4.0" target="students" id="160" weight="5" />
+      <edge source="industry 4.0" target="manufacturing concepts" id="161" weight="2" />
+      <edge source="industry 4.0" target="teaching module" id="162" weight="2" />
+      <edge source="industry 4.0" target="e-learning" id="163" weight="3" />
+      <edge source="industry 4.0" target="computer aided manufacturing" id="164" weight="2" />
+      <edge source="industry 4.0" target="teaching" id="165" weight="3" />
+      <edge source="industry 4.0" target="smart manufacturing" id="166" weight="2" />
+      <edge source="industry 4.0" target="technologies" id="167" weight="2" />
+      <edge source="industry 4.0" target="curriculum" id="168" weight="2" />
+      <edge source="industry 4.0" target="virtual learning environment" id="169" weight="2" />
+      <edge source="industry 4.0" target="virtual reality" id="170" weight="3" />
+      <edge source="industry 4.0" target="internet" id="171" weight="2" />
+      <edge source="industry 4.0" target="human–computer interaction" id="172" weight="3" />
+      <edge source="industry 4.0" target="digital twins" id="173" weight="2" />
+      <edge source="industry 4.0" target="real- time" id="174" weight="2" />
+      <edge source="industry 4.0" target="operating system" id="175" weight="2" />
+      <edge source="industry 4.0" target="article" id="176" weight="2" />
+      <edge source="industry 4.0" target="automation" id="177" weight="2" />
+      <edge source="curricula" target="world wide web" id="178" weight="3" />
+      <edge source="curricula" target="simulation" id="179" weight="2" />
+      <edge source="curricula" target="digital twin" id="180" weight="9" />
+      <edge source="curricula" target="students" id="181" weight="6" />
+      <edge source="curricula" target="engineering" id="182" weight="5" />
+      <edge source="curricula" target="computer science" id="183" weight="6" />
+      <edge source="curricula" target="curriculum" id="184" weight="2" />
+      <edge source="curricula" target="technology" id="185" weight="2" />
+      <edge source="curricula" target="process (computing)" id="186" weight="2" />
+      <edge source="curricula" target="engineering management" id="187" weight="4" />
+      <edge source="curricula" target="education" id="188" weight="3" />
+      <edge source="curricula" target="engineering services" id="189" weight="2" />
+      <edge source="curricula" target="teaching" id="190" weight="8" />
+      <edge source="curricula" target="psychology" id="191" weight="2" />
+      <edge source="curricula" target="education computing" id="192" weight="4" />
+      <edge source="curricula" target="remote laboratory" id="193" weight="2" />
+      <edge source="curricula" target="multimedia" id="194" weight="4" />
+      <edge source="curricula" target="e-learning" id="195" weight="8" />
+      <edge source="curricula" target="the internet" id="196" weight="2" />
+      <edge source="curricula" target="laboratories" id="197" weight="2" />
+      <edge source="curricula" target="digital manufacturing" id="198" weight="2" />
+      <edge source="curricula" target="computer aided design" id="199" weight="2" />
+      <edge source="curricula" target="sustainable development" id="200" weight="2" />
+      <edge source="curricula" target="manufacturing concepts" id="201" weight="2" />
+      <edge source="curricula" target="interface (matter)" id="202" weight="2" />
+      <edge source="curricula" target="computer aided manufacturing" id="203" weight="2" />
+      <edge source="curricula" target="computer aided instruction" id="204" weight="3" />
+      <edge source="curricula" target="teaching methods" id="205" weight="2" />
+      <edge source="curricula" target="learning systems" id="206" weight="2" />
+      <edge source="curricula" target="debugging" id="207" weight="2" />
+      <edge source="curricula" target="artificial intelligence" id="208" weight="2" />
+      <edge source="curricula" target="robot" id="209" weight="2" />
+      <edge source="curricula" target="robotics" id="210" weight="2" />
+      <edge source="curricula" target="virtual reality" id="211" weight="3" />
+      <edge source="curricula" target="augmented reality" id="212" weight="2" />
+      <edge source="curricula" target="work (physics)" id="213" weight="3" />
+      <edge source="world wide web" target="digital twin" id="214" weight="4" />
+      <edge source="world wide web" target="students" id="215" weight="3" />
+      <edge source="world wide web" target="engineering" id="216" weight="3" />
+      <edge source="world wide web" target="computer science" id="217" weight="4" />
+      <edge source="world wide web" target="remote laboratory" id="218" weight="3" />
+      <edge source="world wide web" target="engineering management" id="219" weight="2" />
+      <edge source="world wide web" target="multimedia" id="220" weight="3" />
+      <edge source="world wide web" target="e-learning" id="221" weight="2" />
+      <edge source="world wide web" target="teaching" id="222" weight="2" />
+      <edge source="world wide web" target="the internet" id="223" weight="3" />
+      <edge source="world wide web" target="laboratories" id="224" weight="2" />
+      <edge source="world wide web" target="remote lab" id="225" weight="2" />
+      <edge source="world wide web" target="artificial intelligence" id="226" weight="2" />
+      <edge source="digital twin" target="simulation" id="227" weight="5" />
+      <edge source="digital twin" target="students" id="228" weight="10" />
+      <edge source="digital twin" target="computer systems design and related services (except video game design and development)" id="229" weight="2" />
+      <edge source="digital twin" target="engineering" id="230" weight="11" />
+      <edge source="digital twin" target="computer science" id="231" weight="17" />
+      <edge source="digital twin" target="real-time control" id="232" weight="2" />
+      <edge source="digital twin" target="context (archaeology)" id="233" weight="3" />
+      <edge source="digital twin" target="process (computing)" id="234" weight="6" />
+      <edge source="digital twin" target="manufacturing engineering" id="235" weight="3" />
+      <edge source="digital twin" target="mechanical engineering" id="236" weight="3" />
+      <edge source="digital twin" target="mathematics education" id="237" weight="3" />
+      <edge source="digital twin" target="psychology" id="238" weight="5" />
+      <edge source="digital twin" target="engineering laboratories" id="239" weight="3" />
+      <edge source="digital twin" target="engineering management" id="240" weight="8" />
+      <edge source="digital twin" target="virtual lab" id="241" weight="3" />
+      <edge source="digital twin" target="testing laboratories" id="242" weight="3" />
+      <edge source="digital twin" target="multimedia" id="243" weight="8" />
+      <edge source="digital twin" target="iot" id="244" weight="2" />
+      <edge source="digital twin" target="internet of things" id="245" weight="4" />
+      <edge source="digital twin" target="sensor" id="246" weight="2" />
+      <edge source="digital twin" target="real - time system" id="247" weight="2" />
+      <edge source="digital twin" target="curriculum" id="248" weight="3" />
+      <edge source="digital twin" target="technology" id="249" weight="4" />
+      <edge source="digital twin" target="modular design" id="250" weight="2" />
+      <edge source="digital twin" target="education" id="251" weight="6" />
+      <edge source="digital twin" target="engineering services" id="252" weight="2" />
+      <edge source="digital twin" target="human" id="253" weight="2" />
+      <edge source="digital twin" target="article" id="254" weight="3" />
+      <edge source="digital twin" target="teaching" id="255" weight="9" />
+      <edge source="digital twin" target="sustainability" id="256" weight="2" />
+      <edge source="digital twin" target="virtual reality" id="257" weight="8" />
+      <edge source="digital twin" target="education computing" id="258" weight="7" />
+      <edge source="digital twin" target="remote laboratory" id="259" weight="3" />
+      <edge source="digital twin" target="pedagogy" id="260" weight="2" />
+      <edge source="digital twin" target="e-learning" id="261" weight="10" />
+      <edge source="digital twin" target="the internet" id="262" weight="3" />
+      <edge source="digital twin" target="laboratories" id="263" weight="4" />
+      <edge source="digital twin" target="digital manufacturing" id="264" weight="2" />
+      <edge source="digital twin" target="computer aided design" id="265" weight="2" />
+      <edge source="digital twin" target="manufacturing concepts" id="266" weight="2" />
+      <edge source="digital twin" target="teaching module" id="267" weight="2" />
+      <edge source="digital twin" target="interface (matter)" id="268" weight="2" />
+      <edge source="digital twin" target="computer aided manufacturing" id="269" weight="2" />
+      <edge source="digital twin" target="computer aided instruction" id="270" weight="4" />
+      <edge source="digital twin" target="technologies" id="271" weight="2" />
+      <edge source="digital twin" target="learning systems" id="272" weight="3" />
+      <edge source="digital twin" target="embedded systems" id="273" weight="2" />
+      <edge source="digital twin" target="debugging" id="274" weight="3" />
+      <edge source="digital twin" target="real- time" id="275" weight="3" />
+      <edge source="digital twin" target="timing circuits" id="276" weight="2" />
+      <edge source="digital twin" target="computer circuits" id="277" weight="2" />
+      <edge source="digital twin" target="scalability" id="278" weight="2" />
+      <edge source="digital twin" target="research and development in the  physical, engineering and life sciences" id="279" weight="2" />
+      <edge source="digital twin" target="operating system" id="280" weight="3" />
+      <edge source="digital twin" target="teaching methods" id="281" weight="2" />
+      <edge source="digital twin" target="virtual learning environment" id="282" weight="3" />
+      <edge source="digital twin" target="engineering ethics" id="283" weight="2" />
+      <edge source="digital twin" target="course (navigation)" id="284" weight="2" />
+      <edge source="digital twin" target="human–computer interaction" id="285" weight="5" />
+      <edge source="digital twin" target="real time systems" id="286" weight="2" />
+      <edge source="digital twin" target="control (management)" id="287" weight="3" />
+      <edge source="digital twin" target="immersive" id="288" weight="2" />
+      <edge source="digital twin" target="artificial intelligence" id="289" weight="4" />
+      <edge source="digital twin" target="digital twins" id="290" weight="2" />
+      <edge source="digital twin" target="industrial engineering" id="291" weight="2" />
+      <edge source="digital twin" target="usability" id="292" weight="2" />
+      <edge source="digital twin" target="personnel training" id="293" weight="2" />
+      <edge source="digital twin" target="robot" id="294" weight="2" />
+      <edge source="digital twin" target="remote lab" id="295" weight="2" />
+      <edge source="digital twin" target="robotics" id="296" weight="2" />
+      <edge source="digital twin" target="collaborative learning" id="297" weight="2" />
+      <edge source="digital twin" target="virtual laboratories" id="298" weight="2" />
+      <edge source="digital twin" target="virtual laboratory" id="299" weight="2" />
+      <edge source="digital twin" target="work (physics)" id="300" weight="2" />
+      <edge source="students" target="simulation" id="301" weight="2" />
+      <edge source="students" target="engineering" id="302" weight="5" />
+      <edge source="students" target="computer science" id="303" weight="10" />
+      <edge source="students" target="thermodynamics" id="304" weight="2" />
+      <edge source="students" target="laboratory class" id="305" weight="2" />
+      <edge source="students" target="psychology" id="306" weight="2" />
+      <edge source="students" target="education computing" id="307" weight="7" />
+      <edge source="students" target="remote laboratory" id="308" weight="2" />
+      <edge source="students" target="engineering management" id="309" weight="3" />
+      <edge source="students" target="education" id="310" weight="2" />
+      <edge source="students" target="multimedia" id="311" weight="4" />
+      <edge source="students" target="e-learning" id="312" weight="7" />
+      <edge source="students" target="teaching" id="313" weight="8" />
+      <edge source="students" target="the internet" id="314" weight="2" />
+      <edge source="students" target="laboratories" id="315" weight="3" />
+      <edge source="students" target="digital manufacturing" id="316" weight="2" />
+      <edge source="students" target="computer aided design" id="317" weight="2" />
+      <edge source="students" target="manufacturing concepts" id="318" weight="2" />
+      <edge source="students" target="teaching module" id="319" weight="2" />
+      <edge source="students" target="computer aided manufacturing" id="320" weight="2" />
+      <edge source="students" target="computer aided instruction" id="321" weight="3" />
+      <edge source="students" target="learning systems" id="322" weight="3" />
+      <edge source="students" target="hands-on learning" id="323" weight="2" />
+      <edge source="students" target="process (computing)" id="324" weight="2" />
+      <edge source="students" target="programming language" id="325" weight="2" />
+      <edge source="students" target="debugging" id="326" weight="2" />
+      <edge source="students" target="control (management)" id="327" weight="2" />
+      <edge source="students" target="artificial intelligence" id="328" weight="4" />
+      <edge source="students" target="remote laboratories" id="329" weight="2" />
+      <edge source="students" target="digital twins" id="330" weight="3" />
+      <edge source="students" target="virtual reality" id="331" weight="2" />
+      <edge source="students" target="human–computer interaction" id="332" weight="2" />
+      <edge source="students" target="operating system" id="333" weight="2" />
+      <edge source="engineering" target="simulation" id="334" weight="5" />
+      <edge source="engineering" target="architectural engineering" id="335" weight="3" />
+      <edge source="engineering" target="computer science" id="336" weight="15" />
+      <edge source="engineering" target="context (archaeology)" id="337" weight="2" />
+      <edge source="engineering" target="process (computing)" id="338" weight="6" />
+      <edge source="engineering" target="manufacturing engineering" id="339" weight="4" />
+      <edge source="engineering" target="mechanical engineering" id="340" weight="3" />
+      <edge source="engineering" target="mathematics education" id="341" weight="3" />
+      <edge source="engineering" target="psychology" id="342" weight="5" />
+      <edge source="engineering" target="teaching method" id="343" weight="2" />
+      <edge source="engineering" target="engineering management" id="344" weight="13" />
+      <edge source="engineering" target="virtual lab" id="345" weight="2" />
+      <edge source="engineering" target="multimedia" id="346" weight="5" />
+      <edge source="engineering" target="internet of things" id="347" weight="3" />
+      <edge source="engineering" target="sensor" id="348" weight="2" />
+      <edge source="engineering" target="curriculum" id="349" weight="7" />
+      <edge source="engineering" target="technology" id="350" weight="4" />
+      <edge source="engineering" target="education" id="351" weight="4" />
+      <edge source="engineering" target="article" id="352" weight="2" />
+      <edge source="engineering" target="teaching" id="353" weight="5" />
+      <edge source="engineering" target="thermodynamics" id="354" weight="2" />
+      <edge source="engineering" target="laboratory class" id="355" weight="2" />
+      <edge source="engineering" target="education computing" id="356" weight="4" />
+      <edge source="engineering" target="remote laboratory" id="357" weight="2" />
+      <edge source="engineering" target="pedagogy" id="358" weight="5" />
+      <edge source="engineering" target="e-learning" id="359" weight="4" />
+      <edge source="engineering" target="the internet" id="360" weight="2" />
+      <edge source="engineering" target="laboratories" id="361" weight="3" />
+      <edge source="engineering" target="computational fluid dynamics" id="362" weight="2" />
+      <edge source="engineering" target="chemical engineering" id="363" weight="2" />
+      <edge source="engineering" target="virtual learning environment" id="364" weight="2" />
+      <edge source="engineering" target="engineering ethics" id="365" weight="4" />
+      <edge source="engineering" target="virtual reality" id="366" weight="3" />
+      <edge source="engineering" target="human–computer interaction" id="367" weight="3" />
+      <edge source="engineering" target="quality (philosophy)" id="368" weight="3" />
+      <edge source="engineering" target="business" id="369" weight="3" />
+      <edge source="engineering" target="embedded system" id="370" weight="2" />
+      <edge source="engineering" target="operating system" id="371" weight="2" />
+      <edge source="engineering" target="artificial intelligence" id="372" weight="2" />
+      <edge source="engineering" target="industrial engineering" id="373" weight="2" />
+      <edge source="engineering" target="sociology" id="374" weight="3" />
+      <edge source="engineering" target="political science" id="375" weight="2" />
+      <edge source="computer science" target="simulation" id="376" weight="6" />
+      <edge source="computer science" target="architectural engineering" id="377" weight="2" />
+      <edge source="computer science" target="experiential learning" id="378" weight="2" />
+      <edge source="computer science" target="context (archaeology)" id="379" weight="2" />
+      <edge source="computer science" target="process (computing)" id="380" weight="7" />
+      <edge source="computer science" target="manufacturing engineering" id="381" weight="4" />
+      <edge source="computer science" target="mechanical engineering" id="382" weight="3" />
+      <edge source="computer science" target="mathematics education" id="383" weight="4" />
+      <edge source="computer science" target="psychology" id="384" weight="7" />
+      <edge source="computer science" target="teaching method" id="385" weight="2" />
+      <edge source="computer science" target="engineering laboratories" id="386" weight="3" />
+      <edge source="computer science" target="engineering management" id="387" weight="11" />
+      <edge source="computer science" target="virtual lab" id="388" weight="3" />
+      <edge source="computer science" target="testing laboratories" id="389" weight="3" />
+      <edge source="computer science" target="multimedia" id="390" weight="11" />
+      <edge source="computer science" target="iot" id="391" weight="2" />
+      <edge source="computer science" target="internet of things" id="392" weight="4" />
+      <edge source="computer science" target="digital twin (dt)" id="393" weight="2" />
+      <edge source="computer science" target="sensor" id="394" weight="2" />
+      <edge source="computer science" target="curriculum" id="395" weight="5" />
+      <edge source="computer science" target="system" id="396" weight="2" />
+      <edge source="computer science" target="technology" id="397" weight="4" />
+      <edge source="computer science" target="education" id="398" weight="6" />
+      <edge source="computer science" target="article" id="399" weight="2" />
+      <edge source="computer science" target="teaching" id="400" weight="9" />
+      <edge source="computer science" target="thermodynamics" id="401" weight="2" />
+      <edge source="computer science" target="laboratory class" id="402" weight="2" />
+      <edge source="computer science" target="education computing" id="403" weight="7" />
+      <edge source="computer science" target="remote laboratory" id="404" weight="3" />
+      <edge source="computer science" target="pedagogy" id="405" weight="3" />
+      <edge source="computer science" target="e-learning" id="406" weight="7" />
+      <edge source="computer science" target="the internet" id="407" weight="3" />
+      <edge source="computer science" target="laboratories" id="408" weight="4" />
+      <edge source="computer science" target="technologies" id="409" weight="2" />
+      <edge source="computer science" target="learning systems" id="410" weight="3" />
+      <edge source="computer science" target="embedded systems" id="411" weight="2" />
+      <edge source="computer science" target="embedded system" id="412" weight="2" />
+      <edge source="computer science" target="research and development in the  physical, engineering and life sciences" id="413" weight="2" />
+      <edge source="computer science" target="operating system" id="414" weight="4" />
+      <edge source="computer science" target="hands-on learning" id="415" weight="2" />
+      <edge source="computer science" target="computational fluid dynamics" id="416" weight="2" />
+      <edge source="computer science" target="chemical engineering" id="417" weight="2" />
+      <edge source="computer science" target="programming language" id="418" weight="2" />
+      <edge source="computer science" target="virtual learning environment" id="419" weight="3" />
+      <edge source="computer science" target="engineering ethics" id="420" weight="2" />
+      <edge source="computer science" target="virtual reality" id="421" weight="8" />
+      <edge source="computer science" target="human–computer interaction" id="422" weight="10" />
+      <edge source="computer science" target="visualization" id="423" weight="2" />
+      <edge source="computer science" target="artificial intelligence" id="424" weight="7" />
+      <edge source="computer science" target="debugging" id="425" weight="2" />
+      <edge source="computer science" target="control (management)" id="426" weight="3" />
+      <edge source="computer science" target="computer aided instruction" id="427" weight="3" />
+      <edge source="computer science" target="remote laboratories" id="428" weight="2" />
+      <edge source="computer science" target="digital twins" id="429" weight="5" />
+      <edge source="computer science" target="field (mathematics)" id="430" weight="2" />
+      <edge source="computer science" target="personnel training" id="431" weight="2" />
+      <edge source="computer science" target="quality (philosophy)" id="432" weight="2" />
+      <edge source="computer science" target="business" id="433" weight="2" />
+      <edge source="computer science" target="industrial engineering" id="434" weight="2" />
+      <edge source="computer science" target="robot" id="435" weight="2" />
+      <edge source="computer science" target="educational robotics" id="436" weight="2" />
+      <edge source="computer science" target="remote lab" id="437" weight="2" />
+      <edge source="computer science" target="robotics" id="438" weight="2" />
+      <edge source="computer science" target="usability" id="439" weight="2" />
+      <edge source="computer science" target="gamification" id="440" weight="2" />
+      <edge source="computer science" target="virtual laboratories" id="441" weight="2" />
+      <edge source="computer science" target="virtual laboratory" id="442" weight="2" />
+      <edge source="simulation" target="psychology" id="443" weight="2" />
+      <edge source="simulation" target="process (computing)" id="444" weight="3" />
+      <edge source="simulation" target="engineering management" id="445" weight="3" />
+      <edge source="simulation" target="sensor" id="446" weight="2" />
+      <edge source="simulation" target="technology" id="447" weight="2" />
+      <edge source="simulation" target="article" id="448" weight="2" />
+      <edge source="simulation" target="virtual reality" id="449" weight="2" />
+      <edge source="simulation" target="human–computer interaction" id="450" weight="2" />
+      <edge source="simulation" target="artificial intelligence" id="451" weight="2" />
+      <edge source="architectural engineering" target="business" id="452" weight="2" />
+      <edge source="architectural engineering" target="internet of things" id="453" weight="2" />
+      <edge source="architectural engineering" target="embedded system" id="454" weight="2" />
+      <edge source="architectural engineering" target="curriculum" id="455" weight="2" />
+      <edge source="architectural engineering" target="engineering management" id="456" weight="2" />
+      <edge source="experiential learning" target="digital twins" id="457" weight="2" />
+      <edge source="process (computing)" target="manufacturing engineering" id="458" weight="2" />
+      <edge source="process (computing)" target="mechanical engineering" id="459" weight="2" />
+      <edge source="process (computing)" target="engineering management" id="460" weight="4" />
+      <edge source="process (computing)" target="virtual lab" id="461" weight="2" />
+      <edge source="process (computing)" target="multimedia" id="462" weight="3" />
+      <edge source="process (computing)" target="sensor" id="463" weight="2" />
+      <edge source="process (computing)" target="modular design" id="464" weight="2" />
+      <edge source="process (computing)" target="education" id="465" weight="4" />
+      <edge source="process (computing)" target="article" id="466" weight="2" />
+      <edge source="process (computing)" target="teaching" id="467" weight="2" />
+      <edge source="process (computing)" target="key (lock)" id="468" weight="2" />
+      <edge source="process (computing)" target="digital twins" id="469" weight="2" />
+      <edge source="process (computing)" target="computational fluid dynamics" id="470" weight="2" />
+      <edge source="process (computing)" target="chemical engineering" id="471" weight="3" />
+      <edge source="process (computing)" target="process control" id="472" weight="2" />
+      <edge source="process (computing)" target="implementation" id="473" weight="2" />
+      <edge source="process (computing)" target="control (management)" id="474" weight="2" />
+      <edge source="process (computing)" target="artificial intelligence" id="475" weight="2" />
+      <edge source="process (computing)" target="visualization" id="476" weight="2" />
+      <edge source="process (computing)" target="virtual laboratory" id="477" weight="3" />
+      <edge source="process (computing)" target="virtual reality" id="478" weight="2" />
+      <edge source="process (computing)" target="human–computer interaction" id="479" weight="2" />
+      <edge source="manufacturing engineering" target="education computing" id="480" weight="2" />
+      <edge source="manufacturing engineering" target="engineering management" id="481" weight="3" />
+      <edge source="manufacturing engineering" target="industrial engineering" id="482" weight="2" />
+      <edge source="mechanical engineering" target="virtual reality" id="483" weight="2" />
+      <edge source="mechanical engineering" target="human–computer interaction" id="484" weight="2" />
+      <edge source="mathematics education" target="psychology" id="485" weight="4" />
+      <edge source="mathematics education" target="teaching method" id="486" weight="2" />
+      <edge source="mathematics education" target="engineering management" id="487" weight="3" />
+      <edge source="mathematics education" target="multimedia" id="488" weight="2" />
+      <edge source="mathematics education" target="education computing" id="489" weight="2" />
+      <edge source="mathematics education" target="computer aided instruction" id="490" weight="2" />
+      <edge source="psychology" target="teaching method" id="491" weight="2" />
+      <edge source="psychology" target="engineering management" id="492" weight="4" />
+      <edge source="psychology" target="multimedia" id="493" weight="4" />
+      <edge source="psychology" target="curriculum" id="494" weight="2" />
+      <edge source="psychology" target="education computing" id="495" weight="3" />
+      <edge source="psychology" target="technology" id="496" weight="2" />
+      <edge source="psychology" target="pedagogy" id="497" weight="2" />
+      <edge source="psychology" target="e-learning" id="498" weight="2" />
+      <edge source="psychology" target="teaching" id="499" weight="2" />
+      <edge source="psychology" target="virtual learning environment" id="500" weight="2" />
+      <edge source="psychology" target="virtual reality" id="501" weight="2" />
+      <edge source="psychology" target="human–computer interaction" id="502" weight="2" />
+      <edge source="psychology" target="computer aided instruction" id="503" weight="2" />
+      <edge source="psychology" target="field (mathematics)" id="504" weight="2" />
+      <edge source="teaching method" target="engineering management" id="505" weight="2" />
+      <edge source="engineering management" target="virtual lab" id="506" weight="2" />
+      <edge source="engineering management" target="multimedia" id="507" weight="5" />
+      <edge source="engineering management" target="internet of things" id="508" weight="3" />
+      <edge source="engineering management" target="sensor" id="509" weight="2" />
+      <edge source="engineering management" target="curriculum" id="510" weight="7" />
+      <edge source="engineering management" target="technology" id="511" weight="3" />
+      <edge source="engineering management" target="education" id="512" weight="4" />
+      <edge source="engineering management" target="article" id="513" weight="2" />
+      <edge source="engineering management" target="teaching" id="514" weight="5" />
+      <edge source="engineering management" target="education computing" id="515" weight="3" />
+      <edge source="engineering management" target="remote laboratory" id="516" weight="2" />
+      <edge source="engineering management" target="pedagogy" id="517" weight="5" />
+      <edge source="engineering management" target="e-learning" id="518" weight="4" />
+      <edge source="engineering management" target="the internet" id="519" weight="2" />
+      <edge source="engineering management" target="laboratories" id="520" weight="3" />
+      <edge source="engineering management" target="engineering ethics" id="521" weight="4" />
+      <edge source="engineering management" target="quality (philosophy)" id="522" weight="3" />
+      <edge source="engineering management" target="business" id="523" weight="3" />
+      <edge source="engineering management" target="embedded system" id="524" weight="2" />
+      <edge source="engineering management" target="operating system" id="525" weight="2" />
+      <edge source="engineering management" target="artificial intelligence" id="526" weight="2" />
+      <edge source="engineering management" target="industrial engineering" id="527" weight="2" />
+      <edge source="engineering management" target="sociology" id="528" weight="3" />
+      <edge source="engineering management" target="political science" id="529" weight="2" />
+      <edge source="engineering management" target="human–computer interaction" id="530" weight="2" />
+      <edge source="engineering management" target="virtual reality" id="531" weight="2" />
+      <edge source="multimedia" target="virtual lab" id="532" weight="3" />
+      <edge source="multimedia" target="education computing" id="533" weight="4" />
+      <edge source="multimedia" target="technology" id="534" weight="2" />
+      <edge source="multimedia" target="remote laboratory" id="535" weight="3" />
+      <edge source="multimedia" target="education" id="536" weight="2" />
+      <edge source="multimedia" target="e-learning" id="537" weight="6" />
+      <edge source="multimedia" target="teaching" id="538" weight="5" />
+      <edge source="multimedia" target="the internet" id="539" weight="3" />
+      <edge source="multimedia" target="laboratories" id="540" weight="4" />
+      <edge source="multimedia" target="human–computer interaction" id="541" weight="6" />
+      <edge source="multimedia" target="visualization" id="542" weight="2" />
+      <edge source="multimedia" target="artificial intelligence" id="543" weight="4" />
+      <edge source="multimedia" target="learning systems" id="544" weight="2" />
+      <edge source="multimedia" target="debugging" id="545" weight="2" />
+      <edge source="multimedia" target="control (management)" id="546" weight="2" />
+      <edge source="multimedia" target="computer aided instruction" id="547" weight="2" />
+      <edge source="multimedia" target="remote lab" id="548" weight="2" />
+      <edge source="multimedia" target="operating system" id="549" weight="2" />
+      <edge source="multimedia" target="digital twins" id="550" weight="2" />
+      <edge source="multimedia" target="virtual reality" id="551" weight="4" />
+      <edge source="multimedia" target="usability" id="552" weight="2" />
+      <edge source="multimedia" target="gamification" id="553" weight="2" />
+      <edge source="multimedia" target="virtual laboratories" id="554" weight="2" />
+      <edge source="multimedia" target="virtual laboratory" id="555" weight="2" />
+      <edge source="engineering laboratories" target="testing laboratories" id="556" weight="3" />
+      <edge source="engineering laboratories" target="education" id="557" weight="2" />
+      <edge source="engineering laboratories" target="research and development in the  physical, engineering and life sciences" id="558" weight="2" />
+      <edge source="testing laboratories" target="education" id="559" weight="2" />
+      <edge source="testing laboratories" target="research and development in the  physical, engineering and life sciences" id="560" weight="2" />
+      <edge source="iot" target="education" id="561" weight="2" />
+      <edge source="education" target="internet of things" id="562" weight="3" />
+      <edge source="education" target="curriculum" id="563" weight="3" />
+      <edge source="education" target="technology" id="564" weight="2" />
+      <edge source="education" target="modular design" id="565" weight="2" />
+      <edge source="education" target="teaching" id="566" weight="4" />
+      <edge source="education" target="e-learning" id="567" weight="2" />
+      <edge source="education" target="real- time" id="568" weight="2" />
+      <edge source="education" target="embedded system" id="569" weight="2" />
+      <edge source="education" target="research and development in the  physical, engineering and life sciences" id="570" weight="2" />
+      <edge source="education" target="chemical engineering" id="571" weight="2" />
+      <edge source="education" target="digital twins" id="572" weight="2" />
+      <edge source="education" target="virtual reality" id="573" weight="2" />
+      <edge source="education" target="human–computer interaction" id="574" weight="2" />
+      <edge source="education" target="virtual laboratory" id="575" weight="2" />
+      <edge source="internet of things" target="curriculum" id="576" weight="3" />
+      <edge source="internet of things" target="teaching" id="577" weight="3" />
+      <edge source="internet of things" target="embedded systems" id="578" weight="2" />
+      <edge source="internet of things" target="embedded system" id="579" weight="3" />
+      <edge source="internet of things" target="business" id="580" weight="2" />
+      <edge source="curriculum" target="technology" id="581" weight="2" />
+      <edge source="curriculum" target="teaching" id="582" weight="3" />
+      <edge source="curriculum" target="pedagogy" id="583" weight="5" />
+      <edge source="curriculum" target="course (navigation)" id="584" weight="2" />
+      <edge source="curriculum" target="engineering ethics" id="585" weight="3" />
+      <edge source="curriculum" target="business" id="586" weight="2" />
+      <edge source="curriculum" target="embedded system" id="587" weight="2" />
+      <edge source="curriculum" target="sociology" id="588" weight="3" />
+      <edge source="curriculum" target="political science" id="589" weight="2" />
+      <edge source="teaching" target="technology" id="590" weight="2" />
+      <edge source="teaching" target="education computing" id="591" weight="6" />
+      <edge source="teaching" target="remote laboratory" id="592" weight="2" />
+      <edge source="teaching" target="e-learning" id="593" weight="9" />
+      <edge source="teaching" target="the internet" id="594" weight="2" />
+      <edge source="teaching" target="laboratories" id="595" weight="3" />
+      <edge source="teaching" target="digital manufacturing" id="596" weight="2" />
+      <edge source="teaching" target="computer aided design" id="597" weight="2" />
+      <edge source="teaching" target="sustainable development" id="598" weight="2" />
+      <edge source="teaching" target="manufacturing concepts" id="599" weight="2" />
+      <edge source="teaching" target="interface (matter)" id="600" weight="2" />
+      <edge source="teaching" target="computer aided manufacturing" id="601" weight="2" />
+      <edge source="teaching" target="computer aided instruction" id="602" weight="3" />
+      <edge source="teaching" target="learning systems" id="603" weight="4" />
+      <edge source="teaching" target="teaching methods" id="604" weight="2" />
+      <edge source="teaching" target="debugging" id="605" weight="2" />
+      <edge source="teaching" target="artificial intelligence" id="606" weight="3" />
+      <edge source="teaching" target="remote laboratories" id="607" weight="2" />
+      <edge source="teaching" target="digital twins" id="608" weight="3" />
+      <edge source="teaching" target="virtual reality" id="609" weight="3" />
+      <edge source="teaching" target="human–computer interaction" id="610" weight="2" />
+      <edge source="teaching" target="virtual laboratories" id="611" weight="2" />
+      <edge source="teaching" target="augmented reality" id="612" weight="2" />
+      <edge source="teaching" target="work (physics)" id="613" weight="2" />
+      <edge source="technology" target="education computing" id="614" weight="2" />
+      <edge source="technology" target="e-learning" id="615" weight="2" />
+      <edge source="technology" target="laboratories" id="616" weight="2" />
+      <edge source="sensor" target="article" id="617" weight="2" />
+      <edge source="real - time system" target="modular design" id="618" weight="2" />
+      <edge source="real - time system" target="human" id="619" weight="2" />
+      <edge source="real - time system" target="article" id="620" weight="2" />
+      <edge source="modular design" target="human" id="621" weight="2" />
+      <edge source="modular design" target="article" id="622" weight="2" />
+      <edge source="human" target="article" id="623" weight="2" />
+      <edge source="virtual reality" target="virtual learning environment" id="624" weight="2" />
+      <edge source="virtual reality" target="human–computer interaction" id="625" weight="8" />
+      <edge source="virtual reality" target="digital twins" id="626" weight="5" />
+      <edge source="virtual reality" target="real- time" id="627" weight="2" />
+      <edge source="virtual reality" target="usability" id="628" weight="3" />
+      <edge source="virtual reality" target="personnel training" id="629" weight="2" />
+      <edge source="virtual reality" target="learning systems" id="630" weight="2" />
+      <edge source="virtual reality" target="gamification" id="631" weight="2" />
+      <edge source="virtual reality" target="collaborative learning" id="632" weight="2" />
+      <edge source="virtual reality" target="virtual laboratories" id="633" weight="2" />
+      <edge source="virtual reality" target="e-learning" id="634" weight="4" />
+      <edge source="virtual reality" target="computer aided instruction" id="635" weight="2" />
+      <edge source="virtual reality" target="augmented reality" id="636" weight="2" />
+      <edge source="virtual reality" target="work (physics)" id="637" weight="3" />
+      <edge source="virtual reality" target="robot" id="638" weight="2" />
+      <edge source="virtual reality" target="robotics" id="639" weight="2" />
+      <edge source="virtual reality" target="artificial intelligence" id="640" weight="2" />
+      <edge source="virtual reality" target="virtual laboratory" id="641" weight="2" />
+      <edge source="thermodynamics" target="laboratory class" id="642" weight="2" />
+      <edge source="thermodynamics" target="education computing" id="643" weight="2" />
+      <edge source="laboratory class" target="education computing" id="644" weight="2" />
+      <edge source="education computing" target="e-learning" id="645" weight="7" />
+      <edge source="education computing" target="laboratories" id="646" weight="3" />
+      <edge source="education computing" target="digital manufacturing" id="647" weight="2" />
+      <edge source="education computing" target="computer aided design" id="648" weight="2" />
+      <edge source="education computing" target="manufacturing concepts" id="649" weight="2" />
+      <edge source="education computing" target="computer aided manufacturing" id="650" weight="2" />
+      <edge source="education computing" target="computer aided instruction" id="651" weight="4" />
+      <edge source="education computing" target="learning systems" id="652" weight="3" />
+      <edge source="education computing" target="programming language" id="653" weight="2" />
+      <edge source="education computing" target="personnel training" id="654" weight="2" />
+      <edge source="remote laboratory" target="e-learning" id="655" weight="2" />
+      <edge source="remote laboratory" target="the internet" id="656" weight="4" />
+      <edge source="remote laboratory" target="laboratories" id="657" weight="2" />
+      <edge source="remote laboratory" target="remote lab" id="658" weight="2" />
+      <edge source="remote laboratory" target="artificial intelligence" id="659" weight="2" />
+      <edge source="pedagogy" target="engineering ethics" id="660" weight="3" />
+      <edge source="pedagogy" target="sociology" id="661" weight="3" />
+      <edge source="pedagogy" target="political science" id="662" weight="2" />
+      <edge source="e-learning" target="the internet" id="663" weight="2" />
+      <edge source="e-learning" target="laboratories" id="664" weight="4" />
+      <edge source="e-learning" target="digital manufacturing" id="665" weight="2" />
+      <edge source="e-learning" target="computer aided design" id="666" weight="2" />
+      <edge source="e-learning" target="sustainable development" id="667" weight="2" />
+      <edge source="e-learning" target="manufacturing concepts" id="668" weight="2" />
+      <edge source="e-learning" target="interface (matter)" id="669" weight="2" />
+      <edge source="e-learning" target="computer aided manufacturing" id="670" weight="2" />
+      <edge source="e-learning" target="computer aided instruction" id="671" weight="4" />
+      <edge source="e-learning" target="learning systems" id="672" weight="4" />
+      <edge source="e-learning" target="teaching methods" id="673" weight="2" />
+      <edge source="e-learning" target="debugging" id="674" weight="2" />
+      <edge source="e-learning" target="artificial intelligence" id="675" weight="2" />
+      <edge source="e-learning" target="robot" id="676" weight="2" />
+      <edge source="e-learning" target="robotics" id="677" weight="2" />
+      <edge source="e-learning" target="digital twins" id="678" weight="2" />
+      <edge source="e-learning" target="human–computer interaction" id="679" weight="2" />
+      <edge source="e-learning" target="collaborative learning" id="680" weight="2" />
+      <edge source="e-learning" target="virtual laboratories" id="681" weight="2" />
+      <edge source="e-learning" target="augmented reality" id="682" weight="2" />
+      <edge source="e-learning" target="work (physics)" id="683" weight="3" />
+      <edge source="the internet" target="laboratories" id="684" weight="2" />
+      <edge source="the internet" target="remote lab" id="685" weight="2" />
+      <edge source="the internet" target="artificial intelligence" id="686" weight="2" />
+      <edge source="digital manufacturing" target="computer aided design" id="687" weight="2" />
+      <edge source="digital manufacturing" target="manufacturing concepts" id="688" weight="2" />
+      <edge source="digital manufacturing" target="computer aided manufacturing" id="689" weight="2" />
+      <edge source="computer aided design" target="manufacturing concepts" id="690" weight="2" />
+      <edge source="computer aided design" target="computer aided manufacturing" id="691" weight="2" />
+      <edge source="manufacturing concepts" target="computer aided manufacturing" id="692" weight="2" />
+      <edge source="computer aided instruction" target="learning systems" id="693" weight="2" />
+      <edge source="computer aided instruction" target="personnel training" id="694" weight="2" />
+      <edge source="computer aided instruction" target="digital technologies" id="695" weight="2" />
+      <edge source="computer aided instruction" target="collaborative learning" id="696" weight="2" />
+      <edge source="educational robotics" target="robot" id="697" weight="3" />
+      <edge source="educational robotics" target="digital twins" id="698" weight="2" />
+      <edge source="educational robotics" target="artificial intelligence" id="699" weight="2" />
+      <edge source="educational robotics" target="robotics" id="700" weight="2" />
+      <edge source="robot" target="digital twins" id="701" weight="2" />
+      <edge source="robot" target="artificial intelligence" id="702" weight="2" />
+      <edge source="robot" target="robotics" id="703" weight="3" />
+      <edge source="digital twins" target="key (lock)" id="704" weight="3" />
+      <edge source="digital twins" target="artificial intelligence" id="705" weight="3" />
+      <edge source="digital twins" target="human–computer interaction" id="706" weight="4" />
+      <edge source="digital twins" target="usability" id="707" weight="2" />
+      <edge source="digital twins" target="learning systems" id="708" weight="2" />
+      <edge source="digital twins" target="gamification" id="709" weight="2" />
+      <edge source="debugging" target="artificial intelligence" id="710" weight="2" />
+      <edge source="timing circuits" target="computer circuits" id="711" weight="2" />
+      <edge source="embedded system" target="business" id="712" weight="2" />
+      <edge source="scalability" target="synchronization (alternating current)" id="713" weight="2" />
+      <edge source="scalability" target="usability" id="714" weight="2" />
+      <edge source="scalability" target="cognitive load" id="715" weight="2" />
+      <edge source="operating system" target="artificial intelligence" id="716" weight="2" />
+      <edge source="computational fluid dynamics" target="chemical engineering" id="717" weight="2" />
+      <edge source="virtual learning environment" target="human–computer interaction" id="718" weight="2" />
+      <edge source="engineering ethics" target="sociology" id="719" weight="2" />
+      <edge source="human–computer interaction" target="visualization" id="720" weight="2" />
+      <edge source="human–computer interaction" target="artificial intelligence" id="721" weight="3" />
+      <edge source="human–computer interaction" target="usability" id="722" weight="2" />
+      <edge source="human–computer interaction" target="gamification" id="723" weight="2" />
+      <edge source="human–computer interaction" target="virtual laboratories" id="724" weight="2" />
+      <edge source="human–computer interaction" target="virtual laboratory" id="725" weight="2" />
+      <edge source="visualization" target="artificial intelligence" id="726" weight="2" />
+      <edge source="visualization" target="virtual laboratory" id="727" weight="2" />
+      <edge source="artificial intelligence" target="control (management)" id="728" weight="3" />
+      <edge source="artificial intelligence" target="remote laboratories" id="729" weight="2" />
+      <edge source="artificial intelligence" target="experimental teaching" id="730" weight="2" />
+      <edge source="artificial intelligence" target="remote lab" id="731" weight="2" />
+      <edge source="artificial intelligence" target="robotics" id="732" weight="2" />
+      <edge source="real time systems" target="immersive" id="733" weight="2" />
+      <edge source="personnel training" target="usability" id="734" weight="2" />
+      <edge source="usability" target="cognitive load" id="735" weight="2" />
+      <edge source="usability" target="gamification" id="736" weight="2" />
+      <edge source="augmented reality" target="work (physics)" id="737" weight="2" />
+      <edge source="political science" target="sociology" id="738" weight="2" />
+    </edges>
+  </graph>
+</gexf>

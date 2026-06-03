@@ -1,0 +1,452 @@
+{
+  "network": "bibliographic_coupling",
+  "n_nodes": 95,
+  "n_edges": 266,
+  "brokers": [
+    {
+      "node": "Boltsi2025",
+      "constraint": 0.092,
+      "effective_size": 19.72,
+      "community": 2,
+      "bridges_to_communities": [
+        0,
+        1,
+        12,
+        15,
+        23
+      ],
+      "n_communities_bridged": 5
+    },
+    {
+      "node": "Liljaniemi2025",
+      "constraint": 0.0947,
+      "effective_size": 24.032,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        1,
+        2,
+        15,
+        23
+      ],
+      "n_communities_bridged": 5
+    },
+    {
+      "node": "Fuertes2021",
+      "constraint": 0.0985,
+      "effective_size": 20.852,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        1,
+        2,
+        15
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Rigó2026",
+      "constraint": 0.1333,
+      "effective_size": 12.789,
+      "community": 0,
+      "bridges_to_communities": [
+        1,
+        2,
+        12,
+        15
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Ortiz2026",
+      "constraint": 0.1378,
+      "effective_size": 12.111,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        1,
+        2,
+        18
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Eriksson2022",
+      "constraint": 0.1409,
+      "effective_size": 11.421,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        1,
+        2,
+        15
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Tjahyadi2023",
+      "constraint": 0.141,
+      "effective_size": 9.0,
+      "community": 15,
+      "bridges_to_communities": [
+        0,
+        17,
+        2,
+        12
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Liljaniemi2020",
+      "constraint": 0.1432,
+      "effective_size": 10.067,
+      "community": 0,
+      "bridges_to_communities": [
+        12,
+        15
+      ],
+      "n_communities_bridged": 2
+    },
+    {
+      "node": "Kwateng2026",
+      "constraint": 0.1461,
+      "effective_size": 9.143,
+      "community": 15,
+      "bridges_to_communities": [
+        0,
+        1,
+        12
+      ],
+      "n_communities_bridged": 3
+    },
+    {
+      "node": "Tarng2024",
+      "constraint": 0.1492,
+      "effective_size": 10.733,
+      "community": 15,
+      "bridges_to_communities": [
+        1,
+        18,
+        12,
+        23
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Ning2024",
+      "constraint": 0.1513,
+      "effective_size": 9.571,
+      "community": 1,
+      "bridges_to_communities": [
+        0,
+        2,
+        12
+      ],
+      "n_communities_bridged": 3
+    },
+    {
+      "node": "Boettcher2023",
+      "constraint": 0.1556,
+      "effective_size": 8.667,
+      "community": 0,
+      "bridges_to_communities": [
+        2,
+        15
+      ],
+      "n_communities_bridged": 2
+    },
+    {
+      "node": "Guc2021",
+      "constraint": 0.1658,
+      "effective_size": 8.538,
+      "community": 15,
+      "bridges_to_communities": [
+        0,
+        2,
+        12
+      ],
+      "n_communities_bridged": 3
+    },
+    {
+      "node": "Speicher2026",
+      "constraint": 0.1726,
+      "effective_size": 6.167,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        2,
+        15,
+        23
+      ],
+      "n_communities_bridged": 4
+    },
+    {
+      "node": "Orsolits2024",
+      "constraint": 0.1948,
+      "effective_size": 5.909,
+      "community": 12,
+      "bridges_to_communities": [
+        0
+      ],
+      "n_communities_bridged": 1
+    },
+    {
+      "node": "Ii2026",
+      "constraint": 0.1999,
+      "effective_size": 6.455,
+      "community": 0,
+      "bridges_to_communities": [
+        1,
+        12,
+        15
+      ],
+      "n_communities_bridged": 3
+    },
+    {
+      "node": "Lu2025",
+      "constraint": 0.2011,
+      "effective_size": 4.75,
+      "community": 1,
+      "bridges_to_communities": [
+        0,
+        12,
+        23
+      ],
+      "n_communities_bridged": 3
+    },
+    {
+      "node": "Ortiz2025",
+      "constraint": 0.2043,
+      "effective_size": 4.778,
+      "community": 1,
+      "bridges_to_communities": [
+        0,
+        12
+      ],
+      "n_communities_bridged": 2
+    },
+    {
+      "node": "Cortes2020",
+      "constraint": 0.2139,
+      "effective_size": 4.0,
+      "community": 12,
+      "bridges_to_communities": [
+        0,
+        15
+      ],
+      "n_communities_bridged": 2
+    }
+  ],
+  "community_gaps": [
+    {
+      "communities": [
+        2,
+        17
+      ],
+      "actual_edges": 0,
+      "possible_edges": 33,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        3
+      ]
+    },
+    {
+      "communities": [
+        0,
+        18
+      ],
+      "actual_edges": 0,
+      "possible_edges": 55,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        5
+      ]
+    },
+    {
+      "communities": [
+        1,
+        18
+      ],
+      "actual_edges": 0,
+      "possible_edges": 55,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        5
+      ]
+    },
+    {
+      "communities": [
+        0,
+        17
+      ],
+      "actual_edges": 0,
+      "possible_edges": 33,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        3
+      ]
+    },
+    {
+      "communities": [
+        17,
+        18
+      ],
+      "actual_edges": 0,
+      "possible_edges": 15,
+      "connectivity": 0.0,
+      "sizes": [
+        3,
+        5
+      ]
+    },
+    {
+      "communities": [
+        2,
+        18
+      ],
+      "actual_edges": 0,
+      "possible_edges": 55,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        5
+      ]
+    },
+    {
+      "communities": [
+        1,
+        17
+      ],
+      "actual_edges": 0,
+      "possible_edges": 33,
+      "connectivity": 0.0,
+      "sizes": [
+        11,
+        3
+      ]
+    },
+    {
+      "communities": [
+        12,
+        17
+      ],
+      "actual_edges": 0,
+      "possible_edges": 66,
+      "connectivity": 0.0,
+      "sizes": [
+        22,
+        3
+      ]
+    },
+    {
+      "communities": [
+        12,
+        18
+      ],
+      "actual_edges": 1,
+      "possible_edges": 110,
+      "connectivity": 0.0091,
+      "sizes": [
+        22,
+        5
+      ]
+    },
+    {
+      "communities": [
+        1,
+        2
+      ],
+      "actual_edges": 3,
+      "possible_edges": 121,
+      "connectivity": 0.0248,
+      "sizes": [
+        11,
+        11
+      ]
+    },
+    {
+      "communities": [
+        1,
+        15
+      ],
+      "actual_edges": 3,
+      "possible_edges": 110,
+      "connectivity": 0.0273,
+      "sizes": [
+        11,
+        10
+      ]
+    },
+    {
+      "communities": [
+        15,
+        17
+      ],
+      "actual_edges": 1,
+      "possible_edges": 30,
+      "connectivity": 0.0333,
+      "sizes": [
+        10,
+        3
+      ]
+    },
+    {
+      "communities": [
+        15,
+        18
+      ],
+      "actual_edges": 2,
+      "possible_edges": 50,
+      "connectivity": 0.04,
+      "sizes": [
+        10,
+        5
+      ]
+    },
+    {
+      "communities": [
+        0,
+        2
+      ],
+      "actual_edges": 5,
+      "possible_edges": 121,
+      "connectivity": 0.0413,
+      "sizes": [
+        11,
+        11
+      ]
+    },
+    {
+      "communities": [
+        2,
+        15
+      ],
+      "actual_edges": 5,
+      "possible_edges": 110,
+      "connectivity": 0.0455,
+      "sizes": [
+        11,
+        10
+      ]
+    },
+    {
+      "communities": [
+        2,
+        12
+      ],
+      "actual_edges": 12,
+      "possible_edges": 242,
+      "connectivity": 0.0496,
+      "sizes": [
+        11,
+        22
+      ]
+    }
+  ],
+  "n_total_nodes": 75,
+  "mean_constraint": 0.4402
+}

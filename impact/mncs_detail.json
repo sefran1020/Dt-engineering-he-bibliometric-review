@@ -1,0 +1,884 @@
+[
+  {
+    "key": "Ahmed2025",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "ÁlvarezAriza2026",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Ang2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Unknown2024",
+    "field": "Unknown",
+    "citations": 0,
+    "field_mean": 0.4,
+    "mncs": 0.0
+  },
+  {
+    "key": "Ballinas2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Baranov2022",
+    "field": "Computer science",
+    "citations": 7,
+    "field_mean": 5.21,
+    "mncs": 1.344
+  },
+  {
+    "key": "Barletta2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Behr2023",
+    "field": "Computer science",
+    "citations": 3,
+    "field_mean": 5.21,
+    "mncs": 0.576
+  },
+  {
+    "key": "Boettcher2023",
+    "field": "Computer science",
+    "citations": 25,
+    "field_mean": 5.21,
+    "mncs": 4.8
+  },
+  {
+    "key": "Boltsi2025",
+    "field": "Computer science",
+    "citations": 4,
+    "field_mean": 5.21,
+    "mncs": 0.768
+  },
+  {
+    "key": "Bonavolonta2026",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Brazina2022",
+    "field": "Computer science",
+    "citations": 8,
+    "field_mean": 5.21,
+    "mncs": 1.536
+  },
+  {
+    "key": "Cao2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Chacón2018",
+    "field": "Computer science",
+    "citations": 12,
+    "field_mean": 5.21,
+    "mncs": 2.304
+  },
+  {
+    "key": "Chen2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Chobanov2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Colace2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Cortes2020",
+    "field": "Computer science",
+    "citations": 19,
+    "field_mean": 5.21,
+    "mncs": 3.648
+  },
+  {
+    "key": "CruzSalazar2025",
+    "field": "Computer science",
+    "citations": 3,
+    "field_mean": 5.21,
+    "mncs": 0.576
+  },
+  {
+    "key": "Cuiffi2021",
+    "field": "Computer science",
+    "citations": 3,
+    "field_mean": 5.21,
+    "mncs": 0.576
+  },
+  {
+    "key": "DeMarchi2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Deniz2022",
+    "field": "Computer science",
+    "citations": 24,
+    "field_mean": 5.21,
+    "mncs": 4.608
+  },
+  {
+    "key": "Elefante2024",
+    "field": "Engineering",
+    "citations": 4,
+    "field_mean": 11.57,
+    "mncs": 0.346
+  },
+  {
+    "key": "Eriksson2022",
+    "field": "Engineering",
+    "citations": 29,
+    "field_mean": 11.57,
+    "mncs": 2.506
+  },
+  {
+    "key": "Fatima2025",
+    "field": "Engineering",
+    "citations": 1,
+    "field_mean": 11.57,
+    "mncs": 0.086
+  },
+  {
+    "key": "FederalUniversityofAmazonas2025",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Foskett2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Fu2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Fuertes2021",
+    "field": "Computer science",
+    "citations": 45,
+    "field_mean": 5.21,
+    "mncs": 8.639
+  },
+  {
+    "key": "Galeazzi2024",
+    "field": "Computer science",
+    "citations": 3,
+    "field_mean": 5.21,
+    "mncs": 0.576
+  },
+  {
+    "key": "Gallego2025",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "García2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "González-Medina2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Guc2021",
+    "field": "Computer science",
+    "citations": 33,
+    "field_mean": 5.21,
+    "mncs": 6.335
+  },
+  {
+    "key": "Guimaraes2026",
+    "field": "Engineering",
+    "citations": 1,
+    "field_mean": 11.57,
+    "mncs": 0.086
+  },
+  {
+    "key": "Guo2025",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Häfner2024",
+    "field": "Computer science",
+    "citations": 6,
+    "field_mean": 5.21,
+    "mncs": 1.152
+  },
+  {
+    "key": "Hagedorn2023",
+    "field": "Computer science",
+    "citations": 24,
+    "field_mean": 5.21,
+    "mncs": 4.608
+  },
+  {
+    "key": "Heidarinejad2023",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Herrmann2022",
+    "field": "Computer science",
+    "citations": 11,
+    "field_mean": 5.21,
+    "mncs": 2.112
+  },
+  {
+    "key": "Hu2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Hu2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Husár2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Hussein2023",
+    "field": "Computer science",
+    "citations": 16,
+    "field_mean": 5.21,
+    "mncs": 3.072
+  },
+  {
+    "key": "Jeon2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Jian2024",
+    "field": "Unknown",
+    "citations": 0,
+    "field_mean": 0.4,
+    "mncs": 0.0
+  },
+  {
+    "key": "Jiang2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Keaveney2021",
+    "field": "Engineering",
+    "citations": 18,
+    "field_mean": 11.57,
+    "mncs": 1.556
+  },
+  {
+    "key": "Khan2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Kuleshov2024",
+    "field": "Computer science",
+    "citations": 9,
+    "field_mean": 5.21,
+    "mncs": 1.728
+  },
+  {
+    "key": "Kumarasinghe2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Kwateng2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Lei2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Leong2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Li2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Li2025a",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Li2025b",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Liljaniemi2020",
+    "field": "Engineering",
+    "citations": 102,
+    "field_mean": 11.57,
+    "mncs": 8.815
+  },
+  {
+    "key": "Liljaniemi2025",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Lin2025a",
+    "field": "Computer science",
+    "citations": 7,
+    "field_mean": 5.21,
+    "mncs": 1.344
+  },
+  {
+    "key": "Lin2025b",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Liu2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Liyanawaduge2023",
+    "field": "Computer science",
+    "citations": 8,
+    "field_mean": 5.21,
+    "mncs": 1.536
+  },
+  {
+    "key": "Lu2025",
+    "field": "Computer science",
+    "citations": 7,
+    "field_mean": 5.21,
+    "mncs": 1.344
+  },
+  {
+    "key": "MacHado2024",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Machado2025",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Madni2019",
+    "field": "Computer science",
+    "citations": 17,
+    "field_mean": 5.21,
+    "mncs": 3.264
+  },
+  {
+    "key": "Manbachi2022",
+    "field": "Computer science",
+    "citations": 6,
+    "field_mean": 5.21,
+    "mncs": 1.152
+  },
+  {
+    "key": "Mao2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Maricic2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Morris2023",
+    "field": "Computer science",
+    "citations": 4,
+    "field_mean": 5.21,
+    "mncs": 0.768
+  },
+  {
+    "key": "Mourtzis2022",
+    "field": "Engineering",
+    "citations": 51,
+    "field_mean": 11.57,
+    "mncs": 4.407
+  },
+  {
+    "key": "Nikolaev2018",
+    "field": "Computer science",
+    "citations": 30,
+    "field_mean": 5.21,
+    "mncs": 5.759
+  },
+  {
+    "key": "Ning2024",
+    "field": "Engineering",
+    "citations": 5,
+    "field_mean": 11.57,
+    "mncs": 0.432
+  },
+  {
+    "key": "Norambuena2025a",
+    "field": "Computer science",
+    "citations": 9,
+    "field_mean": 5.21,
+    "mncs": 1.728
+  },
+  {
+    "key": "Norambuena2025b",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Orsolits2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Orsolits2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Ortiz2025",
+    "field": "Engineering",
+    "citations": 17,
+    "field_mean": 11.57,
+    "mncs": 1.469
+  },
+  {
+    "key": "Ortiz2026",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Oveissi2021",
+    "field": "Computer science",
+    "citations": 7,
+    "field_mean": 5.21,
+    "mncs": 1.344
+  },
+  {
+    "key": "Pan2022",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Pang2022",
+    "field": "Computer science",
+    "citations": 16,
+    "field_mean": 5.21,
+    "mncs": 3.072
+  },
+  {
+    "key": "Park2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Posio2023",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Promyoo2019",
+    "field": "Engineering",
+    "citations": 46,
+    "field_mean": 11.57,
+    "mncs": 3.975
+  },
+  {
+    "key": "Ramírez-Cedillo2024",
+    "field": "Psychology",
+    "citations": 1,
+    "field_mean": 1.0,
+    "mncs": 1.0
+  },
+  {
+    "key": "Riess2023",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Rigó2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Risso2025",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Rodriguez-Calderon2024",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "S2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Sakkas2025",
+    "field": "Computer science",
+    "citations": 3,
+    "field_mean": 5.21,
+    "mncs": 0.576
+  },
+  {
+    "key": "Schürrle2023",
+    "field": "Unknown",
+    "citations": 0,
+    "field_mean": 0.4,
+    "mncs": 0.0
+  },
+  {
+    "key": "Shehadeh2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Speicher2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Szántó2024",
+    "field": "Computer science",
+    "citations": 9,
+    "field_mean": 5.21,
+    "mncs": 1.728
+  },
+  {
+    "key": "Tang2023",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Tarng2024",
+    "field": "Computer science",
+    "citations": 12,
+    "field_mean": 5.21,
+    "mncs": 2.304
+  },
+  {
+    "key": "Terkaj2024a",
+    "field": "Engineering",
+    "citations": 5,
+    "field_mean": 11.57,
+    "mncs": 0.432
+  },
+  {
+    "key": "Terkaj2024b",
+    "field": "Computer science",
+    "citations": 4,
+    "field_mean": 5.21,
+    "mncs": 0.768
+  },
+  {
+    "key": "Tjahyadi2023",
+    "field": "Computer science",
+    "citations": 13,
+    "field_mean": 5.21,
+    "mncs": 2.496
+  },
+  {
+    "key": "Toivonen2018",
+    "field": "Engineering",
+    "citations": 45,
+    "field_mean": 11.57,
+    "mncs": 3.889
+  },
+  {
+    "key": "Triltsch2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Turzhanov2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Usman2023",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Vargas2024",
+    "field": "Computer science",
+    "citations": 2,
+    "field_mean": 5.21,
+    "mncs": 0.384
+  },
+  {
+    "key": "Vásquez-López2025",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Vázquez-Hurtado2024",
+    "field": "Computer science",
+    "citations": 1,
+    "field_mean": 5.21,
+    "mncs": 0.192
+  },
+  {
+    "key": "Veitia2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Vitkovi2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Wang2025a",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Wang2025b",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Wang2025c",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Wei2025",
+    "field": "Unknown",
+    "citations": 2,
+    "field_mean": 0.4,
+    "mncs": 5.0
+  },
+  {
+    "key": "Wu2025",
+    "field": "Political science",
+    "citations": 0,
+    "field_mean": 0.0,
+    "mncs": 0.0
+  },
+  {
+    "key": "Xinyi2025",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Xu2026",
+    "field": "Engineering",
+    "citations": 0,
+    "field_mean": 11.57,
+    "mncs": 0.0
+  },
+  {
+    "key": "Yin2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Zeneli2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Zhang2021",
+    "field": "Computer science",
+    "citations": 7,
+    "field_mean": 5.21,
+    "mncs": 1.344
+  },
+  {
+    "key": "Zhang2023",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Zhang2025",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  },
+  {
+    "key": "Zhou2024",
+    "field": "Computer science",
+    "citations": 26,
+    "field_mean": 5.21,
+    "mncs": 4.992
+  },
+  {
+    "key": "Zhu2025",
+    "field": "Unknown",
+    "citations": 0,
+    "field_mean": 0.4,
+    "mncs": 0.0
+  },
+  {
+    "key": "Ii2026",
+    "field": "Computer science",
+    "citations": 0,
+    "field_mean": 5.21,
+    "mncs": 0.0
+  }
+]

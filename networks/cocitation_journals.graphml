@@ -1,0 +1,4040 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d5" for="node" attr.name="pagerank" attr.type="double"/>
+<key id="d4" for="node" attr.name="betweenness_centrality" attr.type="double"/>
+<key id="d3" for="node" attr.name="degree_centrality" attr.type="double"/>
+<key id="d2" for="node" attr.name="community" attr.type="long"/>
+<key id="d1" for="node" attr.name="cocitation_count" attr.type="long"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Journal of Manufacturing Systems">
+  <data key="d0">Journal of Manufacturing Systems</data>
+  <data key="d1">16</data>
+  <data key="d2">0</data>
+  <data key="d3">0.3157894736842105</data>
+  <data key="d4">0.029974656238681865</data>
+  <data key="d5">0.028401474428524445</data>
+</node>
+<node id="International Journal on Interactive Design and Manufacturing (IJIDeM)">
+  <data key="d0">International Journal on Interactive Design and Manufacturing (IJIDeM)</data>
+  <data key="d1">5</data>
+  <data key="d2">1</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.0029269215375398463</data>
+  <data key="d5">0.004990684508857984</data>
+</node>
+<node id="Lecture notes in networks and systems">
+  <data key="d0">Lecture notes in networks and systems</data>
+  <data key="d1">9</data>
+  <data key="d2">1</data>
+  <data key="d3">0.10526315789473684</data>
+  <data key="d4">0.005181620706585858</data>
+  <data key="d5">0.007884425129695987</data>
+</node>
+<node id="Education for Chemical Engineers">
+  <data key="d0">Education for Chemical Engineers</data>
+  <data key="d1">8</data>
+  <data key="d2">5</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.017333607904410114</data>
+  <data key="d5">0.0070493781852313826</data>
+</node>
+<node id="Safety Science">
+  <data key="d0">Safety Science</data>
+  <data key="d1">2</data>
+  <data key="d2">3</data>
+</node>
+<node id="Journal of Engineering Education">
+  <data key="d0">Journal of Engineering Education</data>
+  <data key="d1">7</data>
+  <data key="d2">4</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0011516745134730493</data>
+  <data key="d5">0.0030943774064564585</data>
+</node>
+<node id="CIRP journal of manufacturing science and technology">
+  <data key="d0">CIRP journal of manufacturing science and technology</data>
+  <data key="d1">9</data>
+  <data key="d2">5</data>
+  <data key="d3">0.15789473684210525</data>
+  <data key="d4">0.022070169654738212</data>
+  <data key="d5">0.01252618747597648</data>
+</node>
+<node id="ACM Computing Surveys">
+  <data key="d0">ACM Computing Surveys</data>
+  <data key="d1">3</data>
+  <data key="d2">1</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0022306839995888195</data>
+</node>
+<node id="IEEE Latin America Transactions">
+  <data key="d0">IEEE Latin America Transactions</data>
+  <data key="d1">5</data>
+  <data key="d2">18</data>
+  <data key="d3">0.08552631578947367</data>
+  <data key="d4">0.0036346394941840915</data>
+  <data key="d5">0.00641345539362992</data>
+</node>
+<node id="IEEE Internet of Things Journal">
+  <data key="d0">IEEE Internet of Things Journal</data>
+  <data key="d1">3</data>
+  <data key="d2">1</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0006151613019163586</data>
+  <data key="d5">0.0027912699934638965</data>
+</node>
+<node id="European Journal of Education">
+  <data key="d0">European Journal of Education</data>
+  <data key="d1">3</data>
+  <data key="d2">4</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.003007930302119293</data>
+</node>
+<node id="Journal of Network and Computer Applications">
+  <data key="d0">Journal of Network and Computer Applications</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0005422634953830492</data>
+  <data key="d5">0.002057407743560653</data>
+</node>
+<node id="Eurasia Journal of Mathematics Science and Technology Education">
+  <data key="d0">Eurasia Journal of Mathematics Science and Technology Education</data>
+  <data key="d1">2</data>
+  <data key="d2">8</data>
+</node>
+<node id="International Journal of Production Economics">
+  <data key="d0">International Journal of Production Economics</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0005648779786109867</data>
+  <data key="d5">0.0016893534487675958</data>
+</node>
+<node id="Proceedings of the ... ISARC">
+  <data key="d0">Proceedings of the ... ISARC</data>
+  <data key="d1">2</data>
+  <data key="d2">9</data>
+</node>
+<node id="Journal of Educational Computing Research">
+  <data key="d0">Journal of Educational Computing Research</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0006637404750858916</data>
+  <data key="d5">0.0023516564342454032</data>
+</node>
+<node id="IFAC-PapersOnLine">
+  <data key="d0">IFAC-PapersOnLine</data>
+  <data key="d1">13</data>
+  <data key="d2">1</data>
+  <data key="d3">0.1381578947368421</data>
+  <data key="d4">0.01426004036889691</data>
+  <data key="d5">0.01048520311800519</data>
+</node>
+<node id="Systems">
+  <data key="d0">Systems</data>
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.024353147463815467</data>
+  <data key="d5">0.006382620815703704</data>
+</node>
+<node id="International Journal of Product Development">
+  <data key="d0">International Journal of Product Development</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013388286687128215</data>
+</node>
+<node id="Applied Sciences">
+  <data key="d0">Applied Sciences</data>
+  <data key="d1">22</data>
+  <data key="d2">18</data>
+  <data key="d3">0.5921052631578947</data>
+  <data key="d4">0.1725159898484793</data>
+  <data key="d5">0.057290250429163546</data>
+</node>
+<node id="Developments in the Built Environment">
+  <data key="d0">Developments in the Built Environment</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.00015448407319020992</data>
+  <data key="d5">0.002096595871800919</data>
+</node>
+<node id="IEEE Access">
+  <data key="d0">IEEE Access</data>
+  <data key="d1">19</data>
+  <data key="d2">12</data>
+  <data key="d3">0.42105263157894735</data>
+  <data key="d4">0.09930855935173072</data>
+  <data key="d5">0.03722034262816698</data>
+</node>
+<node id="Symmetry">
+  <data key="d0">Symmetry</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.00010810624260573102</data>
+  <data key="d5">0.002010648453875459</data>
+</node>
+<node id="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)">
+  <data key="d0">2021 4th International Conference of Computer and Informatics Engineering (IC2IE)</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005124222289431283</data>
+</node>
+<node id="Journal of Physics Conference Series">
+  <data key="d0">Journal of Physics Conference Series</data>
+  <data key="d1">3</data>
+  <data key="d2">1</data>
+  <data key="d3">0.046052631578947366</data>
+  <data key="d4">0.0024125332914996488</data>
+  <data key="d5">0.003571796835744147</data>
+</node>
+<node id="Frontiers in Psychology">
+  <data key="d0">Frontiers in Psychology</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.00018376571123268788</data>
+  <data key="d5">0.0023849102628800576</data>
+</node>
+<node id="Measurement Sensors">
+  <data key="d0">Measurement Sensors</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013269581732437365</data>
+</node>
+<node id="Procedia Computer Science">
+  <data key="d0">Procedia Computer Science</data>
+  <data key="d1">8</data>
+  <data key="d2">1</data>
+  <data key="d3">0.1513157894736842</data>
+  <data key="d4">0.01803305639581816</data>
+  <data key="d5">0.011765438233473622</data>
+</node>
+<node id="Journal of Professional Issues in Engineering Education and Practice">
+  <data key="d0">Journal of Professional Issues in Engineering Education and Practice</data>
+  <data key="d1">3</data>
+  <data key="d2">13</data>
+</node>
+<node id="Multimodal Technologies and Interaction">
+  <data key="d0">Multimodal Technologies and Interaction</data>
+  <data key="d1">4</data>
+  <data key="d2">5</data>
+  <data key="d3">0.046052631578947366</data>
+  <data key="d4">0.002674732611398728</data>
+  <data key="d5">0.004213018954749947</data>
+</node>
+<node id="Journal of Engineering for Gas Turbines and Power">
+  <data key="d0">Journal of Engineering for Gas Turbines and Power</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.001890379257652437</data>
+  <data key="d5">0.004827960205326841</data>
+</node>
+<node id="Results in Engineering">
+  <data key="d0">Results in Engineering</data>
+  <data key="d1">3</data>
+  <data key="d2">18</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0005126468212473789</data>
+  <data key="d5">0.002616155906583029</data>
+</node>
+<node id="Robotics and Computer-Integrated Manufacturing">
+  <data key="d0">Robotics and Computer-Integrated Manufacturing</data>
+  <data key="d1">8</data>
+  <data key="d2">1</data>
+  <data key="d3">0.125</data>
+  <data key="d4">0.007579147677216795</data>
+  <data key="d5">0.009837987479122796</data>
+</node>
+<node id="European Journal of Engineering Education">
+  <data key="d0">European Journal of Engineering Education</data>
+  <data key="d1">9</data>
+  <data key="d2">4</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.02168087863842681</data>
+  <data key="d5">0.0076946804131908094</data>
+</node>
+<node id="2021 XXX International Scientific Conference Electronics (ET)">
+  <data key="d0">2021 XXX International Scientific Conference Electronics (ET)</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.002138520497918561</data>
+</node>
+<node id="Computers &amp; Education">
+  <data key="d0">Computers &amp; Education</data>
+  <data key="d1">16</data>
+  <data key="d2">5</data>
+  <data key="d3">0.3157894736842105</data>
+  <data key="d4">0.050832163826403175</data>
+  <data key="d5">0.026872465539000256</data>
+</node>
+<node id="ISPRS International Journal of Geo-Information">
+  <data key="d0">ISPRS International Journal of Geo-Information</data>
+  <data key="d1">2</data>
+  <data key="d2">15</data>
+</node>
+<node id="Higher Education">
+  <data key="d0">Higher Education</data>
+  <data key="d1">2</data>
+  <data key="d2">16</data>
+</node>
+<node id="International Journal of Technology and Design Education">
+  <data key="d0">International Journal of Technology and Design Education</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.002037825598063994</data>
+</node>
+<node id="Systems Engineering">
+  <data key="d0">Systems Engineering</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0014736713999618219</data>
+</node>
+<node id="IEEE Transactions on Industrial Electronics">
+  <data key="d0">IEEE Transactions on Industrial Electronics</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">8.642425556267092e-05</data>
+  <data key="d5">0.0022157261881317588</data>
+</node>
+<node id="Production Engineering">
+  <data key="d0">Production Engineering</data>
+  <data key="d1">2</data>
+  <data key="d2">17</data>
+</node>
+<node id="Educational Psychology Review">
+  <data key="d0">Educational Psychology Review</data>
+  <data key="d1">6</data>
+  <data key="d2">5</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.017455870008153036</data>
+  <data key="d5">0.007817640117204318</data>
+</node>
+<node id="PLoS ONE">
+  <data key="d0">PLoS ONE</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0.046052631578947366</data>
+  <data key="d4">0.0008626973666998709</data>
+  <data key="d5">0.00338820023870708</data>
+</node>
+<node id="Computers in Human Behavior">
+  <data key="d0">Computers in Human Behavior</data>
+  <data key="d1">5</data>
+  <data key="d2">5</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.002459122293995073</data>
+  <data key="d5">0.005796545251589063</data>
+</node>
+<node id="Expert Systems with Applications">
+  <data key="d0">Expert Systems with Applications</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.05263157894736842</data>
+  <data key="d4">0.0015963816326900273</data>
+  <data key="d5">0.003789550870483738</data>
+</node>
+<node id="Buildings">
+  <data key="d0">Buildings</data>
+  <data key="d1">5</data>
+  <data key="d2">18</data>
+  <data key="d3">0.11842105263157894</data>
+  <data key="d4">0.00907424082437013</data>
+  <data key="d5">0.008551712620761858</data>
+</node>
+<node id="Computer Networks">
+  <data key="d0">Computer Networks</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0014998347457944497</data>
+  <data key="d5">0.002728034316286612</data>
+</node>
+<node id="Renewable and Sustainable Energy Reviews">
+  <data key="d0">Renewable and Sustainable Energy Reviews</data>
+  <data key="d1">5</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.012002672337701024</data>
+  <data key="d5">0.0061085797915477425</data>
+</node>
+<node id="Engineering">
+  <data key="d0">Engineering</data>
+  <data key="d1">3</data>
+  <data key="d2">20</data>
+</node>
+<node id="Smart Learning Environments">
+  <data key="d0">Smart Learning Environments</data>
+  <data key="d1">3</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005301636786987274</data>
+</node>
+<node id="IEEE Transactions on Consumer Electronics">
+  <data key="d0">IEEE Transactions on Consumer Electronics</data>
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+  <data key="d3">0.05263157894736842</data>
+  <data key="d4">0.00012989083654090005</data>
+  <data key="d5">0.004263516852136691</data>
+</node>
+<node id="IEEE/ASME Transactions on Mechatronics">
+  <data key="d0">IEEE/ASME Transactions on Mechatronics</data>
+  <data key="d1">2</data>
+  <data key="d2">21</data>
+</node>
+<node id="International journal of engineering education">
+  <data key="d0">International journal of engineering education</data>
+  <data key="d1">2</data>
+  <data key="d2">22</data>
+</node>
+<node id="Procedia Technology">
+  <data key="d0">Procedia Technology</data>
+  <data key="d1">2</data>
+  <data key="d2">23</data>
+</node>
+<node id="Cambridge University Press eBooks">
+  <data key="d0">Cambridge University Press eBooks</data>
+  <data key="d1">2</data>
+  <data key="d2">24</data>
+</node>
+<node id="Information">
+  <data key="d0">Information</data>
+  <data key="d1">4</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.0003575738864061348</data>
+  <data key="d5">0.005649185098294161</data>
+</node>
+<node id="Advances in intelligent systems and computing">
+  <data key="d0">Advances in intelligent systems and computing</data>
+  <data key="d1">6</data>
+  <data key="d2">1</data>
+  <data key="d3">0.11184210526315788</data>
+  <data key="d4">0.005425218859536615</data>
+  <data key="d5">0.00811120862527941</data>
+</node>
+<node id="Software Practice and Experience">
+  <data key="d0">Software Practice and Experience</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">5.7999552212538905e-05</data>
+  <data key="d5">0.0016676967242271602</data>
+</node>
+<node id="Robotics">
+  <data key="d0">Robotics</data>
+  <data key="d1">6</data>
+  <data key="d2">18</data>
+  <data key="d3">0.1513157894736842</data>
+  <data key="d4">0.008159733771665168</data>
+  <data key="d5">0.010252353197622223</data>
+</node>
+<node id="International Journal of Educational Technology in Higher Education">
+  <data key="d0">International Journal of Educational Technology in Higher Education</data>
+  <data key="d1">5</data>
+  <data key="d2">5</data>
+  <data key="d3">0.05921052631578947</data>
+  <data key="d4">0.007059336435187471</data>
+  <data key="d5">0.004562677219414992</data>
+</node>
+<node id="Science">
+  <data key="d0">Science</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0004670309138559803</data>
+  <data key="d5">0.003077638937636409</data>
+</node>
+<node id="International Journal of Human-Computer Studies">
+  <data key="d0">International Journal of Human-Computer Studies</data>
+  <data key="d1">3</data>
+  <data key="d2">18</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.002407382004289731</data>
+  <data key="d5">0.004418382254024313</data>
+</node>
+<node id="Advanced Engineering Informatics">
+  <data key="d0">Advanced Engineering Informatics</data>
+  <data key="d1">6</data>
+  <data key="d2">0</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.01062705072595278</data>
+  <data key="d5">0.007446593522041992</data>
+</node>
+<node id="International Journal of Production Research">
+  <data key="d0">International Journal of Production Research</data>
+  <data key="d1">7</data>
+  <data key="d2">1</data>
+  <data key="d3">0.1513157894736842</data>
+  <data key="d4">0.006908915618214684</data>
+  <data key="d5">0.012178606522638408</data>
+</node>
+<node id="Computers &amp; Industrial Engineering">
+  <data key="d0">Computers &amp; Industrial Engineering</data>
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0006270624826236639</data>
+  <data key="d5">0.005306896906641495</data>
+</node>
+<node id="Engineering Construction &amp; Architectural Management">
+  <data key="d0">Engineering Construction &amp; Architectural Management</data>
+  <data key="d1">3</data>
+  <data key="d2">18</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.00029530636201172383</data>
+  <data key="d5">0.0026109325513189907</data>
+</node>
+<node id="Communications in computer and information science">
+  <data key="d0">Communications in computer and information science</data>
+  <data key="d1">5</data>
+  <data key="d2">1</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0016732689533336988</data>
+</node>
+<node id="The International Journal of Advanced Manufacturing Technology">
+  <data key="d0">The International Journal of Advanced Manufacturing Technology</data>
+  <data key="d1">9</data>
+  <data key="d2">1</data>
+  <data key="d3">0.14473684210526316</data>
+  <data key="d4">0.02343216860563576</data>
+  <data key="d5">0.011079424522417738</data>
+</node>
+<node id="IEEE Transactions on Education">
+  <data key="d0">IEEE Transactions on Education</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005124222289431283</data>
+</node>
+<node id="Zenodo (CERN European Organization for Nuclear Research)">
+  <data key="d0">Zenodo (CERN European Organization for Nuclear Research)</data>
+  <data key="d1">3</data>
+  <data key="d2">26</data>
+</node>
+<node id="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+  <data key="d0">2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005124222289431283</data>
+</node>
+<node id="IFAC Proceedings Volumes">
+  <data key="d0">IFAC Proceedings Volumes</data>
+  <data key="d1">4</data>
+  <data key="d2">1</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0009224955092275991</data>
+  <data key="d5">0.002555629079113376</data>
+</node>
+<node id="Journal of Intelligent Manufacturing">
+  <data key="d0">Journal of Intelligent Manufacturing</data>
+  <data key="d1">9</data>
+  <data key="d2">1</data>
+  <data key="d3">0.1907894736842105</data>
+  <data key="d4">0.011519688300263887</data>
+  <data key="d5">0.014394214207801388</data>
+</node>
+<node id="Journal of Ambient Intelligence and Humanized Computing">
+  <data key="d0">Journal of Ambient Intelligence and Humanized Computing</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.00037395735894835196</data>
+  <data key="d5">0.0025836253167428884</data>
+</node>
+<node id="Automation in Construction">
+  <data key="d0">Automation in Construction</data>
+  <data key="d1">7</data>
+  <data key="d2">18</data>
+  <data key="d3">0.09868421052631579</data>
+  <data key="d4">0.013320065252950923</data>
+  <data key="d5">0.008340974808307469</data>
+</node>
+<node id="Journal of Computer Assisted Learning">
+  <data key="d0">Journal of Computer Assisted Learning</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0018572724874627144</data>
+</node>
+<node id="Proceedings of the Estonian Academy of Sciences">
+  <data key="d0">Proceedings of the Estonian Academy of Sciences</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.001890379257652437</data>
+  <data key="d5">0.0048279602053268415</data>
+</node>
+<node id="Coatings">
+  <data key="d0">Coatings</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.001627123569984945</data>
+  <data key="d5">0.005129564780175649</data>
+</node>
+<node id="AIP conference proceedings">
+  <data key="d0">AIP conference proceedings</data>
+  <data key="d1">5</data>
+  <data key="d2">1</data>
+  <data key="d3">0.039473684210526314</data>
+  <data key="d4">0.0010844946386369756</data>
+  <data key="d5">0.003361106046111279</data>
+</node>
+<node id="Nurse Education in Practice">
+  <data key="d0">Nurse Education in Practice</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0014798044761470857</data>
+</node>
+<node id="IoT">
+  <data key="d0">IoT</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.001627123569984945</data>
+  <data key="d5">0.005129564780175649</data>
+</node>
+<node id="SSRN Electronic Journal">
+  <data key="d0">SSRN Electronic Journal</data>
+  <data key="d1">7</data>
+  <data key="d2">1</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.007231418984490694</data>
+  <data key="d5">0.0067420249601597435</data>
+</node>
+<node id="Computers in Industry">
+  <data key="d0">Computers in Industry</data>
+  <data key="d1">4</data>
+  <data key="d2">1</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.0033155469290323237</data>
+  <data key="d5">0.00500407589383247</data>
+</node>
+<node id="Lecture notes in computer science">
+  <data key="d0">Lecture notes in computer science</data>
+  <data key="d1">10</data>
+  <data key="d2">1</data>
+  <data key="d3">0.19736842105263158</data>
+  <data key="d4">0.029332271628195898</data>
+  <data key="d5">0.015746739438964034</data>
+</node>
+<node id="International Journal of Computer Integrated Manufacturing">
+  <data key="d0">International Journal of Computer Integrated Manufacturing</data>
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+  <data key="d3">0.10526315789473684</data>
+  <data key="d4">0.006309947666752553</data>
+  <data key="d5">0.007530587663014181</data>
+</node>
+<node id="Journal of Science Education and Technology">
+  <data key="d0">Journal of Science Education and Technology</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.00027147181997201473</data>
+  <data key="d5">0.00552689420211013</data>
+</node>
+<node id="Electronics">
+  <data key="d0">Electronics</data>
+  <data key="d1">8</data>
+  <data key="d2">18</data>
+  <data key="d3">0.19736842105263158</data>
+  <data key="d4">0.02833563603465222</data>
+  <data key="d5">0.014827236250402843</data>
+</node>
+<node id="IFIP advances in information and communication technology">
+  <data key="d0">IFIP advances in information and communication technology</data>
+  <data key="d1">2</data>
+  <data key="d2">28</data>
+</node>
+<node id="Springer series in advanced manufacturing">
+  <data key="d0">Springer series in advanced manufacturing</data>
+  <data key="d1">3</data>
+  <data key="d2">1</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.001868571704692634</data>
+</node>
+<node id="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d0">IEEE Communications Surveys &amp; Tutorials</data>
+  <data key="d1">5</data>
+  <data key="d2">12</data>
+  <data key="d3">0.13157894736842105</data>
+  <data key="d4">0.043448716351443824</data>
+  <data key="d5">0.009481501377967695</data>
+</node>
+<node id="Journal of Management in Engineering">
+  <data key="d0">Journal of Management in Engineering</data>
+  <data key="d1">2</data>
+  <data key="d2">29</data>
+</node>
+<node id="Proceedings of the Canadian Engineering Education Association (CEEA)">
+  <data key="d0">Proceedings of the Canadian Engineering Education Association (CEEA)</data>
+  <data key="d1">3</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013388286687128215</data>
+</node>
+<node id="Interactive Learning Environments">
+  <data key="d0">Interactive Learning Environments</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">6.086510274278098e-05</data>
+  <data key="d5">0.0016509796774056762</data>
+</node>
+<node id="2021 ASEE Virtual Annual Conference Content Access Proceedings">
+  <data key="d0">2021 ASEE Virtual Annual Conference Content Access Proceedings</data>
+  <data key="d1">3</data>
+  <data key="d2">30</data>
+</node>
+<node id="Creative Education">
+  <data key="d0">Creative Education</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0020749666043369365</data>
+</node>
+<node id="Computers">
+  <data key="d0">Computers</data>
+  <data key="d1">6</data>
+  <data key="d2">18</data>
+  <data key="d3">0.14473684210526316</data>
+  <data key="d4">0.0053753130194627175</data>
+  <data key="d5">0.01148302846596367</data>
+</node>
+<node id="Virtual Worlds">
+  <data key="d0">Virtual Worlds</data>
+  <data key="d1">4</data>
+  <data key="d2">18</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.0009220167430719304</data>
+  <data key="d5">0.006528340640330576</data>
+</node>
+<node id="IEEE Transactions on Learning Technologies">
+  <data key="d0">IEEE Transactions on Learning Technologies</data>
+  <data key="d1">5</data>
+  <data key="d2">12</data>
+  <data key="d3">0.09868421052631579</data>
+  <data key="d4">0.0196319746502828</data>
+  <data key="d5">0.007091914634104291</data>
+</node>
+<node id="IntechOpen eBooks">
+  <data key="d0">IntechOpen eBooks</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.00016211700635019875</data>
+  <data key="d5">0.001677276906436221</data>
+</node>
+<node id="Applied System Innovation">
+  <data key="d0">Applied System Innovation</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.039473684210526314</data>
+  <data key="d4">0.00014450536279608816</data>
+  <data key="d5">0.0032851613263354526</data>
+</node>
+<node id="2022 VI International Conference on Information Technologies in Engineering Education (Inforino)">
+  <data key="d0">2022 VI International Conference on Information Technologies in Engineering Education (Inforino)</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013269581732437365</data>
+</node>
+<node id="Cogent Education">
+  <data key="d0">Cogent Education</data>
+  <data key="d1">3</data>
+  <data key="d2">18</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0010842880832424224</data>
+  <data key="d5">0.0026548994763243546</data>
+</node>
+<node id="Education Sciences">
+  <data key="d0">Education Sciences</data>
+  <data key="d1">10</data>
+  <data key="d2">18</data>
+  <data key="d3">0.22368421052631576</data>
+  <data key="d4">0.03108122960132269</data>
+  <data key="d5">0.01732798862095368</data>
+</node>
+<node id="Elsevier eBooks">
+  <data key="d0">Elsevier eBooks</data>
+  <data key="d1">5</data>
+  <data key="d2">1</data>
+  <data key="d3">0.09210526315789473</data>
+  <data key="d4">0.003003133102906543</data>
+  <data key="d5">0.006713235666496403</data>
+</node>
+<node id="International Journal of Information Management">
+  <data key="d0">International Journal of Information Management</data>
+  <data key="d1">2</data>
+  <data key="d2">2</data>
+</node>
+<node id="Multimedia Tools and Applications">
+  <data key="d0">Multimedia Tools and Applications</data>
+  <data key="d1">6</data>
+  <data key="d2">1</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0014907813825527111</data>
+  <data key="d5">0.004765739722723845</data>
+</node>
+<node id="International Journal of Mechanical Engineering Education">
+  <data key="d0">International Journal of Mechanical Engineering Education</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013309169369175196</data>
+</node>
+<node id="Construction Robotics">
+  <data key="d0">Construction Robotics</data>
+  <data key="d1">3</data>
+  <data key="d2">0</data>
+  <data key="d3">0.08552631578947367</data>
+  <data key="d4">0.0036234929293682784</data>
+  <data key="d5">0.006053971699274643</data>
+</node>
+<node id="Quality and Reliability Engineering International">
+  <data key="d0">Quality and Reliability Engineering International</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.046052631578947366</data>
+  <data key="d4">0.0013031649387325918</data>
+  <data key="d5">0.0035522507019588364</data>
+</node>
+<node id="Advances in transdisciplinary engineering">
+  <data key="d0">Advances in transdisciplinary engineering</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013496801912718612</data>
+</node>
+<node id="Energies">
+  <data key="d0">Energies</data>
+  <data key="d1">4</data>
+  <data key="d2">18</data>
+  <data key="d3">0.09868421052631579</data>
+  <data key="d4">0.005470716558557484</data>
+  <data key="d5">0.007042483891028829</data>
+</node>
+<node id="2022 IEEE Global Engineering Education Conference (EDUCON)">
+  <data key="d0">2022 IEEE Global Engineering Education Conference (EDUCON)</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.00033946497302515013</data>
+  <data key="d5">0.0016774829532985105</data>
+</node>
+<node id="Machines">
+  <data key="d0">Machines</data>
+  <data key="d1">4</data>
+  <data key="d2">1</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.0023754225675585573</data>
+  <data key="d5">0.005282136618964971</data>
+</node>
+<node id="Proceedings of the Design Society">
+  <data key="d0">Proceedings of the Design Society</data>
+  <data key="d1">2</data>
+  <data key="d2">6</data>
+</node>
+<node id="Scientific Reports">
+  <data key="d0">Scientific Reports</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013138918096829173</data>
+</node>
+<node id="Open Engineering">
+  <data key="d0">Open Engineering</data>
+  <data key="d1">9</data>
+  <data key="d2">1</data>
+  <data key="d3">0.1513157894736842</data>
+  <data key="d4">0.00441124096225043</data>
+  <data key="d5">0.011515792402622963</data>
+</node>
+<node id="Manufacturing Letters">
+  <data key="d0">Manufacturing Letters</data>
+  <data key="d1">5</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.0039354161059951594</data>
+  <data key="d5">0.00577414033205011</data>
+</node>
+<node id="Journal of Chemical Education">
+  <data key="d0">Journal of Chemical Education</data>
+  <data key="d1">5</data>
+  <data key="d2">5</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0037137456303394214</data>
+</node>
+<node id="Procedia Manufacturing">
+  <data key="d0">Procedia Manufacturing</data>
+  <data key="d1">22</data>
+  <data key="d2">1</data>
+  <data key="d3">0.256578947368421</data>
+  <data key="d4">0.05919059668301273</data>
+  <data key="d5">0.026990508843522606</data>
+</node>
+<node id="PRESENCE Virtual and Augmented Reality">
+  <data key="d0">PRESENCE Virtual and Augmented Reality</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013956853303115253</data>
+</node>
+<node id="Educational Psychology">
+  <data key="d0">Educational Psychology</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">3.0353200883002204e-05</data>
+  <data key="d5">0.002855666545488347</data>
+</node>
+<node id="Fluids">
+  <data key="d0">Fluids</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.001627123569984945</data>
+  <data key="d5">0.005129564780175649</data>
+</node>
+<node id="International Journal of Interactive Mobile Technologies (iJIM)">
+  <data key="d0">International Journal of Interactive Mobile Technologies (iJIM)</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013269581732437365</data>
+</node>
+<node id="Computers &amp; Chemical Engineering">
+  <data key="d0">Computers &amp; Chemical Engineering</data>
+  <data key="d1">6</data>
+  <data key="d2">5</data>
+  <data key="d3">0.11842105263157894</data>
+  <data key="d4">0.028924383137023703</data>
+  <data key="d5">0.00795202691774596</data>
+</node>
+<node id="Sustainability">
+  <data key="d0">Sustainability</data>
+  <data key="d1">16</data>
+  <data key="d2">18</data>
+  <data key="d3">0.40789473684210525</data>
+  <data key="d4">0.1145014349289825</data>
+  <data key="d5">0.03527819239513259</data>
+</node>
+<node id="Behavior Research Methods">
+  <data key="d0">Behavior Research Methods</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.00011652654014975381</data>
+  <data key="d5">0.002052466302161487</data>
+</node>
+<node id="Lecture notes in mechanical engineering">
+  <data key="d0">Lecture notes in mechanical engineering</data>
+  <data key="d1">6</data>
+  <data key="d2">1</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.0026663825353677026</data>
+  <data key="d5">0.005999982285220677</data>
+</node>
+<node id="IEEE Transactions on Industrial Informatics">
+  <data key="d0">IEEE Transactions on Industrial Informatics</data>
+  <data key="d1">13</data>
+  <data key="d2">1</data>
+  <data key="d3">0.26973684210526316</data>
+  <data key="d4">0.07904035684927675</data>
+  <data key="d5">0.02131816995704281</data>
+</node>
+<node id="Journal of Building Engineering">
+  <data key="d0">Journal of Building Engineering</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013352274190417334</data>
+</node>
+<node id="Future Generation Computer Systems">
+  <data key="d0">Future Generation Computer Systems</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013464603176565819</data>
+</node>
+<node id="Frontiers in Education">
+  <data key="d0">Frontiers in Education</data>
+  <data key="d1">2</data>
+  <data key="d2">7</data>
+</node>
+<node id="British Journal of Educational Technology">
+  <data key="d0">British Journal of Educational Technology</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.039473684210526314</data>
+  <data key="d4">0.0008548864482658205</data>
+  <data key="d5">0.0031723559423957404</data>
+</node>
+<node id="International Journal of Electrical Engineering Education">
+  <data key="d0">International Journal of Electrical Engineering Education</data>
+  <data key="d1">3</data>
+  <data key="d2">12</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.00150785540511926</data>
+  <data key="d5">0.005480042608100496</data>
+</node>
+<node id="Frontiers in Built Environment">
+  <data key="d0">Frontiers in Built Environment</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.039473684210526314</data>
+  <data key="d4">0.00014450536279608816</data>
+  <data key="d5">0.0032851613263354526</data>
+</node>
+<node id="Annual Reviews in Control">
+  <data key="d0">Annual Reviews in Control</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.00037395735894835196</data>
+  <data key="d5">0.0025836253167428884</data>
+</node>
+<node id="IEEE Robotics &amp; Automation Magazine">
+  <data key="d0">IEEE Robotics &amp; Automation Magazine</data>
+  <data key="d1">2</data>
+  <data key="d2">10</data>
+</node>
+<node id="Virtual Reality">
+  <data key="d0">Virtual Reality</data>
+  <data key="d1">4</data>
+  <data key="d2">5</data>
+  <data key="d3">0.07894736842105263</data>
+  <data key="d4">0.0006225552844583866</data>
+  <data key="d5">0.006382917795001892</data>
+</node>
+<node id="Education and Information Technologies">
+  <data key="d0">Education and Information Technologies</data>
+  <data key="d1">6</data>
+  <data key="d2">5</data>
+  <data key="d3">0.11842105263157894</data>
+  <data key="d4">0.011518972557304266</data>
+  <data key="d5">0.009429263669830743</data>
+</node>
+<node id="Preprints.org">
+  <data key="d0">Preprints.org</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0002484286155158061</data>
+  <data key="d5">0.0020030203852288027</data>
+</node>
+<node id="Technologies">
+  <data key="d0">Technologies</data>
+  <data key="d1">4</data>
+  <data key="d2">1</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.003073273964962453</data>
+  <data key="d5">0.004938337965239428</data>
+</node>
+<node id="International Journal of Online and Biomedical Engineering (iJOE)">
+  <data key="d0">International Journal of Online and Biomedical Engineering (iJOE)</data>
+  <data key="d1">3</data>
+  <data key="d2">4</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0014052100449799994</data>
+  <data key="d5">0.003617079287431912</data>
+</node>
+<node id="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)">
+  <data key="d0">2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.00015560424239406461</data>
+  <data key="d5">0.001675737897152443</data>
+</node>
+<node id="Frontiers in Virtual Reality">
+  <data key="d0">Frontiers in Virtual Reality</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0001248983385616359</data>
+  <data key="d5">0.002282145680473369</data>
+</node>
+<node id="2022 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d0">2022 IEEE Frontiers in Education Conference (FIE)</data>
+  <data key="d1">3</data>
+  <data key="d2">12</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013224416442572328</data>
+</node>
+<node id="Review of Educational Research">
+  <data key="d0">Review of Educational Research</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">3.0353200883002204e-05</data>
+  <data key="d5">0.002855666545488347</data>
+</node>
+<node id="arXiv (Cornell University)">
+  <data key="d0">arXiv (Cornell University)</data>
+  <data key="d1">2</data>
+  <data key="d2">11</data>
+</node>
+<node id="Interdisciplinary Journal of Problem-based Learning">
+  <data key="d0">Interdisciplinary Journal of Problem-based Learning</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013352274190417334</data>
+</node>
+<node id="VBN Forskningsportal (Aalborg Universitet)">
+  <data key="d0">VBN Forskningsportal (Aalborg Universitet)</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013309169369175196</data>
+</node>
+<node id="International Journal of Human-Computer Interaction">
+  <data key="d0">International Journal of Human-Computer Interaction</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013280138733637713</data>
+</node>
+<node id="EAI/Springer Innovations in Communication and Computing">
+  <data key="d0">EAI/Springer Innovations in Communication and Computing</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013388286687128215</data>
+</node>
+<node id="Journal of Computers in Education">
+  <data key="d0">Journal of Computers in Education</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0001394214011850819</data>
+  <data key="d5">0.0018760238493275364</data>
+</node>
+<node id="Digital Twin">
+  <data key="d0">Digital Twin</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0024958866642716907</data>
+</node>
+<node id="Science &amp; Education">
+  <data key="d0">Science &amp; Education</data>
+  <data key="d1">2</data>
+  <data key="d2">0</data>
+  <data key="d3">0.019736842105263157</data>
+  <data key="d4">0.000315984832479847</data>
+  <data key="d5">0.00202531708399751</data>
+</node>
+<node id="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d0">2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)</data>
+  <data key="d1">3</data>
+  <data key="d2">12</data>
+  <data key="d3">0.07236842105263158</data>
+  <data key="d4">0.00029806857098596377</data>
+  <data key="d5">0.006097020020942077</data>
+</node>
+<node id="Technological Forecasting and Social Change">
+  <data key="d0">Technological Forecasting and Social Change</data>
+  <data key="d1">2</data>
+  <data key="d2">14</data>
+</node>
+<node id="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d0">2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)</data>
+  <data key="d1">2</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005124222289431282</data>
+</node>
+<node id="Cognitive Robotics">
+  <data key="d0">Cognitive Robotics</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.05921052631578947</data>
+  <data key="d4">0.0027643458061143962</data>
+  <data key="d5">0.004107877587441862</data>
+</node>
+<node id="Procedia CIRP">
+  <data key="d0">Procedia CIRP</data>
+  <data key="d1">27</data>
+  <data key="d2">1</data>
+  <data key="d3">0.43421052631578944</data>
+  <data key="d4">0.11612453977564699</data>
+  <data key="d5">0.04536314945251867</data>
+</node>
+<node id="Journal of Environmental Management">
+  <data key="d0">Journal of Environmental Management</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.00173431241748861</data>
+</node>
+<node id="Technology in Society">
+  <data key="d0">Technology in Society</data>
+  <data key="d1">4</data>
+  <data key="d2">12</data>
+  <data key="d3">0.03289473684210526</data>
+  <data key="d4">0.0005634293115620778</data>
+  <data key="d5">0.002912879926049894</data>
+</node>
+<node id="Decision Analytics Journal">
+  <data key="d0">Decision Analytics Journal</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.05921052631578947</data>
+  <data key="d4">0.0027643458061143962</data>
+  <data key="d5">0.004107877587441862</data>
+</node>
+<node id="Educational Research Review">
+  <data key="d0">Educational Research Review</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.001803959052978612</data>
+</node>
+<node id="Heliyon">
+  <data key="d0">Heliyon</data>
+  <data key="d1">4</data>
+  <data key="d2">0</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0017001107483410843</data>
+  <data key="d5">0.005225133397307436</data>
+</node>
+<node id="Procedia - Social and Behavioral Sciences">
+  <data key="d0">Procedia - Social and Behavioral Sciences</data>
+  <data key="d1">2</data>
+  <data key="d2">19</data>
+</node>
+<node id="TechTrends">
+  <data key="d0">TechTrends</data>
+  <data key="d1">3</data>
+  <data key="d2">5</data>
+  <data key="d3">0.039473684210526314</data>
+  <data key="d4">0.004622216768714764</data>
+  <data key="d5">0.004034416081345029</data>
+</node>
+<node id="CIRP Annals">
+  <data key="d0">CIRP Annals</data>
+  <data key="d1">6</data>
+  <data key="d2">1</data>
+  <data key="d3">0.05921052631578947</data>
+  <data key="d4">0.001088222561296803</data>
+  <data key="d5">0.005613193351630191</data>
+</node>
+<node id="Technology Knowledge and Learning">
+  <data key="d0">Technology Knowledge and Learning</data>
+  <data key="d1">2</data>
+  <data key="d2">25</data>
+</node>
+<node id="Remote Sensing">
+  <data key="d0">Remote Sensing</data>
+  <data key="d1">3</data>
+  <data key="d2">18</data>
+  <data key="d3">0.05263157894736842</data>
+  <data key="d4">0.0021881892876172756</data>
+  <data key="d5">0.0040304254933563955</data>
+</node>
+<node id="Journal of Industrial Information Integration">
+  <data key="d0">Journal of Industrial Information Integration</data>
+  <data key="d1">7</data>
+  <data key="d2">1</data>
+  <data key="d3">0.15789473684210525</data>
+  <data key="d4">0.00957345010993616</data>
+  <data key="d5">0.011667530350282614</data>
+</node>
+<node id="Sensors">
+  <data key="d0">Sensors</data>
+  <data key="d1">14</data>
+  <data key="d2">18</data>
+  <data key="d3">0.35526315789473684</data>
+  <data key="d4">0.06089412368140944</data>
+  <data key="d5">0.02982242245876813</data>
+</node>
+<node id="Sustainable Operations and Computers">
+  <data key="d0">Sustainable Operations and Computers</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.013157894736842105</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0017290713460635708</data>
+</node>
+<node id="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d0">IEEE Revista Iberoamericana de Tecnologias del Aprendizaje</data>
+  <data key="d1">3</data>
+  <data key="d2">12</data>
+  <data key="d3">0.06578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.005124222289431282</data>
+</node>
+<node id="Computers and Education Artificial Intelligence">
+  <data key="d0">Computers and Education Artificial Intelligence</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.006578947368421052</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.0013309169369175196</data>
+</node>
+<node id="Computer Applications in Engineering Education">
+  <data key="d0">Computer Applications in Engineering Education</data>
+  <data key="d1">12</data>
+  <data key="d2">5</data>
+  <data key="d3">0.2763157894736842</data>
+  <data key="d4">0.04337660766998964</data>
+  <data key="d5">0.022658603657072864</data>
+</node>
+<node id="International Journal on Engineering Science and Technology">
+  <data key="d0">International Journal on Engineering Science and Technology</data>
+  <data key="d1">2</data>
+  <data key="d2">27</data>
+</node>
+<node id="International Journal of Engineering Pedagogy (iJEP)">
+  <data key="d0">International Journal of Engineering Pedagogy (iJEP)</data>
+  <data key="d1">3</data>
+  <data key="d2">4</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0</data>
+  <data key="d5">0.003007930302119293</data>
+</node>
+<node id="2021 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d0">2021 IEEE Frontiers in Education Conference (FIE)</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.02631578947368421</data>
+  <data key="d4">0.0002491396814331634</data>
+  <data key="d5">0.0024099178742438996</data>
+</node>
+<edge source="Journal of Manufacturing Systems" target="Applied Sciences">
+  <data key="d6">9</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Computer Applications in Engineering Education">
+  <data key="d6">5</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Computers">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Computers &amp; Industrial Engineering">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Elsevier eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="IEEE Access">
+  <data key="d6">7</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="IEEE Latin America Transactions">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="IEEE Transactions on Consumer Electronics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Lecture notes in computer science">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="PLoS ONE">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Procedia CIRP">
+  <data key="d6">8</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Sensors">
+  <data key="d6">5</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Sustainability">
+  <data key="d6">5</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Robotics and Computer-Integrated Manufacturing">
+  <data key="d6">5</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Computers &amp; Education">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="European Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="International Journal of Production Research">
+  <data key="d6">5</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Journal of Computers in Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Lecture notes in mechanical engineering">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Lecture notes in networks and systems">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Advanced Engineering Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="CIRP journal of manufacturing science and technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Heliyon">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Journal of Intelligent Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="SSRN Electronic Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Buildings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Interactive Learning Environments">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Science &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Virtual Reality">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="AIP conference proceedings">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Education and Information Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Journal of Engineering for Gas Turbines and Power">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Journal of Science Education and Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Journal of Industrial Information Integration">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Manufacturing Systems" target="International Journal of Human-Computer Studies">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IEEE Access">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Lecture notes in networks and systems">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Procedia Computer Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal on Interactive Design and Manufacturing (IJIDeM)" target="IFAC-PapersOnLine">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Advances in intelligent systems and computing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="European Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="IEEE Access">
+  <data key="d6">4</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="IFAC-PapersOnLine">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in networks and systems" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="SSRN Electronic Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Computer Applications in Engineering Education">
+  <data key="d6">4</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Journal of Educational Computing Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Systems">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Journal of Chemical Education">
+  <data key="d6">4</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="European Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education for Chemical Engineers" target="Nurse Education in Practice">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering Education" target="European Journal of Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Engineering Education" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering Education" target="International Journal of Online and Biomedical Engineering (iJOE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Advanced Engineering Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Applied Sciences">
+  <data key="d6">5</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Digital Twin">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Frontiers in Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="IEEE Access">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Computers &amp; Education">
+  <data key="d6">4</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Education and Information Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Journal of Engineering for Gas Turbines and Power">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Journal of Science Education and Technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Robotics">
+  <data key="d6">3</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Procedia Computer Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Educational Psychology Review">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="International Journal of Educational Technology in Higher Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="CIRP journal of manufacturing science and technology" target="Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="ACM Computing Surveys" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="ACM Computing Surveys" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="ACM Computing Surveys" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Applied Sciences">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Computers">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="IEEE Access">
+  <data key="d6">4</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Latin America Transactions" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Internet of Things Journal" target="Applied Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Internet of Things Journal" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Internet of Things Journal" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Internet of Things Journal" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Internet of Things Journal" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Education" target="European Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Education" target="International Journal of Engineering Pedagogy (iJEP)">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Education" target="International Journal of Online and Biomedical Engineering (iJOE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Education" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Network and Computer Applications" target="CIRP Annals">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Network and Computer Applications" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Network and Computer Applications" target="Procedia Computer Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Economics" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Economics" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Educational Computing Research" target="Applied Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Educational Computing Research" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Applied Sciences">
+  <data key="d6">4</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="IEEE Access">
+  <data key="d6">3</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="IFAC Proceedings Volumes">
+  <data key="d6">3</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Open Engineering">
+  <data key="d6">3</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Procedia Manufacturing">
+  <data key="d6">5</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Robotics and Computer-Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Computers in Human Behavior">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Multimedia Tools and Applications">
+  <data key="d6">3</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Manufacturing Letters">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Results in Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC-PapersOnLine" target="Systems">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Advanced Engineering Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Applied Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Journal of Computer Assisted Learning">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Manufacturing Letters">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Systems" target="Systems Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Product Development" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Computer Applications in Engineering Education">
+  <data key="d6">7</data>
+</edge>
+<edge source="Applied Sciences" target="Computers">
+  <data key="d6">6</data>
+</edge>
+<edge source="Applied Sciences" target="Computers &amp; Industrial Engineering">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Construction Robotics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Elsevier eBooks">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="IEEE Access">
+  <data key="d6">7</data>
+</edge>
+<edge source="Applied Sciences" target="IEEE Transactions on Consumer Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Lecture notes in computer science">
+  <data key="d6">5</data>
+</edge>
+<edge source="Applied Sciences" target="Measurement Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Multimedia Tools and Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Open Engineering">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="PLoS ONE">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Procedia CIRP">
+  <data key="d6">9</data>
+</edge>
+<edge source="Applied Sciences" target="Procedia Computer Science">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Sensors">
+  <data key="d6">9</data>
+</edge>
+<edge source="Applied Sciences" target="Sustainability">
+  <data key="d6">8</data>
+</edge>
+<edge source="Applied Sciences" target="Symmetry">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Advanced Engineering Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Digital Twin">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Frontiers in Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Heliyon">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Journal of Intelligent Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Lecture notes in mechanical engineering">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="SSRN Electronic Journal">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Buildings">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Educational Psychology Review">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Frontiers in Psychology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Interactive Learning Environments">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="International Journal of Production Research">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="Quality and Reliability Engineering International">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Renewable and Sustainable Energy Reviews">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Robotics and Computer-Integrated Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Virtual Reality">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="2022 IEEE Global Engineering Education Conference (EDUCON)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="AIP conference proceedings">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Computers &amp; Education">
+  <data key="d6">5</data>
+</edge>
+<edge source="Applied Sciences" target="Education and Information Technologies">
+  <data key="d6">5</data>
+</edge>
+<edge source="Applied Sciences" target="Journal of Engineering for Gas Turbines and Power">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Journal of Science Education and Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Robotics">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="Behavior Research Methods">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="British Journal of Educational Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Educational Psychology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Electronics">
+  <data key="d6">5</data>
+</edge>
+<edge source="Applied Sciences" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Preprints.org">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Review of Educational Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="TechTrends">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Journal of Industrial Information Integration">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Journal of Physics Conference Series">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Procedia Manufacturing">
+  <data key="d6">5</data>
+</edge>
+<edge source="Applied Sciences" target="Automation in Construction">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Computers in Human Behavior">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Education Sciences">
+  <data key="d6">6</data>
+</edge>
+<edge source="Applied Sciences" target="Expert Systems with Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="International Journal of Human-Computer Studies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Energies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Virtual Worlds">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="CIRP Annals">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Applied System Innovation">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Frontiers in Built Environment">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Manufacturing Letters">
+  <data key="d6">3</data>
+</edge>
+<edge source="Applied Sciences" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Information">
+  <data key="d6">4</data>
+</edge>
+<edge source="Applied Sciences" target="International Journal of Educational Technology in Higher Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="2022 VI International Conference on Information Technologies in Engineering Education (Inforino)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Advances in intelligent systems and computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Computers in Industry">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="European Journal of Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="International Journal of Interactive Mobile Technologies (iJIM)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Coatings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied Sciences" target="IoT">
+  <data key="d6">2</data>
+</edge>
+<edge source="Developments in the Built Environment" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Developments in the Built Environment" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Developments in the Built Environment" target="Educational Psychology Review">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Computers">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Computers &amp; Industrial Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Construction Robotics">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Elsevier eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Transactions on Consumer Electronics">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Lecture notes in computer science">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Open Engineering">
+  <data key="d6">4</data>
+</edge>
+<edge source="IEEE Access" target="PLoS ONE">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="IEEE Access" target="Procedia Computer Science">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Sensors">
+  <data key="d6">4</data>
+</edge>
+<edge source="IEEE Access" target="Sustainability">
+  <data key="d6">5</data>
+</edge>
+<edge source="IEEE Access" target="Annual Reviews in Control">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Computers &amp; Education">
+  <data key="d6">5</data>
+</edge>
+<edge source="IEEE Access" target="European Journal of Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">7</data>
+</edge>
+<edge source="IEEE Access" target="Journal of Ambient Intelligence and Humanized Computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Smart Learning Environments">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Advanced Engineering Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Heliyon">
+  <data key="d6">4</data>
+</edge>
+<edge source="IEEE Access" target="Journal of Intelligent Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Electronics">
+  <data key="d6">4</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="AIP conference proceedings">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="IFAC Proceedings Volumes">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Journal of Industrial Information Integration">
+  <data key="d6">5</data>
+</edge>
+<edge source="IEEE Access" target="Journal of Physics Conference Series">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Robotics and Computer-Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Buildings">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Expert Systems with Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Technology in Society">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="Advances in intelligent systems and computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Computer Networks">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Computers in Industry">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="IEEE Transactions on Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="2022 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Software Practice and Experience">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="2021 XXX International Scientific Conference Electronics (ET)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="IntechOpen eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Access" target="Manufacturing Letters">
+  <data key="d6">3</data>
+</edge>
+<edge source="Symmetry" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Symmetry" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Transactions on Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 4th International Conference of Computer and Informatics Engineering (IC2IE)" target="Smart Learning Environments">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Physics Conference Series" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Physics Conference Series" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Physics Conference Series" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Physics Conference Series" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Physics Conference Series" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Psychology" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Psychology" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Psychology" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Lecture notes in computer science">
+  <data key="d6">3</data>
+</edge>
+<edge source="Procedia Computer Science" target="Multimedia Tools and Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Open Engineering">
+  <data key="d6">5</data>
+</edge>
+<edge source="Procedia Computer Science" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="Procedia Computer Science" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Advances in intelligent systems and computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Computers in Industry">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="Procedia Computer Science" target="Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Procedia Computer Science" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Computer Science" target="CIRP Annals">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Computers &amp; Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Computers in Human Behavior">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Educational Research Review">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimodal Technologies and Interaction" target="Journal of Chemical Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Computers &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Journal of Science Education and Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Engineering for Gas Turbines and Power" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Results in Engineering" target="Advanced Engineering Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Results in Engineering" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Results in Engineering" target="Cogent Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="The International Journal of Advanced Manufacturing Technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="International Journal of Production Research">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Buildings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Cogent Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Elsevier eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="International Journal of Technology and Design Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Technology in Society">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics and Computer-Integrated Manufacturing" target="Multimedia Tools and Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="International Journal of Engineering Pedagogy (iJEP)">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="International Journal of Online and Biomedical Engineering (iJOE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="European Journal of Engineering Education" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="2021 XXX International Scientific Conference Electronics (ET)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 XXX International Scientific Conference Electronics (ET)" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Annual Reviews in Control">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="IEEE Transactions on Industrial Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">4</data>
+</edge>
+<edge source="Computers &amp; Education" target="Journal of Ambient Intelligence and Humanized Computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Computer Applications in Engineering Education">
+  <data key="d6">6</data>
+</edge>
+<edge source="Computers &amp; Education" target="Education and Information Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Journal of Science Education and Technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="Computers &amp; Education" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Robotics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Virtual Reality">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Advanced Engineering Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Computers in Human Behavior">
+  <data key="d6">5</data>
+</edge>
+<edge source="Computers &amp; Education" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Heliyon">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="International Journal of Human-Computer Studies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="International Journal of Production Research">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Sustainability">
+  <data key="d6">4</data>
+</edge>
+<edge source="Computers &amp; Education" target="Technology in Society">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Advances in intelligent systems and computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Journal of Intelligent Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="Computers &amp; Education" target="Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="TechTrends">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Educational Research Review">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="SSRN Electronic Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Education" target="Educational Psychology Review">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="International Journal of Educational Technology in Higher Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Education" target="British Journal of Educational Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Technology and Design Education" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Technology and Design Education" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Electronics" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Electronics" target="Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Educational Psychology Review" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Educational Psychology Review" target="International Journal of Educational Technology in Higher Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="PRESENCE Virtual and Augmented Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="British Journal of Educational Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology Review" target="Computers in Human Behavior">
+  <data key="d6">2</data>
+</edge>
+<edge source="PLoS ONE" target="Computers &amp; Industrial Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="PLoS ONE" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="PLoS ONE" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="PLoS ONE" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Human Behavior" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers in Human Behavior" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Human Behavior" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers in Human Behavior" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Human Behavior" target="British Journal of Educational Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Buildings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Expert Systems with Applications" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Quality and Reliability Engineering International">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Renewable and Sustainable Energy Reviews">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Buildings" target="Automation in Construction">
+  <data key="d6">4</data>
+</edge>
+<edge source="Buildings" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Buildings" target="2021 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Buildings" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computer Networks" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computer Networks" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computer Networks" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computer Networks" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Cogent Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Quality and Reliability Engineering International">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Journal of Environmental Management">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="Renewable and Sustainable Energy Reviews" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="IEEE Transactions on Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Smart Learning Environments" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Consumer Electronics" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Consumer Electronics" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Consumer Electronics" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Consumer Electronics" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Transactions on Consumer Electronics" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Computers">
+  <data key="d6">3</data>
+</edge>
+<edge source="Information" target="Coatings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="IoT">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Information" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="International Journal of Production Research">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Lecture notes in computer science">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Computers in Industry">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="CIRP Annals">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advances in intelligent systems and computing" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Software Practice and Experience" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Journal of Science Education and Technology">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics" target="Proceedings of the Estonian Academy of Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Robotics" target="Coatings">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="IoT">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Robotics" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Educational Technology in Higher Education" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Educational Technology in Higher Education" target="Science">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Educational Technology in Higher Education" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Educational Technology in Higher Education" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Educational Technology in Higher Education" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Science" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="International Journal of Production Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Human-Computer Studies" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Heliyon">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Education Sciences">
+  <data key="d6">3</data>
+</edge>
+<edge source="Advanced Engineering Informatics" target="Journal of Computer Assisted Learning">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Lecture notes in computer science">
+  <data key="d6">3</data>
+</edge>
+<edge source="International Journal of Production Research" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Procedia CIRP">
+  <data key="d6">6</data>
+</edge>
+<edge source="International Journal of Production Research" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="International Journal of Production Research" target="Computers &amp; Industrial Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Sustainability">
+  <data key="d6">4</data>
+</edge>
+<edge source="International Journal of Production Research" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="International Journal of Production Research" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Production Research" target="Journal of Intelligent Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Industrial Engineering" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Industrial Engineering" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Industrial Engineering" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Industrial Engineering" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers &amp; Industrial Engineering" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Engineering Construction &amp; Architectural Management" target="Automation in Construction">
+  <data key="d6">2</data>
+</edge>
+<edge source="Engineering Construction &amp; Architectural Management" target="Creative Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Engineering Construction &amp; Architectural Management" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Communications in computer and information science" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Communications in computer and information science" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Computers in Industry">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Behavior Research Methods">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Journal of Intelligent Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Procedia Manufacturing">
+  <data key="d6">4</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="CIRP Annals">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="SSRN Electronic Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Elsevier eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="The International Journal of Advanced Manufacturing Technology" target="Advances in transdisciplinary engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Education" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC Proceedings Volumes" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="IFAC Proceedings Volumes" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="International Journal of Computer Integrated Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Machines">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="SSRN Electronic Journal">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Elsevier eBooks">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Procedia Manufacturing">
+  <data key="d6">6</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Intelligent Manufacturing" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Ambient Intelligence and Humanized Computing" target="Annual Reviews in Control">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Ambient Intelligence and Humanized Computing" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Automation in Construction" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Automation in Construction" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Automation in Construction" target="Sensors">
+  <data key="d6">4</data>
+</edge>
+<edge source="Automation in Construction" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Automation in Construction" target="Sustainable Operations and Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="Automation in Construction" target="2021 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Automation in Construction" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Estonian Academy of Sciences" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Estonian Academy of Sciences" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Estonian Academy of Sciences" target="Journal of Science Education and Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Estonian Academy of Sciences" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Estonian Academy of Sciences" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="IoT">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Coatings" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="AIP conference proceedings" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="AIP conference proceedings" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="AIP conference proceedings" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="IoT" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="CIRP Annals">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="SSRN Electronic Journal" target="Elsevier eBooks">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="Lecture notes in computer science">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers in Industry" target="Manufacturing Letters">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Multimedia Tools and Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Open Engineering">
+  <data key="d6">3</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Sensors">
+  <data key="d6">5</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="International Journal of Human-Computer Interaction">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="2021 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="Electronics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in computer science" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Construction Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Computer Integrated Manufacturing" target="Heliyon">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Science Education and Technology" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Science Education and Technology" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Science Education and Technology" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Science Education and Technology" target="Virtual Reality">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Electronics" target="Computers">
+  <data key="d6">3</data>
+</edge>
+<edge source="Electronics" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Heliyon">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Preprints.org">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Education Sciences">
+  <data key="d6">4</data>
+</edge>
+<edge source="Electronics" target="Sensors">
+  <data key="d6">4</data>
+</edge>
+<edge source="Electronics" target="Sustainability">
+  <data key="d6">4</data>
+</edge>
+<edge source="Electronics" target="IEEE Communications Surveys &amp; Tutorials">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Electronics" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="Springer series in advanced manufacturing" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Springer series in advanced manufacturing" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="Quality and Reliability Engineering International">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="IEEE Transactions on Learning Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Communications Surveys &amp; Tutorials" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Proceedings of the Canadian Engineering Education Association (CEEA)" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Creative Education" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Sensors">
+  <data key="d6">4</data>
+</edge>
+<edge source="Computers" target="Sustainability">
+  <data key="d6">4</data>
+</edge>
+<edge source="Computers" target="Preprints.org">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Education Sciences">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers" target="Energies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Computers" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers" target="Virtual Worlds">
+  <data key="d6">2</data>
+</edge>
+<edge source="Virtual Worlds" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Virtual Worlds" target="Education Sciences">
+  <data key="d6">3</data>
+</edge>
+<edge source="Virtual Worlds" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Virtual Worlds" target="Energies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Virtual Worlds" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Virtual Worlds" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Learning Technologies" target="International Journal of Electrical Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IntechOpen eBooks" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied System Innovation" target="Education Sciences">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied System Innovation" target="Frontiers in Built Environment">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied System Innovation" target="Manufacturing Letters">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied System Innovation" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Applied System Innovation" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Cogent Education" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Sensors">
+  <data key="d6">6</data>
+</edge>
+<edge source="Education Sciences" target="Sustainability">
+  <data key="d6">6</data>
+</edge>
+<edge source="Education Sciences" target="Energies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Education Sciences" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Education Sciences" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Frontiers in Built Environment">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Manufacturing Letters">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Journal of Environmental Management">
+  <data key="d6">2</data>
+</edge>
+<edge source="Education Sciences" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="Elsevier eBooks" target="Multimedia Tools and Applications">
+  <data key="d6">2</data>
+</edge>
+<edge source="Elsevier eBooks" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Elsevier eBooks" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Elsevier eBooks" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Elsevier eBooks" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Elsevier eBooks" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Elsevier eBooks" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimedia Tools and Applications" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimedia Tools and Applications" target="Open Engineering">
+  <data key="d6">3</data>
+</edge>
+<edge source="Multimedia Tools and Applications" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Multimedia Tools and Applications" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Mechanical Engineering Education" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Construction Robotics" target="Open Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Construction Robotics" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Construction Robotics" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Construction Robotics" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Construction Robotics" target="Machines">
+  <data key="d6">2</data>
+</edge>
+<edge source="Quality and Reliability Engineering International" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Quality and Reliability Engineering International" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Quality and Reliability Engineering International" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Energies" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Energies" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Energies" target="Procedia Manufacturing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Energies" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Energies" target="Sustainability">
+  <data key="d6">3</data>
+</edge>
+<edge source="Energies" target="Fluids">
+  <data key="d6">2</data>
+</edge>
+<edge source="2022 IEEE Global Engineering Education Conference (EDUCON)" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Machines" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Machines" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Machines" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Scientific Reports" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="Open Engineering" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Procedia Manufacturing">
+  <data key="d6">3</data>
+</edge>
+<edge source="Open Engineering" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Open Engineering" target="Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Manufacturing Letters" target="Frontiers in Built Environment">
+  <data key="d6">2</data>
+</edge>
+<edge source="Manufacturing Letters" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Manufacturing Letters" target="Sensors">
+  <data key="d6">3</data>
+</edge>
+<edge source="Manufacturing Letters" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Chemical Education" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Journal of Chemical Education" target="Computers &amp; Chemical Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Chemical Education" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Manufacturing" target="EAI/Springer Innovations in Communication and Computing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Lecture notes in mechanical engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Procedia CIRP">
+  <data key="d6">16</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Journal of Industrial Information Integration">
+  <data key="d6">5</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia Manufacturing" target="Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Procedia Manufacturing" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">3</data>
+</edge>
+<edge source="Procedia Manufacturing" target="CIRP Annals">
+  <data key="d6">3</data>
+</edge>
+<edge source="Educational Psychology" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology" target="Review of Educational Research">
+  <data key="d6">2</data>
+</edge>
+<edge source="Educational Psychology" target="TechTrends">
+  <data key="d6">2</data>
+</edge>
+<edge source="Fluids" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Fluids" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Chemical Engineering" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Chemical Engineering" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Chemical Engineering" target="Sustainability">
+  <data key="d6">2</data>
+</edge>
+<edge source="Computers &amp; Chemical Engineering" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Cognitive Robotics">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Sustainability" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Procedia CIRP">
+  <data key="d6">6</data>
+</edge>
+<edge source="Sustainability" target="Sensors">
+  <data key="d6">6</data>
+</edge>
+<edge source="Sustainability" target="IEEE Transactions on Industrial Informatics">
+  <data key="d6">4</data>
+</edge>
+<edge source="Sustainability" target="Science &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Sustainable Operations and Computers">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Technology in Society">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="Journal of Building Engineering">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="CIRP Annals">
+  <data key="d6">3</data>
+</edge>
+<edge source="Sustainability" target="Interdisciplinary Journal of Problem-based Learning">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sustainability" target="British Journal of Educational Technology">
+  <data key="d6">2</data>
+</edge>
+<edge source="Behavior Research Methods" target="Education and Information Technologies">
+  <data key="d6">2</data>
+</edge>
+<edge source="Lecture notes in mechanical engineering" target="Procedia CIRP">
+  <data key="d6">4</data>
+</edge>
+<edge source="Lecture notes in mechanical engineering" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Annual Reviews in Control">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Procedia CIRP">
+  <data key="d6">5</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Science &amp; Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Journal of Industrial Information Integration">
+  <data key="d6">3</data>
+</edge>
+<edge source="IEEE Transactions on Industrial Informatics" target="Future Generation Computer Systems">
+  <data key="d6">2</data>
+</edge>
+<edge source="British Journal of Educational Technology" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Electrical Engineering Education" target="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Electrical Engineering Education" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Electrical Engineering Education" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Built Environment" target="Remote Sensing">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Built Environment" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Virtual Reality" target="Procedia CIRP">
+  <data key="d6">3</data>
+</edge>
+<edge source="Virtual Reality" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Virtual Reality" target="Education and Information Technologies">
+  <data key="d6">3</data>
+</edge>
+<edge source="Education and Information Technologies" target="Computer Applications in Engineering Education">
+  <data key="d6">4</data>
+</edge>
+<edge source="Education and Information Technologies" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Technologies" target="Journal of Industrial Information Integration">
+  <data key="d6">2</data>
+</edge>
+<edge source="Technologies" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Online and Biomedical Engineering (iJOE)" target="International Journal of Engineering Pedagogy (iJEP)">
+  <data key="d6">2</data>
+</edge>
+<edge source="International Journal of Online and Biomedical Engineering (iJOE)" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="2022 IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Frontiers in Virtual Reality" target="Digital Twin">
+  <data key="d6">2</data>
+</edge>
+<edge source="Review of Educational Research" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Review of Educational Research" target="TechTrends">
+  <data key="d6">2</data>
+</edge>
+<edge source="VBN Forskningsportal (Aalborg Universitet)" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Journal of Computers in Education" target="TechTrends">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" target="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)">
+  <data key="d6">2</data>
+</edge>
+<edge source="2021 IEEE 1st International Conference on Digital Twins and Parallel Intelligence (DTPI)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="2022 Congreso de Tecnología, Aprendizaje y Enseñanza de la Electrónica (XV Technologies Applied to Electronics Teaching Conference)" target="IEEE Revista Iberoamericana de Tecnologias del Aprendizaje">
+  <data key="d6">2</data>
+</edge>
+<edge source="Cognitive Robotics" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Cognitive Robotics" target="Procedia CIRP">
+  <data key="d6">2</data>
+</edge>
+<edge source="Cognitive Robotics" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia CIRP" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Procedia CIRP" target="Decision Analytics Journal">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia CIRP" target="Sensors">
+  <data key="d6">5</data>
+</edge>
+<edge source="Procedia CIRP" target="Journal of Industrial Information Integration">
+  <data key="d6">5</data>
+</edge>
+<edge source="Procedia CIRP" target="CIRP Annals">
+  <data key="d6">6</data>
+</edge>
+<edge source="Procedia CIRP" target="Computers and Education Artificial Intelligence">
+  <data key="d6">2</data>
+</edge>
+<edge source="Procedia CIRP" target="International Journal of Engineering Pedagogy (iJEP)">
+  <data key="d6">2</data>
+</edge>
+<edge source="Technology in Society" target="Heliyon">
+  <data key="d6">2</data>
+</edge>
+<edge source="Decision Analytics Journal" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Heliyon" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Heliyon" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="TechTrends" target="Computer Applications in Engineering Education">
+  <data key="d6">2</data>
+</edge>
+<edge source="Remote Sensing" target="Sensors">
+  <data key="d6">2</data>
+</edge>
+<edge source="Sensors" target="Computer Applications in Engineering Education">
+  <data key="d6">3</data>
+</edge>
+<edge source="Sensors" target="2021 IEEE Frontiers in Education Conference (FIE)">
+  <data key="d6">2</data>
+</edge>
+</graph></graphml>

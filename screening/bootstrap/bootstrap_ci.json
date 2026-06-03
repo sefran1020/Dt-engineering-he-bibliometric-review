@@ -1,0 +1,90 @@
+{
+  "config": {
+    "B": 10000,
+    "seed": 42,
+    "ci_method": "percentile_95"
+  },
+  "corpus_size": 126,
+  "mcp_rate": {
+    "indicator": "MCP_rate",
+    "point": 0.17857142857142858,
+    "ci_lo": 0.10714285714285714,
+    "ci_hi": 0.25,
+    "effective_n": 112,
+    "extra": {
+      "scp_count": 92,
+      "mcp_count": 20
+    }
+  },
+  "median_population": {
+    "indicator": "median_population_N",
+    "point": 78.0,
+    "ci_lo": 40.0,
+    "ci_hi": 138.5,
+    "effective_n": 16,
+    "extra": {
+      "mean": 225.8125,
+      "min": 15.0,
+      "max": 2200.0
+    }
+  },
+  "apc_difference": {
+    "indicator": "APC_vs_noAPC_mean_citations",
+    "apc_mean": {
+      "point": 10.0,
+      "ci_lo": 3.814814814814815,
+      "ci_hi": 18.74074074074074,
+      "n": 27
+    },
+    "no_apc_mean": {
+      "point": 5.363636363636363,
+      "ci_lo": 3.4646464646464645,
+      "ci_hi": 7.515151515151516,
+      "n": 99
+    },
+    "diff_mean": {
+      "point": 4.636363636363637,
+      "ci_lo": -1.929545454545454,
+      "ci_hi": 13.895707070707068
+    },
+    "ratio_mean": 1.864406779661017,
+    "mann_whitney_U": 1089.5,
+    "mann_whitney_p_two_sided": 0.14195718059213425,
+    "effective_n_apc": 27,
+    "effective_n_no_apc": 99
+  },
+  "fwci": {
+    "effective_n": 114,
+    "FWCI_mean": {
+      "point": 3.09333947368421,
+      "ci_lo": 1.4902630482456138,
+      "ci_hi": 5.6111774122807
+    },
+    "FWCI_median": {
+      "point": 0.49175,
+      "ci_lo": 0.0,
+      "ci_hi": 1.041582499999998
+    },
+    "pct_above_world_avg": {
+      "point": 0.42105263157894735,
+      "ci_lo": 0.3333333333333333,
+      "ci_hi": 0.5087719298245614,
+      "n_above1": 48
+    }
+  },
+  "mncs_top10": {
+    "MNCS_mean": {
+      "point": 0.9917685950413223,
+      "ci_lo": 0.7023690082644627,
+      "ci_hi": 1.3073636363636363,
+      "effective_n": 121
+    },
+    "PP_top10_field": {
+      "point": 0.10317460317460317,
+      "ci_lo": 0.05555555555555555,
+      "ci_hi": 0.15873015873015872,
+      "effective_n": 126,
+      "n_top10": 13
+    }
+  }
+}

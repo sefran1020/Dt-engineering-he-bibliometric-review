@@ -1,0 +1,31 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+This licence applies to all data, figures, tables, supplementary material and
+documentation contained in this repository (folders `data/`, `screening/`,
+`thematic/`, `networks/`, `impact/`, `spectroscopy/`, `figures/`, and all
+top-level `.md` files).
+
+The code in `code/` is released under the MIT licence; see the header of each
+source file.
+
+Full CC-BY-4.0 licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+  Share — copy and redistribute the material in any medium or format
+  Adapt — remix, transform, and build upon the material for any purpose,
+          even commercially.
+
+Under the following terms:
+  Attribution — You must give appropriate credit, provide a link to the licence,
+                and indicate if changes were made. You may do so in any
+                reasonable manner, but not in any way that suggests the
+                licensor endorses you or your use.
+
+Attribution should cite both the linked publication and this dataset:
+
+  [Authors] (2026). Digital twins in engineering and STEM higher education:
+  a bibliometric and inductive thematic review.
+  Industry and Higher Education. DOI: 10.1177/XXXXXXXXXXXX.
+
+  [Authors] (2026). Digital twins in engineering and STEM higher education:
+  bibliometric review dataset (n = 126). Zenodo. DOI: 10.5281/zenodo.XXXXXXX.

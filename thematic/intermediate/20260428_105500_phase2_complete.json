@@ -1,0 +1,55 @@
+{
+  "session_id": "20260428_105500",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-04-28T18:10:57.485990",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Predicting Student Mental Health from Behavioral Data",
+        "theme_b": "Emotion and Stress in Learning Analytics",
+        "relationship_type": "complementary",
+        "description": "The two themes collectively cover the spectrum from predictive mental health analytics using behavioral data to broader emotion and stress detection in learning contexts. The first focuses on ML-driven prediction of clinical-level issues (depression, stress, learned helplessness) with privacy and explainability, while the second captures a wider range of emotional states (including specific anxieties like programming or English learning anxiety) and extends to faculty stress. Their adjacent but distinct scopes indicate a complementary coverage of student and faculty well-being in educational data mining.",
+        "n_studies_support": "29 (all studies, as the themes partition the full dataset without overlap)",
+        "robustness": "Medium"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Student well-being analytics landscape comprising two complementary but distinct analytical approaches: mental health prediction from behavioral data and emotion/stress detection from textual, behavioral, or multimodal data. This configuration reflects the overall field's division between predictive clinical mental health models and broader educational affect sensing.",
+        "components": [
+          "Predicting Student Mental Health from Behavioral Data",
+          "Emotion and Stress in Learning Analytics"
+        ],
+        "frequency": "High"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Data source and analytical goal",
+        "justification": "Themes differ fundamentally in data modality and objective: Theme A uses behavioral logs (internet, mobile, academic) for predictive classification of mental health conditions; Theme B uses textual, survey, or multimodal data for sentiment analysis and emotion detection. This axis clarifies methodological choices and allowed analytical strategies.",
+        "coverage": "100% (all studies belong to either theme)",
+        "research_potential": "Could inform research objectives by highlighting opportunities for cross-modal fusion (e.g., combining behavioral traces with textual sentiment) to build more comprehensive well-being models."
+      },
+      {
+        "axis": "Target population",
+        "justification": "Theme A is exclusively student-focused, while Theme B includes both students and faculty. This axis distinguishes studies by their beneficiary group and may affect generalizability and intervention design.",
+        "coverage": "Approximately 59% students only (Theme A) and 41% students+faculty (Theme B)",
+        "research_potential": "Reveals a gap in faculty-focused mental health prediction and suggests exploring faculty well-being beyond stress detection."
+      },
+      {
+        "axis": "Privacy and ethics considerations",
+        "justification": "Theme A explicitly incorporates federated learning and explainable AI to address privacy and interpretability, whereas Theme B does not highlight these aspects. This axis captures the degree of ethical sensitivity in the approach.",
+        "coverage": "Explicit in ~59% of studies (Theme A); not explicitly discussed in Theme B (41%)",
+        "research_potential": "Points to an opportunity to integrate privacy-preserving techniques into emotion detection frameworks and to assess ethical implications across all student/faculty analytics."
+      }
+    ],
+    "gaps_and_contradictions": "No study explicitly combines predictive mental health modeling with broader emotion detection across both students and faculty. There is a contradiction in data paradigms: Theme A relies on passive behavioral sensing (often longitudinal) while Theme B uses active self-report or textual data, leaving a gap in methods that triangulate both. Additionally, privacy and explainability are central to Theme A but absent from Theme B, suggesting a possible oversight in emotional analytics. The low silhouette scores of both clusters indicate weak separation, hinting that boundaries are blurry and that many studies could be considered cross-thematic. Finally, faculty mental health prediction (beyond stress detection) remains unaddressed.",
+    "_theme_reference_check": {
+      "valid_references": 2,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

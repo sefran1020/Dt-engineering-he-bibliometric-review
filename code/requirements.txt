@@ -1,0 +1,37 @@
+pandas
+requests
+matplotlib
+seaborn
+networkx
+numpy
+scipy
+python-dotenv
+pdfplumber
+PyPDF2
+openai
+tiktoken
+rapidfuzz
+filelock
+openpyxl
+tqdm
+bibtexparser
+python-louvain
+pyvis
+adjustText
+plotly
+kaleido
+pycountry
+wordcloud
+nltk
+scikit-learn
+# Optional: Language detection for gap-filler Phase 1k (uncomment to enable)
+# langdetect
+# langid
+# Optional: BERT analysis (uncomment to enable)
+# RECOMENDADO para la corrida publicable: habilita la triangulacion SEMANTICA
+# de la Fase 8 (gap #1). Sin esto, src/semantic_similarity.py degrada a TF-IDF
+# (debil con parafrasis en textos cortos) y luego a rapidfuzz lexico. El backend
+# activo queda registrado en output/knowledge_map/*.json (triangulation_method).
+# sentence-transformers
+# umap-learn
+# hdbscan

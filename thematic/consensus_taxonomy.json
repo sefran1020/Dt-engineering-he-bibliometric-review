@@ -1,0 +1,620 @@
+{
+  "config": {
+    "N": 6,
+    "support_threshold": 4,
+    "support_frac": 0.6666666666666666,
+    "sim_threshold": 0.62,
+    "by_model": true,
+    "families": [
+      "deepseek-v4-flash",
+      "kimi-k2-turbo-preview",
+      "openai_gpt-5.4-mini"
+    ],
+    "model_threshold": 2,
+    "runs": [
+      "review_design_results_20260517_223731.json",
+      "review_design_results_20260517_223708.json",
+      "review_design_results_20260517_230125.json",
+      "review_design_results_20260517_230307.json",
+      "review_design_results_20260517_231521.json",
+      "review_design_results_20260517_231504.json"
+    ],
+    "model_of_run": {
+      "review_design_results_20260517_223731.json": "deepseek-v4-flash",
+      "review_design_results_20260517_223708.json": "deepseek-v4-flash",
+      "review_design_results_20260517_230125.json": "openai_gpt-5.4-mini",
+      "review_design_results_20260517_230307.json": "openai_gpt-5.4-mini",
+      "review_design_results_20260517_231521.json": "kimi-k2-turbo-preview",
+      "review_design_results_20260517_231504.json": "kimi-k2-turbo-preview"
+    }
+  },
+  "n_core": 5,
+  "n_total_consensus": 15,
+  "consensus": [
+    {
+      "label": "Digital Twins in Automation and Manufacturing Education",
+      "definition": "The use of digital twin technology specifically for teaching automation, smart manufacturing, and cyber-physical systems, often through virtual replicas of production lines or factories, to provide practical training in an Industry 4.0/5.0 context. Digital twin technology serves as a foundational tool in engineering education, enabling virtual replicas of physical systems for simulation, real-time synchronization, hands-on learning, and integration with other digital methods (e.g., BIM). It is used to enhance engagement, practical skills, and system understanding across disciplines.",
+      "support": 6,
+      "support_frac": 1.0,
+      "n_models": 3,
+      "models": [
+        "deepseek-v4-flash",
+        "kimi-k2-turbo-preview",
+        "openai_gpt-5.4-mini"
+      ],
+      "core": true,
+      "n_variants": 30,
+      "member_runs": [
+        "review_design_results_20260517_223731.json",
+        "review_design_results_20260517_223708.json",
+        "review_design_results_20260517_230125.json",
+        "review_design_results_20260517_230307.json",
+        "review_design_results_20260517_231521.json",
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Development of Training Platforms and Demonstrators for Smart Manufacturing Education",
+        "Digital Twin as Core Educational Technology",
+        "Digital Twin as Virtual Laboratory Replica",
+        "Digital Twin-Based Hands-On Labs for Industrial Automation Education",
+        "Digital Twins in Automation and Manufacturing Education",
+        "Digital manufacturing demonstrators and smart training platforms",
+        "Digital twin as experiential engineering learning infrastructure",
+        "Digital twin learning factories and industrial automation labs",
+        "Domain-Specific Applications",
+        "Experiential and Hands-On Learning",
+        "Flexible Laboratory Design for Automation Education",
+        "Hands-on digital twin learning environments",
+        "Industry 4.0 and 5.0 Alignment",
+        "Industry 4.0 and workforce preparation",
+        "Industry 4.0/5.0 Competencies and Workforce Preparation",
+        "Learning Factory & Physical-scale Training Cells",
+        "Learning Factory & Practical Training",
+        "Learning factories and industrial automation training",
+        "Learning factories and teaching factories for Industry 4.0 skills",
+        "Learning factory-based pedagogies for Industry 4.0 competency development",
+        "Low-Cost & Open-Source Educational Twins",
+        "Manufacturing-Line Digital Twin for Automation Training",
+        "Practical Training Platforms for Smart Manufacturing",
+        "Process-Oriented & Program-Specific Twins",
+        "Reconfigurable & Modular Training Demonstrators",
+        "Reconfigurable Smart-Manufacturing Training Platforms",
+        "Remote & Virtual Laboratory Access",
+        "Remote Labs, Scalability, and Cost-Effectiveness",
+        "Remote access, accessibility, and resource efficiency",
+        "Remote, online, and safe laboratory access"
+      ],
+      "subthemes": [
+        "24/7 cloud-hosted twins",
+        "3D-printed parts & commodity hardware",
+        "AI, data evaluation, and real-time digital support",
+        "Accessibility, resource constraints, and sustainability advantages",
+        "Active Learning Pedagogies",
+        "Alignment with industry 4.0 and digitalization of STEM fields",
+        "Assessment Methodologies",
+        "Assessment, feedback, and automated correction",
+        "Automatic Assessment & Intelligent Feedback",
+        "Automatic assessment of remote experiments",
+        "Bridging theory and practice through simulation, hands-on tasks, and experimentation",
+        "Building Information Modeling (BIM)",
+        "Chemical reactors & additive manufacturing",
+        "Collaborative Learning Platforms",
+        "Collaborative, peer, and project-based learning",
+        "Competency Measurement & Program Assessment",
+        "Cost-Effectiveness and Sustainability",
+        "Course design, objectives, and evaluation mechanisms",
+        "Cross-disciplinary integration and collaboration",
+        "Curriculum Design and Reform",
+        "Curriculum design, reform, and teaching frameworks",
+        "Cyber-Physical Systems",
+        "Cybersecurity & OT Security Training",
+        "Cybersecurity & safety training",
+        "Cybersecurity Education",
+        "Data exchange, interoperability, and communication protocols",
+        "Data-driven systems, AI, and advanced computation",
+        "Design and implementation of virtual lab frameworks and teaching models",
+        "Desktop-scale cyber-physical cells",
+        "Digital Twin Replicas",
+        "Digital Twin and BIM Integration",
+        "Digital Twin as Educational Framework",
+        "Digital Twin for Experiential Learning",
+        "Digital Twin for Virtual Commissioning and Simulation",
+        "Digital twin as a bridge between physical labs and virtual/remote access",
+        "Digital twin as hands-on experiential learning platform",
+        "Digitalization and Smart Manufacturing",
+        "Dynamic simulation & DCS interfaces",
+        "E-waste reduction",
+        "Energy & space savings",
+        "Engagement and Motivation",
+        "Engineering Disciplines",
+        "FMS/CIM lines retro-fitted with sensors",
+        "Hands-on practice, procedural training, and technical skill development",
+        "Human-Centric and Sustainable Design",
+        "Human-centric / Worker 5.0 mind-sets",
+        "Industry 4.0 / Industry 5.0 readiness and workforce preparation",
+        "Industry 4.0 / Industry 5.0 workforce preparation",
+        "Industry 4.0 / smart manufacturing education",
+        "Industry 4.0, digital transformation, and work 4.0 framing",
+        "Industry 4.0, smart systems, and digital transformation in engineering education",
+        "Industry 4.0/5.0 Skills (Digital Literacy, Automation)",
+        "Industry 4.0/5.0 Workforce Preparation",
+        "Industry-Academia Collaboration",
+        "Integration of Artificial Intelligence",
+        "Interdisciplinary Collaboration",
+        "Interdisciplinary collaboration and multidisciplinary integration",
+        "Interdisciplinary technology integration in curricula",
+        "Internet of Things (IoT) Integration",
+        "IoT and Sensor Integration",
+        "IoT sensor systems and real-time monitoring",
+        "IoT-Enabled Smart Campus / Building Applications",
+        "Knowledge and Skill Acquisition",
+        "Learning Factories and Laboratories",
+        "Learning factories, laboratory platforms, and teaching factories",
+        "Low-Cost / Open-Source Solutions",
+        "Multi-User Virtual Spaces",
+        "Open software stacks",
+        "PLM, MBSE, and digital thread / traceability",
+        "Personalized & AI-Driven Instruction",
+        "Predictive Maintenance",
+        "Project-Based & Active Learning",
+        "Project-Based Learning",
+        "Real product/student-operated hardware alignment",
+        "Real-Time Monitoring and Feedback",
+        "Real-Time Synchronization",
+        "Real-Time Synchronization & Bidirectional Data",
+        "Real-World Case Studies",
+        "Real-time sensing, IoT, and digital/physical integration",
+        "Real-world case studies and industry-linked projects",
+        "Remote & Virtual Laboratories",
+        "Remote and Online Laboratories",
+        "Remote and Online Laboratory Access",
+        "Remote laboratories, access, and accessibility",
+        "Remote/Online Access & Distance Learning",
+        "Resource and Access Limitations",
+        "Robotics kinematics & PLC integration",
+        "Scalability and Cost-Effectiveness",
+        "Scenario-based missions & levels",
+        "Shared avatar spaces",
+        "Simulation and Modeling Tools",
+        "Smart-factory skills (IoT, data analytics, predictive maintenance)",
+        "Structured Pedagogical Models",
+        "Student engagement, motivation, and learning outcomes",
+        "Student engagement, motivation, and skill development",
+        "Student outcomes and positive impact",
+        "Student skill development and learning outcomes",
+        "Surveying and digitization of existing structures",
+        "Sustainability & Resource Reduction",
+        "Sustainability and Resource Efficiency",
+        "Under-€400 desktop rigs",
+        "Virtual Commissioning & Simulation",
+        "Virtual and Augmented Reality Integration",
+        "Virtual and physical integration for hands-on learning",
+        "Virtual laboratories and virtual/remote access",
+        "Virtual-Real Synchronization and Real-Time Interaction",
+        "Virtualized PLC/robot control",
+        "Voice communication",
+        "bridging theory and practice / hands-on application",
+        "curriculum development, competency building, and new engineering education",
+        "curriculum reform and updating educational content",
+        "digital twin / digital simulation twin as a teaching model",
+        "digital twin / digital twins as virtual replicas of physical systems",
+        "digital twin as hands-on experiential learning infrastructure",
+        "digital twin in engineering education and practical training",
+        "hands-on learning, active learning, and project-based learning",
+        "hands-on practice, additive manufacturing, and CAx / industrial software",
+        "learning factories, manufacturing lines, and industrial automation labs",
+        "multi-domain engineering integration and systems thinking",
+        "project-based learning and extracurricular/project-based activities",
+        "project-based learning and project-based activities",
+        "real-life or industry-linked engineering projects",
+        "remote laboratories, accessibility, and safe learning environments",
+        "remote learning, online laboratories, and access beyond the physical lab",
+        "resource efficiency, sustainability, and cost reduction",
+        "safety, risk reduction, and safe practice",
+        "simulation and modeling tools for product/process development",
+        "simulation, virtual reality, and immersive visualization",
+        "student skill development and employability",
+        "virtual reality / immersive environments for learning by doing"
+      ]
+    },
+    {
+      "label": "Immersive VR/AR Twin Experiences",
+      "definition": "Use of virtual or augmented reality merged with digital twins to create immersive, interactive learning spaces for robotics, hydraulic, process or building systems, emphasising real-time synchronisation and spatial understanding.",
+      "support": 6,
+      "support_frac": 1.0,
+      "n_models": 3,
+      "models": [
+        "deepseek-v4-flash",
+        "kimi-k2-turbo-preview",
+        "openai_gpt-5.4-mini"
+      ],
+      "core": true,
+      "n_variants": 15,
+      "member_runs": [
+        "review_design_results_20260517_223731.json",
+        "review_design_results_20260517_223708.json",
+        "review_design_results_20260517_230125.json",
+        "review_design_results_20260517_230307.json",
+        "review_design_results_20260517_231521.json",
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Digital Twin and VR/AR for Robotics Education",
+        "Immersive Learning with Digital Twins",
+        "Immersive VR/AR Twin Experiences",
+        "Immersive VR/AR Twin for Laboratory Skill-Building",
+        "Immersive Virtual Laboratory for Process-scale Unit Operations",
+        "Immersive Virtual and Augmented Reality Laboratories",
+        "Immersive XR-Enhanced Learning Spaces",
+        "Immersive and Interactive Technologies (VR/AR)",
+        "Immersive visualization and XR-supported learning",
+        "Immersive visualization and multi-user collaborative learning",
+        "Robotics Digital-Twin Manipulators for Conceptual Learning",
+        "Robotics education and teleoperation training with digital twins",
+        "Robotics learning systems and teleoperation for mechatronics education",
+        "Robotics-focused Digital Twins for Conceptual & Kinematic Learning",
+        "Sustainability and resource-efficient virtual laboratories"
+      ],
+      "subthemes": [
+        "Augmented Reality and 3D printing for spatial understanding",
+        "Augmented Reality and 3D printing for understanding spatial interference",
+        "Augmented Reality for Visualization",
+        "Gamification & Interactive Scenarios",
+        "Headset-based immersive labs",
+        "Immersive VR/AR/Metaverse Laboratories",
+        "Immersive learning through virtual reality, augmented reality, and multi-user environments",
+        "Immersive visualization and XR-supported learning",
+        "Multi-User Collaborative Environments",
+        "Multi-user / Collaborative Virtual Labs",
+        "Multimodal interaction & reduced cognitive load",
+        "Spatial learning for hidden systems",
+        "Virtual Reality for Immersive Learning",
+        "Visualization of invisible processes and spatial understanding",
+        "collaboration, multi-user interaction, and shared learning spaces",
+        "human-centric, inclusive, and collaborative pedagogies",
+        "simulation, virtual reality, and immersive visualization",
+        "virtual reality / immersive environments for learning by doing"
+      ]
+    },
+    {
+      "label": "Cybersecurity and security education",
+      "definition": "A smaller theme focuses on using digital twins and simulation environments for cybersecurity training, threat understanding, and controlled attack/defense practice. These abstracts link technical simulation with security competencies and operational awareness.",
+      "support": 3,
+      "support_frac": 0.5,
+      "n_models": 2,
+      "models": [
+        "deepseek-v4-flash",
+        "openai_gpt-5.4-mini"
+      ],
+      "core": true,
+      "n_variants": 3,
+      "member_runs": [
+        "review_design_results_20260517_223731.json",
+        "review_design_results_20260517_230125.json",
+        "review_design_results_20260517_230307.json"
+      ],
+      "variant_labels": [
+        "Cybersecurity Education",
+        "Cybersecurity and security education",
+        "Security and resilience training"
+      ],
+      "subthemes": [
+        "Cybersecurity and security education",
+        "Cybersecurity, attack/defense, and secure infrastructure training",
+        "Industrial Control System Security",
+        "Penetration Testing"
+      ]
+    },
+    {
+      "label": "Built-Environment & Heritage Education",
+      "definition": "Use of HBIM, 3D surveying and AR to create digital twins of historical or new buildings for teaching architectural, mechanical-electrical-plumbing and conservation concepts.",
+      "support": 3,
+      "support_frac": 0.5,
+      "n_models": 2,
+      "models": [
+        "kimi-k2-turbo-preview",
+        "openai_gpt-5.4-mini"
+      ],
+      "core": true,
+      "n_variants": 3,
+      "member_runs": [
+        "review_design_results_20260517_230307.json",
+        "review_design_results_20260517_231521.json",
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Built-Environment & Heritage Education",
+        "Domain-specific built environment and heritage applications",
+        "HBIM/BIM-driven Heritage & Built-Environment Education"
+      ],
+      "subthemes": [
+        "3D surveying-to-model workflow",
+        "AR spatial overlays for hidden systems",
+        "Augmented Reality (AR) in AEC education",
+        "HBIM (Heritage Building Information Modelling)",
+        "HBIM, BIM, and digital twin workflows",
+        "Heritage site as living laboratory",
+        "Interdisciplinary collaboration and multidisciplinary integration",
+        "MEP systems learning",
+        "Mixed survey techniques (laser + photogrammetry)",
+        "Predictive maintenance tactics",
+        "Surveying and digitization of existing structures"
+      ]
+    },
+    {
+      "label": "Virtual-physical synchronization and real-time feedback loops",
+      "definition": "This theme covers the recurring emphasis on linking physical systems to virtual models through real-time data exchange, sensor integration, bidirectional mapping, telemetry, and feedback loops. Abstracts also use these connections for monitoring, prediction, optimization, validation, and predictive maintenance or process testing.",
+      "support": 2,
+      "support_frac": 0.333,
+      "n_models": 2,
+      "models": [
+        "kimi-k2-turbo-preview",
+        "openai_gpt-5.4-mini"
+      ],
+      "core": true,
+      "n_variants": 2,
+      "member_runs": [
+        "review_design_results_20260517_230125.json",
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Real-Time Synchronisation & IoT Integration",
+        "Virtual-physical synchronization and real-time feedback loops"
+      ],
+      "subthemes": [
+        "IoT-based monitoring and sensor integration",
+        "Live sensor/actuator data feeds",
+        "OPC UA, MQTT, EtherCAT protocols",
+        "Validation against physical test data",
+        "digital twin and simulation for predictive maintenance or process testing",
+        "digital twin for monitoring, prediction, and optimization",
+        "real-time data, simulation, and feedback loops",
+        "real-time synchronization and virtual-physical bidirectional mapping",
+        "validation, telemetry, and verification / improvement"
+      ]
+    },
+    {
+      "label": "Interdisciplinary and Systems Engineering Approach",
+      "definition": "Digital twin projects often involve collaboration across engineering disciplines (e.g., architecture, computer science, mechanical) and between academia and industry. A systems engineering perspective is adopted to handle complex, interconnected problems, often using model-based approaches and real-world case studies.",
+      "support": 2,
+      "support_frac": 0.333,
+      "n_models": 1,
+      "models": [
+        "deepseek-v4-flash"
+      ],
+      "core": false,
+      "n_variants": 2,
+      "member_runs": [
+        "review_design_results_20260517_223731.json",
+        "review_design_results_20260517_223708.json"
+      ],
+      "variant_labels": [
+        "Interdisciplinary and Systems Engineering Approach",
+        "Systems Engineering and Product Lifecycle Management"
+      ],
+      "subthemes": [
+        "Interdisciplinary Collaboration",
+        "Model-Based Systems Engineering",
+        "Multidisciplinary and Systems Engineering",
+        "PLM Integration",
+        "Real-World Case Studies"
+      ]
+    },
+    {
+      "label": "Pedagogical Approaches and Learning Outcomes",
+      "definition": "Active, student-centered pedagogies (e.g., project-based, experiential, blended) are central to digital twin and virtual lab implementations. These approaches aim to improve motivation, knowledge retention, practical skills, and satisfaction, with studies commonly measuring learning outcomes through surveys, performance metrics, or dynamic assessments.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "deepseek-v4-flash"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_223708.json"
+      ],
+      "variant_labels": [
+        "Pedagogical Approaches and Learning Outcomes"
+      ],
+      "subthemes": [
+        "Addressing Practical Training Gaps",
+        "Assessment of Educational Impact",
+        "Curriculum Innovation and New Teaching Models",
+        "Hands-On and Experiential Learning",
+        "Integration of Simulation and Digital Tools",
+        "Project-Based and Active Learning",
+        "Student Engagement and Learning Outcomes"
+      ]
+    },
+    {
+      "label": "Student engagement and learning outcomes",
+      "definition": "This theme captures learner-centered claims that digital twin, VR, and related approaches improve motivation, engagement, enjoyment, usability, self-efficacy, understanding, and performance. The abstracts rely on survey responses, user studies, tests, grades, and task performance to show positive educational effects.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "openai_gpt-5.4-mini"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_230125.json"
+      ],
+      "variant_labels": [
+        "Student engagement and learning outcomes"
+      ],
+      "subthemes": [
+        "improved student understanding, skills, and enthusiasm",
+        "measured learning outcomes and performance improvement",
+        "motivation, engagement, and improved learning outcomes",
+        "student engagement, motivation, enjoyment, and usability",
+        "student outcomes: skills, engagement, motivation, and self-efficacy"
+      ]
+    },
+    {
+      "label": "Digital workflows for documentation, modeling, and verification",
+      "definition": "This theme includes workflow-oriented abstracts that move from surveying, documentation, or data capture to digital modeling and validation. The focus is on constructing information-rich models, checking interoperability across stages, and verifying whether data and meaning are preserved in the workflow.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "openai_gpt-5.4-mini"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_230125.json"
+      ],
+      "variant_labels": [
+        "Digital workflows for documentation, modeling, and verification"
+      ],
+      "subthemes": [
+        "Digital workflow for heritage/building documentation",
+        "Interoperability and data loss in the workflow",
+        "digital twin / digital simulation twin as a teaching model",
+        "validation, telemetry, and verification / improvement"
+      ]
+    },
+    {
+      "label": "Human-centered and socially oriented pedagogy",
+      "definition": "A limited set of abstracts emphasizes human-centered, socially oriented, or emotionally attentive teaching approaches. These cases include references to feminist pedagogy, human factors, emotional responses, shared authority, and human-machine collaboration as part of the learning design.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "openai_gpt-5.4-mini"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_230125.json"
+      ],
+      "variant_labels": [
+        "Human-centered and socially oriented pedagogy"
+      ],
+      "subthemes": [
+        "Human-centric, inclusive, and collaborative pedagogies"
+      ]
+    },
+    {
+      "label": "Simulation, virtual commissioning, and digital prototyping",
+      "definition": "Abstracts focused on simulation models, virtual prototypes, virtual commissioning, and related workflows used to test, validate, and refine systems before or alongside physical deployment. Several papers extend this into model-based systems engineering, product lifecycle management, traceability, and workflow fidelity concerns.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "openai_gpt-5.4-mini"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_230307.json"
+      ],
+      "variant_labels": [
+        "Simulation, virtual commissioning, and digital prototyping"
+      ],
+      "subthemes": [
+        "Interoperability and data loss in the flow",
+        "Model-based systems engineering, PLM, and traceability",
+        "Simulation and optimization tools for design improvement",
+        "Simulation, virtual commissioning, and digital prototype development"
+      ]
+    },
+    {
+      "label": "Simulation-Driven Design & Systems Education",
+      "definition": "Pedagogy that centres on simulation tools, PLM and systems-engineering lifecycles to teach cross-domain design, optimisation and lifecycle thinking through digital twins of products or processes.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "kimi-k2-turbo-preview"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_231521.json"
+      ],
+      "variant_labels": [
+        "Simulation-Driven Design & Systems Education"
+      ],
+      "subthemes": [
+        "Product Lifecycle Management (PLM) integration",
+        "Simulation-driven design education",
+        "Systems-driven product development (SDPD)"
+      ]
+    },
+    {
+      "label": "AI-Enhanced Automatic Assessment & Personalisation",
+      "definition": "Incorporation of AI, machine learning or generative models into digital twins to auto-evaluate student experiments, provide instant feedback, adapt content difficulty and monitor learner emotions in real time.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "kimi-k2-turbo-preview"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "AI-Enhanced Automatic Assessment & Personalisation"
+      ],
+      "subthemes": [
+        "CNN image analysis for procedure checking",
+        "Collaboration & reflexivity",
+        "Curricular misalignment",
+        "Faculty readiness & training models",
+        "Generative AI feedback",
+        "Inclusion & diversity goals",
+        "Infrastructure deficits",
+        "Personalised learning paths & emotion monitoring"
+      ]
+    },
+    {
+      "label": "Project-Based Learning with Real Products & CAx/PLM Integration",
+      "definition": "Curricula structured around student teams designing, simulating and building an actual physical artifact while experiencing an integrated CAx/PLM tool chain and systems-engineering requirement-flow approach.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "kimi-k2-turbo-preview"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Project-Based Learning with Real Products & CAx/PLM Integration"
+      ],
+      "subthemes": [
+        "Seamless digital workflow across CAD-CAE-CAM-PLM",
+        "Student teams design/build real artifacts",
+        "Systems-driven RFLP pedagogy"
+      ]
+    },
+    {
+      "label": "Ideological-Political Integration in Engineering Courses",
+      "definition": "Embedding values, ethics, and national strategic perspectives within technical engineering curricula.",
+      "support": 1,
+      "support_frac": 0.167,
+      "n_models": 1,
+      "models": [
+        "kimi-k2-turbo-preview"
+      ],
+      "core": false,
+      "n_variants": 1,
+      "member_runs": [
+        "review_design_results_20260517_231504.json"
+      ],
+      "variant_labels": [
+        "Ideological-Political Integration in Engineering Courses"
+      ],
+      "subthemes": [
+        "Ethics & national strategic perspectives"
+      ]
+    }
+  ]
+}

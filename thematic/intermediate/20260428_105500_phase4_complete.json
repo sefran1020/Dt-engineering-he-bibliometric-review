@@ -1,0 +1,506 @@
+{
+  "session_id": "20260428_105500",
+  "phase": "4",
+  "batch": null,
+  "timestamp": "2026-04-28T19:15:01.178639",
+  "data": {
+    "extraction_format": {
+      "general_fields": [
+        {
+          "field_name": "research_problem",
+          "description": "The research problem or gap addressed by the study",
+          "type": "text",
+          "required": true,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "study_objective",
+          "description": "The stated objective(s) of the study, verbatim or paraphrased",
+          "type": "text",
+          "required": true,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "methodology_design",
+          "description": "Research design, methodology, and approach (e.g., experimental, survey, case study, systematic review)",
+          "type": "categorical",
+          "required": true,
+          "coding_options": [
+            "experimental",
+            "observational",
+            "survey",
+            "case study",
+            "systematic review",
+            "design science",
+            "mixed-methods",
+            "other"
+          ],
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "population",
+          "description": "Target population of the study (e.g., students, faculty, both, or other stakeholders)",
+          "type": "categorical",
+          "required": true,
+          "coding_options": [
+            "students only",
+            "faculty only",
+            "both students and faculty",
+            "other"
+          ],
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "sample",
+          "description": "Sample description including size, demographics, and context",
+          "type": "text",
+          "required": true,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "instruments",
+          "description": "Data collection instruments and tools used (e.g., surveys, sensors, log files, APIs)",
+          "type": "list",
+          "required": false,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "main_results",
+          "description": "Key findings and outcomes reported in the study",
+          "type": "text",
+          "required": true,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "conclusions",
+          "description": "Author's conclusions and interpretations",
+          "type": "text",
+          "required": true,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "limitations",
+          "description": "Limitations mentioned with justification for each limitation as provided by the authors",
+          "type": "text",
+          "required": false,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        },
+        {
+          "field_name": "gaps_future_research",
+          "description": "Gaps identified and recommendations for future research",
+          "type": "text",
+          "required": false,
+          "linked_objectives": [
+            "OE1",
+            "OE2"
+          ]
+        }
+      ],
+      "thematic_fields": [
+        {
+          "thematic_axis": "Data source and analytical goal",
+          "fields": [
+            {
+              "field_name": "data_source_type",
+              "description": "Main type(s) of data used in the study",
+              "type": "categorical",
+              "required": true,
+              "coding_options": [
+                "behavioral logs (internet, mobile, academic)",
+                "textual/survey",
+                "multimodal",
+                "other"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "analytical_goal",
+              "description": "Primary analytical purpose of the study",
+              "type": "categorical",
+              "required": true,
+              "coding_options": [
+                "predictive modeling of mental health conditions",
+                "emotion/stress detection",
+                "both",
+                "other"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "data_modalities",
+              "description": "Specific modalities or features extracted from data (e.g., GPS, call logs, survey responses, text)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "instruments_tools",
+              "description": "Specific instruments, tools, or software used for data collection/analysis",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        },
+        {
+          "thematic_axis": "Target population",
+          "fields": [
+            {
+              "field_name": "population_type",
+              "description": "Who the study focuses on",
+              "type": "categorical",
+              "required": true,
+              "coding_options": [
+                "students only",
+                "faculty only",
+                "both students and faculty",
+                "other (e.g., administrators)"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "student_level",
+              "description": "If students, the academic level (e.g., undergraduate, graduate, mixed)",
+              "type": "categorical",
+              "required": false,
+              "coding_options": [
+                "undergraduate",
+                "graduate",
+                "mixed",
+                "not specified"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "faculty_type",
+              "description": "If faculty, the role (e.g., professor, lecturer, teaching assistant, research staff)",
+              "type": "categorical",
+              "required": false,
+              "coding_options": [
+                "professor/lecturer",
+                "teaching assistant",
+                "research staff",
+                "mixed",
+                "not specified"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "sample_size",
+              "description": "Number of participants (provide exact number if reported)",
+              "type": "numeric",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        },
+        {
+          "thematic_axis": "Privacy and ethics considerations",
+          "fields": [
+            {
+              "field_name": "mentions_privacy",
+              "description": "Does the study explicitly discuss privacy concerns or confidentiality?",
+              "type": "boolean",
+              "required": true,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "privacy_techniques",
+              "description": "Techniques used to protect privacy (e.g., federated learning, differential privacy, anonymization, aggregation)",
+              "type": "list",
+              "required": false,
+              "coding_options": [
+                "federated learning",
+                "differential privacy",
+                "anonymization",
+                "data aggregation",
+                "consent-based",
+                "other"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "mentions_explainability",
+              "description": "Does the study address model interpretability or explainability?",
+              "type": "boolean",
+              "required": true,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "explainability_methods",
+              "description": "Methods used for explainability (e.g., SHAP, LIME, feature importance, attention mechanisms)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "ethical_review",
+              "description": "Was the study approved by an ethics committee or review board?",
+              "type": "boolean",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "informed_consent",
+              "description": "Did the study obtain informed consent from participants?",
+              "type": "boolean",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "bias_discussion",
+              "description": "Does the study discuss potential biases (e.g., algorithmic bias, data bias, selection bias)?",
+              "type": "boolean",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        }
+      ],
+      "analysis_fields": [
+        {
+          "analysis_type": "thematic",
+          "fields": [
+            {
+              "field_name": "themes_identified",
+              "description": "Key themes or patterns extracted from the study that align with the review's emergent taxonomy",
+              "type": "list",
+              "required": true,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "subthemes",
+              "description": "Subthemes within each major theme",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "dominant_pattern",
+              "description": "A brief description of the most prominent pattern observed in the study's findings",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "evidence_verbatim",
+              "description": "Quotes or paraphrased evidence supporting the themes",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        },
+        {
+          "analysis_type": "narrative",
+          "fields": [
+            {
+              "field_name": "narrative_structure",
+              "description": "How the study tells its story (e.g., problem-solution, chronological, comparative)",
+              "type": "categorical",
+              "required": false,
+              "coding_options": [
+                "problem-solution",
+                "chronological",
+                "comparative",
+                "descriptive",
+                "other"
+              ],
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "key_arguments",
+              "description": "Main arguments or claims made by the authors",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "theoretical_framing",
+              "description": "Any theoretical frameworks or models referenced",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        },
+        {
+          "analysis_type": "content",
+          "fields": [
+            {
+              "field_name": "frequent_keywords",
+              "description": "Frequently occurring keywords (e.g., mental health, prediction, sentiment, privacy)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "techniques_mentioned",
+              "description": "Specific algorithms or techniques mentioned (e.g., SVM, LSTM, BERT, clustering)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "evaluation_metrics",
+              "description": "Performance metrics reported (e.g., accuracy, F1-score, AUC, RMSE)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        },
+        {
+          "analysis_type": "quantitative",
+          "fields": [
+            {
+              "field_name": "effect_sizes",
+              "description": "Effect sizes reported (e.g., Cohen's d, correlation coefficients, odds ratios)",
+              "type": "list",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "sample_statistics",
+              "description": "Descriptive statistics for key variables (e.g., mean, standard deviation, percentages)",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "model_performance",
+              "description": "Best performing model and its key performance metrics",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            },
+            {
+              "field_name": "comparative_results",
+              "description": "Results from comparing different methods or conditions",
+              "type": "text",
+              "required": false,
+              "linked_objectives": [
+                "OE1",
+                "OE2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "total_fields": 36,
+    "coverage_notes": "The extraction format covers all three analytical axes (data source/goal, target population, privacy/ethics) through dedicated thematic fields, and ensures comprehensive extraction of general study characteristics and analytical depth via general and analysis fields. Both specific objectives (OE1 and OE2) are linked to all fields that apply. The format is designed to support inductive thematic synthesis, narrative summary, content analysis, and quantitative meta-analysis as needed.",
+    "usage_instructions": "For each article, complete the general fields first. Then, for each thematic axis, fill in the corresponding fields based on the content of the article, using the provided coding options where applicable. Finally, complete the analysis fields to capture deeper patterns and quantitative data. Use the linked objectives to ensure that all relevant information for both review objectives is captured. If a field is not applicable, mark as 'N/A'."
+  }
+}

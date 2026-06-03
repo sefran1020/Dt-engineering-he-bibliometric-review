@@ -1,0 +1,1682 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="frequency" type="long" />
+      <attribute id="1" title="total_cites" type="long" />
+      <attribute id="2" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Jonathan Álvarez Ariza" label="Jonathan Álvarez Ariza">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Carola Hernández Hernández" label="Carola Hernández Hernández">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Yu Qian Ang" label="Yu Qian Ang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Lester Ong" label="Lester Ong">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="J. C. Teo" label="J. C. Teo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Jielong Vincent Gan" label="Jielong Vincent Gan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="Jung Min Han" label="Jung Min Han">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="V. N. Baranov" label="V. N. Baranov">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="A. I. Bezrukikh" label="A. I. Bezrukikh">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="И. Л. Константинов" label="И. Л. Константинов">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Edward A. Rudnitsky" label="Edward A. Rudnitsky">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="N. S. Solopeko" label="N. S. Solopeko">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Yuriy Viktorovich Baykovskiy" label="Yuriy Viktorovich Baykovskiy">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Konrad Boettcher" label="Konrad Boettcher">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Claudius Terkowsky" label="Claudius Terkowsky">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Marcel Schade" label="Marcel Schade">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Dean Brandner" label="Dean Brandner">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Sabrina Grünendahl" label="Sabrina Grünendahl">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="B. Pasaliu" label="B. Pasaliu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Angeliki Boltsi" label="Angeliki Boltsi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Dimitrios Kosmanos" label="Dimitrios Kosmanos">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Apostolos Xenakis" label="Apostolos Xenakis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Periklis Chatzimisios" label="Periklis Chatzimisios">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Costas Chaikalis" label="Costas Chaikalis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Francesco Bonavolonta" label="Francesco Bonavolonta">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="María Teresa Verde" label="María Teresa Verde">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="Rosario Schiano Lo Moriello" label="Rosario Schiano Lo Moriello">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="Annalisa Liccardo" label="Annalisa Liccardo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="Sabri Deniz" label="Sabri Deniz">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Ulf Christian Müller" label="Ulf Christian Müller">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Ivo Steiner" label="Ivo Steiner">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Thomas Sergi" label="Thomas Sergi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Anis Fatima" label="Anis Fatima">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="John L. Irwin" label="John L. Irwin">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="Vitoria de Melo Freires" label="Vitoria de Melo Freires">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Atila Lucas" label="Atila Lucas">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Roberto Higino Pereira Silva" label="Roberto Higino Pereira Silva">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Ely Almeida" label="Ely Almeida">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Juan J. Fuertes" label="Juan J. Fuertes">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Miguel A. Prada" label="Miguel A. Prada">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Jose Ramon Rodriguez-Ossorio" label="Jose Ramon Rodriguez-Ossorio">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Raúl González-Herbón" label="Raúl González-Herbón">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Daniel Pérez" label="Daniel Pérez">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Manuel Domí­nguez" label="Manuel Domí­nguez">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="D. Garcia" label="D. Garcia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Isabel Alonso Correa" label="Isabel Alonso Correa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Sergio García González" label="Sergio García González">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="A.A Reyes Sanchez" label="A.A Reyes Sanchez">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Gabriel Villarrubia González" label="Gabriel Villarrubia González">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Matthew Guo" label="Matthew Guo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Zhiyun Zhang" label="Zhiyun Zhang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Pablo Orduña" label="Pablo Orduña">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Rania Hussein" label="Rania Hussein">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Stefan Herrmann" label="Stefan Herrmann">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Daniel Felder" label="Daniel Felder">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Maria Padligur" label="Maria Padligur">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Sebastian Brosch" label="Sebastian Brosch">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Matthias Geiger" label="Matthias Geiger">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Felix Stockmeier" label="Felix Stockmeier">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Kristina Baitalow" label="Kristina Baitalow">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Deniz Rall" label="Deniz Rall">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Robert Femmer" label="Robert Femmer">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Florian Roghmans" label="Florian Roghmans">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Martin Hauser" label="Martin Hauser">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Jannik Mehlis" label="Jannik Mehlis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="John Linkhorst" label="John Linkhorst">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Matthias Weßling" label="Matthias Weßling">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Fan Jiang" label="Fan Jiang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Feizhou Jiang" label="Feizhou Jiang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Y. Xu" label="Y. Xu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Yang Zhuang" label="Yang Zhuang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Jun Qian" label="Jun Qian">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Hongxing Liu" label="Hongxing Liu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Xiaoxiong Su" label="Xiaoxiong Su">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Senyang Chen" label="Senyang Chen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Xue Chen" label="Xue Chen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Muhammad S Khan" label="Muhammad S Khan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="John Irwin" label="John Irwin">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="Francis Kwateng" label="Francis Kwateng">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="Wai Yie Leong" label="Wai Yie Leong">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="Xin Li" label="Xin Li">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="Antti Liljaniemi" label="Antti Liljaniemi">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="103" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Heikki Paavilainen" label="Heikki Paavilainen">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="103" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Tsung-Ching Lin" label="Tsung-Ching Lin">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Cheng‐Nan Chiu" label="Cheng‐Nan Chiu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Po-Tong Wang" label="Po-Tong Wang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Li-Der Fang" label="Li-Der Fang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Boyang Liu" label="Boyang Liu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Jie Ding" label="Jie Ding">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Tenglong Zhu" label="Tenglong Zhu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Liang Jiao" label="Liang Jiao">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Shule Zhang" label="Shule Zhang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Qin Zhong" label="Qin Zhong">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Ming Lu" label="Ming Lu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Zhongyi Hu" label="Zhongyi Hu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Guido Soprano Machado" label="Guido Soprano Machado">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Thiago R. M. Salgado" label="Thiago R. M. Salgado">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Florindo A. C. Ayres" label="Florindo A. C. Ayres">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Iury Bessa" label="Iury Bessa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Renan Landau Paiva de Medeiros" label="Renan Landau Paiva de Medeiros">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Vicente Ferreira de Lucena" label="Vicente Ferreira de Lucena">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="Dimitris Mourtzis" label="Dimitris Mourtzis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="Nikos Panopoulos" label="Nikos Panopoulos">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="John Angelopoulos" label="John Angelopoulos">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="G B Ning" label="G B Ning">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Haidan Luo" label="Haidan Luo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Yin Wei" label="Yin Wei">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Yin Zhang" label="Yin Zhang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Nicolás Norambuena" label="Nicolás Norambuena">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Julio Ortega" label="Julio Ortega">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Felipe Muñoz-La Rivera" label="Felipe Muñoz-La Rivera">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Mario Covarrubias" label="Mario Covarrubias">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="José Luis Valín Rivera" label="José Luis Valín Rivera">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Edgar Ramirez" label="Edgar Ramirez">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Cristóbal Ignacio Galleguillos Ketterer" label="Cristóbal Ignacio Galleguillos Ketterer">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Jessica S. Ortiz" label="Jessica S. Ortiz">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Evelin K. Quishpe" label="Evelin K. Quishpe">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Grace X. Sailema" label="Grace X. Sailema">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Nathaly S. Guamán" label="Nathaly S. Guamán">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Víctor H. Andaluz" label="Víctor H. Andaluz">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Christian P. Carvajal" label="Christian P. Carvajal">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Dangfeng Pang" label="Dangfeng Pang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Shigang Cui" label="Shigang Cui">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Genghuang Yang" label="Genghuang Yang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Jungjin Park" label="Jungjin Park">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="Chu Yan Ho" label="Chu Yan Ho">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="Larry K.B. Li" label="Larry K.B. Li">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="Ladislav Rigó" label="Ladislav Rigó">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Jana Fabianová" label="Jana Fabianová">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Lucia Čabaníková" label="Lucia Čabaníková">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Ján Palinský" label="Ján Palinský">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="HARINI S" label="HARINI S">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="29" />
+        </attvalues>
+      </node>
+      <node id="Konstantinos Sakkas" label="Konstantinos Sakkas">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Niki Eleni Ntagka" label="Niki Eleni Ntagka">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Michail Spyridakis" label="Michail Spyridakis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Ανδρέας Μιλτιάδους" label="Ανδρέας Μιλτιάδους">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Euripidis Glavas" label="Euripidis Glavas">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Alexandros T. Tzallas" label="Alexandros T. Tzallas">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Νικόλαος Γιαννακέας" label="Νικόλαος Γιαννακέας">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Ali Shehadeh" label="Ali Shehadeh">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Odey Alshboul" label="Odey Alshboul">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Musab Abuaddous" label="Musab Abuaddous">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Hamsa F. Nimer" label="Hamsa F. Nimer">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Mwaffaq Otoom" label="Mwaffaq Otoom">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Terrance L. Speicher" label="Terrance L. Speicher">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Joanna DeFranco" label="Joanna DeFranco">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Charles Stricker" label="Charles Stricker">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Soundar Kumara" label="Soundar Kumara">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Sven Bilen" label="Sven Bilen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Norbert Szántó" label="Norbert Szántó">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="Gergő Dávid Monek" label="Gergő Dávid Monek">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="Szabolcs Fischer" label="Szabolcs Fischer">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="Wernhuar Tarng" label="Wernhuar Tarng">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Yu-Jung Wu" label="Yu-Jung Wu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="L.-X. Ye" label="L.-X. Ye">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Chun‐Wei Tang" label="Chun‐Wei Tang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Yun‐Chen Lu" label="Yun‐Chen Lu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Tzu‐Ling Wang" label="Tzu‐Ling Wang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Chien-Lung Li" label="Chien-Lung Li">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Walter Terkaj" label="Walter Terkaj">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="35" />
+        </attvalues>
+      </node>
+      <node id="Kari Kleine" label="Kari Kleine">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="35" />
+        </attvalues>
+      </node>
+      <node id="Vladimir Kuts" label="Vladimir Kuts">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="35" />
+        </attvalues>
+      </node>
+      <node id="Hendra Tjahyadi" label="Hendra Tjahyadi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="Kusno Prasetya" label="Kusno Prasetya">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="I. Made Murwantara" label="I. Made Murwantara">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="Muhammad Usman" label="Muhammad Usman">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="37" />
+        </attvalues>
+      </node>
+      <node id="A. U. Usmani" label="A. U. Usmani">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="37" />
+        </attvalues>
+      </node>
+      <node id="Mojgan Jadidi" label="Mojgan Jadidi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="37" />
+        </attvalues>
+      </node>
+      <node id="Tian Wang" label="Tian Wang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="38" />
+        </attvalues>
+      </node>
+      <node id="Jiao Wang" label="Jiao Wang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="38" />
+        </attvalues>
+      </node>
+      <node id="Jie Chen" label="Jie Chen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="38" />
+        </attvalues>
+      </node>
+      <node id="Tao Wu" label="Tao Wu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="39" />
+        </attvalues>
+      </node>
+      <node id="Zhao Xinyi" label="Zhao Xinyi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="40" />
+        </attvalues>
+      </node>
+      <node id="Lv Liye" label="Lv Liye">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="40" />
+        </attvalues>
+      </node>
+      <node id="Hongfei Xu" label="Hongfei Xu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="Yupeng Zheng" label="Yupeng Zheng">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="Jeremy S Liang" label="Jeremy S Liang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="Zelin Zhou" label="Zelin Zhou">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="Farshad Oveissi" label="Farshad Oveissi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="T.A.G. Langrish" label="T.A.G. Langrish">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="26" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Jonathan Álvarez Ariza" target="Carola Hernández Hernández" id="0" weight="1" />
+      <edge source="Yu Qian Ang" target="Lester Ong" id="1" weight="1" />
+      <edge source="Yu Qian Ang" target="J. C. Teo" id="2" weight="1" />
+      <edge source="Yu Qian Ang" target="Jielong Vincent Gan" id="3" weight="1" />
+      <edge source="Yu Qian Ang" target="Jung Min Han" id="4" weight="1" />
+      <edge source="Lester Ong" target="J. C. Teo" id="5" weight="1" />
+      <edge source="Lester Ong" target="Jielong Vincent Gan" id="6" weight="1" />
+      <edge source="Lester Ong" target="Jung Min Han" id="7" weight="1" />
+      <edge source="J. C. Teo" target="Jielong Vincent Gan" id="8" weight="1" />
+      <edge source="J. C. Teo" target="Jung Min Han" id="9" weight="1" />
+      <edge source="Jielong Vincent Gan" target="Jung Min Han" id="10" weight="1" />
+      <edge source="V. N. Baranov" target="A. I. Bezrukikh" id="11" weight="1" />
+      <edge source="V. N. Baranov" target="И. Л. Константинов" id="12" weight="1" />
+      <edge source="V. N. Baranov" target="Edward A. Rudnitsky" id="13" weight="1" />
+      <edge source="V. N. Baranov" target="N. S. Solopeko" id="14" weight="1" />
+      <edge source="V. N. Baranov" target="Yuriy Viktorovich Baykovskiy" id="15" weight="1" />
+      <edge source="A. I. Bezrukikh" target="И. Л. Константинов" id="16" weight="1" />
+      <edge source="A. I. Bezrukikh" target="Edward A. Rudnitsky" id="17" weight="1" />
+      <edge source="A. I. Bezrukikh" target="N. S. Solopeko" id="18" weight="1" />
+      <edge source="A. I. Bezrukikh" target="Yuriy Viktorovich Baykovskiy" id="19" weight="1" />
+      <edge source="И. Л. Константинов" target="Edward A. Rudnitsky" id="20" weight="1" />
+      <edge source="И. Л. Константинов" target="N. S. Solopeko" id="21" weight="1" />
+      <edge source="И. Л. Константинов" target="Yuriy Viktorovich Baykovskiy" id="22" weight="1" />
+      <edge source="Edward A. Rudnitsky" target="N. S. Solopeko" id="23" weight="1" />
+      <edge source="Edward A. Rudnitsky" target="Yuriy Viktorovich Baykovskiy" id="24" weight="1" />
+      <edge source="N. S. Solopeko" target="Yuriy Viktorovich Baykovskiy" id="25" weight="1" />
+      <edge source="Konrad Boettcher" target="Claudius Terkowsky" id="26" weight="1" />
+      <edge source="Konrad Boettcher" target="Marcel Schade" id="27" weight="1" />
+      <edge source="Konrad Boettcher" target="Dean Brandner" id="28" weight="1" />
+      <edge source="Konrad Boettcher" target="Sabrina Grünendahl" id="29" weight="1" />
+      <edge source="Konrad Boettcher" target="B. Pasaliu" id="30" weight="1" />
+      <edge source="Claudius Terkowsky" target="Marcel Schade" id="31" weight="1" />
+      <edge source="Claudius Terkowsky" target="Dean Brandner" id="32" weight="1" />
+      <edge source="Claudius Terkowsky" target="Sabrina Grünendahl" id="33" weight="1" />
+      <edge source="Claudius Terkowsky" target="B. Pasaliu" id="34" weight="1" />
+      <edge source="Marcel Schade" target="Dean Brandner" id="35" weight="1" />
+      <edge source="Marcel Schade" target="Sabrina Grünendahl" id="36" weight="1" />
+      <edge source="Marcel Schade" target="B. Pasaliu" id="37" weight="1" />
+      <edge source="Dean Brandner" target="Sabrina Grünendahl" id="38" weight="1" />
+      <edge source="Dean Brandner" target="B. Pasaliu" id="39" weight="1" />
+      <edge source="Sabrina Grünendahl" target="B. Pasaliu" id="40" weight="1" />
+      <edge source="Angeliki Boltsi" target="Dimitrios Kosmanos" id="41" weight="1" />
+      <edge source="Angeliki Boltsi" target="Apostolos Xenakis" id="42" weight="1" />
+      <edge source="Angeliki Boltsi" target="Periklis Chatzimisios" id="43" weight="1" />
+      <edge source="Angeliki Boltsi" target="Costas Chaikalis" id="44" weight="1" />
+      <edge source="Dimitrios Kosmanos" target="Apostolos Xenakis" id="45" weight="1" />
+      <edge source="Dimitrios Kosmanos" target="Periklis Chatzimisios" id="46" weight="1" />
+      <edge source="Dimitrios Kosmanos" target="Costas Chaikalis" id="47" weight="1" />
+      <edge source="Apostolos Xenakis" target="Periklis Chatzimisios" id="48" weight="1" />
+      <edge source="Apostolos Xenakis" target="Costas Chaikalis" id="49" weight="1" />
+      <edge source="Periklis Chatzimisios" target="Costas Chaikalis" id="50" weight="1" />
+      <edge source="Francesco Bonavolonta" target="María Teresa Verde" id="51" weight="1" />
+      <edge source="Francesco Bonavolonta" target="Rosario Schiano Lo Moriello" id="52" weight="1" />
+      <edge source="Francesco Bonavolonta" target="Annalisa Liccardo" id="53" weight="1" />
+      <edge source="María Teresa Verde" target="Rosario Schiano Lo Moriello" id="54" weight="1" />
+      <edge source="María Teresa Verde" target="Annalisa Liccardo" id="55" weight="1" />
+      <edge source="Rosario Schiano Lo Moriello" target="Annalisa Liccardo" id="56" weight="1" />
+      <edge source="Sabri Deniz" target="Ulf Christian Müller" id="57" weight="1" />
+      <edge source="Sabri Deniz" target="Ivo Steiner" id="58" weight="1" />
+      <edge source="Sabri Deniz" target="Thomas Sergi" id="59" weight="1" />
+      <edge source="Ulf Christian Müller" target="Ivo Steiner" id="60" weight="1" />
+      <edge source="Ulf Christian Müller" target="Thomas Sergi" id="61" weight="1" />
+      <edge source="Ivo Steiner" target="Thomas Sergi" id="62" weight="1" />
+      <edge source="Anis Fatima" target="John L. Irwin" id="63" weight="1" />
+      <edge source="Anis Fatima" target="Muhammad S Khan" id="64" weight="1" />
+      <edge source="Anis Fatima" target="John Irwin" id="65" weight="1" />
+      <edge source="Vitoria de Melo Freires" target="Atila Lucas" id="66" weight="1" />
+      <edge source="Vitoria de Melo Freires" target="Roberto Higino Pereira Silva" id="67" weight="1" />
+      <edge source="Vitoria de Melo Freires" target="Ely Almeida" id="68" weight="1" />
+      <edge source="Atila Lucas" target="Roberto Higino Pereira Silva" id="69" weight="1" />
+      <edge source="Atila Lucas" target="Ely Almeida" id="70" weight="1" />
+      <edge source="Roberto Higino Pereira Silva" target="Ely Almeida" id="71" weight="1" />
+      <edge source="Juan J. Fuertes" target="Miguel A. Prada" id="72" weight="1" />
+      <edge source="Juan J. Fuertes" target="Jose Ramon Rodriguez-Ossorio" id="73" weight="1" />
+      <edge source="Juan J. Fuertes" target="Raúl González-Herbón" id="74" weight="1" />
+      <edge source="Juan J. Fuertes" target="Daniel Pérez" id="75" weight="1" />
+      <edge source="Juan J. Fuertes" target="Manuel Domí­nguez" id="76" weight="1" />
+      <edge source="Miguel A. Prada" target="Jose Ramon Rodriguez-Ossorio" id="77" weight="1" />
+      <edge source="Miguel A. Prada" target="Raúl González-Herbón" id="78" weight="1" />
+      <edge source="Miguel A. Prada" target="Daniel Pérez" id="79" weight="1" />
+      <edge source="Miguel A. Prada" target="Manuel Domí­nguez" id="80" weight="1" />
+      <edge source="Jose Ramon Rodriguez-Ossorio" target="Raúl González-Herbón" id="81" weight="1" />
+      <edge source="Jose Ramon Rodriguez-Ossorio" target="Daniel Pérez" id="82" weight="1" />
+      <edge source="Jose Ramon Rodriguez-Ossorio" target="Manuel Domí­nguez" id="83" weight="1" />
+      <edge source="Raúl González-Herbón" target="Daniel Pérez" id="84" weight="1" />
+      <edge source="Raúl González-Herbón" target="Manuel Domí­nguez" id="85" weight="1" />
+      <edge source="Daniel Pérez" target="Manuel Domí­nguez" id="86" weight="1" />
+      <edge source="D. Garcia" target="Isabel Alonso Correa" id="87" weight="1" />
+      <edge source="D. Garcia" target="Sergio García González" id="88" weight="1" />
+      <edge source="D. Garcia" target="A.A Reyes Sanchez" id="89" weight="1" />
+      <edge source="D. Garcia" target="Gabriel Villarrubia González" id="90" weight="1" />
+      <edge source="Isabel Alonso Correa" target="Sergio García González" id="91" weight="1" />
+      <edge source="Isabel Alonso Correa" target="A.A Reyes Sanchez" id="92" weight="1" />
+      <edge source="Isabel Alonso Correa" target="Gabriel Villarrubia González" id="93" weight="1" />
+      <edge source="Sergio García González" target="A.A Reyes Sanchez" id="94" weight="1" />
+      <edge source="Sergio García González" target="Gabriel Villarrubia González" id="95" weight="1" />
+      <edge source="A.A Reyes Sanchez" target="Gabriel Villarrubia González" id="96" weight="1" />
+      <edge source="Matthew Guo" target="Zhiyun Zhang" id="97" weight="1" />
+      <edge source="Matthew Guo" target="Pablo Orduña" id="98" weight="1" />
+      <edge source="Matthew Guo" target="Rania Hussein" id="99" weight="1" />
+      <edge source="Zhiyun Zhang" target="Pablo Orduña" id="100" weight="1" />
+      <edge source="Zhiyun Zhang" target="Rania Hussein" id="101" weight="1" />
+      <edge source="Pablo Orduña" target="Rania Hussein" id="102" weight="1" />
+      <edge source="Stefan Herrmann" target="Daniel Felder" id="103" weight="1" />
+      <edge source="Stefan Herrmann" target="Maria Padligur" id="104" weight="1" />
+      <edge source="Stefan Herrmann" target="Sebastian Brosch" id="105" weight="1" />
+      <edge source="Stefan Herrmann" target="Matthias Geiger" id="106" weight="1" />
+      <edge source="Stefan Herrmann" target="Felix Stockmeier" id="107" weight="1" />
+      <edge source="Stefan Herrmann" target="Kristina Baitalow" id="108" weight="1" />
+      <edge source="Stefan Herrmann" target="Deniz Rall" id="109" weight="1" />
+      <edge source="Stefan Herrmann" target="Robert Femmer" id="110" weight="1" />
+      <edge source="Stefan Herrmann" target="Florian Roghmans" id="111" weight="1" />
+      <edge source="Stefan Herrmann" target="Martin Hauser" id="112" weight="1" />
+      <edge source="Stefan Herrmann" target="Jannik Mehlis" id="113" weight="1" />
+      <edge source="Stefan Herrmann" target="John Linkhorst" id="114" weight="1" />
+      <edge source="Stefan Herrmann" target="Matthias Weßling" id="115" weight="1" />
+      <edge source="Daniel Felder" target="Maria Padligur" id="116" weight="1" />
+      <edge source="Daniel Felder" target="Sebastian Brosch" id="117" weight="1" />
+      <edge source="Daniel Felder" target="Matthias Geiger" id="118" weight="1" />
+      <edge source="Daniel Felder" target="Felix Stockmeier" id="119" weight="1" />
+      <edge source="Daniel Felder" target="Kristina Baitalow" id="120" weight="1" />
+      <edge source="Daniel Felder" target="Deniz Rall" id="121" weight="1" />
+      <edge source="Daniel Felder" target="Robert Femmer" id="122" weight="1" />
+      <edge source="Daniel Felder" target="Florian Roghmans" id="123" weight="1" />
+      <edge source="Daniel Felder" target="Martin Hauser" id="124" weight="1" />
+      <edge source="Daniel Felder" target="Jannik Mehlis" id="125" weight="1" />
+      <edge source="Daniel Felder" target="John Linkhorst" id="126" weight="1" />
+      <edge source="Daniel Felder" target="Matthias Weßling" id="127" weight="1" />
+      <edge source="Maria Padligur" target="Sebastian Brosch" id="128" weight="1" />
+      <edge source="Maria Padligur" target="Matthias Geiger" id="129" weight="1" />
+      <edge source="Maria Padligur" target="Felix Stockmeier" id="130" weight="1" />
+      <edge source="Maria Padligur" target="Kristina Baitalow" id="131" weight="1" />
+      <edge source="Maria Padligur" target="Deniz Rall" id="132" weight="1" />
+      <edge source="Maria Padligur" target="Robert Femmer" id="133" weight="1" />
+      <edge source="Maria Padligur" target="Florian Roghmans" id="134" weight="1" />
+      <edge source="Maria Padligur" target="Martin Hauser" id="135" weight="1" />
+      <edge source="Maria Padligur" target="Jannik Mehlis" id="136" weight="1" />
+      <edge source="Maria Padligur" target="John Linkhorst" id="137" weight="1" />
+      <edge source="Maria Padligur" target="Matthias Weßling" id="138" weight="1" />
+      <edge source="Sebastian Brosch" target="Matthias Geiger" id="139" weight="1" />
+      <edge source="Sebastian Brosch" target="Felix Stockmeier" id="140" weight="1" />
+      <edge source="Sebastian Brosch" target="Kristina Baitalow" id="141" weight="1" />
+      <edge source="Sebastian Brosch" target="Deniz Rall" id="142" weight="1" />
+      <edge source="Sebastian Brosch" target="Robert Femmer" id="143" weight="1" />
+      <edge source="Sebastian Brosch" target="Florian Roghmans" id="144" weight="1" />
+      <edge source="Sebastian Brosch" target="Martin Hauser" id="145" weight="1" />
+      <edge source="Sebastian Brosch" target="Jannik Mehlis" id="146" weight="1" />
+      <edge source="Sebastian Brosch" target="John Linkhorst" id="147" weight="1" />
+      <edge source="Sebastian Brosch" target="Matthias Weßling" id="148" weight="1" />
+      <edge source="Matthias Geiger" target="Felix Stockmeier" id="149" weight="1" />
+      <edge source="Matthias Geiger" target="Kristina Baitalow" id="150" weight="1" />
+      <edge source="Matthias Geiger" target="Deniz Rall" id="151" weight="1" />
+      <edge source="Matthias Geiger" target="Robert Femmer" id="152" weight="1" />
+      <edge source="Matthias Geiger" target="Florian Roghmans" id="153" weight="1" />
+      <edge source="Matthias Geiger" target="Martin Hauser" id="154" weight="1" />
+      <edge source="Matthias Geiger" target="Jannik Mehlis" id="155" weight="1" />
+      <edge source="Matthias Geiger" target="John Linkhorst" id="156" weight="1" />
+      <edge source="Matthias Geiger" target="Matthias Weßling" id="157" weight="1" />
+      <edge source="Felix Stockmeier" target="Kristina Baitalow" id="158" weight="1" />
+      <edge source="Felix Stockmeier" target="Deniz Rall" id="159" weight="1" />
+      <edge source="Felix Stockmeier" target="Robert Femmer" id="160" weight="1" />
+      <edge source="Felix Stockmeier" target="Florian Roghmans" id="161" weight="1" />
+      <edge source="Felix Stockmeier" target="Martin Hauser" id="162" weight="1" />
+      <edge source="Felix Stockmeier" target="Jannik Mehlis" id="163" weight="1" />
+      <edge source="Felix Stockmeier" target="John Linkhorst" id="164" weight="1" />
+      <edge source="Felix Stockmeier" target="Matthias Weßling" id="165" weight="1" />
+      <edge source="Kristina Baitalow" target="Deniz Rall" id="166" weight="1" />
+      <edge source="Kristina Baitalow" target="Robert Femmer" id="167" weight="1" />
+      <edge source="Kristina Baitalow" target="Florian Roghmans" id="168" weight="1" />
+      <edge source="Kristina Baitalow" target="Martin Hauser" id="169" weight="1" />
+      <edge source="Kristina Baitalow" target="Jannik Mehlis" id="170" weight="1" />
+      <edge source="Kristina Baitalow" target="John Linkhorst" id="171" weight="1" />
+      <edge source="Kristina Baitalow" target="Matthias Weßling" id="172" weight="1" />
+      <edge source="Deniz Rall" target="Robert Femmer" id="173" weight="1" />
+      <edge source="Deniz Rall" target="Florian Roghmans" id="174" weight="1" />
+      <edge source="Deniz Rall" target="Martin Hauser" id="175" weight="1" />
+      <edge source="Deniz Rall" target="Jannik Mehlis" id="176" weight="1" />
+      <edge source="Deniz Rall" target="John Linkhorst" id="177" weight="1" />
+      <edge source="Deniz Rall" target="Matthias Weßling" id="178" weight="1" />
+      <edge source="Robert Femmer" target="Florian Roghmans" id="179" weight="1" />
+      <edge source="Robert Femmer" target="Martin Hauser" id="180" weight="1" />
+      <edge source="Robert Femmer" target="Jannik Mehlis" id="181" weight="1" />
+      <edge source="Robert Femmer" target="John Linkhorst" id="182" weight="1" />
+      <edge source="Robert Femmer" target="Matthias Weßling" id="183" weight="1" />
+      <edge source="Florian Roghmans" target="Martin Hauser" id="184" weight="1" />
+      <edge source="Florian Roghmans" target="Jannik Mehlis" id="185" weight="1" />
+      <edge source="Florian Roghmans" target="John Linkhorst" id="186" weight="1" />
+      <edge source="Florian Roghmans" target="Matthias Weßling" id="187" weight="1" />
+      <edge source="Martin Hauser" target="Jannik Mehlis" id="188" weight="1" />
+      <edge source="Martin Hauser" target="John Linkhorst" id="189" weight="1" />
+      <edge source="Martin Hauser" target="Matthias Weßling" id="190" weight="1" />
+      <edge source="Jannik Mehlis" target="John Linkhorst" id="191" weight="1" />
+      <edge source="Jannik Mehlis" target="Matthias Weßling" id="192" weight="1" />
+      <edge source="John Linkhorst" target="Matthias Weßling" id="193" weight="1" />
+      <edge source="Fan Jiang" target="Feizhou Jiang" id="194" weight="1" />
+      <edge source="Fan Jiang" target="Y. Xu" id="195" weight="1" />
+      <edge source="Fan Jiang" target="Yang Zhuang" id="196" weight="1" />
+      <edge source="Fan Jiang" target="Jun Qian" id="197" weight="1" />
+      <edge source="Fan Jiang" target="Hongxing Liu" id="198" weight="1" />
+      <edge source="Fan Jiang" target="Xiaoxiong Su" id="199" weight="1" />
+      <edge source="Fan Jiang" target="Senyang Chen" id="200" weight="1" />
+      <edge source="Fan Jiang" target="Xue Chen" id="201" weight="1" />
+      <edge source="Feizhou Jiang" target="Y. Xu" id="202" weight="1" />
+      <edge source="Feizhou Jiang" target="Yang Zhuang" id="203" weight="1" />
+      <edge source="Feizhou Jiang" target="Jun Qian" id="204" weight="1" />
+      <edge source="Feizhou Jiang" target="Hongxing Liu" id="205" weight="1" />
+      <edge source="Feizhou Jiang" target="Xiaoxiong Su" id="206" weight="1" />
+      <edge source="Feizhou Jiang" target="Senyang Chen" id="207" weight="1" />
+      <edge source="Feizhou Jiang" target="Xue Chen" id="208" weight="1" />
+      <edge source="Y. Xu" target="Yang Zhuang" id="209" weight="1" />
+      <edge source="Y. Xu" target="Jun Qian" id="210" weight="1" />
+      <edge source="Y. Xu" target="Hongxing Liu" id="211" weight="1" />
+      <edge source="Y. Xu" target="Xiaoxiong Su" id="212" weight="1" />
+      <edge source="Y. Xu" target="Senyang Chen" id="213" weight="1" />
+      <edge source="Y. Xu" target="Xue Chen" id="214" weight="1" />
+      <edge source="Yang Zhuang" target="Jun Qian" id="215" weight="1" />
+      <edge source="Yang Zhuang" target="Hongxing Liu" id="216" weight="1" />
+      <edge source="Yang Zhuang" target="Xiaoxiong Su" id="217" weight="1" />
+      <edge source="Yang Zhuang" target="Senyang Chen" id="218" weight="1" />
+      <edge source="Yang Zhuang" target="Xue Chen" id="219" weight="1" />
+      <edge source="Jun Qian" target="Hongxing Liu" id="220" weight="1" />
+      <edge source="Jun Qian" target="Xiaoxiong Su" id="221" weight="1" />
+      <edge source="Jun Qian" target="Senyang Chen" id="222" weight="1" />
+      <edge source="Jun Qian" target="Xue Chen" id="223" weight="1" />
+      <edge source="Hongxing Liu" target="Xiaoxiong Su" id="224" weight="1" />
+      <edge source="Hongxing Liu" target="Senyang Chen" id="225" weight="1" />
+      <edge source="Hongxing Liu" target="Xue Chen" id="226" weight="1" />
+      <edge source="Xiaoxiong Su" target="Senyang Chen" id="227" weight="1" />
+      <edge source="Xiaoxiong Su" target="Xue Chen" id="228" weight="1" />
+      <edge source="Senyang Chen" target="Xue Chen" id="229" weight="1" />
+      <edge source="Muhammad S Khan" target="John Irwin" id="230" weight="1" />
+      <edge source="Francis Kwateng" target="Wai Yie Leong" id="231" weight="1" />
+      <edge source="Antti Liljaniemi" target="Heikki Paavilainen" id="232" weight="2" />
+      <edge source="Tsung-Ching Lin" target="Cheng‐Nan Chiu" id="233" weight="1" />
+      <edge source="Tsung-Ching Lin" target="Po-Tong Wang" id="234" weight="1" />
+      <edge source="Tsung-Ching Lin" target="Li-Der Fang" id="235" weight="1" />
+      <edge source="Cheng‐Nan Chiu" target="Po-Tong Wang" id="236" weight="1" />
+      <edge source="Cheng‐Nan Chiu" target="Li-Der Fang" id="237" weight="1" />
+      <edge source="Po-Tong Wang" target="Li-Der Fang" id="238" weight="1" />
+      <edge source="Boyang Liu" target="Jie Ding" id="239" weight="1" />
+      <edge source="Boyang Liu" target="Tenglong Zhu" id="240" weight="1" />
+      <edge source="Boyang Liu" target="Liang Jiao" id="241" weight="1" />
+      <edge source="Boyang Liu" target="Shule Zhang" id="242" weight="1" />
+      <edge source="Boyang Liu" target="Qin Zhong" id="243" weight="1" />
+      <edge source="Jie Ding" target="Tenglong Zhu" id="244" weight="1" />
+      <edge source="Jie Ding" target="Liang Jiao" id="245" weight="1" />
+      <edge source="Jie Ding" target="Shule Zhang" id="246" weight="1" />
+      <edge source="Jie Ding" target="Qin Zhong" id="247" weight="1" />
+      <edge source="Tenglong Zhu" target="Liang Jiao" id="248" weight="1" />
+      <edge source="Tenglong Zhu" target="Shule Zhang" id="249" weight="1" />
+      <edge source="Tenglong Zhu" target="Qin Zhong" id="250" weight="1" />
+      <edge source="Liang Jiao" target="Shule Zhang" id="251" weight="1" />
+      <edge source="Liang Jiao" target="Qin Zhong" id="252" weight="1" />
+      <edge source="Shule Zhang" target="Qin Zhong" id="253" weight="1" />
+      <edge source="Ming Lu" target="Zhongyi Hu" id="254" weight="1" />
+      <edge source="Guido Soprano Machado" target="Thiago R. M. Salgado" id="255" weight="1" />
+      <edge source="Guido Soprano Machado" target="Florindo A. C. Ayres" id="256" weight="1" />
+      <edge source="Guido Soprano Machado" target="Iury Bessa" id="257" weight="1" />
+      <edge source="Guido Soprano Machado" target="Renan Landau Paiva de Medeiros" id="258" weight="1" />
+      <edge source="Guido Soprano Machado" target="Vicente Ferreira de Lucena" id="259" weight="1" />
+      <edge source="Thiago R. M. Salgado" target="Florindo A. C. Ayres" id="260" weight="1" />
+      <edge source="Thiago R. M. Salgado" target="Iury Bessa" id="261" weight="1" />
+      <edge source="Thiago R. M. Salgado" target="Renan Landau Paiva de Medeiros" id="262" weight="1" />
+      <edge source="Thiago R. M. Salgado" target="Vicente Ferreira de Lucena" id="263" weight="1" />
+      <edge source="Florindo A. C. Ayres" target="Iury Bessa" id="264" weight="1" />
+      <edge source="Florindo A. C. Ayres" target="Renan Landau Paiva de Medeiros" id="265" weight="1" />
+      <edge source="Florindo A. C. Ayres" target="Vicente Ferreira de Lucena" id="266" weight="1" />
+      <edge source="Iury Bessa" target="Renan Landau Paiva de Medeiros" id="267" weight="1" />
+      <edge source="Iury Bessa" target="Vicente Ferreira de Lucena" id="268" weight="1" />
+      <edge source="Renan Landau Paiva de Medeiros" target="Vicente Ferreira de Lucena" id="269" weight="1" />
+      <edge source="Dimitris Mourtzis" target="Nikos Panopoulos" id="270" weight="1" />
+      <edge source="Dimitris Mourtzis" target="John Angelopoulos" id="271" weight="1" />
+      <edge source="Nikos Panopoulos" target="John Angelopoulos" id="272" weight="1" />
+      <edge source="G B Ning" target="Haidan Luo" id="273" weight="1" />
+      <edge source="G B Ning" target="Yin Wei" id="274" weight="1" />
+      <edge source="G B Ning" target="Yin Zhang" id="275" weight="1" />
+      <edge source="Haidan Luo" target="Yin Wei" id="276" weight="1" />
+      <edge source="Haidan Luo" target="Yin Zhang" id="277" weight="1" />
+      <edge source="Yin Wei" target="Yin Zhang" id="278" weight="1" />
+      <edge source="Nicolás Norambuena" target="Julio Ortega" id="279" weight="1" />
+      <edge source="Nicolás Norambuena" target="Felipe Muñoz-La Rivera" id="280" weight="1" />
+      <edge source="Nicolás Norambuena" target="Mario Covarrubias" id="281" weight="1" />
+      <edge source="Nicolás Norambuena" target="José Luis Valín Rivera" id="282" weight="1" />
+      <edge source="Nicolás Norambuena" target="Edgar Ramirez" id="283" weight="1" />
+      <edge source="Nicolás Norambuena" target="Cristóbal Ignacio Galleguillos Ketterer" id="284" weight="1" />
+      <edge source="Julio Ortega" target="Felipe Muñoz-La Rivera" id="285" weight="1" />
+      <edge source="Julio Ortega" target="Mario Covarrubias" id="286" weight="1" />
+      <edge source="Julio Ortega" target="José Luis Valín Rivera" id="287" weight="1" />
+      <edge source="Julio Ortega" target="Edgar Ramirez" id="288" weight="1" />
+      <edge source="Julio Ortega" target="Cristóbal Ignacio Galleguillos Ketterer" id="289" weight="1" />
+      <edge source="Felipe Muñoz-La Rivera" target="Mario Covarrubias" id="290" weight="1" />
+      <edge source="Felipe Muñoz-La Rivera" target="José Luis Valín Rivera" id="291" weight="1" />
+      <edge source="Felipe Muñoz-La Rivera" target="Edgar Ramirez" id="292" weight="1" />
+      <edge source="Felipe Muñoz-La Rivera" target="Cristóbal Ignacio Galleguillos Ketterer" id="293" weight="1" />
+      <edge source="Mario Covarrubias" target="José Luis Valín Rivera" id="294" weight="1" />
+      <edge source="Mario Covarrubias" target="Edgar Ramirez" id="295" weight="1" />
+      <edge source="Mario Covarrubias" target="Cristóbal Ignacio Galleguillos Ketterer" id="296" weight="1" />
+      <edge source="José Luis Valín Rivera" target="Edgar Ramirez" id="297" weight="1" />
+      <edge source="José Luis Valín Rivera" target="Cristóbal Ignacio Galleguillos Ketterer" id="298" weight="1" />
+      <edge source="Edgar Ramirez" target="Cristóbal Ignacio Galleguillos Ketterer" id="299" weight="1" />
+      <edge source="Jessica S. Ortiz" target="Evelin K. Quishpe" id="300" weight="1" />
+      <edge source="Jessica S. Ortiz" target="Grace X. Sailema" id="301" weight="1" />
+      <edge source="Jessica S. Ortiz" target="Nathaly S. Guamán" id="302" weight="1" />
+      <edge source="Jessica S. Ortiz" target="Víctor H. Andaluz" id="303" weight="1" />
+      <edge source="Jessica S. Ortiz" target="Christian P. Carvajal" id="304" weight="1" />
+      <edge source="Evelin K. Quishpe" target="Grace X. Sailema" id="305" weight="1" />
+      <edge source="Evelin K. Quishpe" target="Nathaly S. Guamán" id="306" weight="1" />
+      <edge source="Grace X. Sailema" target="Nathaly S. Guamán" id="307" weight="1" />
+      <edge source="Víctor H. Andaluz" target="Christian P. Carvajal" id="308" weight="1" />
+      <edge source="Dangfeng Pang" target="Shigang Cui" id="309" weight="1" />
+      <edge source="Dangfeng Pang" target="Genghuang Yang" id="310" weight="1" />
+      <edge source="Shigang Cui" target="Genghuang Yang" id="311" weight="1" />
+      <edge source="Jungjin Park" target="Chu Yan Ho" id="312" weight="1" />
+      <edge source="Jungjin Park" target="Larry K.B. Li" id="313" weight="1" />
+      <edge source="Chu Yan Ho" target="Larry K.B. Li" id="314" weight="1" />
+      <edge source="Ladislav Rigó" target="Jana Fabianová" id="315" weight="1" />
+      <edge source="Ladislav Rigó" target="Lucia Čabaníková" id="316" weight="1" />
+      <edge source="Ladislav Rigó" target="Ján Palinský" id="317" weight="1" />
+      <edge source="Jana Fabianová" target="Lucia Čabaníková" id="318" weight="1" />
+      <edge source="Jana Fabianová" target="Ján Palinský" id="319" weight="1" />
+      <edge source="Lucia Čabaníková" target="Ján Palinský" id="320" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Niki Eleni Ntagka" id="321" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Michail Spyridakis" id="322" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Ανδρέας Μιλτιάδους" id="323" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Euripidis Glavas" id="324" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Alexandros T. Tzallas" id="325" weight="1" />
+      <edge source="Konstantinos Sakkas" target="Νικόλαος Γιαννακέας" id="326" weight="1" />
+      <edge source="Niki Eleni Ntagka" target="Michail Spyridakis" id="327" weight="1" />
+      <edge source="Niki Eleni Ntagka" target="Ανδρέας Μιλτιάδους" id="328" weight="1" />
+      <edge source="Niki Eleni Ntagka" target="Euripidis Glavas" id="329" weight="1" />
+      <edge source="Niki Eleni Ntagka" target="Alexandros T. Tzallas" id="330" weight="1" />
+      <edge source="Niki Eleni Ntagka" target="Νικόλαος Γιαννακέας" id="331" weight="1" />
+      <edge source="Michail Spyridakis" target="Ανδρέας Μιλτιάδους" id="332" weight="1" />
+      <edge source="Michail Spyridakis" target="Euripidis Glavas" id="333" weight="1" />
+      <edge source="Michail Spyridakis" target="Alexandros T. Tzallas" id="334" weight="1" />
+      <edge source="Michail Spyridakis" target="Νικόλαος Γιαννακέας" id="335" weight="1" />
+      <edge source="Ανδρέας Μιλτιάδους" target="Euripidis Glavas" id="336" weight="1" />
+      <edge source="Ανδρέας Μιλτιάδους" target="Alexandros T. Tzallas" id="337" weight="1" />
+      <edge source="Ανδρέας Μιλτιάδους" target="Νικόλαος Γιαννακέας" id="338" weight="1" />
+      <edge source="Euripidis Glavas" target="Alexandros T. Tzallas" id="339" weight="1" />
+      <edge source="Euripidis Glavas" target="Νικόλαος Γιαννακέας" id="340" weight="1" />
+      <edge source="Alexandros T. Tzallas" target="Νικόλαος Γιαννακέας" id="341" weight="1" />
+      <edge source="Ali Shehadeh" target="Odey Alshboul" id="342" weight="1" />
+      <edge source="Ali Shehadeh" target="Musab Abuaddous" id="343" weight="1" />
+      <edge source="Ali Shehadeh" target="Hamsa F. Nimer" id="344" weight="1" />
+      <edge source="Ali Shehadeh" target="Mwaffaq Otoom" id="345" weight="1" />
+      <edge source="Odey Alshboul" target="Musab Abuaddous" id="346" weight="1" />
+      <edge source="Odey Alshboul" target="Hamsa F. Nimer" id="347" weight="1" />
+      <edge source="Odey Alshboul" target="Mwaffaq Otoom" id="348" weight="1" />
+      <edge source="Musab Abuaddous" target="Hamsa F. Nimer" id="349" weight="1" />
+      <edge source="Musab Abuaddous" target="Mwaffaq Otoom" id="350" weight="1" />
+      <edge source="Hamsa F. Nimer" target="Mwaffaq Otoom" id="351" weight="1" />
+      <edge source="Terrance L. Speicher" target="Joanna DeFranco" id="352" weight="1" />
+      <edge source="Terrance L. Speicher" target="Charles Stricker" id="353" weight="1" />
+      <edge source="Terrance L. Speicher" target="Soundar Kumara" id="354" weight="1" />
+      <edge source="Terrance L. Speicher" target="Sven Bilen" id="355" weight="1" />
+      <edge source="Joanna DeFranco" target="Charles Stricker" id="356" weight="1" />
+      <edge source="Joanna DeFranco" target="Soundar Kumara" id="357" weight="1" />
+      <edge source="Joanna DeFranco" target="Sven Bilen" id="358" weight="1" />
+      <edge source="Charles Stricker" target="Soundar Kumara" id="359" weight="1" />
+      <edge source="Charles Stricker" target="Sven Bilen" id="360" weight="1" />
+      <edge source="Soundar Kumara" target="Sven Bilen" id="361" weight="1" />
+      <edge source="Norbert Szántó" target="Gergő Dávid Monek" id="362" weight="1" />
+      <edge source="Norbert Szántó" target="Szabolcs Fischer" id="363" weight="1" />
+      <edge source="Gergő Dávid Monek" target="Szabolcs Fischer" id="364" weight="1" />
+      <edge source="Wernhuar Tarng" target="Yu-Jung Wu" id="365" weight="1" />
+      <edge source="Wernhuar Tarng" target="L.-X. Ye" id="366" weight="1" />
+      <edge source="Wernhuar Tarng" target="Chun‐Wei Tang" id="367" weight="1" />
+      <edge source="Wernhuar Tarng" target="Yun‐Chen Lu" id="368" weight="1" />
+      <edge source="Wernhuar Tarng" target="Tzu‐Ling Wang" id="369" weight="1" />
+      <edge source="Wernhuar Tarng" target="Chien-Lung Li" id="370" weight="1" />
+      <edge source="Yu-Jung Wu" target="L.-X. Ye" id="371" weight="1" />
+      <edge source="Yu-Jung Wu" target="Chun‐Wei Tang" id="372" weight="1" />
+      <edge source="Yu-Jung Wu" target="Yun‐Chen Lu" id="373" weight="1" />
+      <edge source="Yu-Jung Wu" target="Tzu‐Ling Wang" id="374" weight="1" />
+      <edge source="Yu-Jung Wu" target="Chien-Lung Li" id="375" weight="1" />
+      <edge source="L.-X. Ye" target="Chun‐Wei Tang" id="376" weight="1" />
+      <edge source="L.-X. Ye" target="Yun‐Chen Lu" id="377" weight="1" />
+      <edge source="L.-X. Ye" target="Tzu‐Ling Wang" id="378" weight="1" />
+      <edge source="L.-X. Ye" target="Chien-Lung Li" id="379" weight="1" />
+      <edge source="Chun‐Wei Tang" target="Yun‐Chen Lu" id="380" weight="1" />
+      <edge source="Chun‐Wei Tang" target="Tzu‐Ling Wang" id="381" weight="1" />
+      <edge source="Chun‐Wei Tang" target="Chien-Lung Li" id="382" weight="1" />
+      <edge source="Yun‐Chen Lu" target="Tzu‐Ling Wang" id="383" weight="1" />
+      <edge source="Yun‐Chen Lu" target="Chien-Lung Li" id="384" weight="1" />
+      <edge source="Tzu‐Ling Wang" target="Chien-Lung Li" id="385" weight="1" />
+      <edge source="Walter Terkaj" target="Kari Kleine" id="386" weight="1" />
+      <edge source="Walter Terkaj" target="Vladimir Kuts" id="387" weight="1" />
+      <edge source="Kari Kleine" target="Vladimir Kuts" id="388" weight="1" />
+      <edge source="Hendra Tjahyadi" target="Kusno Prasetya" id="389" weight="1" />
+      <edge source="Hendra Tjahyadi" target="I. Made Murwantara" id="390" weight="1" />
+      <edge source="Kusno Prasetya" target="I. Made Murwantara" id="391" weight="1" />
+      <edge source="Muhammad Usman" target="A. U. Usmani" id="392" weight="1" />
+      <edge source="Muhammad Usman" target="Mojgan Jadidi" id="393" weight="1" />
+      <edge source="A. U. Usmani" target="Mojgan Jadidi" id="394" weight="1" />
+      <edge source="Tian Wang" target="Jiao Wang" id="395" weight="1" />
+      <edge source="Tian Wang" target="Jie Chen" id="396" weight="1" />
+      <edge source="Jiao Wang" target="Jie Chen" id="397" weight="1" />
+      <edge source="Zhao Xinyi" target="Lv Liye" id="398" weight="1" />
+      <edge source="Hongfei Xu" target="Yupeng Zheng" id="399" weight="1" />
+      <edge source="Hongfei Xu" target="Jeremy S Liang" id="400" weight="1" />
+      <edge source="Yupeng Zheng" target="Jeremy S Liang" id="401" weight="1" />
+      <edge source="Zelin Zhou" target="Farshad Oveissi" id="402" weight="1" />
+      <edge source="Zelin Zhou" target="T.A.G. Langrish" id="403" weight="1" />
+      <edge source="Farshad Oveissi" target="T.A.G. Langrish" id="404" weight="1" />
+    </edges>
+  </graph>
+</gexf>

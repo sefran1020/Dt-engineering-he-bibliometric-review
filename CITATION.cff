@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite both the linked publication and this dataset."
+type: dataset
+title: "Digital twins in engineering and STEM higher education: bibliometric review dataset (n = 126)"
+version: "1.0.0"
+date-released: "2026-XX-XX"
+doi: "10.5281/zenodo.XXXXXXX"
+url: "https://doi.org/10.5281/zenodo.XXXXXXX"
+license: "CC-BY-4.0"
+authors:
+  - name: "Anonymous (author identity withheld for double-anonymous review)"
+keywords:
+  - "digital twin"
+  - "engineering education"
+  - "STEM education"
+  - "bibliometric analysis"
+  - "science mapping"
+  - "inductive thematic analysis"
+  - "Industry 4.0"
+abstract: >-
+  Corpus, analytical outputs, networks, figures and reproducibility artifacts
+  underlying the bibliometric and inductive thematic review of digital twins
+  in engineering and STEM higher education. The corpus comprises 126 articles
+  retrieved from Scopus, Web of Science, IEEE, EBSCO and Dimensions (2018-2026)
+  and reduced through a PRISMA-style two-stage screening. The dataset includes
+  the six independent LLM thematic runs and the deterministic consensus output,
+  the co-citation, bibliographic-coupling and keyword co-occurrence networks,
+  the Research Dynamics Manifold computations, the field-normalized impact
+  indicators (FWCI, Leiden MNCS, Beauty Coefficient, CSS, Outgrow Index),
+  the enhanced RPYS and concept-lifecycle outputs, and the structural gap map.
+preferred-citation:
+  type: article
+  title: "Digital twins in engineering and STEM higher education: a bibliometric and inductive thematic review"
+  journal: "International Journal of Educational Technology in Higher Education"
+  year: 2026
+  doi: "10.XXXX/XXXXXXX"
+  authors:
+    - name: "Anonymous (author identity withheld for double-anonymous review)"

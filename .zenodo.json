@@ -1,0 +1,27 @@
+{
+  "title": "Digital twins in engineering and STEM higher education: bibliometric review dataset (n = 126)",
+  "description": "<p>Corpus, analytical outputs, networks, figures and reproducibility artifacts underlying the bibliometric and inductive thematic review of digital twins in engineering and STEM higher education, prepared for submission to the <i>International Journal of Educational Technology in Higher Education</i> (IJETHE).</p><p>The corpus comprises 126 articles retrieved from Scopus, Web of Science, IEEE, EBSCO and Dimensions (2018&ndash;2026) and reduced through a PRISMA-style two-stage screening (1,504 &rarr; 126). Included: the six independent LLM thematic runs and the deterministic consensus output; the co-citation, bibliographic-coupling and keyword co-occurrence networks; the Research Dynamics Manifold tables; the field-normalized impact indicators (FWCI, Leiden MNCS, Beauty Coefficient, CSS, Outgrow Index); the enhanced RPYS and concept-lifecycle outputs; and the structural gap map.</p><p>See <code>README.md</code> for structure and <code>MANIFEST.md</code> for the file-by-file provenance.</p>",
+  "creators": [
+    {
+      "name": "Anonymous"
+    }
+  ],
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "digital twin",
+    "engineering education",
+    "STEM education",
+    "bibliometric analysis",
+    "science mapping",
+    "inductive thematic analysis",
+    "Industry 4.0",
+    "PRISMA",
+    "Research Dynamics Manifold"
+  ],
+  "communities": [
+    {"identifier": "zenodo"}
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,532 @@
+{
+  "cluster_densities": {
+    "1": {
+      "n_nodes": 11,
+      "n_edges": 18,
+      "density": 0.3273,
+      "mean_weight": 2.33
+    },
+    "2": {
+      "n_nodes": 11,
+      "n_edges": 13,
+      "density": 0.2364,
+      "mean_weight": 6.0
+    },
+    "3": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "4": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "0": {
+      "n_nodes": 11,
+      "n_edges": 26,
+      "density": 0.4727,
+      "mean_weight": 1.65
+    },
+    "6": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "7": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "8": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "9": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "12": {
+      "n_nodes": 22,
+      "n_edges": 67,
+      "density": 0.29,
+      "mean_weight": 1.54
+    },
+    "13": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "14": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "15": {
+      "n_nodes": 10,
+      "n_edges": 24,
+      "density": 0.5333,
+      "mean_weight": 1.54
+    },
+    "16": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "17": {
+      "n_nodes": 3,
+      "n_edges": 3,
+      "density": 1.0,
+      "mean_weight": 1.33
+    },
+    "18": {
+      "n_nodes": 5,
+      "n_edges": 5,
+      "density": 0.5,
+      "mean_weight": 2.8
+    },
+    "19": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "20": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "21": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "22": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "23": {
+      "n_nodes": 2,
+      "n_edges": 1,
+      "density": 1.0,
+      "mean_weight": 41.0
+    },
+    "24": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "25": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "26": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "27": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "10": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "11": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    },
+    "5": {
+      "n_nodes": 1,
+      "n_edges": 0,
+      "density": 0,
+      "mean_weight": 0
+    }
+  },
+  "cluster_altmetric_profiles": {
+    "1": {
+      "n_articles": 11,
+      "mean_citations": 3.18,
+      "total_citations": 35,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "2": {
+      "n_articles": 11,
+      "mean_citations": 3.0,
+      "total_citations": 33,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "3": {
+      "n_articles": 1,
+      "mean_citations": 7.0,
+      "total_citations": 7,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "4": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "0": {
+      "n_articles": 11,
+      "mean_citations": 15.09,
+      "total_citations": 166,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "6": {
+      "n_articles": 1,
+      "mean_citations": 8.0,
+      "total_citations": 8,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "7": {
+      "n_articles": 1,
+      "mean_citations": 12.0,
+      "total_citations": 12,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "8": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "9": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "12": {
+      "n_articles": 22,
+      "mean_citations": 7.27,
+      "total_citations": 160,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "13": {
+      "n_articles": 1,
+      "mean_citations": 4.0,
+      "total_citations": 4,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "14": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "15": {
+      "n_articles": 10,
+      "mean_citations": 8.2,
+      "total_citations": 82,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "16": {
+      "n_articles": 1,
+      "mean_citations": 24.0,
+      "total_citations": 24,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "17": {
+      "n_articles": 3,
+      "mean_citations": 6.0,
+      "total_citations": 18,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "18": {
+      "n_articles": 5,
+      "mean_citations": 23.2,
+      "total_citations": 116,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "19": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "20": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "21": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "22": {
+      "n_articles": 1,
+      "mean_citations": 4.0,
+      "total_citations": 4,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "23": {
+      "n_articles": 2,
+      "mean_citations": 4.5,
+      "total_citations": 9,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "24": {
+      "n_articles": 1,
+      "mean_citations": 46.0,
+      "total_citations": 46,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "25": {
+      "n_articles": 1,
+      "mean_citations": 1.0,
+      "total_citations": 1,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "26": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "27": {
+      "n_articles": 1,
+      "mean_citations": 1.0,
+      "total_citations": 1,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "10": {
+      "n_articles": 1,
+      "mean_citations": 2.0,
+      "total_citations": 2,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "11": {
+      "n_articles": 1,
+      "mean_citations": 7.0,
+      "total_citations": 7,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    },
+    "5": {
+      "n_articles": 1,
+      "mean_citations": 0.0,
+      "total_citations": 0,
+      "mean_altmetric": 0,
+      "n_with_altmetric": 0,
+      "mean_mendeley": 0
+    }
+  },
+  "correlation": {
+    "n_pairs": 0,
+    "has_altmetric_data": false,
+    "note": "Insufficient social impact data for correlation analysis. Run Crossref Event Data (Phase 1l) or enable Altmetric (--enable-altmetric)."
+  },
+  "discrepancies": {
+    "high_coupling_low_attention": [],
+    "low_coupling_high_attention": [],
+    "article_level": [
+      {
+        "key": "Baranov2022",
+        "type": "high_cites_no_social",
+        "citations": 7,
+        "social_score": 0.0
+      },
+      {
+        "key": "Boettcher2023",
+        "type": "high_cites_no_social",
+        "citations": 25,
+        "social_score": 0.0
+      },
+      {
+        "key": "Brazina2022",
+        "type": "high_cites_no_social",
+        "citations": 8,
+        "social_score": 0.0
+      },
+      {
+        "key": "Chacón2018",
+        "type": "high_cites_no_social",
+        "citations": 12,
+        "social_score": 0.0
+      },
+      {
+        "key": "Cortes2020",
+        "type": "high_cites_no_social",
+        "citations": 19,
+        "social_score": 0.0
+      },
+      {
+        "key": "Deniz2022",
+        "type": "high_cites_no_social",
+        "citations": 24,
+        "social_score": 0.0
+      },
+      {
+        "key": "Eriksson2022",
+        "type": "high_cites_no_social",
+        "citations": 29,
+        "social_score": 0.0
+      },
+      {
+        "key": "Fuertes2021",
+        "type": "high_cites_no_social",
+        "citations": 45,
+        "social_score": 0.0
+      },
+      {
+        "key": "Guc2021",
+        "type": "high_cites_no_social",
+        "citations": 33,
+        "social_score": 0.0
+      },
+      {
+        "key": "Hagedorn2023",
+        "type": "high_cites_no_social",
+        "citations": 24,
+        "social_score": 0.0
+      },
+      {
+        "key": "Herrmann2022",
+        "type": "high_cites_no_social",
+        "citations": 11,
+        "social_score": 0.0
+      },
+      {
+        "key": "Hussein2023",
+        "type": "high_cites_no_social",
+        "citations": 16,
+        "social_score": 0.0
+      },
+      {
+        "key": "Keaveney2021",
+        "type": "high_cites_no_social",
+        "citations": 18,
+        "social_score": 0.0
+      },
+      {
+        "key": "Kuleshov2024",
+        "type": "high_cites_no_social",
+        "citations": 9,
+        "social_score": 0.0
+      },
+      {
+        "key": "Liljaniemi2020",
+        "type": "high_cites_no_social",
+        "citations": 102,
+        "social_score": 0.0
+      },
+      {
+        "key": "Lin2025a",
+        "type": "high_cites_no_social",
+        "citations": 7,
+        "social_score": 0.0
+      },
+      {
+        "key": "Liyanawaduge2023",
+        "type": "high_cites_no_social",
+        "citations": 8,
+        "social_score": 0.0
+      },
+      {
+        "key": "Lu2025",
+        "type": "high_cites_no_social",
+        "citations": 7,
+        "social_score": 0.0
+      },
+      {
+        "key": "Madni2019",
+        "type": "high_cites_no_social",
+        "citations": 17,
+        "social_score": 0.0
+      },
+      {
+        "key": "Mourtzis2022",
+        "type": "high_cites_no_social",
+        "citations": 51,
+        "social_score": 0.0
+      }
+    ]
+  },
+  "n_charts": 2,
+  "n_clusters": 28,
+  "has_altmetric_data": false
+}

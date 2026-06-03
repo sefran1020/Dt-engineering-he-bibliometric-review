@@ -1,0 +1,1989 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d12" for="node" attr.name="effective_size" attr.type="long"/>
+<key id="d11" for="node" attr.name="burt_constraint" attr.type="long"/>
+<key id="d10" for="node" attr.name="effective_size" attr.type="double"/>
+<key id="d9" for="node" attr.name="burt_constraint" attr.type="double"/>
+<key id="d8" for="node" attr.name="pagerank" attr.type="double"/>
+<key id="d7" for="node" attr.name="betweenness_centrality" attr.type="double"/>
+<key id="d6" for="node" attr.name="degree_centrality" attr.type="double"/>
+<key id="d5" for="node" attr.name="community" attr.type="long"/>
+<key id="d4" for="node" attr.name="num_refs" attr.type="long"/>
+<key id="d3" for="node" attr.name="citations" attr.type="long"/>
+<key id="d2" for="node" attr.name="year" attr.type="long"/>
+<key id="d1" for="node" attr.name="title" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Ahmed2025">
+  <data key="d0">Ahmed (2025)</data>
+  <data key="d1">Advancing Digital Twin Development in Systems Engineering Education through Mode</data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4">30</data>
+  <data key="d5">1</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.003224586101298431</data>
+  <data key="d8">0.01016490643453133</data>
+  <data key="d9">0.2341</data>
+  <data key="d10">4.143</data>
+</node>
+<node id="Ang2026">
+  <data key="d0">Ang (2026)</data>
+  <data key="d1">Advancing building performance simulation education through a crowdsourced campu</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">47</data>
+  <data key="d5">1</data>
+  <data key="d6">0.04054054054054054</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.007352066744258451</data>
+  <data key="d9">0.4645</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Ballinas2024">
+  <data key="d0">Ballinas (2024)</data>
+  <data key="d1">Photogrammetry as a Method of Educational Innovation. Civil Engineering Student </data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">18</data>
+  <data key="d5">2</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.00366369963610204</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Baranov2022">
+  <data key="d0">Baranov (2022)</data>
+  <data key="d1">Digital Twin Application in Teaching Students Majoring in Metallurgical Engineer</data>
+  <data key="d2">2022</data>
+  <data key="d3">7</data>
+  <data key="d4">20</data>
+  <data key="d5">3</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Barletta2025">
+  <data key="d0">Barletta (2025)</data>
+  <data key="d1">Cyber Digital Twin to improve Security Education: the RedTeam Knife approach</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">20</data>
+  <data key="d5">4</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Behr2023">
+  <data key="d0">Behr (2023)</data>
+  <data key="d1">Uniting Knowledge and Application in a Hybrid Laboratory Experiment in Virtual R</data>
+  <data key="d2">2023</data>
+  <data key="d3">3</data>
+  <data key="d4">23</data>
+  <data key="d5">0</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.005034526349097606</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Boettcher2023">
+  <data key="d0">Boettcher (2023)</data>
+  <data key="d1">Developing a real-world scenario to foster learning and working 4.0 – on using a</data>
+  <data key="d2">2023</data>
+  <data key="d3">25</data>
+  <data key="d4">33</data>
+  <data key="d5">0</data>
+  <data key="d6">0.16216216216216217</data>
+  <data key="d7">0.13148829818853996</data>
+  <data key="d8">0.016660165286130423</data>
+  <data key="d9">0.1556</data>
+  <data key="d10">8.667</data>
+</node>
+<node id="Boltsi2025">
+  <data key="d0">Boltsi (2025)</data>
+  <data key="d1">Towards a Novel Digital Twin Framework Proposal Within the Engineering Design Pr</data>
+  <data key="d2">2025</data>
+  <data key="d3">4</data>
+  <data key="d4">295</data>
+  <data key="d5">2</data>
+  <data key="d6">0.33783783783783783</data>
+  <data key="d7">0.12341715462235842</data>
+  <data key="d8">0.048874122594535795</data>
+  <data key="d9">0.092</data>
+  <data key="d10">19.72</data>
+</node>
+<node id="Brazina2022">
+  <data key="d0">Brazina (2022)</data>
+  <data key="d1">Application of Industry 4.0 trends in the teaching process</data>
+  <data key="d2">2022</data>
+  <data key="d3">8</data>
+  <data key="d4">11</data>
+  <data key="d5">6</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Chacón2018">
+  <data key="d0">Chacón (2018)</data>
+  <data key="d1">Digital twins in civil and environmental engineering classrooms</data>
+  <data key="d2">2018</data>
+  <data key="d3">12</data>
+  <data key="d4">1</data>
+  <data key="d5">7</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Chen2025">
+  <data key="d0">Chen (2025)</data>
+  <data key="d1">Research on the virtual simulation system of intelligent manufacturing productio</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">2</data>
+  <data key="d5">8</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Chobanov2026">
+  <data key="d0">Chobanov (2026)</data>
+  <data key="d1">Digital Twin Lab for PLC–Robot Integration</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">11</data>
+  <data key="d5">9</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Colace2025">
+  <data key="d0">Colace (2025)</data>
+  <data key="d1">Digital Twin and Predictive Maintenance in Cultural Heritage: A Multidisciplinar</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">26</data>
+  <data key="d5">12</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.02702702702702703</data>
+  <data key="d8">0.007690134186974349</data>
+  <data key="d9">0.5</data>
+  <data key="d10">2.0</data>
+</node>
+<node id="Cortes2020">
+  <data key="d0">Cortes (2020)</data>
+  <data key="d1">Digital Pyramid: An approach to relate industrial automation and digital twin co</data>
+  <data key="d2">2020</data>
+  <data key="d3">19</data>
+  <data key="d4">31</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.05879034834514287</data>
+  <data key="d8">0.013387858915205877</data>
+  <data key="d9">0.2139</data>
+  <data key="d10">4.0</data>
+</node>
+<node id="CruzSalazar2025">
+  <data key="d0">Cruz Salazar (2025)</data>
+  <data key="d1">Adaptive Learning and Interoperability in I4.0: A Case Study of Agent-based Digi</data>
+  <data key="d2">2025</data>
+  <data key="d3">3</data>
+  <data key="d4">21</data>
+  <data key="d5">2</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.0026593683822496786</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Cuiffi2021">
+  <data key="d0">Cuiffi (2021)</data>
+  <data key="d1">Factory 4.0 Toolkit for Smart Manufacturing Training</data>
+  <data key="d2">2021</data>
+  <data key="d3">3</data>
+  <data key="d4">11</data>
+  <data key="d5">12</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.02702702702702703</data>
+  <data key="d8">0.007412943175242662</data>
+  <data key="d9">0.5</data>
+  <data key="d10">2.0</data>
+</node>
+<node id="DeMarchi2025">
+  <data key="d0">De Marchi (2025)</data>
+  <data key="d1">Digital Twin-Native Learning Factory Life-Cycle Management: An Applied Case Stud</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">18</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.007517424469479263</data>
+  <data key="d8">0.012688717715191715</data>
+  <data key="d9">0.2492</data>
+  <data key="d10">3.0</data>
+</node>
+<node id="Elefante2024">
+  <data key="d0">Elefante (2024)</data>
+  <data key="d1">Integration of BIM Methodology and AR Technologies for Piping Learning in Buildi</data>
+  <data key="d2">2024</data>
+  <data key="d3">4</data>
+  <data key="d4">38</data>
+  <data key="d5">13</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Eriksson2022">
+  <data key="d0">Eriksson (2022)</data>
+  <data key="d1">Applying Digital Twin Technology in Higher Education: An Automation Line Case St</data>
+  <data key="d2">2022</data>
+  <data key="d3">29</data>
+  <data key="d4">34</data>
+  <data key="d5">12</data>
+  <data key="d6">0.2567567567567568</data>
+  <data key="d7">0.11621150414303219</data>
+  <data key="d8">0.02208427912866106</data>
+  <data key="d9">0.1409</data>
+  <data key="d10">11.421</data>
+</node>
+<node id="Fatima2025">
+  <data key="d0">Fatima (2025)</data>
+  <data key="d1">Integrating feminist pedagogy into manufacturing education: a digital twin-based</data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4">10</data>
+  <data key="d5">12</data>
+  <data key="d6">0.12162162162162163</data>
+  <data key="d7">0.04389107128037956</data>
+  <data key="d8">0.010654690672668348</data>
+  <data key="d9">0.2402</data>
+  <data key="d10">2.778</data>
+</node>
+<node id="Foskett2025">
+  <data key="d0">Foskett (2025)</data>
+  <data key="d1">Information Systems Curriculum Evolution in Construction Management Education</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">20</data>
+  <data key="d5">14</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Fu2025">
+  <data key="d0">Fu (2025)</data>
+  <data key="d1">Computer technology-enhanced digital twin-driven innovation and practice of tale</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">1</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.010554442928059281</data>
+  <data key="d8">0.008061244671006844</data>
+  <data key="d9">0.2838</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Fuertes2021">
+  <data key="d0">Fuertes (2021)</data>
+  <data key="d1">Environment for Education on Industry 4.0</data>
+  <data key="d2">2021</data>
+  <data key="d3">45</data>
+  <data key="d4">101</data>
+  <data key="d5">12</data>
+  <data key="d6">0.3648648648648649</data>
+  <data key="d7">0.12859444509217616</data>
+  <data key="d8">0.04346076548705037</data>
+  <data key="d9">0.0985</data>
+  <data key="d10">20.852</data>
+</node>
+<node id="Galeazzi2024">
+  <data key="d0">Galeazzi (2024)</data>
+  <data key="d1">Virtual Reality and Digital Twins for Enhanced Learning in Chemical Engineering</data>
+  <data key="d2">2024</data>
+  <data key="d3">3</data>
+  <data key="d4">9</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.012428252744984967</data>
+  <data key="d9">0.2838</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Gallego2025">
+  <data key="d0">Gallego (2025)</data>
+  <data key="d1">Low-Cost Digital-Twin VR Teleoperation of a 3D-Printed Robotic Arm for STEM Educ</data>
+  <data key="d2">2025</data>
+  <data key="d3">2</data>
+  <data key="d4">7</data>
+  <data key="d5">15</data>
+  <data key="d6">0.06756756756756757</data>
+  <data key="d7">0.013004765311372892</data>
+  <data key="d8">0.005822500436575738</data>
+  <data key="d9">0.3635</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="González-Medina2026">
+  <data key="d0">González-Medina (2026)</data>
+  <data key="d1">Virtual Remotes Teaching Laboratories in the Progress of a Sustainable Education</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">15</data>
+  <data key="d5">2</data>
+  <data key="d6">0.05405405405405406</data>
+  <data key="d7">0.03638706890117043</data>
+  <data key="d8">0.007829385910858352</data>
+  <data key="d9">0.3365</data>
+  <data key="d10">3.0</data>
+</node>
+<node id="Guc2021">
+  <data key="d0">Guc (2021)</data>
+  <data key="d1">Digital twins enabled remote laboratory learning experience for mechatronics edu</data>
+  <data key="d2">2021</data>
+  <data key="d3">33</data>
+  <data key="d4">34</data>
+  <data key="d5">15</data>
+  <data key="d6">0.17567567567567569</data>
+  <data key="d7">0.021547005310099582</data>
+  <data key="d8">0.020343240279587508</data>
+  <data key="d9">0.1658</data>
+  <data key="d10">8.538</data>
+</node>
+<node id="Guimaraes2026">
+  <data key="d0">Guimaraes (2026)</data>
+  <data key="d1">The Development of the Purdue Aeronautics Common Teaching Model</data>
+  <data key="d2">2026</data>
+  <data key="d3">1</data>
+  <data key="d4">6</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.010554442928059281</data>
+  <data key="d8">0.008061244671006844</data>
+  <data key="d9">0.2838</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Hagedorn2023">
+  <data key="d0">Hagedorn (2023)</data>
+  <data key="d1">PROJECT-BASED LEARNING IN ENGINEERING EDUCATION – DEVELOPING DIGITAL TWINS IN A </data>
+  <data key="d2">2023</data>
+  <data key="d3">24</data>
+  <data key="d4">17</data>
+  <data key="d5">16</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Heidarinejad2023">
+  <data key="d0">Heidarinejad (2023)</data>
+  <data key="d1">Implication of Developing Digital Twins to Improve Students' Learning Experience</data>
+  <data key="d2">2023</data>
+  <data key="d3">1</data>
+  <data key="d4">10</data>
+  <data key="d5">17</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.010304106113767223</data>
+  <data key="d9">1.0069</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Herrmann2022">
+  <data key="d0">Herrmann (2022)</data>
+  <data key="d1">Hands-on kinetic measurements and simulation for chemical process engineering st</data>
+  <data key="d2">2022</data>
+  <data key="d3">11</data>
+  <data key="d4">37</data>
+  <data key="d5">15</data>
+  <data key="d6">0.05405405405405406</data>
+  <data key="d7">0.002241727584193337</data>
+  <data key="d8">0.005990931410827346</data>
+  <data key="d9">0.314</data>
+  <data key="d10">2.5</data>
+</node>
+<node id="Hu2025">
+  <data key="d0">Hu (2025)</data>
+  <data key="d1">A desktop learning factory for smart and resilient manufacturing based on digita</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">5</data>
+  <data key="d5">12</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0006214629502300736</data>
+  <data key="d8">0.003637624622960986</data>
+  <data key="d9">0.5853</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Husár2026">
+  <data key="d0">Husár (2026)</data>
+  <data key="d1">Improving Students Digital Skills as a Tool to Prepare for the Worker 5.0 Positi</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">26</data>
+  <data key="d5">15</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0012118830007629361</data>
+  <data key="d8">0.003522276502896349</data>
+  <data key="d9">0.5775</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Hussein2023">
+  <data key="d0">Hussein (2023)</data>
+  <data key="d1">Digital Twinning and Remote Engineering for Immersive Embedded Systems Education</data>
+  <data key="d2">2023</data>
+  <data key="d3">16</data>
+  <data key="d4">30</data>
+  <data key="d5">17</data>
+  <data key="d6">0.04054054054054054</data>
+  <data key="d7">0.05349870418363569</data>
+  <data key="d8">0.00868591557739992</data>
+  <data key="d9">0.6111</data>
+  <data key="d10">2.333</data>
+</node>
+<node id="Jeon2024">
+  <data key="d0">Jeon (2024)</data>
+  <data key="d1">A Study on Semiconductor Device Training Using Digital-Twins and Solid-edge</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">12</data>
+  <data key="d5">0</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.0035859107826526288</data>
+  <data key="d9">0.5556</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Jiang2026">
+  <data key="d0">Jiang (2026)</data>
+  <data key="d1">A six-dimensional digital twin model for flexible manufacturing systems in engin</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">21</data>
+  <data key="d5">1</data>
+  <data key="d6">0.08108108108108109</data>
+  <data key="d7">0.009029796298128289</data>
+  <data key="d8">0.007597492477351588</data>
+  <data key="d9">0.2599</data>
+  <data key="d10">3.333</data>
+</node>
+<node id="Keaveney2021">
+  <data key="d0">Keaveney (2021)</data>
+  <data key="d1">Development and Implementation of a Digital Manufacturing Demonstrator for Engin</data>
+  <data key="d2">2021</data>
+  <data key="d3">18</data>
+  <data key="d4">45</data>
+  <data key="d5">18</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.008440735451976343</data>
+  <data key="d9">0.6247</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Kuleshov2024">
+  <data key="d0">Kuleshov (2024)</data>
+  <data key="d1">Cyber Attacks on Avionics Networks in Digital Twin Environment: Detection and De</data>
+  <data key="d2">2024</data>
+  <data key="d3">9</data>
+  <data key="d4">22</data>
+  <data key="d5">15</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.0007488808858671874</data>
+  <data key="d8">0.011497849677705776</data>
+  <data key="d9">0.3107</data>
+  <data key="d10">1.571</data>
+</node>
+<node id="Kumarasinghe2025">
+  <data key="d0">Kumarasinghe (2025)</data>
+  <data key="d1">Transforming Computer Integrated Manufacturing Facility to Use as a Digital Twin</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">14</data>
+  <data key="d5">19</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Kwateng2026">
+  <data key="d0">Kwateng (2026)</data>
+  <data key="d1">Enhancing engineering learning through digital twin and IoT applications: Studen</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">15</data>
+  <data key="d5">15</data>
+  <data key="d6">0.1891891891891892</data>
+  <data key="d7">0.10714784162608494</data>
+  <data key="d8">0.015134793454790128</data>
+  <data key="d9">0.1461</data>
+  <data key="d10">9.143</data>
+</node>
+<node id="Lei2025">
+  <data key="d0">Lei (2025)</data>
+  <data key="d1">Design and Implementation of Intelligent Production Line Equipment for Mechanica</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">1</data>
+  <data key="d5">20</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Leong2025">
+  <data key="d0">Leong (2025)</data>
+  <data key="d1">Fostering Industry 5.0 through Engineering Innovation: A Framework for Enhancing</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">9</data>
+  <data key="d5">12</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.005268182788151098</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Li2024">
+  <data key="d0">Li (2024)</data>
+  <data key="d1">Educational Scene Reconstruction and Student Interaction Analysis of Architectur</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">18</data>
+  <data key="d5">2</data>
+  <data key="d6">0.04054054054054054</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.008899820515617664</data>
+  <data key="d9">0.3497</data>
+  <data key="d10">2.333</data>
+</node>
+<node id="Li2025a">
+  <data key="d0">Li (2025)</data>
+  <data key="d1">Enhancing Linear Algebra Education with AI-Generated Content in the CityU Metave</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">24</data>
+  <data key="d5">1</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.003507111865624209</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Liljaniemi2020">
+  <data key="d0">Liljaniemi (2020)</data>
+  <data key="d1">Using Digital Twin Technology in Engineering Education – Course Concept to Explo</data>
+  <data key="d2">2020</data>
+  <data key="d3">102</data>
+  <data key="d4">11</data>
+  <data key="d5">0</data>
+  <data key="d6">0.20270270270270271</data>
+  <data key="d7">0.08853365262723165</data>
+  <data key="d8">0.017354213299264367</data>
+  <data key="d9">0.1432</data>
+  <data key="d10">10.067</data>
+</node>
+<node id="Liljaniemi2025">
+  <data key="d0">Liljaniemi (2025)</data>
+  <data key="d1">Enhancing engineering education through immersive environments-a study of the Ho</data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4">102</data>
+  <data key="d5">12</data>
+  <data key="d6">0.41891891891891897</data>
+  <data key="d7">0.04856895682259354</data>
+  <data key="d8">0.05474614979680926</data>
+  <data key="d9">0.0947</data>
+  <data key="d10">24.032</data>
+</node>
+<node id="Lin2025a">
+  <data key="d0">Lin (2025)</data>
+  <data key="d1">Personalized Education with Generative AI and Digital Twins: VR, RAG and Zero-Sh</data>
+  <data key="d2">2025</data>
+  <data key="d3">7</data>
+  <data key="d4">16</data>
+  <data key="d5">0</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.002921943563435388</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Lin2025b">
+  <data key="d0">Lin (2025)</data>
+  <data key="d1">VisFactory: Adaptive Multimodal Digital Twin with Integrated Visual-Haptic-Audit</data>
+  <data key="d2">2025</data>
+  <data key="d3">2</data>
+  <data key="d4">76</data>
+  <data key="d5">15</data>
+  <data key="d6">0.12162162162162163</data>
+  <data key="d7">0.008976072674702813</data>
+  <data key="d8">0.015668694058251834</data>
+  <data key="d9">0.2541</data>
+  <data key="d10">3.889</data>
+</node>
+<node id="Liu2026">
+  <data key="d0">Liu (2026)</data>
+  <data key="d1">A Supplementary Chemical Engineering Internship on Campus: Digital Twin of a 50 </data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">20</data>
+  <data key="d5">21</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Lu2025">
+  <data key="d0">Lu (2025)</data>
+  <data key="d1">Digital Twin-Enhanced Programming Education: An Empirical Study on Learning Enga</data>
+  <data key="d2">2025</data>
+  <data key="d3">7</data>
+  <data key="d4">95</data>
+  <data key="d5">1</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.001269508803755379</data>
+  <data key="d8">0.013342515771590497</data>
+  <data key="d9">0.2011</data>
+  <data key="d10">4.75</data>
+</node>
+<node id="MacHado2024">
+  <data key="d0">MacHado (2024)</data>
+  <data key="d1">An Innovative Approach to Automatically Help Activities Corrections in Remote La</data>
+  <data key="d2">2024</data>
+  <data key="d3">0</data>
+  <data key="d4">64</data>
+  <data key="d5">2</data>
+  <data key="d6">0.05405405405405406</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.03452457644123541</data>
+  <data key="d9">0.3705</data>
+  <data key="d10">2.0</data>
+</node>
+<node id="Machado2025">
+  <data key="d0">Machado (2025)</data>
+  <data key="d1">Automatic Correction System for Learning Activities in Remote-Access Laboratorie</data>
+  <data key="d2">2025</data>
+  <data key="d3">2</data>
+  <data key="d4">127</data>
+  <data key="d5">2</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.02823028507960015</data>
+  <data key="d8">0.03936963113879669</data>
+  <data key="d9">0.227</data>
+  <data key="d10">5.286</data>
+</node>
+<node id="Madni2019">
+  <data key="d0">Madni (2019)</data>
+  <data key="d1">Exploiting digital twin technology to teach engineering fundamentals and afford </data>
+  <data key="d2">2019</data>
+  <data key="d3">17</data>
+  <data key="d4">6</data>
+  <data key="d5">0</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.0036643286441836</data>
+  <data key="d8">0.007921023428803664</data>
+  <data key="d9">0.2947</data>
+  <data key="d10">2.143</data>
+</node>
+<node id="Manbachi2022">
+  <data key="d0">Manbachi (2022)</data>
+  <data key="d1">Virtualized Experiential Learning Platform (VELP) for Smart Grids and Operationa</data>
+  <data key="d2">2022</data>
+  <data key="d3">6</data>
+  <data key="d4">24</data>
+  <data key="d5">2</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.003153793652045156</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Mao2024">
+  <data key="d0">Mao (2024)</data>
+  <data key="d1">Digital Twin for Additive Manufacturing and Smart Manufacturing Education</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">10</data>
+  <data key="d5">17</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.010304106113767223</data>
+  <data key="d9">1.0069</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Maricic2024">
+  <data key="d0">Maricic (2024)</data>
+  <data key="d1">Developing Education: Incorporating Computer Aided Engineering Simulations in Ex</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">16</data>
+  <data key="d5">1</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.0035921180060202486</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Morris2023">
+  <data key="d0">Morris (2023)</data>
+  <data key="d1">Application of Extracurricular Course Teaching Product Lifecycle Management Conc</data>
+  <data key="d2">2023</data>
+  <data key="d3">4</data>
+  <data key="d4">8</data>
+  <data key="d5">22</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Mourtzis2022">
+  <data key="d0">Mourtzis (2022)</data>
+  <data key="d1">A hybrid teaching factory model towards personalized education 4.0</data>
+  <data key="d2">2022</data>
+  <data key="d3">51</data>
+  <data key="d4">71</data>
+  <data key="d5">18</data>
+  <data key="d6">0.08108108108108109</data>
+  <data key="d7">0.08036398357711814</data>
+  <data key="d8">0.021658765884113</data>
+  <data key="d9">0.2747</data>
+  <data key="d10">5.333</data>
+</node>
+<node id="Nikolaev2018">
+  <data key="d0">Nikolaev (2018)</data>
+  <data key="d1">Implementation of “digital twin” concept for modern project-based engineering ed</data>
+  <data key="d2">2018</data>
+  <data key="d3">30</data>
+  <data key="d4">11</data>
+  <data key="d5">12</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.005150453793855529</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Ning2024">
+  <data key="d0">Ning (2024)</data>
+  <data key="d1">Exploration of the Application and Practice of Digital Twin Technology in Teachi</data>
+  <data key="d2">2024</data>
+  <data key="d3">5</data>
+  <data key="d4">108</data>
+  <data key="d5">1</data>
+  <data key="d6">0.1891891891891892</data>
+  <data key="d7">0.03808448866869497</data>
+  <data key="d8">0.028369920765463737</data>
+  <data key="d9">0.1513</data>
+  <data key="d10">9.571</data>
+</node>
+<node id="Norambuena2025a">
+  <data key="d0">Norambuena (2025)</data>
+  <data key="d1">Integrating Digital Twins of Engineering Labs into Multi-User Virtual Reality En</data>
+  <data key="d2">2025</data>
+  <data key="d3">9</data>
+  <data key="d4">86</data>
+  <data key="d5">23</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.00037812792647603285</data>
+  <data key="d8">0.03004731154507633</data>
+  <data key="d9">0.2378</data>
+  <data key="d10">3.857</data>
+</node>
+<node id="Norambuena2025b">
+  <data key="d0">Norambuena (2025)</data>
+  <data key="d1">Integration of Digital Twins in Multi-User Virtual Reality Environments for Tech</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">43</data>
+  <data key="d5">23</data>
+  <data key="d6">0.08108108108108109</data>
+  <data key="d7">0.015254242228456574</data>
+  <data key="d8">0.026114725191624454</data>
+  <data key="d9">0.2872</data>
+  <data key="d10">2.333</data>
+</node>
+<node id="Orsolits2024">
+  <data key="d0">Orsolits (2024)</data>
+  <data key="d1">XR Integration into higher education using digital shadows and digital twins</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">28</data>
+  <data key="d5">12</data>
+  <data key="d6">0.14864864864864866</data>
+  <data key="d7">0.04612721654846002</data>
+  <data key="d8">0.019633690815182146</data>
+  <data key="d9">0.1948</data>
+  <data key="d10">5.909</data>
+</node>
+<node id="Orsolits2025">
+  <data key="d0">Orsolits (2025)</data>
+  <data key="d1">AR Digital Twin Demonstrator for Industrial Robotics Education</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">15</data>
+  <data key="d5">2</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.003318736764499357</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Ortiz2025">
+  <data key="d0">Ortiz (2025)</data>
+  <data key="d1">Digital Twin-Based Active Learning for Industrial Process Control and Supervisio</data>
+  <data key="d2">2025</data>
+  <data key="d3">17</data>
+  <data key="d4">56</data>
+  <data key="d5">1</data>
+  <data key="d6">0.12162162162162163</data>
+  <data key="d7">0.02720587803182485</data>
+  <data key="d8">0.02060427760893251</data>
+  <data key="d9">0.2043</data>
+  <data key="d10">4.778</data>
+</node>
+<node id="Ortiz2026">
+  <data key="d0">Ortiz (2026)</data>
+  <data key="d1">Real-Time Digital Twin Architecture for Immersive Industrial Automation Training</data>
+  <data key="d2">2026</data>
+  <data key="d3">1</data>
+  <data key="d4">39</data>
+  <data key="d5">12</data>
+  <data key="d6">0.24324324324324326</data>
+  <data key="d7">0.1949885521601879</data>
+  <data key="d8">0.021194787640764975</data>
+  <data key="d9">0.1378</data>
+  <data key="d10">12.111</data>
+</node>
+<node id="Pang2022">
+  <data key="d0">Pang (2022)</data>
+  <data key="d1">Remote Laboratory as an Educational Tool in Robotics Experimental Course</data>
+  <data key="d2">2022</data>
+  <data key="d3">16</data>
+  <data key="d4">31</data>
+  <data key="d5">2</data>
+  <data key="d6">0.06756756756756757</data>
+  <data key="d7">0.05816379297442957</data>
+  <data key="d8">0.006629040034823</data>
+  <data key="d9">0.3049</data>
+  <data key="d10">3.8</data>
+</node>
+<node id="Park2026">
+  <data key="d0">Park (2026)</data>
+  <data key="d1">AR Tunnel: An augmented-reality digital twin for immersive learning of wind tunn</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">20</data>
+  <data key="d5">12</data>
+  <data key="d6">0.08108108108108109</data>
+  <data key="d7">0.009120774145266276</data>
+  <data key="d8">0.00864436501511358</data>
+  <data key="d9">0.3003</data>
+  <data key="d10">2.0</data>
+</node>
+<node id="Promyoo2019">
+  <data key="d0">Promyoo (2019)</data>
+  <data key="d1">Innovative digital manufacturing curriculum for industry 4.0</data>
+  <data key="d2">2019</data>
+  <data key="d3">46</data>
+  <data key="d4">12</data>
+  <data key="d5">24</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Ramírez-Cedillo2024">
+  <data key="d0">Ramírez-Cedillo (2024)</data>
+  <data key="d1">Integrating Human Factors in Automation: Educational Study on Cyber-Physical Sys</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">25</data>
+  <data key="d5">25</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Rigó2026">
+  <data key="d0">Rigó (2026)</data>
+  <data key="d1">Digital Twin of a Material Handling System Based on a Physical Construction-Kit </data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">29</data>
+  <data key="d5">0</data>
+  <data key="d6">0.2567567567567568</data>
+  <data key="d7">0.1323041625116565</data>
+  <data key="d8">0.01982971094893391</data>
+  <data key="d9">0.1333</data>
+  <data key="d10">12.789</data>
+</node>
+<node id="Risso2025">
+  <data key="d0">Risso (2025)</data>
+  <data key="d1">Mine2Twin: A Synergistic Industry-Academia Collaboration to Improve Engineering </data>
+  <data key="d2">2025</data>
+  <data key="d3">1</data>
+  <data key="d4">35</data>
+  <data key="d5">1</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.004710510189962246</data>
+  <data key="d8">0.014631428548957548</data>
+  <data key="d9">0.2449</data>
+  <data key="d10">4.714</data>
+</node>
+<node id="Rodriguez-Calderon2024">
+  <data key="d0">Rodriguez-Calderon (2024)</data>
+  <data key="d1">Flexible Laboratory for Teaching Automation in the Era of Industry 4.0</data>
+  <data key="d2">2024</data>
+  <data key="d3">0</data>
+  <data key="d4">10</data>
+  <data key="d5">2</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.003318736764499357</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Sakkas2025">
+  <data key="d0">Sakkas (2025)</data>
+  <data key="d1">Multiplayer Virtual Labs for Electronic Circuit Design: A Digital Twin-Based Lea</data>
+  <data key="d2">2025</data>
+  <data key="d3">3</data>
+  <data key="d4">46</data>
+  <data key="d5">1</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.004490862710040792</data>
+  <data key="d8">0.011493380026093193</data>
+  <data key="d9">0.2441</data>
+  <data key="d10">4.143</data>
+</node>
+<node id="Shehadeh2026">
+  <data key="d0">Shehadeh (2026)</data>
+  <data key="d1">Emerging WEFE technologies in engineering education: Integration of optimization</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">34</data>
+  <data key="d5">26</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Speicher2026">
+  <data key="d0">Speicher (2026)</data>
+  <data key="d1">Digital twin technology for engineering education: An experiential learning case</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">23</data>
+  <data key="d5">12</data>
+  <data key="d6">0.16216216216216217</data>
+  <data key="d7">0.05972626261707647</data>
+  <data key="d8">0.011888765821725964</data>
+  <data key="d9">0.1726</data>
+  <data key="d10">6.167</data>
+</node>
+<node id="Tang2023">
+  <data key="d0">Tang (2023)</data>
+  <data key="d1">Research and Practice of PLC Experiment Teaching Based on OBE and Digital Twin</data>
+  <data key="d2">2023</data>
+  <data key="d3">2</data>
+  <data key="d4">12</data>
+  <data key="d5">0</data>
+  <data key="d6">0.04054054054054054</data>
+  <data key="d7">0.0004404867418566048</data>
+  <data key="d8">0.004621998049115037</data>
+  <data key="d9">0.4084</data>
+  <data key="d10">1.667</data>
+</node>
+<node id="Tarng2024">
+  <data key="d0">Tarng (2024)</data>
+  <data key="d1">Application of Virtual Reality in Developing the Digital Twin for an Integrated </data>
+  <data key="d2">2024</data>
+  <data key="d3">12</data>
+  <data key="d4">75</data>
+  <data key="d5">15</data>
+  <data key="d6">0.20270270270270271</data>
+  <data key="d7">0.03510017651838764</data>
+  <data key="d8">0.025208371548566446</data>
+  <data key="d9">0.1492</data>
+  <data key="d10">10.733</data>
+</node>
+<node id="Terkaj2024a">
+  <data key="d0">Terkaj (2024)</data>
+  <data key="d1">Virtual labs for higher education in industrial engineering.</data>
+  <data key="d2">2024</data>
+  <data key="d3">5</data>
+  <data key="d4">21</data>
+  <data key="d5">0</data>
+  <data key="d6">0.12162162162162163</data>
+  <data key="d7">0.028856817753717536</data>
+  <data key="d8">0.019368187457563503</data>
+  <data key="d9">0.2264</data>
+  <data key="d10">3.889</data>
+</node>
+<node id="Terkaj2024b">
+  <data key="d0">Terkaj (2024)</data>
+  <data key="d1">A framework for the design and use of virtual labs in digital engineering educat</data>
+  <data key="d2">2024</data>
+  <data key="d3">4</data>
+  <data key="d4">38</data>
+  <data key="d5">0</data>
+  <data key="d6">0.12162162162162163</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.022526307003109883</data>
+  <data key="d9">0.2264</data>
+  <data key="d10">3.889</data>
+</node>
+<node id="Tjahyadi2023">
+  <data key="d0">Tjahyadi (2023)</data>
+  <data key="d1">Digital Twin Based Laboratory for Control Engineering Education</data>
+  <data key="d2">2023</data>
+  <data key="d3">13</data>
+  <data key="d4">35</data>
+  <data key="d5">15</data>
+  <data key="d6">0.17567567567567569</data>
+  <data key="d7">0.11635621561084893</data>
+  <data key="d8">0.018862904843841382</data>
+  <data key="d9">0.141</data>
+  <data key="d10">9.0</data>
+</node>
+<node id="Toivonen2018">
+  <data key="d0">Toivonen (2018)</data>
+  <data key="d1">The FMS Training Center - A versatile learning environment for engineering educa</data>
+  <data key="d2">2018</data>
+  <data key="d3">45</data>
+  <data key="d4">26</data>
+  <data key="d5">18</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.010009854167397875</data>
+  <data key="d9">0.9028</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Triltsch2024">
+  <data key="d0">Triltsch (2024)</data>
+  <data key="d1">Learning Environment for Digital Twin Technologies and M2M Communication</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">8</data>
+  <data key="d5">18</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.004455077978967619</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Turzhanov2026">
+  <data key="d0">Turzhanov (2026)</data>
+  <data key="d1">Development of VR Physics Labs at Metauniversity</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">22</data>
+  <data key="d5">1</data>
+  <data key="d6">0.06756756756756757</data>
+  <data key="d7">0.0001415165597276798</data>
+  <data key="d8">0.00804177382780103</data>
+  <data key="d9">0.3157</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Usman2023">
+  <data key="d0">Usman (2023)</data>
+  <data key="d1">Re-envisioning Field Surveying as an Immersive Gamification Experience</data>
+  <data key="d2">2023</data>
+  <data key="d3">1</data>
+  <data key="d4">2</data>
+  <data key="d5">27</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Vargas2024">
+  <data key="d0">Vargas (2024)</data>
+  <data key="d1">Unit Operations Engineering Design: Extraction and Distillation Columns</data>
+  <data key="d2">2024</data>
+  <data key="d3">2</data>
+  <data key="d4">26</data>
+  <data key="d5">10</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Vázquez-Hurtado2024">
+  <data key="d0">Vázquez-Hurtado (2024)</data>
+  <data key="d1">Virtual Twin for the Smart Factory as a Tool to Enable Robotics Skills Acquisiti</data>
+  <data key="d2">2024</data>
+  <data key="d3">1</data>
+  <data key="d4">24</data>
+  <data key="d5">18</data>
+  <data key="d6">0.02702702702702703</data>
+  <data key="d7">0.013513513513513514</data>
+  <data key="d8">0.007291900671875264</data>
+  <data key="d9">0.9028</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Vitkovi2026">
+  <data key="d0">Vitković (2026)</data>
+  <data key="d1">VR Simulation and Education for Additive Manufacturing in Medicine: A Process-Or</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">12</data>
+  <data key="d5">12</data>
+  <data key="d6">0.013513513513513514</data>
+  <data key="d7">0.0</data>
+  <data key="d8">0.002878353100193885</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Wang2025b">
+  <data key="d0">Wang (2025)</data>
+  <data key="d1">Development of AI-Assisted, Immersive Virtual Reality Learning Module to Enhance</data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">14</data>
+  <data key="d5">15</data>
+  <data key="d6">0.05405405405405406</data>
+  <data key="d7">8.302200083022001e-05</data>
+  <data key="d8">0.007351913370234319</data>
+  <data key="d9">0.3817</data>
+  <data key="d10">1.0</data>
+</node>
+<node id="Xu2026">
+  <data key="d0">Xu (2026)</data>
+  <data key="d1">Instruction and development of a digital twin-based robotic arm platform in cour</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">33</data>
+  <data key="d5">12</data>
+  <data key="d6">0.0945945945945946</data>
+  <data key="d7">0.02144473424690991</data>
+  <data key="d8">0.00816047469103313</data>
+  <data key="d9">0.2209</data>
+  <data key="d10">4.143</data>
+</node>
+<node id="Zeneli2026">
+  <data key="d0">Zeneli (2026)</data>
+  <data key="d1">The Impact and Diversity of Digital Twin Technology and Immersive Learning in Ed</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">6</data>
+  <data key="d5">12</data>
+  <data key="d6">0.08108108108108109</data>
+  <data key="d7">0.057201377959255756</data>
+  <data key="d8">0.009975906268061935</data>
+  <data key="d9">0.2856</data>
+  <data key="d10">2.667</data>
+</node>
+<node id="Zhang2021">
+  <data key="d0">Zhang (2021)</data>
+  <data key="d1">Digital Twin Real-time Hybrid Simulation Platform for Engineering Education in R</data>
+  <data key="d2">2021</data>
+  <data key="d3">7</data>
+  <data key="d4">24</data>
+  <data key="d5">11</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Zhang2025">
+  <data key="d0">Zhang (2025)</data>
+  <data key="d1">AI-Driven Reconstruction and Optimization of Teaching Model for Fault Detection </data>
+  <data key="d2">2025</data>
+  <data key="d3">0</data>
+  <data key="d4">5</data>
+  <data key="d5">5</data>
+  <data key="d11">0</data>
+  <data key="d12">0</data>
+</node>
+<node id="Zhou2024">
+  <data key="d0">Zhou (2024)</data>
+  <data key="d1">Applications of augmented reality (AR) in chemical engineering education: Virtua</data>
+  <data key="d2">2024</data>
+  <data key="d3">26</data>
+  <data key="d4">51</data>
+  <data key="d5">12</data>
+  <data key="d6">0.10810810810810811</data>
+  <data key="d7">0.007754156827484791</data>
+  <data key="d8">0.01381788048703608</data>
+  <data key="d9">0.2285</data>
+  <data key="d10">4.5</data>
+</node>
+<node id="Ii2026">
+  <data key="d0">Žižić (2026)</data>
+  <data key="d1">Hands-On Training for Human-Centric Digital Twin in a Learning Factory Environme</data>
+  <data key="d2">2026</data>
+  <data key="d3">0</data>
+  <data key="d4">9</data>
+  <data key="d5">0</data>
+  <data key="d6">0.14864864864864866</data>
+  <data key="d7">0.0372745329131308</data>
+  <data key="d8">0.01159536943188314</data>
+  <data key="d9">0.1999</data>
+  <data key="d10">6.455</data>
+</node>
+<edge source="Ahmed2025" target="Fuertes2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ahmed2025" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ahmed2025" target="Lu2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ahmed2025" target="Jiang2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ahmed2025" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ahmed2025" target="Madni2019">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ahmed2025" target="Ortiz2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ang2026" target="Ning2024">
+  <data key="d13">4</data>
+</edge>
+<edge source="Ang2026" target="Risso2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ang2026" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ballinas2024" target="González-Medina2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Behr2023" target="Boettcher2023">
+  <data key="d13">3</data>
+</edge>
+<edge source="Boettcher2023" target="Guc2021">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Herrmann2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Liljaniemi2020">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Madni2019">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Terkaj2024b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="González-Medina2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boettcher2023" target="Pang2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="MacHado2024">
+  <data key="d13">10</data>
+</edge>
+<edge source="Boltsi2025" target="Machado2025">
+  <data key="d13">12</data>
+</edge>
+<edge source="Boltsi2025" target="Li2024">
+  <data key="d13">6</data>
+</edge>
+<edge source="Boltsi2025" target="Rodriguez-Calderon2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Guc2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Norambuena2025a">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Norambuena2025b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Ning2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Lin2025b">
+  <data key="d13">3</data>
+</edge>
+<edge source="Boltsi2025" target="Terkaj2024b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Liljaniemi2025">
+  <data key="d13">3</data>
+</edge>
+<edge source="Boltsi2025" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Xu2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="CruzSalazar2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Orsolits2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Eriksson2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Fatima2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Fu2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Fuertes2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Galeazzi2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Boltsi2025" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Boltsi2025" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Colace2025" target="Leong2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Colace2025" target="Zeneli2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cortes2020" target="DeMarchi2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Cortes2020" target="Liljaniemi2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Cortes2020" target="Orsolits2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Cortes2020" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cortes2020" target="Eriksson2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cortes2020" target="Liljaniemi2020">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cortes2020" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cortes2020" target="Cuiffi2021">
+  <data key="d13">1</data>
+</edge>
+<edge source="Cuiffi2021" target="Nikolaev2018">
+  <data key="d13">1</data>
+</edge>
+<edge source="DeMarchi2025" target="Liljaniemi2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="DeMarchi2025" target="Orsolits2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="DeMarchi2025" target="Eriksson2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="DeMarchi2025" target="Liljaniemi2020">
+  <data key="d13">1</data>
+</edge>
+<edge source="DeMarchi2025" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="DeMarchi2025" target="Fuertes2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="DeMarchi2025" target="Hu2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Fatima2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Fu2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Fuertes2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Eriksson2022" target="Galeazzi2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Liljaniemi2025">
+  <data key="d13">3</data>
+</edge>
+<edge source="Eriksson2022" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Liljaniemi2020">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Orsolits2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Speicher2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Eriksson2022" target="Ning2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Ortiz2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Rigó2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Eriksson2022" target="Turzhanov2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Kwateng2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Eriksson2022" target="Tjahyadi2023">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fatima2025" target="Fu2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fatima2025" target="Fuertes2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fatima2025" target="Galeazzi2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fatima2025" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fatima2025" target="Liljaniemi2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fatima2025" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fatima2025" target="Pang2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fu2025" target="Fuertes2021">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fu2025" target="Galeazzi2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fu2025" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fu2025" target="Liljaniemi2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fu2025" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Lu2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Galeazzi2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Liljaniemi2025">
+  <data key="d13">6</data>
+</edge>
+<edge source="Fuertes2021" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Hu2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Gallego2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Guc2021">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Kuleshov2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Lin2025b">
+  <data key="d13">4</data>
+</edge>
+<edge source="Fuertes2021" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Risso2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Orsolits2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Zhou2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Fuertes2021" target="Kwateng2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Tjahyadi2023">
+  <data key="d13">3</data>
+</edge>
+<edge source="Fuertes2021" target="Husár2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Park2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Zeneli2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Fuertes2021" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Galeazzi2024" target="Guimaraes2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Galeazzi2024" target="Liljaniemi2025">
+  <data key="d13">4</data>
+</edge>
+<edge source="Galeazzi2024" target="Ortiz2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Gallego2025" target="Guc2021">
+  <data key="d13">1</data>
+</edge>
+<edge source="Gallego2025" target="Kuleshov2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Gallego2025" target="Lin2025b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Gallego2025" target="Tarng2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="González-Medina2026" target="Pang2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="González-Medina2026" target="Machado2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Guc2021" target="Herrmann2022">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="Tjahyadi2023">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="MacHado2024">
+  <data key="d13">4</data>
+</edge>
+<edge source="Guc2021" target="Kuleshov2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="Lin2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="Kwateng2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Guc2021" target="Machado2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Guc2021" target="Liljaniemi2020">
+  <data key="d13">1</data>
+</edge>
+<edge source="Guimaraes2026" target="Liljaniemi2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Guimaraes2026" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Heidarinejad2023" target="Hussein2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Heidarinejad2023" target="Mao2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Herrmann2022" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Herrmann2022" target="Liljaniemi2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Husár2026" target="Lin2025b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Hussein2023" target="Mao2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Hussein2023" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jeon2024" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jeon2024" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jiang2026" target="Rigó2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Jiang2026" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jiang2026" target="Ning2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jiang2026" target="Risso2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Jiang2026" target="Sakkas2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Keaveney2021" target="Mourtzis2022">
+  <data key="d13">4</data>
+</edge>
+<edge source="Keaveney2021" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Kuleshov2024" target="Lin2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Kuleshov2024" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Kuleshov2024" target="Kwateng2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kuleshov2024" target="Tjahyadi2023">
+  <data key="d13">2</data>
+</edge>
+<edge source="Kwateng2026" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Lin2025b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Tarng2024">
+  <data key="d13">3</data>
+</edge>
+<edge source="Kwateng2026" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Liljaniemi2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Sakkas2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Wang2025b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Kwateng2026" target="Tang2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Li2024" target="Risso2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Li2024" target="Liljaniemi2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Li2025a" target="Ning2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2020" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Madni2019">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Terkaj2024b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2020" target="Liljaniemi2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Orsolits2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Tang2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2020" target="Lin2025a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2025" target="Ortiz2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Orsolits2024">
+  <data key="d13">4</data>
+</edge>
+<edge source="Liljaniemi2025" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2025" target="Ning2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Ortiz2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2025" target="Turzhanov2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Zhou2024">
+  <data key="d13">4</data>
+</edge>
+<edge source="Liljaniemi2025" target="Park2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Zeneli2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Sakkas2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Wang2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Terkaj2024b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Liljaniemi2025" target="Norambuena2025a">
+  <data key="d13">4</data>
+</edge>
+<edge source="Liljaniemi2025" target="Norambuena2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Liljaniemi2025" target="Xu2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Lin2025b" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Lin2025b" target="Tjahyadi2023">
+  <data key="d13">1</data>
+</edge>
+<edge source="Lu2025" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Lu2025" target="Ortiz2025">
+  <data key="d13">4</data>
+</edge>
+<edge source="Lu2025" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Lu2025" target="Norambuena2025a">
+  <data key="d13">2</data>
+</edge>
+<edge source="Lu2025" target="Ning2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Lu2025" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="MacHado2024" target="Machado2025">
+  <data key="d13">38</data>
+</edge>
+<edge source="MacHado2024" target="Pang2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Machado2025" target="Ning2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Machado2025" target="Pang2022">
+  <data key="d13">1</data>
+</edge>
+<edge source="Machado2025" target="Manbachi2022">
+  <data key="d13">2</data>
+</edge>
+<edge source="Madni2019" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Madni2019" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Madni2019" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Madni2019" target="Terkaj2024b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Maricic2024" target="Ortiz2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Mourtzis2022" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Mourtzis2022" target="Triltsch2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Mourtzis2022" target="Toivonen2018">
+  <data key="d13">4</data>
+</edge>
+<edge source="Mourtzis2022" target="Vázquez-Hurtado2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Mourtzis2022" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ning2024" target="Risso2025">
+  <data key="d13">6</data>
+</edge>
+<edge source="Ning2024" target="Ortiz2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ning2024" target="Ortiz2025">
+  <data key="d13">4</data>
+</edge>
+<edge source="Ning2024" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ning2024" target="Turzhanov2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ning2024" target="Sakkas2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Norambuena2025a" target="Norambuena2025b">
+  <data key="d13">41</data>
+</edge>
+<edge source="Norambuena2025a" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Norambuena2025a" target="Xu2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Norambuena2025a" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Norambuena2025b" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Norambuena2025b" target="Xu2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Norambuena2025b" target="Tarng2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Orsolits2024" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Orsolits2024" target="Zhou2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Orsolits2024" target="Park2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Orsolits2024" target="Zeneli2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Orsolits2024" target="Vitkovi2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ortiz2025" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ortiz2025" target="Turzhanov2026">
+  <data key="d13">2</data>
+</edge>
+<edge source="Ortiz2025" target="Ortiz2026">
+  <data key="d13">4</data>
+</edge>
+<edge source="Ortiz2026" target="Risso2025">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ortiz2026" target="Rigó2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Ortiz2026" target="Xu2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Park2026" target="Zeneli2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Park2026" target="Zhou2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Park2026" target="Tarng2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Rigó2026" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Rigó2026" target="Terkaj2024a">
+  <data key="d13">1</data>
+</edge>
+<edge source="Rigó2026" target="Terkaj2024b">
+  <data key="d13">1</data>
+</edge>
+<edge source="Rigó2026" target="Turzhanov2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Rigó2026" target="Speicher2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Risso2025" target="Sakkas2025">
+  <data key="d13">2</data>
+</edge>
+<edge source="Sakkas2025" target="Tarng2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Sakkas2025" target="Wang2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Tang2023" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Tarng2024" target="Tjahyadi2023">
+  <data key="d13">2</data>
+</edge>
+<edge source="Tarng2024" target="Wang2025b">
+  <data key="d13">2</data>
+</edge>
+<edge source="Terkaj2024a" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Terkaj2024a" target="Terkaj2024b">
+  <data key="d13">15</data>
+</edge>
+<edge source="Terkaj2024a" target="Zhou2024">
+  <data key="d13">1</data>
+</edge>
+<edge source="Terkaj2024b" target="Ii2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Terkaj2024b" target="Zhou2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Tjahyadi2023" target="Xu2026">
+  <data key="d13">1</data>
+</edge>
+<edge source="Toivonen2018" target="Vázquez-Hurtado2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Xu2026" target="Zhou2024">
+  <data key="d13">2</data>
+</edge>
+<edge source="Zeneli2026" target="Zhou2024">
+  <data key="d13">1</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,126 @@
+{
+  "disclaimer": "NOTA: Indicadores normalizados intra-corpus. NO usar para comparaciones inter-institucionales formales. La normalizacion de campo se basa en conceptos OpenAlex nivel 0.",
+  "mncs": {
+    "mean": 1.645,
+    "n_above_1": 35,
+    "n_total": 76,
+    "by_field": {
+      "Computer science": {
+        "mean_mncs": 1.0,
+        "n_articles": 91
+      },
+      "Unknown": {
+        "mean_mncs": 1.0,
+        "n_articles": 5
+      },
+      "Engineering": {
+        "mean_mncs": 1.0,
+        "n_articles": 28
+      },
+      "Psychology": {
+        "mean_mncs": 1.0,
+        "n_articles": 1
+      },
+      "Political science": {
+        "mean_mncs": 0.0,
+        "n_articles": 1
+      }
+    }
+  },
+  "pp_top10": {
+    "global_pp_top10": 0.103,
+    "total_top10": 13,
+    "per_field": {
+      "Computer science": {
+        "n_articles": 91,
+        "threshold": 17,
+        "n_top10": 9,
+        "pp_top10": 0.099
+      },
+      "Unknown": {
+        "n_articles": 5,
+        "threshold": 2,
+        "n_top10": 1,
+        "pp_top10": 0.2
+      },
+      "Engineering": {
+        "n_articles": 28,
+        "threshold": 51,
+        "n_top10": 2,
+        "pp_top10": 0.071
+      },
+      "Psychology": {
+        "n_articles": 1,
+        "threshold": 1,
+        "n_top10": 1,
+        "pp_top10": 1.0
+      },
+      "Political science": {
+        "n_articles": 1,
+        "threshold": 0,
+        "n_top10": 0,
+        "pp_top10": 0.0
+      }
+    }
+  },
+  "mnjs": {
+    "mean": 0,
+    "n_with_sjr": 0
+  },
+  "biases": {
+    "language_bias": {
+      "pct_non_english": 6.3,
+      "distribution": {
+        "english": 109,
+        "en": 9,
+        "nan": 4,
+        "chinese": 3,
+        "russian": 1
+      },
+      "warning": false
+    },
+    "geographic_bias": {
+      "top_countries": [
+        {
+          "country": "CN",
+          "count": 169
+        },
+        {
+          "country": "US",
+          "count": 163
+        },
+        {
+          "country": "DE",
+          "count": 96
+        },
+        {
+          "country": "IT",
+          "count": 54
+        },
+        {
+          "country": "ES",
+          "count": 46
+        }
+      ],
+      "concentration_top1": 0.171,
+      "warning": false
+    },
+    "document_type_bias": {
+      "distribution": {
+        "conference paper": 74,
+        "journal article": 49,
+        "book chapter": 3
+      },
+      "dominant_type": [
+        "conference paper",
+        74
+      ]
+    },
+    "coverage": {
+      "pct_openalex": 96.0,
+      "pct_concepts": 96.0,
+      "pct_sjr": 0.0,
+      "warning": false
+    }
+  }
+}
